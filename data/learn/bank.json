@@ -4604,6 +4604,2609 @@
       "review": null,
       "marks": 0,
       "kind": "short"
+    },
+    {
+      "id": "eph-ws03-key1a",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E01",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "把 $x$ 轉為公式 $y=\\frac{x}{2}-3$ 的主項。",
+        "en": "Make $x$ the subject of the formula $y=\\frac{x}{2}-3$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws03-key1b",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E02",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "把 $x$ 轉為公式 $kx=2(x+1)$ 的主項。",
+        "en": "Make $x$ the subject of the formula $kx=2(x+1)$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws03-a01",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E03",
+      "source": "基礎重溫",
+      "stem": {
+        "zh": "把 $x$ 轉為以下各公式的主項。",
+        "en": "Make $x$ the subject of the following formulas."
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "$y=3x+1$",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "text": "$y=4(x+5)$",
+          "marks": 0
+        }
+      ],
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws03-a02",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E04",
+      "source": "基礎重溫",
+      "stem": {
+        "zh": "把 $k$ 轉為以下各公式的主項。",
+        "en": "Make $k$ the subject of the following formulas."
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "$h=\\frac{1-7k}{2}$",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "text": "$\\frac{k+h}{9}=h-1$",
+          "marks": 0
+        }
+      ],
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws03-a03",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E05",
+      "source": "基礎重溫",
+      "stem": {
+        "zh": "把 $a$ 轉為以下各公式的主項。",
+        "en": "Make $a$ the subject of the following formulas."
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "$\\frac{1}{a}-3=2b$",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "text": "$\\frac{3+b}{5-a}=b$",
+          "marks": 0
+        }
+      ],
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws03-a04",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E06",
+      "source": "基礎重溫",
+      "stem": {
+        "zh": "把 $m$ 轉為以下各公式的主項。",
+        "en": "Make $m$ the subject of the following formulas."
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "$9(m-3)=n+m$",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "text": "$8(m+7n)=m+6$",
+          "marks": 0
+        }
+      ],
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws03-a05",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E07",
+      "source": "基礎重溫",
+      "stem": {
+        "zh": "把 $y$ 轉為以下各公式的主項。",
+        "en": "Make $y$ the subject of the following formulas."
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "$\\frac{x+5y}{y}=4$",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "text": "$k=\\frac{2-y}{y}$",
+          "marks": 0
+        }
+      ],
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws03-a06",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E01",
+      "source": "基礎重溫",
+      "stem": {
+        "zh": "把 $h$ 轉為以下各公式的主項。",
+        "en": "Make $h$ the subject of the following formulas."
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "$\\frac{3}{h+2}=\\frac{k}{h}$",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "text": "$\\frac{k}{h-7}=\\frac{4}{h+9}$",
+          "marks": 0
+        }
+      ],
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws03-bex01",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E02",
+      "source": "典型例題 [HKDSE 2023 Paper 1 Q1]",
+      "stem": {
+        "zh": "把 $h$ 轉為公式 $\\frac{7}{h+k}=\\frac{k}{h-2}$ 的主項。",
+        "en": "Make $h$ the subject of the formula $\\frac{7}{h+k}=\\frac{k}{h-2}$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-bpr01",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E03",
+      "source": "跟進練習",
+      "stem": {
+        "zh": "把 $a$ 轉為公式 $\\frac{b}{a+4}=\\frac{3}{a-b}$ 的主項。",
+        "en": "Make $a$ the subject of the formula $\\frac{b}{a+4}=\\frac{3}{a-b}$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-bex02",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E04",
+      "source": "典型例題 [HKDSE 2014 Paper 1 Q5]",
+      "stem": {
+        "zh": "考慮公式 $3(2m+n)=m+9$。",
+        "en": "Consider the formula $3(2m+n)=m+9$."
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Make $n$ the subject of the above formula.",
+          "zh": "把 $n$ 轉為上述公式的主項。",
+          "en": "Make $n$ the subject of the above formula.",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "text": "If the value of $m$ is increased by $3$, write down the change in the value of $n$.",
+          "zh": "若 $m$ 的值增加 $3$，寫出 $n$ 的數值變化。",
+          "en": "If the value of $m$ is increased by $3$, write down the change in the value of $n$.",
+          "marks": 2
+        }
+      ],
+      "review": null,
+      "marks": 4
+    },
+    {
+      "id": "eph-ws03-bpr02",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E05",
+      "source": "跟進練習",
+      "stem": {
+        "zh": "考慮公式 $4(x-3y)=8x-7$。",
+        "en": "Consider the formula $4(x-3y)=8x-7$."
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Make $y$ the subject of the above formula.",
+          "zh": "把 $y$ 轉為上述公式的主項。",
+          "en": "Make $y$ the subject of the above formula.",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "text": "If the value of $x$ is decreased by $12$, write down the change in the value of $y$.",
+          "zh": "若 $x$ 的值減少 $12$，寫出 $y$ 的數值變化。",
+          "en": "If the value of $x$ is decreased by $12$, write down the change in the value of $y$.",
+          "marks": 2
+        }
+      ],
+      "review": null,
+      "marks": 4
+    },
+    {
+      "id": "eph-ws03-b01",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E08",
+      "source": "卷一練習 [HKCEE 2009 P1 Q1]",
+      "stem": {
+        "zh": "把 $m$ 轉為以下各公式的主項。",
+        "en": "Make $m$ the subject of the following formulas."
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "$\\frac{2m-3n}{4}=5$",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "text": "$\\frac{5n-4m}{3}=2$",
+          "marks": 3
+        }
+      ],
+      "review": null,
+      "marks": 6
+    },
+    {
+      "id": "eph-ws03-b02",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E09",
+      "source": "卷一練習 [HKCEE 2004 P1 Q2]",
+      "stem": {
+        "zh": "把 $x$ 轉為以下各公式的主項。",
+        "en": "Make $x$ the subject of the following formulas."
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "$y=\\frac{4}{x+3}$",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "text": "$y=\\frac{6}{k-x}$",
+          "marks": 3
+        }
+      ],
+      "review": null,
+      "marks": 6
+    },
+    {
+      "id": "eph-ws03-b03",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E10",
+      "source": "卷一練習 [HKCEE 2005 P1 Q1]",
+      "stem": {
+        "zh": "把 $a$ 轉為以下各公式的主項。",
+        "en": "Make $a$ the subject of the following formulas."
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "$P=ab+3bc+4ac$",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "text": "$Q=ab-2bc-3ac$",
+          "marks": 3
+        }
+      ],
+      "review": null,
+      "marks": 6
+    },
+    {
+      "id": "eph-ws03-b04",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E11",
+      "source": "卷一練習 [HKDSE 2021 P1 Q2]",
+      "stem": {
+        "zh": "把 $h$ 轉為公式 $\\frac{2h-4}{k}=3$ 的主項。",
+        "en": "Make $h$ the subject of the formula $\\frac{2h-4}{k}=3$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b05",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E12",
+      "source": "卷一練習 [HKDSE 2021 P1 Q2]",
+      "stem": {
+        "zh": "把 $a$ 轉為公式 $\\frac{5-3a}{b}=7$ 的主項。",
+        "en": "Make $a$ the subject of the formula $\\frac{5-3a}{b}=7$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b06",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E13",
+      "source": "卷一練習 [HKDSE 2018 P1 Q1]",
+      "stem": {
+        "zh": "把 $b$ 轉為公式 $\\frac{a+5}{4}=\\frac{b+2}{3}$ 的主項。",
+        "en": "Make $b$ the subject of the formula $\\frac{a+5}{4}=\\frac{b+2}{3}$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b07",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E14",
+      "source": "卷一練習 [HKDSE 2018 P1 Q1]",
+      "stem": {
+        "zh": "把 $y$ 轉為公式 $\\frac{x-8}{5}=\\frac{1-y}{2}$ 的主項。",
+        "en": "Make $y$ the subject of the formula $\\frac{x-8}{5}=\\frac{1-y}{2}$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b08",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E06",
+      "source": "卷一練習 [HKDSE 2013 P1 Q2]",
+      "stem": {
+        "zh": "把 $q$ 轉為公式 $\\frac{7}{p}-\\frac{1}{q}=3$ 的主項。",
+        "en": "Make $q$ the subject of the formula $\\frac{7}{p}-\\frac{1}{q}=3$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b09",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E07",
+      "source": "卷一練習 [HKDSE 2013 P1 Q2]",
+      "stem": {
+        "zh": "把 $k$ 轉為公式 $\\frac{1}{2h}+\\frac{2}{k}=1$ 的主項。",
+        "en": "Make $k$ the subject of the formula $\\frac{1}{2h}+\\frac{2}{k}=1$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b10",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E08",
+      "source": "卷一練習 [HKDSE 2013 P1 Q2]",
+      "stem": {
+        "zh": "把 $k$ 轉為公式 $\\frac{1}{8h}-\\frac{1}{4k}=\\frac{1}{2}$ 的主項。",
+        "en": "Make $k$ the subject of the formula $\\frac{1}{8h}-\\frac{1}{4k}=\\frac{1}{2}$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b11",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E09",
+      "source": "卷一練習 [HKDSE 2012 P1 Q2]",
+      "stem": {
+        "zh": "把 $a$ 轉為公式 $\\frac{4a+b}{2}=b-3$ 的主項。",
+        "en": "Make $a$ the subject of the formula $\\frac{4a+b}{2}=b-3$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b12",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E10",
+      "source": "卷一練習 [HKDSE 2012 P1 Q2]",
+      "stem": {
+        "zh": "把 $x$ 轉為公式 $y-2=\\frac{6y-x}{4}$ 的主項。",
+        "en": "Make $x$ the subject of the formula $y-2=\\frac{6y-x}{4}$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b13",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E11",
+      "source": "卷一練習 [HKDSE Practice P1 Q2]",
+      "stem": {
+        "zh": "把 $a$ 轉為公式 $\\frac{b+1}{a+4}=2b$ 的主項。",
+        "en": "Make $a$ the subject of the formula $\\frac{b+1}{a+4}=2b$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b14",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E12",
+      "source": "卷一練習 [HKDSE Practice P1 Q2]",
+      "stem": {
+        "zh": "把 $t$ 轉為公式 $\\frac{1+2s}{2-t}=5s$ 的主項。",
+        "en": "Make $t$ the subject of the formula $\\frac{1+2s}{2-t}=5s$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b15",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E13",
+      "source": "卷一練習 [HKDSE Practice P1 Q2]",
+      "stem": {
+        "zh": "把 $a$ 轉為公式 $\\frac{3+b}{1-3a}=9b$ 的主項。",
+        "en": "Make $a$ the subject of the formula $\\frac{3+b}{1-3a}=9b$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b16",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E14",
+      "source": "卷一練習 [HKDSE 2019 P1 Q1]",
+      "stem": {
+        "zh": "把 $h$ 轉為公式 $5(h+4k)=3h+6$ 的主項。",
+        "en": "Make $h$ the subject of the formula $5(h+4k)=3h+6$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b17",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E15",
+      "source": "卷一練習 [HKDSE 2019 P1 Q1]",
+      "stem": {
+        "zh": "把 $n$ 轉為公式 $7(6m-n)=9-4n$ 的主項。",
+        "en": "Make $n$ the subject of the formula $7(6m-n)=9-4n$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b18",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E16",
+      "source": "卷一練習 [HKDSE Sample P1 Q2]",
+      "stem": {
+        "zh": "把 $b$ 轉為公式 $a+b=a(b+5)$ 的主項。",
+        "en": "Make $b$ the subject of the formula $a+b=a(b+5)$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b19",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E17",
+      "source": "卷一練習 [HKDSE Sample P1 Q2]",
+      "stem": {
+        "zh": "把 $k$ 轉為公式 $h(k+6)=3h-k$ 的主項。",
+        "en": "Make $k$ the subject of the formula $h(k+6)=3h-k$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b20",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E18",
+      "source": "卷一練習 [HKDSE 2016 P1 Q2]",
+      "stem": {
+        "zh": "把 $x$ 轉為公式 $Ax=(B-5x)C$ 的主項。",
+        "en": "Make $x$ the subject of the formula $Ax=(B-5x)C$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b21",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E19",
+      "source": "卷一練習 [HKDSE 2016 P1 Q2]",
+      "stem": {
+        "zh": "把 $x$ 轉為公式 $2Px=(3Qx-1)R$ 的主項。",
+        "en": "Make $x$ the subject of the formula $2Px=(3Qx-1)R$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b22",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E20",
+      "source": "卷一練習 [HKDSE 2015 P1 Q2]",
+      "stem": {
+        "zh": "把 $b$ 轉為公式 $\\frac{3a+2b-8}{b}=7$ 的主項。",
+        "en": "Make $b$ the subject of the formula $\\frac{3a+2b-8}{b}=7$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b23",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E21",
+      "source": "卷一練習 [HKDSE 2015 P1 Q2]",
+      "stem": {
+        "zh": "把 $h$ 轉為公式 $\\frac{9-5h-4k}{h}=2$ 的主項。",
+        "en": "Make $h$ the subject of the formula $\\frac{9-5h-4k}{h}=2$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b24",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E22",
+      "source": "卷一練習 [HKDSE 2015 P1 Q2]",
+      "stem": {
+        "zh": "把 $y$ 轉為公式 $\\frac{7-6x-5y}{4y}=3$ 的主項。",
+        "en": "Make $y$ the subject of the formula $\\frac{7-6x-5y}{4y}=3$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b25",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 3,
+      "code": "LV3-E01",
+      "source": "卷一練習 [HKDSE 2017 P1 Q1]",
+      "stem": {
+        "zh": "把 $b$ 轉為公式 $y=\\frac{2a-b}{b}$ 的主項。",
+        "en": "Make $b$ the subject of the formula $y=\\frac{2a-b}{b}$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b26",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 3,
+      "code": "LV3-E02",
+      "source": "卷一練習 [HKDSE 2017 P1 Q1]",
+      "stem": {
+        "zh": "把 $x$ 轉為公式 $k=\\frac{5y-6x}{3x}$ 的主項。",
+        "en": "Make $x$ the subject of the formula $k=\\frac{5y-6x}{3x}$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b27",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 3,
+      "code": "LV3-E03",
+      "source": "卷一練習 [HKDSE 2017 P1 Q1]",
+      "stem": {
+        "zh": "把 $m$ 轉為公式 $x=\\frac{m}{3m+2n}$ 的主項。",
+        "en": "Make $m$ the subject of the formula $x=\\frac{m}{3m+2n}$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b28",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 3,
+      "code": "LV3-E04",
+      "source": "卷一練習 [HKDSE 2023 P1 Q1]",
+      "stem": {
+        "zh": "把 $h$ 轉為公式 $\\frac{6}{h+k}=\\frac{k}{h-4}$ 的主項。",
+        "en": "Make $h$ the subject of the formula $\\frac{6}{h+k}=\\frac{k}{h-4}$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b29",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 3,
+      "code": "LV3-E05",
+      "source": "卷一練習 [HKDSE 2023 P1 Q1]",
+      "stem": {
+        "zh": "把 $m$ 轉為公式 $\\frac{5}{m-n}=\\frac{n}{m+2}$ 的主項。",
+        "en": "Make $m$ the subject of the formula $\\frac{5}{m-n}=\\frac{n}{m+2}$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b30",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 3,
+      "code": "LV3-E06",
+      "source": "卷一練習 [HKDSE 2023 P1 Q1]",
+      "stem": {
+        "zh": "把 $h$ 轉為公式 $\\frac{4k}{h-2}=\\frac{7}{h-3k}$ 的主項。",
+        "en": "Make $h$ the subject of the formula $\\frac{4k}{h-2}=\\frac{7}{h-3k}$."
+      },
+      "review": null,
+      "marks": 3
+    },
+    {
+      "id": "eph-ws03-b31",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 3,
+      "code": "LV3-E07",
+      "source": "卷一練習 [HKDSE 2014 P1 Q5]",
+      "stem": {
+        "zh": "考慮公式 $3a-2=2(a+2b)$。",
+        "en": "Consider the formula $3a-2=2(a+2b)$."
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Make $b$ the subject of the above formula.",
+          "zh": "把 $b$ 轉為上述公式的主項。",
+          "en": "Make $b$ the subject of the above formula.",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "text": "If the value of $a$ is decreased by $8$, write down the change in the value of $b$.",
+          "zh": "若 $a$ 的值減少 $8$，寫出 $b$ 的數值變化。",
+          "en": "If the value of $a$ is decreased by $8$, write down the change in the value of $b$.",
+          "marks": 2
+        }
+      ],
+      "review": null,
+      "marks": 4
+    },
+    {
+      "id": "eph-ws03-b32",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 3,
+      "code": "LV3-E08",
+      "source": "卷一練習 [HKDSE 2014 P1 Q5]",
+      "stem": {
+        "zh": "考慮公式 $a+6b=2(6-a)$。",
+        "en": "Consider the formula $a+6b=2(6-a)$."
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Make $a$ the subject of the above formula.",
+          "zh": "把 $a$ 轉為上述公式的主項。",
+          "en": "Make $a$ the subject of the above formula.",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "text": "If the value of $b$ is increased by $3$, write down the change in the value of $a$.",
+          "zh": "若 $b$ 的值增加 $3$，寫出 $a$ 的數值變化。",
+          "en": "If the value of $b$ is increased by $3$, write down the change in the value of $a$.",
+          "marks": 2
+        }
+      ],
+      "review": null,
+      "marks": 4
+    },
+    {
+      "id": "eph-ws03-b33",
+      "type": "long",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 3,
+      "code": "LV3-E09",
+      "source": "卷一練習 [HKDSE 2014 P1 Q5]",
+      "stem": {
+        "zh": "考慮公式 $\\frac{c+2d+3}{3c+4d}=2$。",
+        "en": "Consider the formula $\\frac{c+2d+3}{3c+4d}=2$."
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "text": "Make $d$ the subject of the above formula.",
+          "zh": "把 $d$ 轉為上述公式的主項。",
+          "en": "Make $d$ the subject of the above formula.",
+          "marks": 2
+        },
+        {
+          "label": "(b)",
+          "text": "If the value of $c$ is decreased by $18$, write down the change in the value of $d$.",
+          "zh": "若 $c$ 的值減少 $18$，寫出 $d$ 的數值變化。",
+          "en": "If the value of $c$ is decreased by $18$, write down the change in the value of $d$.",
+          "marks": 2
+        }
+      ],
+      "review": null,
+      "marks": 4
+    },
+    {
+      "id": "eph-ws03-key2a",
+      "type": "long",
+      "kind": "short",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E15",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "求恆等式 $3x+2(x-4)\\equiv Ax+B$ 中的常數 $A$ 及 $B$。",
+        "en": "Find the constants $A$ and $B$ in the identity $3x+2(x-4)\\equiv Ax+B$."
+      },
+      "review": null,
+      "marks": 0
+    },
+    {
+      "id": "eph-ws03-key2b",
+      "type": "long",
+      "kind": "short",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E16",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "求恆等式 $(ax-2)(3x+b)\\equiv 9x^{2}+6x-8$ 中的常數 $a$ 及 $b$。",
+        "en": "Find the constants $a$ and $b$ in the identity $(ax-2)(3x+b)\\equiv 9x^{2}+6x-8$."
+      },
+      "review": null,
+      "marks": 0
+    },
+    {
+      "id": "eph-ws03-a07",
+      "type": "long",
+      "kind": "short",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E17",
+      "source": "基礎重溫",
+      "stem": {
+        "zh": "求恆等式 $8(x+a)-2x\\equiv 3(bx+16)$ 中的常數 $a$ 及 $b$。",
+        "en": "Find the constants $a$ and $b$ in the identity $8(x+a)-2x\\equiv 3(bx+16)$."
+      },
+      "review": null,
+      "marks": 0
+    },
+    {
+      "id": "eph-ws03-a08",
+      "type": "long",
+      "kind": "short",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E18",
+      "source": "基礎重溫",
+      "stem": {
+        "zh": "求恆等式 $a(x-6)+b\\equiv -3(x-9)$ 中的常數 $a$ 及 $b$。",
+        "en": "Find the constants $a$ and $b$ in the identity $a(x-6)+b\\equiv -3(x-9)$."
+      },
+      "review": null,
+      "marks": 0
+    },
+    {
+      "id": "eph-ws03-a09",
+      "type": "long",
+      "kind": "short",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E19",
+      "source": "基礎重溫",
+      "stem": {
+        "zh": "求恆等式 $(ax-2)(3x+4)\\equiv 15x^{2}+14x+b$ 中的常數 $a$ 及 $b$。",
+        "en": "Find the constants $a$ and $b$ in the identity $(ax-2)(3x+4)\\equiv 15x^{2}+14x+b$."
+      },
+      "review": null,
+      "marks": 0
+    },
+    {
+      "id": "eph-ws03-a10",
+      "type": "long",
+      "kind": "short",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E20",
+      "source": "基礎重溫",
+      "stem": {
+        "zh": "求恆等式 $(2x+7)(4x-a)\\equiv bx^{2}+18x-35$ 中的常數 $a$ 及 $b$。",
+        "en": "Find the constants $a$ and $b$ in the identity $(2x+7)(4x-a)\\equiv bx^{2}+18x-35$."
+      },
+      "review": null,
+      "marks": 0
+    },
+    {
+      "id": "eph-ws03-a11",
+      "type": "long",
+      "kind": "short",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E21",
+      "source": "基礎重溫",
+      "stem": {
+        "zh": "求恆等式 $mx^{2}-9\\equiv (3x+2)(3x-2)+n$ 中的常數 $m$ 及 $n$。",
+        "en": "Find the constants $m$ and $n$ in the identity $mx^{2}-9\\equiv (3x+2)(3x-2)+n$."
+      },
+      "review": null,
+      "marks": 0
+    },
+    {
+      "id": "eph-ws03-a12",
+      "type": "long",
+      "kind": "short",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-E22",
+      "source": "基礎重溫",
+      "stem": {
+        "zh": "求恆等式 $x^{2}+mx-14\\equiv (x+4)(x-5)+n$ 中的常數 $m$ 及 $n$。",
+        "en": "Find the constants $m$ and $n$ in the identity $x^{2}+mx-14\\equiv (x+4)(x-5)+n$."
+      },
+      "review": null,
+      "marks": 0
+    },
+    {
+      "id": "eph-ws03-a13",
+      "type": "long",
+      "kind": "short",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E23",
+      "source": "基礎重溫",
+      "stem": {
+        "zh": "求恆等式 $x(x+m)\\equiv (x+3)^{2}+n$ 中的常數 $m$ 及 $n$。",
+        "en": "Find the constants $m$ and $n$ in the identity $x(x+m)\\equiv (x+3)^{2}+n$."
+      },
+      "review": null,
+      "marks": 0
+    },
+    {
+      "id": "eph-ws03-a14",
+      "type": "long",
+      "kind": "short",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E24",
+      "source": "基礎重溫",
+      "stem": {
+        "zh": "求恆等式 $x(x+3)+m(x-6)\\equiv x^{2}+n$ 中的常數 $m$ 及 $n$。",
+        "en": "Find the constants $m$ and $n$ in the identity $x(x+3)+m(x-6)\\equiv x^{2}+n$."
+      },
+      "review": null,
+      "marks": 0
+    },
+    {
+      "id": "eph-ws03-a15",
+      "type": "long",
+      "kind": "short",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E25",
+      "source": "基礎重溫",
+      "stem": {
+        "zh": "求恆等式 $x^{2}+p(x-5)+q\\equiv (x+2)^{2}$ 中的常數 $p$ 及 $q$。",
+        "en": "Find the constants $p$ and $q$ in the identity $x^{2}+p(x-5)+q\\equiv (x+2)^{2}$."
+      },
+      "review": null,
+      "marks": 0
+    },
+    {
+      "id": "eph-ws03-a16",
+      "type": "long",
+      "kind": "short",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E26",
+      "source": "基礎重溫",
+      "stem": {
+        "zh": "求恆等式 $x(x-8)+p\\equiv x^{2}-q(2x-3)$ 中的常數 $p$ 及 $q$。",
+        "en": "Find the constants $p$ and $q$ in the identity $x(x-8)+p\\equiv x^{2}-q(2x-3)$."
+      },
+      "review": null,
+      "marks": 0
+    },
+    {
+      "id": "eph-ws03-a17",
+      "type": "long",
+      "kind": "short",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E27",
+      "source": "基礎重溫",
+      "stem": {
+        "zh": "求恆等式 $px(x+1)+x^{2}\\equiv 5x(x+2)+qx$ 中的常數 $p$ 及 $q$。",
+        "en": "Find the constants $p$ and $q$ in the identity $px(x+1)+x^{2}\\equiv 5x(x+2)+qx$."
+      },
+      "review": null,
+      "marks": 0
+    },
+    {
+      "id": "eph-ws03-a18",
+      "type": "long",
+      "kind": "short",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-E28",
+      "source": "基礎重溫",
+      "stem": {
+        "zh": "求恆等式 $4x^{2}-p(x+1)+25\\equiv 4x(x-1)-3(x-q)$ 中的常數 $p$ 及 $q$。",
+        "en": "Find the constants $p$ and $q$ in the identity $4x^{2}-p(x+1)+25\\equiv 4x(x-1)-3(x-q)$."
+      },
+      "review": null,
+      "marks": 0
+    },
+    {
+      "id": "eph-ws03-w01",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 4,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-01",
+      "source": "熱身練習（自編）· 兩步轉主項",
+      "stem": {
+        "zh": "把公式 $y = 2x + 5$ 中的 $x$ 轉為主項。",
+        "en": "Make $x$ the subject of the formula $y = 2x + 5$."
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{y-5}{2}$",
+        "B": "$\\frac{y+5}{2}$",
+        "C": "$2(y-5)$",
+        "D": "$\\frac{y}{2}-5$"
+      }
+    },
+    {
+      "id": "eph-ws03-w02",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 4,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-02",
+      "source": "熱身練習（自編）· 去分母",
+      "stem": {
+        "zh": "把公式 $y = \\frac{x - 3}{4}$ 中的 $x$ 轉為主項。",
+        "en": "Make $x$ the subject of the formula $y = \\frac{x - 3}{4}$."
+      },
+      "review": null,
+      "options": {
+        "A": "$4y + 3$",
+        "B": "$4y - 3$",
+        "C": "$\\frac{y+3}{4}$",
+        "D": "$4(y + 3)$"
+      }
+    },
+    {
+      "id": "eph-ws03-w03",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 4,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-03",
+      "source": "熱身練習（自編）· 抽公因式",
+      "stem": {
+        "zh": "把公式 $kx = 3(x + 2)$ 中的 $x$ 轉為主項。",
+        "en": "Make $x$ the subject of the formula $kx = 3(x + 2)$."
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{6}{k+3}$",
+        "B": "$\\frac{6}{k-3}$",
+        "C": "$\\frac{2}{k-3}$",
+        "D": "$\\frac{3(x+2)}{k}$"
+      }
+    },
+    {
+      "id": "eph-ws03-w04",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 4,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-04",
+      "source": "熱身練習（自編）· 分數整理",
+      "stem": {
+        "zh": "已知 $n = 2 - \\frac{3}{m}$。將 $m$ 轉為主項。",
+        "en": "If $n = 2 - \\frac{3}{m}$, make $m$ the subject."
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{3}{n-2}$",
+        "B": "$\\frac{3}{2-n}$",
+        "C": "$\\frac{2-n}{3}$",
+        "D": "$3(2-n)$"
+      }
+    },
+    {
+      "id": "eph-ws03-w05",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 4,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-05",
+      "source": "熱身練習（自編）· 展開比較係數",
+      "stem": {
+        "zh": "設 $A$ 及 $B$ 為常數。若 $4x + 3(x - 2) \\equiv Ax + B$，求 $B$。",
+        "en": "Let $A$ and $B$ be constants. If $4x + 3(x - 2) \\equiv Ax + B$, find $B$."
+      },
+      "review": null,
+      "options": {
+        "A": "$-6$",
+        "B": "$-2$",
+        "C": "$6$",
+        "D": "$7$"
+      }
+    },
+    {
+      "id": "eph-ws03-w06",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 4,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-06",
+      "source": "熱身練習（自編）· 二次展開比較係數",
+      "stem": {
+        "zh": "設 $a$ 及 $b$ 為常數。若 $(ax - 3)(2x + b) \\equiv 8x^{2} + 14x - 15$，求 $b$。",
+        "en": "Let $a$ and $b$ be constants. If $(ax - 3)(2x + b) \\equiv 8x^{2} + 14x - 15$, then $b =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-5$",
+        "B": "$4$",
+        "C": "$5$",
+        "D": "$12$"
+      }
+    },
+    {
+      "id": "eph-ws03-w07",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 4,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-07",
+      "source": "熱身練習（自編）· 聰明代值法",
+      "stem": {
+        "zh": "設 $h$ 及 $k$ 為常數。若 $(x + h)(x + 4) \\equiv (x + 2)^{2} + k$，則 $k =$",
+        "en": "If $h$ and $k$ are constants such that $(x + h)(x + 4) \\equiv (x + 2)^{2} + k$, then $k =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-4$",
+        "B": "$-2$",
+        "C": "$0$",
+        "D": "$4$"
+      }
+    },
+    {
+      "id": "eph-ws03-w08",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 4,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-08",
+      "source": "熱身練習（自編）· 恆等式求比例",
+      "stem": {
+        "zh": "設 $a$、$b$ 及 $c$ 為非零常數。若 $a(x + 4) + b(2x + 4) \\equiv c(x + 3)$，則 $a : b =$",
+        "en": "Let $a, b$ and $c$ be non-zero constants. If $a(x + 4) + b(2x + 4) \\equiv c(x + 3)$, then $a : b =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$1 : 2$",
+        "B": "$2 : 1$",
+        "C": "$1 : 4$",
+        "D": "$4 : 1$"
+      }
+    },
+    {
+      "id": "eph-ws03-cex01",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-01",
+      "source": "選擇題例題 [HKDSE 2019 P2 Q5]",
+      "stem": {
+        "zh": "若 $h = 2 - \\frac{4}{k + 3}$，則 $k =$",
+        "en": "If $h = 2 - \\frac{4}{k + 3}$, then $k =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{3h-2}{2-h}$",
+        "B": "$\\frac{3h-10}{2-h}$",
+        "C": "$\\frac{3h-2}{2+h}$",
+        "D": "$\\frac{3h-10}{2+h}$"
+      }
+    },
+    {
+      "id": "eph-ws03-cpr01",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-02",
+      "source": "選擇題跟進練習",
+      "stem": {
+        "zh": "若 $h = 4 - \\frac{6}{k + 5}$，則 $k =$",
+        "en": "If $h = 4 - \\frac{6}{k + 5}$, then $k =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{5h-26}{4-h}$",
+        "B": "$\\frac{5h-14}{4-h}$",
+        "C": "$\\frac{5h-26}{4+h}$",
+        "D": "$\\frac{5h-14}{4+h}$"
+      }
+    },
+    {
+      "id": "eph-ws03-cex02",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-03",
+      "source": "選擇題例題 [HKDSE 2017 P2 Q3]",
+      "stem": {
+        "zh": "若 $\\frac{a + 6b}{3a} = 3 + \\frac{b}{a}$，則 $a =$",
+        "en": "If $\\frac{a + 6b}{3a} = 3 + \\frac{b}{a}$, then $a =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{3b}{8}$",
+        "B": "$\\frac{8b}{3}$",
+        "C": "$\\frac{9b}{10}$",
+        "D": "$\\frac{10b}{9}$"
+      }
+    },
+    {
+      "id": "eph-ws03-cpr02",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-04",
+      "source": "選擇題跟進練習",
+      "stem": {
+        "zh": "若 $\\frac{a + 8b}{4a} = 4 + \\frac{b}{a}$，則 $a =$",
+        "en": "If $\\frac{a + 8b}{4a} = 4 + \\frac{b}{a}$, then $a =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{12b}{17}$",
+        "B": "$\\frac{17b}{12}$",
+        "C": "$\\frac{4b}{15}$",
+        "D": "$\\frac{15b}{4}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m01",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-09",
+      "source": "卷二選擇題 [HKDSE Sample P2 Q2]",
+      "stem": {
+        "zh": "若 $7 - 4m = 3n$，則 $m =$",
+        "en": "If $7 - 4m = 3n$, then $m =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$n$",
+        "B": "$\\frac{3n-7}{4}$",
+        "C": "$\\frac{-3n+7}{4}$",
+        "D": "$\\frac{-3n+28}{4}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m02",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-10",
+      "source": "卷二選擇題 [HKDSE Sample P2 Q2]",
+      "stem": {
+        "zh": "若 $2n - 3m = 1$，則 $m =$",
+        "en": "If $2n - 3m = 1$, then $m =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-n$",
+        "B": "$\\frac{2n-1}{3}$",
+        "C": "$\\frac{-2n-1}{3}$",
+        "D": "$\\frac{-2n-3}{3}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m03",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-11",
+      "source": "卷二選擇題 [HKDSE Practice P2 Q2]",
+      "stem": {
+        "zh": "若 $2a + 3 = 2(b - 1)$，則 $b =$",
+        "en": "If $2a + 3 = 2(b - 1)$, then $b =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$a+\\frac{1}{2}$",
+        "B": "$a+\\frac{5}{2}$",
+        "C": "$a+2$",
+        "D": "$a+4$"
+      }
+    },
+    {
+      "id": "eph-ws03-m04",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-12",
+      "source": "卷二選擇題 [HKDSE Practice P2 Q2]",
+      "stem": {
+        "zh": "若 $5(p + 2) = 5q - 2$，則 $p =$",
+        "en": "If $5(p + 2) = 5q - 2$, then $p =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$q-\\frac{12}{5}$",
+        "B": "$q-\\frac{4}{5}$",
+        "C": "$q+\\frac{8}{5}$",
+        "D": "$q+4$"
+      }
+    },
+    {
+      "id": "eph-ws03-m05",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-13",
+      "source": "卷二選擇題 [HKDSE Practice P2 Q2]",
+      "stem": {
+        "zh": "若 $4x - 3 = 4(9 - y)$，則 $y =$",
+        "en": "If $4x - 3 = 4(9 - y)$, then $y =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$x-\\frac{39}{4}$",
+        "B": "$-4x+39$",
+        "C": "$-x+\\frac{33}{4}$",
+        "D": "$-x+\\frac{39}{4}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m06",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-05",
+      "source": "卷二選擇題 [HKDSE 2022 P2 Q5]",
+      "stem": {
+        "zh": "若 $\\frac{5}{x} + \\frac{3}{y} = 1$，則 $x =$",
+        "en": "If $\\frac{5}{x} + \\frac{3}{y} = 1$, then $x =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{5y}{y-3}$",
+        "B": "$\\frac{5y}{3-y}$",
+        "C": "$\\frac{3y}{y-5}$",
+        "D": "$\\frac{3y}{5-y}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m07",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-06",
+      "source": "卷二選擇題 [HKDSE 2022 P2 Q5]",
+      "stem": {
+        "zh": "若 $\\frac{5}{b} = 7 - \\frac{4}{a}$，則 $a =$",
+        "en": "If $\\frac{5}{b} = 7 - \\frac{4}{a}$, then $a =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{5b}{7b-4}$",
+        "B": "$\\frac{5b}{4-7b}$",
+        "C": "$\\frac{4b}{7b-5}$",
+        "D": "$\\frac{4b}{5-7b}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m08",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-07",
+      "source": "卷二選擇題 [HKDSE 2016 P2 Q2]",
+      "stem": {
+        "zh": "若 $\\frac{a}{x} + \\frac{b}{y} = 5$，則 $x =$",
+        "en": "If $\\frac{a}{x} + \\frac{b}{y} = 5$, then $x =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{ay}{b-5y}$",
+        "B": "$\\frac{ay}{5y-b}$",
+        "C": "$\\frac{by}{a-5y}$",
+        "D": "$\\frac{by}{5y-a}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m09",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-08",
+      "source": "卷二選擇題 [HKDSE 2016 P2 Q2]",
+      "stem": {
+        "zh": "若 $\\frac{2a}{x} - \\frac{b}{y} = 7$，則 $x =$",
+        "en": "If $\\frac{2a}{x} - \\frac{b}{y} = 7$, then $x =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{by}{7y-a}$",
+        "B": "$\\frac{by}{7y+a}$",
+        "C": "$\\frac{2ay}{7y-b}$",
+        "D": "$\\frac{2ay}{7y+b}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m10",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-09",
+      "source": "卷二選擇題 [HKDSE 2019 P2 Q5]",
+      "stem": {
+        "zh": "若 $m = 3 - \\frac{1}{1 + n}$，則 $n =$",
+        "en": "If $m = 3 - \\frac{1}{1 + n}$, then $n =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{2-m}{m-3}$",
+        "B": "$\\frac{m-2}{m-3}$",
+        "C": "$\\frac{m+2}{m-3}$",
+        "D": "$\\frac{-m-4}{m-3}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m11",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-10",
+      "source": "卷二選擇題 [HKDSE 2019 P2 Q5]",
+      "stem": {
+        "zh": "若 $x = 7 + \\frac{4}{y - 3}$，則 $y =$",
+        "en": "If $x = 7 + \\frac{4}{y - 3}$, then $y =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{3x-17}{x-7}$",
+        "B": "$\\frac{3x-25}{x-7}$",
+        "C": "$\\frac{3x-17}{x+7}$",
+        "D": "$\\frac{3x-25}{x+7}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m12",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-11",
+      "source": "卷二選擇題 [HKDSE 2019 P2 Q5]",
+      "stem": {
+        "zh": "若 $p = \\frac{5}{q + 2} - 1$，則 $q =$",
+        "en": "If $p = \\frac{5}{q + 2} - 1$, then $q =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{7-2p}{p-1}$",
+        "B": "$\\frac{3-2p}{p-1}$",
+        "C": "$\\frac{7-2p}{p+1}$",
+        "D": "$\\frac{3-2p}{p+1}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m13",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-12",
+      "source": "卷二選擇題 [HKDSE 2020 P2 Q2]",
+      "stem": {
+        "zh": "若 $x(x + y) = 3(y - x)$，則 $y =$",
+        "en": "If $x(x + y) = 3(y - x)$, then $y =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{x^{2}+x}{3+x}$",
+        "B": "$\\frac{x^{2}-3x}{3+x}$",
+        "C": "$\\frac{x^{2}+3x}{3-x}$",
+        "D": "$\\frac{x^{2}-x}{3-x}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m14",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-13",
+      "source": "卷二選擇題 [HKDSE 2020 P2 Q2]",
+      "stem": {
+        "zh": "若 $a(b - a) = -2(a + b)$，則 $b =$",
+        "en": "If $a(b - a) = -2(a + b)$, then $b =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{a^{2}+2a}{a-1}$",
+        "B": "$\\frac{a^{2}-2a}{a+1}$",
+        "C": "$\\frac{a^{2}+2a}{a-2}$",
+        "D": "$\\frac{a^{2}-2a}{a+2}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m15",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-14",
+      "source": "卷二選擇題 [HKDSE 2021 P2 Q2]",
+      "stem": {
+        "zh": "若 $m(m - a) = a(2 - m)$，則 $a =$",
+        "en": "If $m(m - a) = a(2 - m)$, then $a =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$m$",
+        "B": "$\\frac{m^{2}}{2}$",
+        "C": "$\\frac{m^{2}+m}{3}$",
+        "D": "$\\frac{m^{2}+m}{m+2}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m16",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-15",
+      "source": "卷二選擇題 [HKDSE 2021 P2 Q2]",
+      "stem": {
+        "zh": "若 $x(y + 1) = y(y - x)$，則 $x =$",
+        "en": "If $x(y + 1) = y(y - x)$, then $x =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$y-1$",
+        "B": "$\\frac{2y}{2y+1}$",
+        "C": "$\\frac{y^{2}}{2y+1}$",
+        "D": "$\\frac{y^{2}-1}{2y}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m17",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-16",
+      "source": "卷二選擇題 [HKDSE 2013 P2 Q2]",
+      "stem": {
+        "zh": "若 $\\frac{x + 1}{a} = \\frac{x - 1}{b}$，則 $x =$",
+        "en": "If $\\frac{x + 1}{a} = \\frac{x - 1}{b}$, then $x =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{a+b}{a-b}$",
+        "B": "$\\frac{a+b}{b-a}$",
+        "C": "$\\frac{a-b}{a+b}$",
+        "D": "$\\frac{b-a}{a+b}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m18",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-17",
+      "source": "卷二選擇題 [HKDSE 2013 P2 Q2]",
+      "stem": {
+        "zh": "若 $\\frac{1 + s}{p} = \\frac{1 - s}{q}$，則 $s =$",
+        "en": "If $\\frac{1 + s}{p} = \\frac{1 - s}{q}$, then $s =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{p+q}{p-q}$",
+        "B": "$\\frac{p+q}{q-p}$",
+        "C": "$\\frac{p-q}{p+q}$",
+        "D": "$\\frac{q-p}{p+q}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m19",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-18",
+      "source": "卷二選擇題 [HKDSE 2018 P2 Q2]",
+      "stem": {
+        "zh": "若 $\\frac{\\alpha}{1 + x} = \\frac{\\beta}{x}$，則 $x =$",
+        "en": "If $\\frac{\\alpha}{1 + x} = \\frac{\\beta}{x}$, then $x =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{\\alpha}{\\alpha+\\beta}$",
+        "B": "$\\frac{\\alpha}{\\alpha-\\beta}$",
+        "C": "$\\frac{\\beta}{\\alpha+\\beta}$",
+        "D": "$\\frac{\\beta}{\\alpha-\\beta}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m20",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-19",
+      "source": "卷二選擇題 [HKDSE 2018 P2 Q2]",
+      "stem": {
+        "zh": "若 $\\frac{\\alpha}{x} = \\frac{\\beta}{x - 1}$，則 $x =$",
+        "en": "If $\\frac{\\alpha}{x} = \\frac{\\beta}{x - 1}$, then $x =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{\\alpha}{\\alpha+\\beta}$",
+        "B": "$\\frac{\\alpha}{\\alpha-\\beta}$",
+        "C": "$\\frac{\\beta}{\\alpha+\\beta}$",
+        "D": "$\\frac{\\beta}{\\alpha-\\beta}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m21",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 3,
+      "code": "LV3-01",
+      "source": "卷二選擇題 [HKDSE 2023 P2 Q1]",
+      "stem": {
+        "zh": "若 $\\frac{x + 5y}{9x + 4y} = \\frac{1}{y + 4}$，則 $x =$",
+        "en": "If $\\frac{x + 5y}{9x + 4y} = \\frac{1}{y + 4}$, then $x =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{5y^{2}+16y}{5-y}$",
+        "B": "$\\frac{5y^{2}+16y}{5+y}$",
+        "C": "$\\frac{5-y}{5y^{2}+16y}$",
+        "D": "$\\frac{5+y}{5y^{2}+16y}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m22",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 3,
+      "code": "LV3-02",
+      "source": "卷二選擇題 [HKDSE 2023 P2 Q1]",
+      "stem": {
+        "zh": "若 $\\frac{c - 7d}{2c + 3d} = \\frac{3}{d - 5}$，則 $c =$",
+        "en": "If $\\frac{c - 7d}{2c + 3d} = \\frac{3}{d - 5}$, then $c =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{7d^{2}-26d}{d+11}$",
+        "B": "$\\frac{7d^{2}-26d}{d-11}$",
+        "C": "$\\frac{d+11}{7d^{2}-26d}$",
+        "D": "$\\frac{d-11}{7d^{2}-26d}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m23",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 3,
+      "code": "LV3-03",
+      "source": "卷二選擇題 [HKDSE 2023 P2 Q1]",
+      "stem": {
+        "zh": "若 $\\frac{7p - 4q}{3p - 5q} = \\frac{2}{q - 4}$，則 $p =$",
+        "en": "If $\\frac{7p - 4q}{3p - 5q} = \\frac{2}{q - 4}$, then $p =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{7q-34}{4q^{2}-26q}$",
+        "B": "$\\frac{7q+34}{4q^{2}-26q}$",
+        "C": "$\\frac{4q^{2}-26q}{7q-34}$",
+        "D": "$\\frac{4q^{2}-26q}{7q+34}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m24",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-20",
+      "source": "卷二選擇題 [HKDSE 2017 P2 Q3]",
+      "stem": {
+        "zh": "若 $\\frac{p + 7q}{4p} = 3 + \\frac{q}{p}$，則 $p =$",
+        "en": "If $\\frac{p + 7q}{4p} = 3 + \\frac{q}{p}$, then $p =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{3q}{11}$",
+        "B": "$\\frac{11q}{3}$",
+        "C": "$\\frac{13q}{11}$",
+        "D": "$\\frac{11q}{13}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m25",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-21",
+      "source": "卷二選擇題 [HKDSE 2017 P2 Q3]",
+      "stem": {
+        "zh": "若 $\\frac{x - 2y}{5x} = 3 - \\frac{y}{x}$，則 $x =$",
+        "en": "If $\\frac{x - 2y}{5x} = 3 - \\frac{y}{x}$, then $x =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{3y}{14}$",
+        "B": "$\\frac{14y}{3}$",
+        "C": "$\\frac{7y}{16}$",
+        "D": "$\\frac{16y}{7}$"
+      }
+    },
+    {
+      "id": "eph-ws03-m26",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-22",
+      "source": "卷二選擇題 [HKDSE 2017 P2 Q3]",
+      "stem": {
+        "zh": "若 $\\frac{3a - 5b}{2a} = \\frac{b}{a} - 5$，則 $a =$",
+        "en": "If $\\frac{3a - 5b}{2a} = \\frac{b}{a} - 5$, then $a =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{3b}{7}$",
+        "B": "$\\frac{7b}{3}$",
+        "C": "$\\frac{7b}{13}$",
+        "D": "$\\frac{13b}{7}$"
+      }
+    },
+    {
+      "id": "eph-ws03-cex03",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-23",
+      "source": "選擇題例題 [HKDSE 2020 P2 Q7]",
+      "stem": {
+        "zh": "設 $h$ 及 $k$ 為常數。若 $(x + h)(x + 7) \\equiv (x + 5)^{2} + k$，則 $k =$",
+        "en": "If $h$ and $k$ are constants such that $(x + h)(x + 7) \\equiv (x + 5)^{2} + k$, then $k =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-46$",
+        "B": "$-25$",
+        "C": "$-4$",
+        "D": "$3$"
+      }
+    },
+    {
+      "id": "eph-ws03-cpr03",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-24",
+      "source": "選擇題跟進練習",
+      "stem": {
+        "zh": "設 $h$ 及 $k$ 為常數。若 $(x + h)(x + 9) \\equiv (x + 6)^{2} + k$，則 $k =$",
+        "en": "If $h$ and $k$ are constants such that $(x + h)(x + 9) \\equiv (x + 6)^{2} + k$, then $k =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-63$",
+        "B": "$-36$",
+        "C": "$-9$",
+        "D": "$3$"
+      }
+    },
+    {
+      "id": "eph-ws03-cex04",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-25",
+      "source": "選擇題例題 [HKDSE 2023 P2 Q5]",
+      "stem": {
+        "zh": "設 $c$ 及 $d$ 為常數。若 $(x + 3)(x + c) + 5 \\equiv x(x + d) + 4c(x + 1)$，則 $d =$",
+        "en": "If $c$ and $d$ are constants such that $(x + 3)(x + c) + 5 \\equiv x(x + d) + 4c(x + 1)$, then $d =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-12$",
+        "B": "$-5$",
+        "C": "$5$",
+        "D": "$18$"
+      }
+    },
+    {
+      "id": "eph-ws03-cpr04",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-26",
+      "source": "選擇題跟進練習",
+      "stem": {
+        "zh": "設 $c$ 及 $d$ 為常數。若 $(x + 4)(x + c) + 10 \\equiv x(x + d) + 6c(x + 1)$，則 $d =$",
+        "en": "If $c$ and $d$ are constants such that $(x + 4)(x + c) + 10 \\equiv x(x + d) + 6c(x + 1)$, then $d =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$29$",
+        "B": "$5$",
+        "C": "$-5$",
+        "D": "$-21$"
+      }
+    },
+    {
+      "id": "eph-ws03-m27",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-27",
+      "source": "卷二選擇題 [HKDSE Sample P2 Q4]",
+      "stem": {
+        "zh": "設 $p$ 及 $q$ 為常數。若 $x^{2} + p(x + 5) - q \\equiv (x + 3)(x - 9)$，則 $q =$",
+        "en": "Let $p$ and $q$ be constants. If $x^{2} + p(x + 5) - q \\equiv (x + 3)(x - 9)$, then $q =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-6$",
+        "B": "$-5$",
+        "C": "$-3$",
+        "D": "$27$"
+      }
+    },
+    {
+      "id": "eph-ws03-m28",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-28",
+      "source": "卷二選擇題 [HKDSE Sample P2 Q4]",
+      "stem": {
+        "zh": "設 $a$ 及 $b$ 為常數。若 $2x^{2} + a(x + 2) + b \\equiv (2x - 1)(x - 1)$，則 $b =$",
+        "en": "Let $a$ and $b$ be constants. If $2x^{2} + a(x + 2) + b \\equiv (2x - 1)(x - 1)$, then $b =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-3$",
+        "B": "$-2$",
+        "C": "$1$",
+        "D": "$7$"
+      }
+    },
+    {
+      "id": "eph-ws03-m29",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 3,
+      "code": "LV3-04",
+      "source": "卷二選擇題 [HKDSE Practice P2 Q4]",
+      "stem": {
+        "zh": "設 $m$ 及 $n$ 為常數。若 $m(x + 4)^{2} + n(x - 1)^{2} \\equiv x^{2} + 28x + 46$，則 $m =$",
+        "en": "Let $m$ and $n$ be constants. If $m(x + 4)^{2} + n(x - 1)^{2} \\equiv x^{2} + 28x + 46$, then $m =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-4$",
+        "B": "$-2$",
+        "C": "$1$",
+        "D": "$3$"
+      }
+    },
+    {
+      "id": "eph-ws03-m30",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 3,
+      "code": "LV3-05",
+      "source": "卷二選擇題 [HKDSE Practice P2 Q4]",
+      "stem": {
+        "zh": "設 $a$ 及 $b$ 為常數。若 $a(x + 3)^{2} + b(x - 4)^{2} \\equiv x^{2} - 78x + 51$，則 $a =$",
+        "en": "Let $a$ and $b$ be constants. If $a(x + 3)^{2} + b(x - 4)^{2} \\equiv x^{2} - 78x + 51$, then $a =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-5$",
+        "B": "$-3$",
+        "C": "$4$",
+        "D": "$6$"
+      }
+    },
+    {
+      "id": "eph-ws03-m31",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-14",
+      "source": "卷二選擇題 [HKDSE 2020 P2 Q7]",
+      "stem": {
+        "zh": "設 $h$ 及 $k$ 為常數。若 $(x + h)(x + 8) \\equiv (x + 7)^{2} + k$，則 $k =$",
+        "en": "If $h$ and $k$ are constants such that $(x + h)(x + 8) \\equiv (x + 7)^{2} + k$, then $k =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-18$",
+        "B": "$-8$",
+        "C": "$-1$",
+        "D": "$6$"
+      }
+    },
+    {
+      "id": "eph-ws03-m32",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-15",
+      "source": "卷二選擇題 [HKDSE 2020 P2 Q7]",
+      "stem": {
+        "zh": "設 $p$ 及 $q$ 為常數。若 $(x + p)(x - 12) \\equiv (x - 8)^{2} + q$，則 $q =$",
+        "en": "If $p$ and $q$ are constants such that $(x + p)(x - 12) \\equiv (x - 8)^{2} + q$, then $q =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-16$",
+        "B": "$-4$",
+        "C": "$8$",
+        "D": "$12$"
+      }
+    },
+    {
+      "id": "eph-ws03-m33",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-16",
+      "source": "卷二選擇題 [HKDSE 2012 P2 Q3]",
+      "stem": {
+        "zh": "設 $a$ 及 $b$ 為常數。若 $x^{2} + a \\equiv (x + b)(x - 3) + 5$，則 $a =$",
+        "en": "If $a$ and $b$ are constants such that $x^{2} + a \\equiv (x + b)(x - 3) + 5$, then $a =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$5$",
+        "B": "$3$",
+        "C": "$-4$",
+        "D": "$-9$"
+      }
+    },
+    {
+      "id": "eph-ws03-m34",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 1,
+      "code": "LV1-17",
+      "source": "卷二選擇題 [HKDSE 2012 P2 Q3]",
+      "stem": {
+        "zh": "設 $m$ 及 $n$ 為常數。若 $x^{2} + m \\equiv (x - 4)(x + n) + 8$，則 $m =$",
+        "en": "If $m$ and $n$ are constants such that $x^{2} + m \\equiv (x - 4)(x + n) + 8$, then $m =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-16$",
+        "B": "$-8$",
+        "C": "$4$",
+        "D": "$8$"
+      }
+    },
+    {
+      "id": "eph-ws03-m35",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-29",
+      "source": "卷二選擇題 [HKDSE 2019 P2 Q4]",
+      "stem": {
+        "zh": "設 $a$ 及 $\\beta$ 為常數。若 $(x - 5)(x + a) - 9 \\equiv (x - 8)^{2} + \\beta$，則 $\\beta =$",
+        "en": "If $a$ and $\\beta$ are constants such that $(x - 5)(x + a) - 9 \\equiv (x - 8)^{2} + \\beta$, then $\\beta =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-34$",
+        "B": "$-18$",
+        "C": "$-11$",
+        "D": "$-9$"
+      }
+    },
+    {
+      "id": "eph-ws03-m36",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-30",
+      "source": "卷二選擇題 [HKDSE 2019 P2 Q4]",
+      "stem": {
+        "zh": "設 $a$ 及 $\\beta$ 為常數。若 $(x + a)(x - 8) - 13 \\equiv (x - 11)^{2} + \\beta$，則 $\\beta =$",
+        "en": "If $a$ and $\\beta$ are constants such that $(x + a)(x - 8) - 13 \\equiv (x - 11)^{2} + \\beta$, then $\\beta =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-22$",
+        "B": "$-14$",
+        "C": "$-13$",
+        "D": "$-11$"
+      }
+    },
+    {
+      "id": "eph-ws03-m37",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-31",
+      "source": "卷二選擇題 [HKDSE 2014 P2 Q3]",
+      "stem": {
+        "zh": "設 $p$ 及 $q$ 為常數。若 $px(x + 3) + 2x^{2} \\equiv qx(x + 2) - x$，則 $p =$",
+        "en": "If $p$ and $q$ are constants such that $px(x + 3) + 2x^{2} \\equiv qx(x + 2) - x$, then $p =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-3$",
+        "B": "$-2$",
+        "C": "$3$",
+        "D": "$5$"
+      }
+    },
+    {
+      "id": "eph-ws03-m38",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-32",
+      "source": "卷二選擇題 [HKDSE 2014 P2 Q3]",
+      "stem": {
+        "zh": "設 $a$ 及 $b$ 為常數。若 $ax(x + 9) + 8x^{2} \\equiv bx(x - 7) + 8x$，則 $a =$",
+        "en": "If $a$ and $b$ are constants such that $ax(x + 9) + 8x^{2} \\equiv bx(x - 7) + 8x$, then $a =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-9$",
+        "B": "$-3$",
+        "C": "$5$",
+        "D": "$7$"
+      }
+    },
+    {
+      "id": "eph-ws03-m39",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-33",
+      "source": "卷二選擇題 [HKDSE 2014 P2 Q3]",
+      "stem": {
+        "zh": "設 $m$ 及 $n$ 為常數。若 $3x^{2} - mx(x + 4) \\equiv nx(x - 1) + 8x$，則 $n =$",
+        "en": "If $m$ and $n$ are constants such that $3x^{2} - mx(x + 4) \\equiv nx(x - 1) + 8x$, then $n =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$4$",
+        "B": "$1$",
+        "C": "$-1$",
+        "D": "$-4$"
+      }
+    },
+    {
+      "id": "eph-ws03-m40",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-34",
+      "source": "卷二選擇題 [HKDSE 2015 P2 Q5]",
+      "stem": {
+        "zh": "設 $p$ 及 $q$ 為常數。若 $x^{2} - px + q \\equiv (x + p)(x - 8) + 16$，則 $q =$",
+        "en": "If $p$ and $q$ are constants such that $x^{2} - px + q \\equiv (x + p)(x - 8) + 16$, then $q =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-32$",
+        "B": "$-16$",
+        "C": "$4$",
+        "D": "$16$"
+      }
+    },
+    {
+      "id": "eph-ws03-m41",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-35",
+      "source": "卷二選擇題 [HKDSE 2015 P2 Q5]",
+      "stem": {
+        "zh": "設 $h$ 及 $k$ 為常數。若 $x^{2} + 2hx + k \\equiv (x - 6)(x + 3h) + 48$，則 $k =$",
+        "en": "If $h$ and $k$ are constants such that $x^{2} + 2hx + k \\equiv (x - 6)(x + 3h) + 48$, then $k =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-108$",
+        "B": "$-60$",
+        "C": "$6$",
+        "D": "$48$"
+      }
+    },
+    {
+      "id": "eph-ws03-m42",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-36",
+      "source": "卷二選擇題 [HKDSE 2022 P2 Q3]",
+      "stem": {
+        "zh": "設 $m$ 及 $n$ 為常數。若 $(x + 2)^{2} + mx \\equiv (x - 8)(x + n) + 7n$，則 $m =$",
+        "en": "If $m$ and $n$ are constants such that $(x + 2)^{2} + mx \\equiv (x - 8)(x + n) + 7n$, then $m =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-16$",
+        "B": "$-12$",
+        "C": "$-4$",
+        "D": "$8$"
+      }
+    },
+    {
+      "id": "eph-ws03-m43",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 3,
+      "code": "LV3-06",
+      "source": "卷二選擇題 [HKDSE 2022 P2 Q3]",
+      "stem": {
+        "zh": "設 $u$ 及 $v$ 為常數。若 $ux - (x + 4)^{2} \\equiv 3v - (x - v)(x + 1)$，則 $u =$",
+        "en": "If $u$ and $v$ are constants such that $ux - (x + 4)^{2} \\equiv 3v - (x - v)(x + 1)$, then $u =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-5$",
+        "B": "$-4$",
+        "C": "$3$",
+        "D": "$11$"
+      }
+    },
+    {
+      "id": "eph-ws03-m44",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-37",
+      "source": "卷二選擇題 [HKDSE 2023 P2 Q5]",
+      "stem": {
+        "zh": "設 $a$ 及 $b$ 為常數。若 $(x + 4)(x + a) + 20 \\equiv x(x + b) + 2a(x + 4)$，則 $b =$",
+        "en": "If $a$ and $b$ are constants such that $(x + 4)(x + a) + 20 \\equiv x(x + b) + 2a(x + 4)$, then $b =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-5$",
+        "B": "$-1$",
+        "C": "$5$",
+        "D": "$9$"
+      }
+    },
+    {
+      "id": "eph-ws03-m45",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-38",
+      "source": "卷二選擇題 [HKDSE 2023 P2 Q5]",
+      "stem": {
+        "zh": "設 $c$ 及 $d$ 為常數。若 $(x + c)(x + 5) - 14 \\equiv x(x + d) - 2c(x + 1)$，則 $d =$",
+        "en": "If $c$ and $d$ are constants such that $(x + c)(x + 5) - 14 \\equiv x(x + d) - 2c(x + 1)$, then $d =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-1$",
+        "B": "$-2$",
+        "C": "$2$",
+        "D": "$11$"
+      }
+    },
+    {
+      "id": "eph-ws03-m46",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 3,
+      "code": "LV3-07",
+      "source": "卷二選擇題 [HKDSE 2023 P2 Q5]",
+      "stem": {
+        "zh": "設 $h$ 及 $k$ 為常數。若 $6 - (x + h)(x + 3) \\equiv 5h(x - 1) - x(x + k)$，則 $k =$",
+        "en": "If $h$ and $k$ are constants such that $6 - (x + h)(x + 3) \\equiv 5h(x - 1) - x(x + k)$, then $k =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$21$",
+        "B": "$3$",
+        "C": "$-3$",
+        "D": "$-15$"
+      }
+    },
+    {
+      "id": "eph-ws03-m47",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-39",
+      "source": "卷二選擇題 [HKDSE 2017 P2 Q8]",
+      "stem": {
+        "zh": "設 $m$ 及 $n$ 為常數。若 $2x^{2} + m(x - 1) + 6 \\equiv mx(x + 2) + n(x - 2)$，則 $n =$",
+        "en": "If $m$ and $n$ are constants such that $2x^{2} + m(x - 1) + 6 \\equiv mx(x + 2) + n(x - 2)$, then $n =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-3$",
+        "B": "$-2$",
+        "C": "$2$",
+        "D": "$4$"
+      }
+    },
+    {
+      "id": "eph-ws03-m48",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-40",
+      "source": "卷二選擇題 [HKDSE 2017 P2 Q8]",
+      "stem": {
+        "zh": "設 $a$ 及 $b$ 為常數。若 $6x^{2} + a(x + 2) - 9 \\equiv 2ax(x + 2) + b(3x + 1)$，則 $b =$",
+        "en": "If $a$ and $b$ are constants such that $6x^{2} + a(x + 2) - 9 \\equiv 2ax(x + 2) + b(3x + 1)$, then $b =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-9$",
+        "B": "$-3$",
+        "C": "$3$",
+        "D": "$6$"
+      }
+    },
+    {
+      "id": "eph-ws03-m49",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 3,
+      "code": "LV3-08",
+      "source": "卷二選擇題 [HKDSE 2017 P2 Q8]",
+      "stem": {
+        "zh": "設 $u$ 及 $v$ 為常數。若 $3x^{2} - u(x - 3) - 18 \\equiv v(x + 3) - ux(x + 4)$，則 $v =$",
+        "en": "If $u$ and $v$ are constants such that $3x^{2} - u(x - 3) - 18 \\equiv v(x + 3) - ux(x + 4)$, then $v =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$-3$",
+        "B": "$-6$",
+        "C": "$-9$",
+        "D": "$-15$"
+      }
+    },
+    {
+      "id": "eph-ws03-m50",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-41",
+      "source": "卷二選擇題 [HKDSE 2021 P2 Q6]",
+      "stem": {
+        "zh": "設 $a$、$b$ 及 $c$ 為非零常數。若 $a(x + 9) + b(2x + 9) \\equiv c(x + 8)$，則 $a : b =$",
+        "en": "If $a, b$ and $c$ are non-zero constants such that $a(x + 9) + b(2x + 9) \\equiv c(x + 8)$, then $a : b =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$1 : 2$",
+        "B": "$1 : 7$",
+        "C": "$2 : 1$",
+        "D": "$7 : 1$"
+      }
+    },
+    {
+      "id": "eph-ws03-m51",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-42",
+      "source": "卷二選擇題 [HKDSE 2021 P2 Q6]",
+      "stem": {
+        "zh": "設 $a$、$b$ 及 $c$ 為非零常數。若 $2a(x - 2) + b(x + 2) \\equiv c(x - 1)$，則 $a : b =$",
+        "en": "If $a, b$ and $c$ are non-zero constants such that $2a(x - 2) + b(x + 2) \\equiv c(x - 1)$, then $a : b =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$1 : 2$",
+        "B": "$2 : 3$",
+        "C": "$2 : 1$",
+        "D": "$3 : 2$"
+      }
+    },
+    {
+      "id": "eph-ws03-m52",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 2,
+      "code": "LV2-43",
+      "source": "卷二選擇題 [HKDSE 2013 P2 Q8]",
+      "stem": {
+        "zh": "設 $a$、$b$ 及 $c$ 為非零常數。若 $x(x + 4a) + a \\equiv x^{2} + 3(bx + c)$，則 $a : b : c =$",
+        "en": "If $a, b$ and $c$ are non-zero constants such that $x(x + 4a) + a \\equiv x^{2} + 3(bx + c)$, then $a : b : c =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$3 : 4 : 1$",
+        "B": "$3 : 4 : 9$",
+        "C": "$4 : 3 : 12$",
+        "D": "$12 : 9 : 4$"
+      }
+    },
+    {
+      "id": "eph-ws03-m53",
+      "type": "mc",
+      "topic": "ws03",
+      "unit": 3,
+      "subtopic": "formulas-and-identities",
+      "difficulty": 3,
+      "code": "LV3-09",
+      "source": "卷二選擇題 [HKDSE 2013 P2 Q8]",
+      "stem": {
+        "zh": "設 $a$、$b$ 及 $c$ 為非零常數。若 $4a - x(x - 2a) \\equiv 3(bx + c) - x^{2}$，則 $a : b : c =$",
+        "en": "If $a, b$ and $c$ are non-zero constants such that $4a - x(x - 2a) \\equiv 3(bx + c) - x^{2}$, then $a : b : c =$"
+      },
+      "review": null,
+      "options": {
+        "A": "$3 : 2 : 4$",
+        "B": "$4 : 6 : 3$",
+        "C": "$6 : 9 : 8$",
+        "D": "$12 : 8 : 9$"
+      }
     }
   ]
 }

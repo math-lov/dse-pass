@@ -25,6 +25,9 @@ const LS_KEY = "dse-learn:v1";
 
 const katexJs = fs.readFileSync(path.join(learn, "vendor", "katex", "katex.min.js"), "utf8");
 const autoRenderJs = fs.readFileSync(path.join(learn, "vendor", "katex", "auto-render.min.js"), "utf8");
+const readingJs = fs.readFileSync(path.join(learn, "assets", "learn-reading.js"), "utf8");
+const mathJs = fs.readFileSync(path.join(learn, "assets", "learn-math.js"), "utf8");
+const progressJs = fs.readFileSync(path.join(learn, "assets", "learn-progress.js"), "utf8");
 const appJs = fs.readFileSync(path.join(learn, "assets", "app.js"), "utf8");
 const i18nJs = fs.readFileSync(path.join(learn, "assets", "i18n.js"), "utf8");
 const indexJs = fs.readFileSync(path.join(learn, "data", "index.js"), "utf8");
@@ -45,6 +48,8 @@ function boot(page, search, storage) {
     pretendToBeVisual: true, runScripts: "outside-only",
   });
   const ctx = dom.getInternalVMContext();
+  const version = /window\.__V\s*=\s*"([^"]+)"/.exec(html);
+  if (version) ctx.window.__V = version[1];
   ctx.window.confirm = () => true;
   const scrolls = [];
   ctx.window.scrollTo = (x, y) => { scrolls.push(y); };
@@ -55,6 +60,9 @@ function boot(page, search, storage) {
   const topicFiles = fs.readdirSync(path.join(learn, "data")).filter((f) => /^topic-.*\.js$/.test(f));
   topicFiles.forEach((f) => vm.runInContext(fs.readFileSync(path.join(learn, "data", f), "utf8"), ctx, { filename: f }));
   vm.runInContext(i18nJs, ctx, { filename: "i18n.js" });   // 語言層（頁面用 <script defer>）
+  vm.runInContext(readingJs, ctx, { filename: "learn-reading.js" });
+  vm.runInContext(mathJs, ctx, { filename: "learn-math.js" });
+  vm.runInContext(progressJs, ctx, { filename: "learn-progress.js" });
   vm.runInContext(appJs, ctx, { filename: "app.js" });
   if (typeof ctx.window.__LEARN_START === "function") ctx.window.__LEARN_START();
   const doc = dom.window.document;
@@ -77,6 +85,18 @@ function answerCard(card, letter) {
 function settleWrong(card, letter) {
   answerCard(card, letter);
   answerCard(card, letter);
+}
+
+// Use the real concept menu so a lesson split cannot silently send the test to card 1.
+function bootConcept(course, cardId) {
+  const page = boot("topic.html", "?course=" + course);
+  const title = CARDS.find(c => c.id === cardId).title.zh;
+  const select = page.$("#factor-jump");
+  const option = Array.from(select.options).find(o => o.textContent.includes(title));
+  if (!option) throw new Error("Concept missing from navigation: " + cardId);
+  select.value = option.value;
+  select.dispatchEvent(new page.dom.window.Event("change"));
+  return boot("topic.html", "?" + page.ctx.window.__LEARN_LAST_NAV.split("?")[1]);
 }
 
 /* ── 1. 首頁分流、兩區導覽與跨區返回 ─────────────────────────────────── */
@@ -143,10 +163,10 @@ ok(/course=simultaneous-equations/.test(linearCourse.ctx.window.__LEARN_LAST_NAV
 const linearQuestions = BANK.filter(q => q.topic === "ws02");
 ok(linearQuestions.length === 76 && linearQuestions.filter(q => q.type === "mc").length === 30,
    "WS02 contains 70 original questions and six integrated warm-ups, including 30 MC questions");
-const linearC4 = boot("topic.html", "?course=simultaneous-equations&p=0&card=ws02-c4");
+const linearC4 = bootConcept("simultaneous-equations", "ws02-c4");
 ok(!!linearC4.$(".align-box") && !!linearC4.$(".xc") && !!linearC4.$(".replay"),
    "WS02 concept card c4 renders column-aligned elimination, cancellation mark and replay button");
-const linearC5 = boot("topic.html", "?course=simultaneous-equations&p=0&card=ws02-c5");
+const linearC5 = bootConcept("simultaneous-equations", "ws02-c5");
 ok(!!linearC5.$(".translate-box"), "WS02 concept card c5 renders English-to-algebra translation map");
 const linearA01 = boot("topic.html", "?course=simultaneous-equations&q=eph-ws02-a01");
 linearA01.$$("button").find(b => /開始看題解/.test(b.textContent)).click();
@@ -173,6 +193,45 @@ const m16Card = linearM16.$('.card[data-qid="eph-ws02-m16"]');
 answerCard(m16Card, "A");
 ok(!/因式|恆等式|展開你選/.test(m16Card.querySelector('[role="status"]').textContent) && /最後一句/.test(m16Card.querySelector('[role="status"]').textContent),
    "WS02 MC first miss gives linear-equations diagnostic nudge instead of factorisation copy");
+const formulaSeed = JSON.stringify({ mc: {}, long: {}, cards: {}, study: { "simultaneous-equations": { cards: {}, recall: { "ws02-c1": true } } } });
+const formulaCourse = boot("topic.html", "?course=formulas-and-identities", formulaSeed);
+ok(formulaCourse.$("body").dataset.learning === "guided" && formulaCourse.$$("#factor-jump option").length === 8,
+   "WS03 reuses the accessible guided course with eight concepts");
+ok(!!formulaCourse.$(".translate-box"), "WS03 concept card c1 renders subject/coefficient translation map");
+formulaCourse.$$(".recall-option")[CARDS.find(c => c.id === "ws03-c1").recall.answer].click(); formulaCourse.$(".recall-actions button").click();
+ok(formulaCourse.store().study["formulas-and-identities"].recall["ws03-c1"] && formulaCourse.store().study["simultaneous-equations"].recall["ws02-c1"],
+   "WS03 recall progress is saved separately and preserves earlier courses");
+const formulaQuestions = BANK.filter(q => q.topic === "ws03");
+ok(formulaQuestions.length === 128 && formulaQuestions.filter(q => q.type === "mc").length === 69 && formulaQuestions.filter(q => q.type === "long").length === 59,
+   "WS03 contains 59 worked demos and 69 MC questions (8 warm-ups + 61 Section 3C)");
+ok(formulaQuestions.every(q => (q.type === "long" ? /^LV[123]-E\d{2}$/ : /^LV[123]-\d{2}$/).test(q.code || "") && !/WS03|WS3-/.test(q.source || "")),
+   "WS03 uses meaningful level-based question codes without internal worksheet tags");
+const formulaC5 = bootConcept("formulas-and-identities", "ws03-c5");
+ok(!!formulaC5.$(".align-box"), "WS03 concept card c5 renders aligned coefficient comparison");
+const formulaM01 = boot("topic.html", "?course=formulas-and-identities&q=eph-ws03-m01");
+const formulaM01Card = formulaM01.$('.card[data-qid="eph-ws03-m01"]');
+answerCard(formulaM01Card, "A");
+ok(!/因式分解|最後一句/.test(formulaM01Card.querySelector('[role="status"]').textContent) && /正號與負號/.test(formulaM01Card.querySelector('[role="status"]').textContent),
+   "WS03 MC first miss gives formulas-and-identities diagnostic nudge");
+answerCard(formulaM01Card, "C");
+ok(/隨便代一組簡單數字/.test(formulaM01Card.querySelector('[role="status"]').textContent),
+   "WS03 MC correct feedback uses formulas-and-identities numerical-check encouragement");
+const formulaC4 = bootConcept("formulas-and-identities", "ws03-c4");
+ok(!!formulaC4.$(".translate-box"), "WS03 concept card c4 renders English-to-algebra translation map");
+const formulaC7 = bootConcept("formulas-and-identities", "ws03-c7");
+ok(!!formulaC7.$(".xc"), "WS03 concept card c7 renders cancellation mark for smart substitution");
+const formulaBex02 = boot("topic.html", "?course=formulas-and-identities&q=eph-ws03-bex02");
+formulaBex02.$$("button").find(b => /開始看題解/.test(b.textContent)).click();
+formulaBex02.$$("button").find(b => /下一步/.test(b.textContent)).click();
+formulaBex02.$$("button").find(b => /下一步/.test(b.textContent)).click();
+ok(!!formulaBex02.$(".step-think .think-skip"), "WS03 value-change Example 2 Step 3 micro-think offers a one-click skip");
+formulaBex02.$(".step-think .think-skip").click();
+ok(!!formulaBex02.$(".translate-box"), "skipping WS03 micro-think reveals the wording-to-algebra translation card");
+const formulaCex03 = boot("topic.html", "?course=formulas-and-identities&q=eph-ws03-cex03");
+const cex03Card = formulaCex03.$('.card[data-qid="eph-ws03-cex03"]');
+answerCard(cex03Card, "D");
+ok(!/展開你選/.test(cex03Card.querySelector('[role="status"]').textContent) && /最後四個字/.test(cex03Card.querySelector('[role="status"]').textContent),
+   "WS03 MC first miss gives formulas-and-identities diagnostic nudge instead of factorisation copy");
 const practice = boot("topic.html", "?" + practiceLink.split("?")[1]);
 ok(practice.$$("#topic-body .card[data-qid]").length === 3, "practice is freely accessible without completing concepts");
 const firstCourseMc = practice.$("#topic-body .card[data-qid]");
@@ -902,6 +961,14 @@ console.log("\n— 版本戳（cache stamp）—");
   const stamp = (txt.match(/window\.__V = "([0-9a-f]{8})"/) || [])[1];
   ok(!!stamp && txt.indexOf('assets/style.css?v=' + stamp) >= 0,
      p + " 的 style.css 帶同一個內容版本戳（?v=）");
+  const progressScript = txt.indexOf('assets/learn-progress.js?v=');
+  ok(progressScript >= 0 && progressScript < txt.indexOf('assets/app.js?v='),
+     p + " loads the versioned progress module before the app");
+  ["learn-reading.js", "learn-math.js"].forEach(name => {
+    const script = txt.indexOf('assets/' + name + '?v=');
+    ok(script >= 0 && script < txt.indexOf('assets/app.js?v='),
+       p + " loads the versioned " + name + " before the app");
+  });
 });
 /* start.html 不載入 app.js（沒有 window.__V），但樣式表一樣要帶 ?v= */
 const startTxt = fs.readFileSync(path.join(root, "start.html"), "utf8");

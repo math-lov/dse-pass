@@ -1,0 +1,27 @@
+{
+  "worksheet": "WS03",
+  "sourceFiles": [
+    {
+      "name": "EPH_DSEPass_WS03_e.docx",
+      "sha256": "93b98a9ba29da73528c6fec1fc1227a1803fd3bb81215cd8b3336c0687dc15df"
+    },
+    {
+      "name": "EPH_DSEPass_WS03_e_sol.docx",
+      "sha256": "c04b2caa83a341d523034f4de89bd95e6a080f48793bc604503de2e31f3a039e"
+    }
+  ],
+  "cards": 8,
+  "longQuestions": 59,
+  "mcQuestions": 69,
+  "warmups": 8,
+  "lesson1": {
+    "long": 45,
+    "mc": 34,
+    "mcPages": 12
+  },
+  "lesson2": {
+    "long": 14,
+    "mc": 35,
+    "mcPages": 12
+  }
+}

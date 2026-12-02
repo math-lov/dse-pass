@@ -31,6 +31,21 @@
         "ws02"
       ],
       "learningMode": "guided"
+    },
+    {
+      "id": "formulas-and-identities",
+      "name": {
+        "zh": "公式與恆等式",
+        "en": "Formulas and identities"
+      },
+      "description": {
+        "zh": "學會搬項、去分母、抽公因式轉公式主項，並用比較係數與代值法求恆等式常數。",
+        "en": "Change the subject of a formula by clearing fractions and factorising, then find unknown constants in identities."
+      },
+      "topicIds": [
+        "ws03"
+      ],
+      "learningMode": "guided"
     }
   ],
   "grades": [

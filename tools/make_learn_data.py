@@ -1,21 +1,22 @@
 #!/usr/bin/env python3
-"""自學追上站資料生成器 —— data/learn/*.json → learn/data/*.js
+"""自學追上站資料生成器 —— data/learn/*.json → data/*.js
 
-仿 tools/make_site_data.py 的做法：
-  * 只輸出「可以出站」的內容（review 旗標非 null 的題目一律剔除）
-  * strip_teacher_only()：教師欄位不進公開檔
+教材規則由 learn_material 提供：
+  * 只輸出「可以出站」的內容（review 旗標未清的題目一律剔除）
+  * 教師欄位不進公開檔；缺引用、重複 id 或題型錯配會在寫檔前中止公開生成
   * 每課題一個 .js 檔（首頁只載入 index.js，進入課題才載入該課題的檔）
-  * 題圖複製到 learn/images/（本階段題目全文字，暫無題圖）
 
 輸出
-    learn/data/index.js            首頁用：Stage、課題清單、統計
-    learn/data/topic-<id>.js       單一課題的完整內容（概念卡＋長題示範＋MC 頁）
-    learn/data/meta.js             版本與產生時間（除錯用）
+    data/index.js            首頁用：Stage、課題清單、統計
+    data/topic-<id>.js       單一課題的完整內容（概念卡＋長題示範＋MC 頁）
+    data/meta.js             版本與產生時間（除錯用）
 
 用法
     python tools/make_learn_data.py
     python tools/make_learn_data.py --out build/learn-preview   # 本機預覽
     python tools/make_learn_data.py --include-review            # 連未覆核題目一併輸出（只限本機預覽）
+
+--out 指向其他目錄時保留容錯預覽並印出結構診斷，不修改公開 HTML 版本戳。
 """
 
 from __future__ import annotations
@@ -29,6 +30,8 @@ import shutil
 import sys
 from datetime import datetime, timezone
 
+from learn_material import LearnMaterial, MaterialError
+
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(BASE, "data", "learn")
 OUT_ROOT = BASE          # 網站就在 repo 根目錄（Pages 由 root 提供）→ 直接寫入 data/
@@ -41,7 +44,7 @@ STAMP_RE = re.compile(r'window\.__V\s*=\s*[^;]+;')
 # 樣式表本身都要帶 ?v=：只計入 hash 而 link 冇 query，瀏覽器仍會用舊 CSS。
 CSS_LINK_RE = re.compile(r'href="assets/style\.css(?:\?v=[^"]*)?"')
 STAMP_HTML = ("index.html", "foundations.html", "revision.html", "topic.html", "wrong.html")
-STAMP_ASSETS = ("assets/app.js", "assets/i18n.js", "assets/style.css",
+STAMP_ASSETS = ("assets/app.js", "assets/learn-progress.js", "assets/learn-math.js", "assets/learn-reading.js", "assets/i18n.js", "assets/style.css",
                 "data/learn/bank.json", "data/learn/lessons.json",
                 "data/learn/solutions.json", "data/learn/concepts.json",
                 "data/learn/checks.json", "data/learn/prompt-templates.json",
@@ -88,10 +91,6 @@ def write_stamp(stamp: str) -> list:
             changed.append(name)
     return changed
 
-# 只在教師端／編輯層出現、不進公開檔的欄位
-TEACHER_ONLY_Q = ("notes", "transcribedBy", "editedBy", "reviewNote")
-TEACHER_ONLY_SOL = ("reviewNote", "answerRaw")
-
 
 def _load(name: str, default=None):
     path = os.path.join(DATA, name)
@@ -103,22 +102,6 @@ def _load(name: str, default=None):
         return json.load(f)
 
 
-def strip_teacher_only(bank: dict, sols: dict) -> int:
-    """移除教師專用欄位（原地修改），回傳被剔除的欄位數。"""
-    removed = 0
-    for q in bank.get("questions", []):
-        for k in TEACHER_ONLY_Q:
-            if k in q:
-                q.pop(k, None)
-                removed += 1
-    for s in (sols.get("solutions") or {}).values():
-        for k in TEACHER_ONLY_SOL:
-            if k in s:
-                s.pop(k, None)
-                removed += 1
-    return removed
-
-
 def write_js(path: str, var: str, obj) -> None:
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
@@ -126,67 +109,6 @@ def write_js(path: str, var: str, obj) -> None:
         f.write("window.%s = " % var)
         json.dump(obj, f, ensure_ascii=False, indent=1)
         f.write(";\n")
-
-
-def _with_figures(obj: dict, figures: dict, key: str) -> dict:
-    """概念卡／題目附加示意圖（只進公開檔，唔寫入 concepts.json / bank.json）。"""
-    if figures.get(key):
-        return dict(obj, figures=figures[key])
-    return obj
-
-
-def build_topic(topic: dict, bank_by_id: dict, cards_by_id: dict, sols: dict,
-                blocked: set[str], figures: dict | None = None) -> dict:
-    """組出單一課題的完整內容（給前端）。"""
-    figures = figures or {}
-    lessons_out = []
-    for les in topic.get("lessons", []):
-        cards = []
-        for cid in les.get("conceptCards", []):
-            card = cards_by_id.get(cid)
-            if card:
-                # 示意圖只進公開檔（SVG 由 make_learn_figures.py 產生）
-                # 一張卡可以有多幅圖（例如變換多於一次）
-                cards.append(_with_figures(card, figures, cid))
-
-        long_qs = []
-        for qid in les.get("longQuestionIds", []):
-            q = bank_by_id.get(qid)
-            if q and qid not in blocked:
-                long_qs.append(_with_figures(q, figures, qid))
-
-        pages = []
-        for page in les.get("mcPages", []):
-            row = [_with_figures(bank_by_id[qid], figures, qid)
-                   for qid in page if qid in bank_by_id and qid not in blocked]
-            if row:
-                pages.append(row)
-
-        lessons_out.append({
-            "id": les.get("id"),
-            "title": les.get("title", {}),
-            "cards": cards,
-            "long": long_qs,
-            "pages": pages,
-        })
-
-    n_mc = sum(len(p) for les in lessons_out for p in les["pages"])
-    n_long = sum(len(les["long"]) for les in lessons_out)
-    return {
-        "id": topic.get("id"),
-        "stage": topic.get("stage"),
-        "unit": topic.get("unit"),
-        "subtopic": topic.get("subtopic"),
-        "source": topic.get("source"),
-        "name": topic.get("name", {}),
-        "intro": topic.get("intro", {}),
-        # 這一課自己的「題目字眼」（常駐提示列；未提供時前端用預設那組）
-        "cmdHints": topic.get("cmdHints", []),
-        "lessons": lessons_out,
-        "stats": {"mc": n_mc, "long": n_long,
-                  "cards": sum(len(les["cards"]) for les in lessons_out),
-                  "pages": sum(len(les["pages"]) for les in lessons_out)},
-    }
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -201,88 +123,48 @@ def main(argv: list[str] | None = None) -> int:
                     help="連 review 未覆核的題目一併輸出（只限本機預覽，切勿發佈）")
     args = ap.parse_args(argv)
 
-    bank = _load("bank.json")
-    lessons = _load("lessons.json")
-    concepts = _load("concepts.json", {"cards": []})
-    sols_doc = _load("solutions.json", {"solutions": {}})
-    # 長題答案核對（每部一題、四選一）；未列的題目不會顯示核對
-    checks_doc = _load("checks.json", {"checks": {}})
-    checks = checks_doc.get("checks") or {}
-    # 問 AI 提問模板（中英各一份）：前端生成 prompt 用，改一次＝全站更新
-    tpl_doc = _load("prompt-templates.json", {})
-    sols = sols_doc.get("solutions") or {}
-    # 概念卡示意圖（SVG）：由 tools/make_learn_figures.py 產生
-    figures = (_load("figures.json", {"figures": {}}).get("figures") or {})
-    # 課題開關（面板維護）：holdTopics 內的課題暫緩出站，學生看不到
-    pub_doc = _load("publish.json", {"holdTopics": []})
-    hold: set[str] = {str(x) for x in (pub_doc.get("holdTopics") or [])}
-
-    questions = bank.get("questions", [])
-    bank_by_id = {q["id"]: q for q in questions}
-    cards_by_id = {c["id"]: c for c in concepts.get("cards", [])}
-
-    # 未覆核（review 非 null）→ 不出站（除非 --include-review）
-    blocked: set[str] = set()
-    if not args.include_review:
-        blocked = {q["id"] for q in questions if q.get("review")}
-
-    # 把題解併進題目（前端一次拿到完整資料）
-    merged = 0
-    for qid, q in bank_by_id.items():
-        s = sols.get(qid)
-        if s:
-            q["solution"] = s.get("solution", {})
-            q["answer"] = s.get("answer")
-            q["verify"] = s.get("verify")
-            merged += 1
-        if qid in checks:
-            q["checks"] = checks[qid]
-
-    removed = strip_teacher_only(bank, sols_doc)
-
+    documents = {
+        "bank": _load("bank.json"),
+        "lessons": _load("lessons.json"),
+        "concepts": _load("concepts.json", {"cards": []}),
+        "solutions": _load("solutions.json", {"solutions": {}}),
+        "checks": _load("checks.json", {"checks": {}}),
+        "figures": _load("figures.json", {"figures": {}}),
+        "publish": _load("publish.json", {"holdTopics": []}),
+        "navigation": _load("navigation.json", {}),
+        "prompt-templates": _load("prompt-templates.json", {}),
+    }
+    material = LearnMaterial(documents)
     out = args.out if os.path.isabs(args.out) else os.path.join(BASE, args.out)
+    is_public = os.path.realpath(out) == os.path.realpath(OUT_ROOT)
+    try:
+        view = material.public_view(include_review=args.include_review, strict=is_public)
+    except MaterialError as exc:
+        print("教材結構檢查不通過，保留原有生成檔：\n%s" % exc, file=sys.stderr)
+        return 1
+    if not is_public:
+        for issue in view["issues"]:
+            if not issue.warning and issue.rule != "S5":
+                print("預覽診斷：%s" % issue, file=sys.stderr)
     out_data = os.path.join(out, "data")
-
-    # 首頁索引（輕量）
-    topics_index = []
-    kept_files: set[str] = set()
-    for t in lessons.get("topics", []):
-        tid = t.get("id")
-        if tid in hold:
-            continue                              # 面板暫緩的課題：不輸出
-        payload = build_topic(t, bank_by_id, cards_by_id, sols, blocked, figures)
-        kept_files.add("topic-%s.js" % tid)
-        topics_index.append({
-            "id": tid,
-            "stage": t.get("stage"),
-            "unit": t.get("unit"),
-            "name": t.get("name", {}),
-            "intro": t.get("intro", {}),
-            "source": t.get("source"),
-            "stats": payload["stats"],
-            # 前端算進度時要知道「這個課題有哪些課」（概念卡完成度以 lesson 為單位）
-            "lessonIds": [les.get("id") for les in t.get("lessons", [])],
-        })
-        write_js(os.path.join(out_data, "topic-%s.js" % tid),
+    kept_files = set()
+    for payload in view["topics"]:
+        tid = payload["id"]
+        name = "topic-%s.js" % tid
+        kept_files.add(name)
+        write_js(os.path.join(out_data, name),
                  "LEARN_TOPIC_%s" % str(tid).upper().replace("-", "_"), payload)
 
-    index_obj = {
-        "version": lessons.get("version", 1),
-        "stages": lessons.get("stages", []),
-        "topics": topics_index,
-        "assessments": lessons.get("assessments", []),
-        "navigation": _load("navigation.json", {}),
-        "promptTemplates": tpl_doc,
-        "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "counts": {
-            "topics": len(topics_index),
-            "held": len(hold),
-            "mc": sum(t["stats"]["mc"] for t in topics_index),
-            "long": sum(t["stats"]["long"] for t in topics_index),
-            "cards": sum(t["stats"]["cards"] for t in topics_index),
-            "blocked": len(blocked),
-        },
-    }
+    index_obj = view["index"]
+    counts = index_obj.pop("counts")
+    index_obj["generatedAt"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    index_obj["counts"] = counts
+    blocked = view["blocked"]
+    hold = material.held
+    removed = view["teacherFieldsRemoved"]
+    merged = view["mergedSolutions"]
+    figures = material.figures
+    tpl_doc = documents["prompt-templates"]
 
     # 清掉已暫緩／已刪除課題的殘留資料檔（否則學生仍載入得到舊內容）
     stale = 0
@@ -312,7 +194,7 @@ def main(argv: list[str] | None = None) -> int:
         shutil.copytree(vendor_src, vendor_dst)
         print("已複製 KaTeX 自托管資源 → %s" % os.path.relpath(vendor_dst, BASE))
 
-    if os.path.abspath(out) == os.path.abspath(OUT_ROOT):
+    if is_public:
         stamp = content_stamp(out)
         touched = write_stamp(stamp)
         print("版本戳（內容 hash）%s → %s"

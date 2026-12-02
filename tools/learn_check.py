@@ -30,6 +30,8 @@ import os
 import re
 import sys
 
+from learn_material import LearnMaterial
+
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(BASE, "data", "learn")
 
@@ -145,54 +147,17 @@ def main(argv: list[str] | None = None) -> int:
                 or set(related) - nav_ids["courses"]):
             err("N3", "%s 的相關課程不存在" % pack.get("id"))
 
-    questions = bank.get("questions", [])
-    by_id: dict[str, dict] = {}
-    for q in questions:
-        qid = q.get("id")
-        if not qid:
-            err("S2", "有題目缺少 id")
-            continue
-        if qid in by_id:
-            err("S2", "%s：id 重複" % qid)
-        by_id[qid] = q
-
-    cards_by_id = {c.get("id"): c for c in concepts.get("cards", [])}
-
-    # ── S1／S5：課程編排引用的 id ─────────────────────────────────────────
-    referenced: set[str] = set()
-    for t in lessons.get("topics", []):
-        tid = t.get("id", "?")
-        for les in t.get("lessons", []):
-            for cid in les.get("conceptCards", []):
-                if cid not in cards_by_id:
-                    err("S1", "%s/%s：概念卡 %s 不存在" % (tid, les.get("id"), cid))
-            for qid in les.get("longQuestionIds", []) + \
-                       [q for page in les.get("mcPages", []) for q in page]:
-                referenced.add(qid)
-                q = by_id.get(qid)
-                if not q:
-                    err("S1", "%s/%s：題目 %s 不在 bank.json" % (tid, les.get("id"), qid))
-                    continue
-                if q.get("type") == "mc" and qid in les.get("longQuestionIds", []):
-                    err("S1", "%s：mc 題 %s 被放在長題示範" % (tid, qid))
-                if q.get("type") == "long" and qid not in les.get("longQuestionIds", []):
-                    err("S1", "%s：long 題 %s 被放在 MC 頁" % (tid, qid))
-                if q.get("topic") and q.get("topic") != tid:
-                    warn("S1", "%s：題目 %s 的 topic 是 %s" % (tid, qid, q.get("topic")))
-                if q.get("review") and not args.quiet:
-                    err("S5", "%s：題目 %s 的 review 未清（%s）——不得出站"
-                        % (tid, qid, q.get("review")))
-
-    for qid in by_id:
-        if qid not in referenced:
-            warn("S1", "%s：題目未編入任何課（孤兒題）" % qid)
+    material = LearnMaterial({"bank": bank, "lessons": lessons, "concepts": concepts,
+                              "solutions": {"solutions": sols}, "checks": {"checks": checks}})
+    questions = material.questions
+    by_id = material.questions_by_id
+    cards_by_id = material.cards_by_id
+    for issue in material.source_issues():
+        (warn if issue.warning else err)(issue.rule, issue.message)
 
     # ── S2–S4：題目與題解契約 ─────────────────────────────────────────────
     for q in questions:
         qid = q.get("id", "?")
-        qtype = q.get("type")
-        if qtype not in ("mc", "long"):
-            err("S2", "%s：type 必須是 mc 或 long（現為 %r）" % (qid, qtype))
         for key in ("code", "topic", "difficulty"):
             if q.get(key) in (None, ""):
                 err("S2", "%s：缺少 %s" % (qid, key))

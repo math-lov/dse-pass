@@ -10,40 +10,28 @@
 
    數學渲染用兩路機制：
      data-tex        → katex.render（整串 LaTeX）
-     data-tex-inline → renderMathInElement（文字中的 $...$）
+     data-tex-inline → 共用片段解析（文字中的 $...$ 與貨幣）
    選項則沿用 isProse() 三路判別（純 LaTeX／含 $...$ 的文字／純文字）。
    ========================================================================== */
 (function () {
   "use strict";
 
-  var LS_KEY = "dse-learn:v1";
   var INDEX = window.LEARN_INDEX || { topics: [], stages: [], counts: {} };
+  var READING = null;
+  var reading = window.LEARN_READING.create(INDEX, location.search);
   var TOPIC = null;                       // 目前課題的完整資料
   var PAGE = (document.body.getAttribute("data-page") || "index");
-  var COURSE_ID = new URLSearchParams(location.search).get("course");
-  var GUIDED_COURSE = PAGE === "topic" && ((INDEX.navigation || {}).courses || []).some(function (course) { return course.id === COURSE_ID && course.learningMode === "guided"; });
+  var COURSE_ID = reading.courseId;
+  var GUIDED_COURSE = PAGE === "topic" && reading.guided;
   if (GUIDED_COURSE) { document.body.setAttribute("data-course", COURSE_ID); document.body.setAttribute("data-learning", "guided"); }
 
-  /* ── 儲存 ───────────────────────────────────────────────────────────── */
-  function load() {
-    try {
-      var s = JSON.parse(localStorage.getItem(LS_KEY)) || {};
-      s.mc = s.mc || {};        // { qid: {picked, correct, ts, tries} }
-      s.long = s.long || {};    // { qid: true }（已讀完示範）
-      s.cards = s.cards || {};  // { lessonId: true }（已看完概念卡）
-      s.weak = s.weak || {};    // { qid: {ts, auto} }（弱點升級庫：手動或長題核對自動加入）
-      s.lc = s.lc || {};        // { "qid|part": {picked, correct, tries, final, skipped} }
-      s.mastered = s.mastered || {}; // { courseOrTopicId: {ts} }（學生自評「已明白」）
-      s.cardOk = s.cardOk || {};     // { cardId: true }（概念卡「這張已明白」）
-      return s;
-    } catch (e) {
-      return { mc: {}, long: {}, cards: {}, weak: {}, lc: {}, mastered: {}, cardOk: {} };
-    }
-  }
-  function save() {
-    try { localStorage.setItem(LS_KEY, JSON.stringify(store)); } catch (e) {}
-  }
-  var store = load();
+  /* ── 儲存與作答 ─────────────────────────────────────────────────────── */
+  var progress = window.LEARN_PROGRESS.create({
+    getItem: function (key) { return localStorage.getItem(key); },
+    setItem: function (key, value) { localStorage.setItem(key, value); }
+  });
+  var store = progress.progress;
+  function save() { progress.save(); }
 
   /* ── DOM 小工具 ─────────────────────────────────────────────────────── */
   function el(tag, cls, text) {
@@ -66,11 +54,6 @@
     var offset = (bar ? bar.getBoundingClientRect().height : 0) + 12;
     var y = node.getBoundingClientRect().top + (window.pageYOffset || 0) - offset;
     try { window.scrollTo(0, Math.max(0, y)); } catch (e) {}
-  }
-  function esc(s) {
-    return String(s == null ? "" : s)
-      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
   /* ── i18n：語言層在 assets/i18n.js（所有頁面共用）─────────────────────
      資料契約：所有文字欄位都必須中英齊全 —— {zh, en} 物件，或同一層的 zh/en 一對。
@@ -132,29 +115,6 @@
        \xf{…}  負號分配：逐個抖一下再變色，提醒「拆括號要變號」
      渲染前轉成 KaTeX 的 \htmlClass{…}（需要 trust: true），再交 CSS 做閃動。 */
   /* 用 hlk 而唔係 hl：.step .hl 已經係「提示」區塊，撞名會食埋佢啲款式 */
-  var HL_CLASS = { hl: "hlk", hlw: "hlw", hlg: "hlg", xf: "xf", xc: "xc" };
-  function markHighlights(src) {
-    var s = String(src == null ? "" : src);
-    if (s.indexOf("\\hl") < 0 && s.indexOf("\\xf") < 0 && s.indexOf("\\xc") < 0) return s;
-    var out = "", i = 0, n = s.length;
-    while (i < n) {
-      var m = /^\\(hlw|hlg|hl|xf|xc)\{/.exec(s.substr(i));
-      if (!m) { out += s.charAt(i); i++; continue; }
-      var j = i + m[0].length, depth = 1, start = j;
-      while (j < n) {                       // 配對大括號（\frac{1}{2} 之類都應付到）
-        var ch = s.charAt(j);
-        if (ch === "{") depth++;
-        else if (ch === "}") { depth--; if (!depth) break; }
-        j++;
-      }
-      if (depth) { out += s.slice(i); break; }   // 括號唔配對：原樣交返 KaTeX 報錯
-      /* 內部可以再夾標記（例如 \hlg{…\xf{…}…}），所以要遞歸 */
-      out += "\\htmlClass{" + HL_CLASS[m[1]] + "}{"
-        + markHighlights(s.slice(start, j)) + "}";
-      i = j + 1;
-    }
-    return out;
-  }
   /* 重點需要「第一次見到先播」：用 IntersectionObserver 等佢入畫面才加 .play */
   function playWhenVisible(node) {
     if (!node) return;
@@ -215,16 +175,18 @@
     btn.onclick = function () { replay(target, true); };
     return btn;
   }
-  function tex(node, src, display, skipAuto) {
-    if (!src) { node.textContent = "—"; return; }
-    var out = markHighlights(src);
+  function tex(node, src, display, skipAuto, inlineSource) {
+    if (!src) { node.textContent = inlineSource ? "" : "—"; return; }
+    var out = window.LEARN_MATH.math(src);
     node.setAttribute("data-tex", out);
     node.setAttribute("data-display", display ? "1" : "0");
     if (skipAuto) node.setAttribute("data-no-auto", "1");
+    if (inlineSource) node.setAttribute("data-inline-math", "1");
     if (window.katex) {
       try {
         katex.render(out, node, {
-          displayMode: !!display, throwOnError: false, strict: false, trust: true
+          displayMode: !!display, throwOnError: false, strict: false,
+          trust: inlineSource ? window.LEARN_MATH.inlineTrust : true
         });
         decorateHighlights(node, !!skipAuto);
         return;
@@ -252,7 +214,7 @@
     try {
       renderMathInElement(node, {
         delimiters: [{ left: "$", right: "$", display: false }],
-        ignoredClasses: ["cur"],          // 貨幣符號不參與數學配對
+        ignoredClasses: ["cur", "katex", "katex-display"],          // 貨幣符號不參與數學配對
         throwOnError: false, strict: false
       });
     } catch (e) {}
@@ -263,7 +225,8 @@
       try {
         katex.render(n.getAttribute("data-tex"), n, {
           displayMode: n.getAttribute("data-display") === "1",
-          throwOnError: false, strict: false, trust: true
+          throwOnError: false, strict: false,
+          trust: n.hasAttribute("data-inline-math") ? window.LEARN_MATH.inlineTrust : true
         });
         decorateHighlights(n, n.getAttribute("data-no-auto") === "1");
       } catch (e) {}
@@ -283,13 +246,23 @@
   /* 資料層的貨幣寫成 \$（跳脫，避免與數學 $ 配對衝突）。
      顯示層把它還原成 <span class="cur">$</span>：auto-render 會跳過 .cur，
      所以「is \$53 while … is \$34」不會被當成一段數學。 */
-  var CURRENCY_RE = /\\\$/g;
-  function htmlWithCurrency(escapedHtml) {
-    return escapedHtml.replace(CURRENCY_RE, '<span class="cur">$</span>');
-  }
   function richInto(node, s) {
     node.setAttribute("data-tex-inline", "1");
-    node.innerHTML = htmlWithCurrency(esc(s)).replace(/\n/g, "<br>");
+    node.textContent = "";
+    window.LEARN_MATH.inline(s).tokens.forEach(function (token) {
+      if (token.kind === "math") {
+        var formula = el("span");
+        tex(formula, token.value, false, false, true);
+        node.appendChild(formula);
+      } else if (token.kind === "currency") {
+        node.appendChild(el("span", "cur", "$"));
+      } else {
+        token.value.split("\n").forEach(function (line, i) {
+          if (i) node.appendChild(document.createElement("br"));
+          node.appendChild(document.createTextNode(line));
+        });
+      }
+    });
   }
   function isProse(s) {
     if (s.indexOf("$") >= 0 || s.indexOf("\\") >= 0) return false;
@@ -309,7 +282,7 @@
   }
 
   /* ── 進度計算 ───────────────────────────────────────────────────────── */
-  function mcState(qid) { return store.mc[qid] || null; }
+  function mcState(qid) { return progress.mc(qid); }
   function isTopicDone(t) { return topicPercent(t) >= 100; }
 
   function topicCounts(t) {
@@ -379,7 +352,6 @@
     return (items || []).filter(function (x) { return x.id === id; })[0] || null;
   }
   function courseById(id) { return findById(NAVIGATION.courses, id); }
-  function packById(id) { return findById(NAVIGATION.packs, id); }
   function availableTopics(ids) {
     return (ids || []).map(function (id) { return findById(INDEX.topics, id); }).filter(Boolean);
   }
@@ -392,13 +364,7 @@
   function courseForTopic(id) {
     return availableCourses().filter(function (c) { return c.topicIds.indexOf(id) >= 0; })[0];
   }
-  function packForTopic(id) {
-    return availablePacks().filter(function (p) { return p.topicIds.indexOf(id) >= 0; })[0];
-  }
-  function currentPack() {
-    var p = new URLSearchParams(location.search);
-    return packById(p.get("pack") || p.get("from"));
-  }
+  function currentPack() { return reading.selectedPack; }
   function linkPair(href, label, cls) {
     var a = el("a", cls || "");
     a.href = href;
@@ -409,15 +375,7 @@
   function courseUrl(course, pack) {
     return "topic.html?course=" + encodeURIComponent(course.id) + (pack ? "&from=" + encodeURIComponent(pack.id) : "");
   }
-  function topicUrl(id, page) {
-    var params = new URLSearchParams();
-    var query = new URLSearchParams(location.search);
-    params.set(query.has("course") ? "course" : "t", id);
-    params.set("p", String(page));
-    var pack = currentPack();
-    if (pack) params.set(query.has("course") ? "from" : "pack", pack.id);
-    return "topic.html?" + params.toString();
-  }
+  function topicUrl(id, page) { return reading.url(id, page); }
   function summaryOf(topics) {
     var result = {
       cards: 0, long: 0, mc: 0, done: 0, total: 0,
@@ -553,8 +511,8 @@
     var rb = qs("#reset");
     if (rb) rb.onclick = function () {
       if (!confirm(T({ zh: "要清除這個網站的學習進度嗎？", en: "Clear the progress of this site?" }))) return;
-      store = { mc: {}, long: {}, cards: {}, weak: {}, lc: {}, mastered: {}, cardOk: {} };
-      save();
+      progress.reset();
+      store = progress.progress;
       location.reload();
     };
     updateWrongBadge();
@@ -667,29 +625,6 @@
     }
     updateWrongBadge();
   }
-  function loadReadingTopic(id, cb) {
-    var requested = new URLSearchParams(location.search).has("course");
-    var course = requested ? courseById(id) : null;
-    if (!requested) {
-      if (!findById(INDEX.topics, id)) { cb(null); return; }
-      loadTopicScript(id, cb); return;
-    }
-    var topics = course ? availableTopics(course.topicIds) : [];
-    if (!topics.length) { cb(null); return; }
-    var loaded = new Array(topics.length), left = topics.length;
-    topics.forEach(function (meta, i) {
-      loadTopicScript(meta.id, function (topic) {
-        loaded[i] = topic;
-        left--;
-        if (left) return;
-        // A partial course must not look complete if a topic failed to load.
-        if (loaded.some(function (t) { return !t; })) { cb(null); return; }
-        cb({ id: course.id, name: course.name, intro: course.description,
-          lessons: loaded.reduce(function (all, t) { return all.concat(t.lessons || []); }, []),
-          cmdHints: loaded[0].cmdHints || [], sourceTopics: loaded });
-      });
-    });
-  }
   function masteryToggleBtn(masterKey, cls) {
     var b = el("button", "mastery-toggle" + (cls ? " " + cls : ""));
     b.type = "button";
@@ -773,24 +708,22 @@
     });
   }
   function renderTopicContext(id, pages, cur) {
-    var params = new URLSearchParams(location.search);
-    var course = params.has("course") ? courseById(id) : courseForTopic(id);
-    var pack = currentPack() || (!params.has("course") && !course ? packForTopic(id) : null);
-    setCurrentArea((params.has("pack") || (!params.has("course") && !course)) && pack ? "revision" : "foundations");
+    var context = reading.context(id), course = context.course, pack = context.pack;
+    setCurrentArea(context.area);
     var host = qs("#topic-context");
     if (host) {
       host.innerHTML = "";
       if (pack) host.appendChild(linkPair(packUrl(pack), { zh: "返回溫習包 · " + pack.name.zh, en: "Back to pack · " + pack.name.en }, "context-back"));
       else host.appendChild(linkPair("foundations.html", { zh: "所有課題", en: "All topics" }, "context-back"));
-      if (params.has("pack") && course) host.appendChild(linkPair(courseUrl(course, pack), { zh: "重溫基礎 · " + course.name.zh, en: "Revisit the basics · " + course.name.en }, "context-foundation"));
+      if (context.showFoundation && course) host.appendChild(linkPair(courseUrl(course, pack), { zh: "重溫基礎 · " + course.name.zh, en: "Revisit the basics · " + course.name.en }, "context-foundation"));
       host.appendChild(masteryToggleBtn(id));
     }
     var sections = qs("#course-sections");
     if (!sections) return;
     sections.innerHTML = "";
-    if (!params.has("course") || !course) return;
+    if (!reading.courseRequested || !course) return;
     [ ["cards", { zh: "概念卡", en: "Concepts" }], ["long", { zh: "逐步示範", en: "Worked examples" }], ["mc", { zh: "練習", en: "Practice" }] ].forEach(function (entry) {
-      var first = pages.findIndex(function (p) { return p.kind === entry[0]; });
+      var first = READING.first(entry[0]);
       if (first < 0) return;
       var a = linkPair(topicUrl(id, first), entry[1]);
       a.dataset.section = entry[0];
@@ -807,33 +740,9 @@
     state.recall = state.recall || {};
     return state;
   }
-  function factorDestination(page, card) {
-    return topicUrl(COURSE_ID, page) + (card ? "&card=" + encodeURIComponent(card) : "");
-  }
+  function factorDestination(page, card) { return reading.url(COURSE_ID, page, card); }
   function factorCardIndex(page) {
-    var requested = new URLSearchParams(location.search).get("card");
-    var cards = page.lesson.cards || [];
-    var found = cards.findIndex(function (c) { return c.id === requested; });
-    var saved = factorStudy().cards[page.lesson.id] || 0;
-    return found >= 0 ? found : Math.max(0, Math.min(saved, cards.length - 1));
-  }
-  function factorEntries(pages, kind) {
-    var entries = [];
-    pages.forEach(function (p, index) {
-      if (p.kind !== kind) return;
-      if (kind === "cards") {
-        (p.lesson.cards || []).forEach(function (c, ci) {
-          entries.push({ page: index, card: c, cardIndex: ci, label: c.title });
-        });
-      } else if (kind === "long") {
-        entries.push({ page: index, label: { zh: (p.q.code || "") + " · " + p.lesson.title.zh,
-          en: (p.q.code || "") + " · " + p.lesson.title.en } });
-      } else {
-        var codes = (p.row || []).map(function (q) { return q.code; }).join(", ");
-        entries.push({ page: index, label: { zh: codes, en: codes } });
-      }
-    });
-    return entries;
+    return READING.cardIndex(page, factorStudy().cards[page.lesson.id]);
   }
   function entryStatusMark(pages, kind, entry) {
     if (kind === "cards") return entry.card && cardUnderstood(entry.card.id) ? "✓ " : "";
@@ -863,9 +772,9 @@
     }
     bar.innerHTML = "";
     var kind = pages[cur].kind;
-    var entries = factorEntries(pages, kind);
     var ci = cardIndex === undefined && kind === "cards" ? factorCardIndex(pages[cur]) : cardIndex;
-    var selected = entries.findIndex(function (e) { return e.page === cur && (kind !== "cards" || e.cardIndex === ci); });
+    var activity = READING.activity(kind, cur, ci);
+    var entries = activity.entries, selected = activity.selected;
     var labels = { cards: { zh: "選擇概念", en: "Choose a concept" }, long: { zh: "選擇示範", en: "Choose an example" }, mc: { zh: "選擇練習組", en: "Choose a practice set" } };
     var lab = el("label", "factor-jump-label"); lab.htmlFor = "factor-jump"; lab.appendChild(biSpan(labels[kind]));
     var select = el("select", "factor-jump"); select.id = "factor-jump";
@@ -880,7 +789,7 @@
     };
     var controls = el("div", "factor-jump-controls");
     [ [-1, { zh: "上一項", en: "Previous" }], [1, { zh: "下一項", en: "Next" }] ].forEach(function (spec) {
-      var next = entries[selected + spec[0]];
+      var next = spec[0] < 0 ? activity.previous : activity.next;
       var b = btnPair("btn btn-sm", spec[1]); b.disabled = !next;
       b.onclick = function () { if (next) go(factorDestination(next.page, next.card && next.card.id)); };
       controls.appendChild(b);
@@ -1038,15 +947,16 @@
       appendCommandHints(card);
       var foot = el("div", "factor-card-actions");
       var previous = btnPair("btn", { zh: "上一張", en: "Previous concept" });
-      var all = factorEntries(pages, "cards"); var position = all.findIndex(function (entry) { return entry.card.id === c.id; });
-      previous.disabled = position <= 0;
-      previous.onclick = function () { var e = all[position - 1]; if (e) go(factorDestination(e.page, e.card.id)); };
-      var next = btnPair("btn btn-primary", position < all.length - 1 ? { zh: "下一張概念卡", en: "Next concept" } : { zh: "選一個示範", en: "Choose a worked example" });
+      var concept = READING.concept(c.id);
+      var navigation = READING.activity("cards", concept.page, concept.cardIndex);
+      previous.disabled = !navigation.previous;
+      previous.onclick = function () { var e = navigation.previous; if (e) go(factorDestination(e.page, e.card.id)); };
+      var next = btnPair("btn btn-primary", navigation.next ? { zh: "下一張概念卡", en: "Next concept" } : { zh: "選一個示範", en: "Choose a worked example" });
       next.onclick = function () {
         if (i === cards.length - 1) { store.cards[page.lesson.id] = true; save(); }
-        var entry = all[position + 1];
+        var entry = navigation.next;
         if (entry) go(factorDestination(entry.page, entry.card.id));
-        else { var example = pages.findIndex(function (p) { return p.kind === "long"; }); gotoPage(tid, example >= 0 ? example : cur + 1); }
+        else { var example = READING.first("long"); gotoPage(tid, example >= 0 ? example : cur + 1); }
       };
       foot.appendChild(previous); foot.appendChild(next); card.appendChild(foot);
       card.appendChild(biNode({ zh: "小題可自由嘗試；不必答對才看下一張。", en: "The quick check is optional. You can move on at any time." }, "p", "small muted"));
@@ -1066,27 +976,14 @@
       if (n) b.classList.add("has-items"); else b.classList.remove("has-items");
     }
   }
-  function wrongList() {
-    var out = [];
-    Object.keys(store.mc).forEach(function (qid) {
-      var rec = store.mc[qid];
-      /* 第一次錯仍然可以再試 —— 只有「兩次都錯」（final !== false）才進升級庫。
-         舊記錄沒有 final 欄位，一律當作已定局。 */
-      if (rec && rec.correct === false && rec.final !== false) out.push(qid);
-    });
-    /* 長／短答是紙上作答：學生自己按「加入弱點升級庫」，一樣列出來 */
-    Object.keys(store.weak).forEach(function (qid) {
-      if (out.indexOf(qid) < 0) out.push(qid);
-    });
-    return out.sort();
-  }
+  function wrongList() { return progress.wrongList(); }
 
   /* 「加入弱點升級庫」開關：長／短答在紙上做，學生自己決定要不要留起來再練 */
   function weakBtn(q) {
     var b = el("button", "btn btn-sm btn-ghost btn-weak");
     b.setAttribute("data-weak", q.id);
     function paint() {
-      var on = !!store.weak[q.id];
+      var on = !!progress.weak(q.id);
       b.innerHTML = "";
       b.appendChild(biSpan(on
         ? { zh: "✓ 已在弱點升級庫", en: "✓ In your weak-spot list" }
@@ -1094,14 +991,11 @@
       if (on) b.classList.add("on"); else b.classList.remove("on");
     }
     b.onclick = function () {
-      if (store.weak[q.id]) {
-        delete store.weak[q.id];
+      if (!progress.toggleWeak(q.id)) {
         toast("已從弱點升級庫移除");
       } else {
-        store.weak[q.id] = { ts: Date.now() };
         toast("已加入弱點升級庫 —— 之後在主目錄按「弱點升級庫」可以再練");
       }
-      save();
       paint();
       updateWrongBadge();
     };
@@ -1109,30 +1003,7 @@
     return b;
   }
 
-  /* 註：從弱點升級庫「再練一次」只要帶 ?q=<qid> 就好 —— 下面的 pageOfQuestion(pages, qid)
-     會找出那一題在第幾頁（只可以有一個同名函式，否則後者會覆蓋前者）。 */
-
-  /* ── 課題頁 ─────────────────────────────────────────────────────────── */
-  function topicIdFromUrl() {
-    var p = new URLSearchParams(location.search);
-    return (p.get("course") || p.get("t") || (INDEX.topics[0] || {}).id || "").toLowerCase();
-  }
-  function pageFromUrl() {
-    var p = new URLSearchParams(location.search);
-    var n = parseInt(p.get("p") || "0", 10);
-    return isNaN(n) || n < 0 ? 0 : n;
-  }
-  /* ?q=<qid>：跳到含這條題目的那一頁（弱點升級庫「再練一次」用） */
-  function pageOfQuestion(pages, qid) {
-    if (!qid) return -1;
-    for (var i = 0; i < pages.length; i++) {
-      var p = pages[i];
-      if (p.kind === "mc" && p.row.some(function (q) { return q.id === qid; })) return i;
-      if (p.kind === "long" && p.q && p.q.id === qid) return i;
-      if (p.kind === "demos" && (p.demos || []).some(function (q) { return q.id === qid; })) return i;
-    }
-    return -1;
-  }
+  /* ── 課題頁：載入 adapter；網址與邏輯位置由 reading module 提供 ───────── */
   function loadTopicScript(id, cb) {
     var varName = "LEARN_TOPIC_" + id.toUpperCase().replace(/-/g, "_");
     if (window[varName]) { cb(window[varName]); return; }
@@ -1141,30 +1012,6 @@
     s.onload = function () { cb(window[varName] || null); };
     s.onerror = function () { cb(null); };
     document.head.appendChild(s);
-  }
-
-  /* 長題一律「一條一頁」（見 buildPages）。
-     舊做法是把同一課 ≥4 條長題合成一個「示範集」頁（DEMO_GROUP_MIN），
-     老師要求取消：分頁列要能逐題點入去自己試一次。
-     （renderDemoSet／kind:"demos" 的程式碼仍然保留，但目前不會產生這種頁。） */
-  var DEMO_GROUP_MIN = 4;
-
-  function buildPages(topic) {
-    var pages = [];
-    (topic.lessons || []).forEach(function (les) {
-      if (les.cards && les.cards.length) pages.push({ kind: "cards", lesson: les });
-      // 長題／短答：一條一頁，導覽列用題號（q.code）顯示，可以直接跳去某一題
-      (les.long || []).forEach(function (q) { pages.push({ kind: "long", q: q, lesson: les }); });
-      (les.pages || []).forEach(function (row) { pages.push({ kind: "mc", row: row, lesson: les }); });
-    });
-    if (topic.sourceTopics) {
-      // Within a combined course, Next stays in the selected activity until
-      // its final page, rather than jumping into another worksheet's cards.
-      return ["cards", "long", "mc"].reduce(function (all, kind) {
-        return all.concat(pages.filter(function (p) { return p.kind === kind; }));
-      }, []);
-    }
-    return pages;
   }
 
   function pageStatus(p) {
@@ -1184,7 +1031,7 @@
   function pageDone(p) { return !!pageStatus(p); }
 
   function renderTopic() {
-    var id = topicIdFromUrl();
+    var id = reading.id;
     if (!TOPIC) {
       var loading = qs("#topic-body");
       loading.innerHTML = "";
@@ -1192,7 +1039,7 @@
       status.setAttribute("role", "status");
       loading.appendChild(status);
     }
-    loadReadingTopic(id, function (topic) {
+    reading.load(id, loadTopicScript, function (topic) {
       if (!topic) {
         qs("#topic-body").innerHTML = "";
         var error = qs("#topic-body");
@@ -1202,14 +1049,8 @@
         return;
       }
       TOPIC = topic;
-      var pages = buildPages(topic);
-      var cur = Math.min(pageFromUrl(), Math.max(0, pages.length - 1));
-      var byQ = new URLSearchParams(location.search).get("q");
-      var focusQid = null;
-      if (byQ) {
-        var hit = pageOfQuestion(pages, byQ);
-        if (hit >= 0) { cur = hit; focusQid = byQ; }
-      }
+      READING = reading.position(topic);
+      var pages = READING.pages, cur = READING.current, focusQid = READING.focusQid;
 
       renderTopicContext(id, pages, cur);
       var nameEl = qs("#topic-name");
@@ -1222,100 +1063,45 @@
       var nav = qs("#pagenav");
       var lessons = topic.lessons || [];
       var multiLesson = lessons.length > 1;
-      /* 分頁列摺疊（老師要求）：同一節只顯示「現時題 ±2 格」，其餘收成一個「…」。
-         否則 30+ 題的課題會出現一條長到看不完的分頁列。按「…」可以直接跳去第一條收起的題目。 */
-      var NAV_WINDOW = 2;
-      var curLesson = pages[cur] ? pages[cur].lesson : null;
-      var hiddenGroups = {};       // lesson 序號 → { first, n, codes, btn }
-      function navHidden(p, i) {
-        if (p.kind !== "long") return false;              // 學習頁與練習頁照樣顯示
-        if (p.lesson !== curLesson) return true;          // 其他節：題目全部收起
-        return Math.abs(i - cur) > NAV_WINDOW;            // 本節：只留現時題 ±2
-      }
-      /* 長題標籤：淨數字（WS1B-Q1 → 1）。若同一節的數字有重複（例如 WS1-EX1 與 WS1-S1 都是 1），
-         該節就改用「第幾題」1、2、3…；MC 頁在「同一課題也有長題」時才加 P 前綴，避免撞號。*/
-      var hasLong = pages.some(function (x) { return x.kind === "long"; });
-      var longLabel = {}, longSeq = {}, dupLesson = {};
-      pages.forEach(function (p, i) {
-        if (p.kind !== "long") return;
-        var key = String(lessons.indexOf(p.lesson));
-        longSeq[key] = (longSeq[key] || 0) + 1;
-        var mm = /(\d+)\s*$/.exec((p.q && p.q.code) || "");
-        longLabel[i] = { num: mm ? String(parseInt(mm[1], 10)) : String(longSeq[key]),
-                         seq: String(longSeq[key]) };
-      });
-      Object.keys(longSeq).forEach(function (key) {
-        var seen = {};
-        pages.forEach(function (p, i) {
-          if (p.kind !== "long" || String(lessons.indexOf(p.lesson)) !== key) return;
-          if (seen[longLabel[i].num]) dupLesson[key] = true;
-          seen[longLabel[i].num] = true;
-        });
-      });
-      Object.keys(longLabel).forEach(function (i) {
-        if (dupLesson[String(lessons.indexOf(pages[i].lesson))]) longLabel[i].num = longLabel[i].seq;
-      });
-
       nav.innerHTML = "";
-      var courseView = new URLSearchParams(location.search).has("course");
-      var previousLesson = null;
-      pages.forEach(function (p, i) {
-        if (courseView && pages[cur] && p.kind !== pages[cur].kind) return;
-        if (multiLesson && p.lesson && p.lesson !== previousLesson) {
-          var sep = el("span", "pg-lesson", "第 " + (lessons.indexOf(p.lesson) + 1) + " 節");
-          sep.title = (p.lesson.title && p.lesson.title.zh) || "";
-          nav.appendChild(sep);
+      READING.navItems().forEach(function (item) {
+        if (item.kind === "separator") {
+          var separator = el("span", "pg-lesson", "第 " + (item.lessonIndex + 1) + " 節");
+          separator.title = (item.lesson.title && item.lesson.title.zh) || "";
+          nav.appendChild(separator);
+          return;
         }
-        previousLesson = p.lesson;
-        if (navHidden(p, i)) {
-          var key = String(lessons.indexOf(p.lesson));
-          var g = hiddenGroups[key] || (hiddenGroups[key] = { first: i, n: 0, codes: [], btn: null });
-          g.n++;
-          g.codes.push((p.q && p.q.code) ? p.q.code : "");
-          if (g.btn) return;                              // 同一節連續收起 → 只出一個「…」
+        var i = item.page, p = pages[i];
+        if (item.kind === "more") {
           var dots = el("button", "pg pg-more", "…");
+          var codes = item.codes.join("、");
           dots.dataset.page = String(i);
+          dots.title = T({
+            zh: "已收起 " + item.count + " 題" + (codes ? "（" + codes + "）" : "") + "—— 按一下跳去第一題",
+            en: item.count + " questions hidden" + (codes ? " (" + codes + ")" : "") + " — press to jump to the first one"
+          });
           dots.onclick = function () { gotoPage(id, i); };
-          g.btn = dots;
           nav.appendChild(dots);
           return;
         }
         var pst = pageStatus(p);
         var b = el("button", "pg" + (i === cur ? " current" : "") + (pst ? " " + pst : ""));
-        if (p.kind === "cards") {
+        if (item.kind === "cards") {
           b.appendChild(biSpan({ zh: "學習", en: "Learn" }));
           b.classList.add("kind");
-          b.title = (p.lesson && p.lesson.title && p.lesson.title.zh) || "概念卡";
-        } else if (p.kind === "long") {
-          /* 逐題一頁：標籤用淨數字（1、2、3…），配合左邊的「第 N 節」就很清楚 */
-          var code = (p.q && p.q.code) ? String(p.q.code) : "";
-          b.textContent = (longLabel[i] && longLabel[i].num) || (code ? code.split("-").pop() : "題");
+          b.title = (item.lesson && item.lesson.title && item.lesson.title.zh) || "概念卡";
+        } else if (item.kind === "long") {
+          b.textContent = item.label;
           b.classList.add("kind");
           b.title = T({ zh: "逐步題解（逐題）", en: "Worked solution (one per page)" }) +
-            (code ? " " + code : "");
-        } else if (p.kind === "demos") {
-          b.appendChild(biSpan({ zh: "示範", en: "Demo" }));
-          b.classList.add("kind");
-          b.title = "長題示範 ×" + (p.demos || []).length + " / demo" +
-            (p.lesson && p.lesson.title && p.lesson.title.zh ? "（" + p.lesson.title.zh + "）" : "");
+            (item.code ? " " + item.code : "");
         } else {
-          var mcIdx = pages.slice(0, i + 1).filter(function (x) { return x.kind === "mc"; }).length;
-          b.textContent = (hasLong ? "P" : "") + mcIdx;   // 同課題有長題時加 P，避免與題號撞
-          b.title = T({ zh: "練習 第 " + mcIdx + " 頁", en: "Practice page " + mcIdx });
+          b.textContent = item.label;
+          b.title = T({ zh: "練習 第 " + item.mcIndex + " 頁", en: "Practice page " + item.mcIndex });
         }
         b.dataset.page = String(i);
         b.onclick = function () { gotoPage(id, i); };
         nav.appendChild(b);
-      });
-      // 「…」的提示：講清楚收起了幾多題、由哪一條開始（按一下就可以跳去）
-      Object.keys(hiddenGroups).forEach(function (k) {
-        var g = hiddenGroups[k];
-        if (!g.btn) return;
-        var codes = g.codes.filter(Boolean).join("、");
-        g.btn.title = T({
-          zh: "已收起 " + g.n + " 題" + (codes ? "（" + codes + "）" : "") + "—— 按一下跳去第一題",
-          en: g.n + " questions hidden" + (codes ? " (" + codes + ")" : "") + " — press to jump to the first one"
-        });
       });
 
       renderPage(pages, cur, id, focusQid);
@@ -1391,10 +1177,6 @@
       body.appendChild(intro);
     }
 
-    if (GUIDED_COURSE) {
-      var source = (TOPIC.sourceTopics || []).filter(function (t) { return t.lessons.some(function (l) { return l.id === p.lesson.id; }); })[0];
-      if (source) TOPIC.cmdHints = source.cmdHints;
-    }
     if (!GUIDED_COURSE) appendCommandHints(body);      // 常駐考試指令提示：做之前先看，減少「睇錯題目」的失分
 
     if (p.kind === "cards") renderCards(body, p, pages, cur, tid);
@@ -1433,7 +1215,7 @@
       if (!s) return;
       var d = el("div", "btext");
       d.setAttribute("data-tex-inline", "1");
-      d.innerHTML = htmlWithCurrency(esc(s)).replace(/\n/g, "<br>");
+      richInto(d, s);
       autoRender(d);
       host.appendChild(d);
     }
@@ -1588,15 +1370,9 @@
     if (!cardIds || !cardIds.length || !pages || !pages.length) return;
     var links = [];
     cardIds.forEach(function (cid) {
-      for (var pi = 0; pi < pages.length; pi++) {
-        if (pages[pi].kind !== "cards") continue;
-        var found = (pages[pi].lesson.cards || []).filter(function (c) { return c.id === cid; })[0];
-        if (found) {
-          var href = GUIDED_COURSE ? factorDestination(pi, cid) : topicUrl(TOPIC.id, pi);
-          links.push({ href: href, title: found.title });
-          break;
-        }
-      }
+      var entry = READING.concept(cid);
+      if (entry) links.push({ href: GUIDED_COURSE ? factorDestination(entry.page, cid) : topicUrl(TOPIC.id, entry.page),
+                             title: entry.card.title });
     });
     if (!links.length) return;
     var bar = el("div", "related-concepts");
@@ -1701,7 +1477,7 @@
     ["Write down", "直接寫出（通常一步就有分）"]
   ];
   function cmdHints() {
-    var h = TOPIC && TOPIC.cmdHints;
+    var h = READING ? READING.hints(READING.current) : TOPIC && TOPIC.cmdHints;
     if (!h || !h.length) return CMD_HINTS;
     var out = [];
     h.forEach(function (x) {
@@ -1957,33 +1733,17 @@
     var checksUI = [];
     var gateNote = null;
 
-    function keyOf(c) { return q.id + "|" + (c.part || ""); }
-    function allChecked() {
-      return checks.every(function (c) {
-        var s = store.lc[keyOf(c)];
-        return s && (s.final === true || s.skipped === true);
-      });
-    }
     function refreshGate() {
       if (!checks.length) return;
-      var done = allChecked();
+      var done = progress.checksDone(q.id, checks);
       startBtn.disabled = GUIDED_COURSE ? false : !done;
       if (gateNote) gateNote.classList.toggle("hidden", done);
       if (skipBtn) skipBtn.classList.toggle("hidden", done);
     }
-    function autoWeak() {
-      var w = store.weak[q.id];
-      store.weak[q.id] = { ts: Date.now(), auto: true };
-      if (w && !w.auto) store.weak[q.id].ts = w.ts;
-      save();
-      updateWrongBadge();
-    }
-
     function longCheck(c) {
-      var key = keyOf(c);
-      var saved = store.lc[key] || null;
+      var saved = progress.check(q.id, c.part);
       var state = {
-        picked: null, tries: (saved && saved.tries) || 0,
+        picked: null,
         locked: false, skipped: !!(saved && saved.skipped)
       };
       var box = el("div", "lcheck");
@@ -2070,31 +1830,20 @@
         state.locked = true;
       }
 
-      function persist(final, correct) {
-        store.lc[key] = {
-          picked: state.picked, correct: correct, tries: state.tries,
-          final: final, ts: Date.now()
-        };
-        save();
-        refreshGate();
-      }
-
       submit.onclick = function () {
         if (state.locked || state.skipped || !state.picked) return;
-        var ok = state.picked === c.answer;
-        state.tries++;
-        if (ok) {
+        var result = progress.submitCheck(q.id, c, state.picked);
+        if (!result) return;
+        refreshGate();
+        if (result.correct) {
           lockAll(true);
           feedback(true, false);
-          persist(true, true);
-        } else if (state.tries >= 2) {
+        } else if (result.locked) {
           lockAll(false);
           feedback(false, true);
-          persist(true, false);
-          autoWeak();
+          updateWrongBadge();
         } else {
           var wrong = state.picked;
-          persist(false, false);          // 記住這次錯的選項（重開時仍然見到紅字）
           state.picked = null;
           markPicked();
           markWrong(wrong);
@@ -2104,7 +1853,7 @@
       };
 
       function markSkipped() {
-        if (state.locked) return;        // 已核對完的不會被「跳過」蓋掉
+        if (!progress.skipCheck(q.id, c.part)) return;
         state.skipped = true;
         state.locked = true;
         qsa(".opt", opts).forEach(function (b) { b.disabled = true; });
@@ -2117,8 +1866,6 @@
           en: "Skipped this part — check the worked solution instead."
         }));
         row.appendChild(note);
-        store.lc[key] = { skipped: true, ts: Date.now() };
-        save();
         refreshGate();
       }
 
@@ -2136,11 +1883,11 @@
             en: "Skipped this part — check the worked solution instead."
           }));
           fb.appendChild(sn);
-        } else if (saved.final === true) {
+        } else if (saved.locked) {
           state.picked = saved.picked;
           lockAll(!!saved.correct);
           feedback(!!saved.correct, !saved.correct);
-        } else if (saved.final === false) {
+        } else if (saved.status === "retry") {
           state.picked = saved.picked;
           markWrong(saved.picked);
           submit.disabled = true;
@@ -2309,10 +2056,7 @@
         row.appendChild(pb);
       } else if (!opt) {
         // 逐題一頁：頁底加「← 上一題」，做完一題可以直接回頭對比
-        var prevLong = -1;
-        for (var pi = cur - 1; pi >= 0; pi--) {
-          if (pages[pi] && pages[pi].kind === "long") { prevLong = pi; break; }
-        }
+        var prevLong = READING.previous("long", cur);
         if (prevLong >= 0) {
           var pb2 = btnPair("btn", { zh: "← 上一題", en: "← Previous question" });
           pb2.onclick = function () { gotoPage(tid, prevLong); };
@@ -2550,7 +2294,7 @@
     var steps = sol.steps || [];
     var revealed = 0;
     var hinted = false;              // 是否看過提示（看提示不扣分，只是記錄）
-    var state = { picked: null, locked: false, tries: 0 };
+    var state = { picked: null, locked: false };
 
     ["A", "B", "C", "D"].forEach(function (L) {
       var b = el("button", "opt");
@@ -2646,6 +2390,7 @@
       if (GUIDED_COURSE) {
         var isFactor = COURSE_ID === "factorization";
         var isLinear = COURSE_ID === "simultaneous-equations";
+        var isFormula = COURSE_ID === "formulas-and-identities";
         var nudge = null;
         if (!ok && !finalWrong && wrongOpt) {
           var matchedTrap = (sol.traps || []).filter(function (tr) { return tr.opt === wrongOpt && tr.nudge; })[0];
@@ -2656,7 +2401,9 @@
             ? { zh: "再想一想：哪一個因式或恆等式令這個答案成立？", en: "Which common factor or identity makes this answer work?" }
             : isLinear
               ? { zh: "做得好！這組解同時滿足兩條方程，而且對齊了題目最後所求的量。", en: "Well done! This satisfies both equations and matches the quantity requested." }
-              : { zh: "再想一想：哪一步關鍵推理令這個答案成立？", en: "Which key step makes this answer work?" })
+              : isFormula
+                ? { zh: "做得好！可以隨便代一組簡單數字進原式和你的結果，感受一下它們完全相等。", en: "Well done! Try plugging a simple test number into the original formula and your result to verify they match." }
+                : { zh: "再想一想：哪一步關鍵推理令這個答案成立？", en: "Which key step makes this answer work?" })
           : finalWrong ? { zh: "對照下面的差別，再逐步看解法。這題已留作重溫。", en: "Compare the difference below, then follow the worked steps. This question is saved to revisit." }
           : nudge ? nudge
           : q.practiceGoal ? { zh: "除了核對是否等值，也要檢查有沒有分解到底。可再試一次，或先看提示。", en: "Check both equivalence and whether factorisation is complete. Try again, or open a hint first." }
@@ -2664,7 +2411,9 @@
             ? { zh: "可先展開你選的式子核對係數，再試一次，或先看提示。", en: "Expand your choice to compare coefficients. Try again, or open a hint first." }
             : isLinear
               ? { zh: "把你的數值代回兩條條件核對，或先看看題目問的是哪一個未知數。再試一次，或先看提示。", en: "Check your value against both conditions, or check which unknown the question asks for. Try again, or open a hint first." }
-              : { zh: "對照題目條件檢查每一步符號與係數，再試一次，或先看提示。", en: "Check each sign and coefficient against the question. Try again, or open a hint first." }));
+              : isFormula
+                ? { zh: "檢查移項正負號、分母是否漏乘，或代一個簡單數字（如 $x=0$ 或 $1$）驗算。再試一次，或先看提示。", en: "Check signs after transposing, whether every term was multiplied, or test with a simple number such as $0$ or $1$. Try again, or open a hint first." }
+                : { zh: "對照題目條件檢查每一步符號與係數，再試一次，或先看提示。", en: "Check each sign and coefficient against the question. Try again, or open a hint first." }));
       }
       else sub.appendChild(biSpan(ok
         ? { zh: "已記錄這一次作答。", en: "This attempt is saved." }
@@ -2692,18 +2441,6 @@
       submitBtn.disabled = true;
     }
 
-    function saveAttempt(picked, correct, final) {
-      var rec = store.mc[q.id] || { tries: 0 };
-      rec.picked = picked;
-      rec.correct = correct;
-      rec.tries = state.tries;
-      rec.hinted = !!(hinted || rec.hinted);
-      rec.final = final;             // false＝第一次錯、可以再試（不進弱點升級庫）
-      rec.ts = Date.now();
-      store.mc[q.id] = rec;
-      save();
-    }
-
     function revealAll() {
       while (revealed < steps.length) { drawStep(revealed); revealed++; }
     }
@@ -2724,10 +2461,9 @@
 
     function submit() {
       if (state.locked || !state.picked) return;
-      var correct = state.picked === q.answer;
-      state.tries++;
-      if (correct) {
-        saveAttempt(state.picked, true, true);
+      var result = progress.submitMc(q, state.picked, hinted);
+      if (!result) return;
+      if (result.correct) {
         state.locked = true;
         lockOptions(state.picked, true);
         feedback(true, false);
@@ -2736,9 +2472,8 @@
         toast(hinted
           ? T({ zh: "答對了 ✓（看過提示也可以）", en: "Correct ✓ (even after a hint)" })
           : T({ zh: "答對了 ✓", en: "Correct ✓" }));
-      } else if (state.tries >= 2) {
+      } else if (result.locked) {
         var missed = state.picked;
-        saveAttempt(missed, false, true);
         state.locked = true;
         lockOptions(missed, false);
         feedback(false, true);
@@ -2750,7 +2485,6 @@
       } else {
         /* 第一次錯：只叫再試，不揭答案、不進弱點升級庫 */
         var wrong = state.picked;
-        saveAttempt(wrong, false, false);
         state.picked = null;
         markPicked();
         markWrong(wrong);
@@ -2768,17 +2502,15 @@
     /* 重開這一題：答對＝鎖定；第一次錯＝可以再試；第二次錯（含舊記錄）＝已揭曉 */
     if (prev) {
       hinted = !!prev.hinted;
-      state.tries = prev.tries || 1;
       if (prev.correct) {
         state.locked = true;
         lockOptions(prev.picked, true);
         feedback(true, false);
         showTail(null);
-      } else if (prev.final === false) {
+      } else if (prev.status === "retry") {
         markWrong(prev.picked);
       } else {
         state.locked = true;
-        state.tries = Math.max(state.tries, 2);
         lockOptions(prev.picked, false);
         feedback(false, true);
         revealAll();
@@ -2926,8 +2658,8 @@
         var row = el("div", "card");
         var inner = el("div", "wrong-item");
         var q = el("div", "wq");
-        var st = store.mc[qid];
-        var wrec = store.weak[qid];
+        var st = progress.mc(qid);
+        var wrec = progress.weak(qid);
         var auto = !!(wrec && wrec.auto);      // 長題答案核對兩次都錯 → 自動加入
         var manual = !st && wrec && !auto;     // 自己加入的長／短答（紙上作答，無選項）
         var m = /-q(\d+)$/.exec(qid);
@@ -2953,12 +2685,7 @@
 
         var again = btnPair("btn btn-sm btn-primary", { zh: "再練一次", en: "Practise again" });
         again.onclick = function () {
-          delete store.mc[qid];
-          delete store.weak[qid];
-          Object.keys(store.lc || {}).forEach(function (k) {
-            if (k.indexOf(qid + "|") === 0) delete store.lc[k];   // 長題核對也要清空
-          });
-          save();
+          progress.retry(qid);
           go("topic.html?t=" + t + "&q=" + encodeURIComponent(qid));
         };
         inner.appendChild(again);
@@ -2970,12 +2697,7 @@
     var clr = qs("#wrong-clear");
     if (clr) clr.onclick = function () {
       if (!confirm("要把弱點升級庫清空嗎？")) return;
-      Object.keys(store.mc).forEach(function (qid) {
-        if (store.mc[qid].correct === false) delete store.mc[qid];
-      });
-      store.weak = {};                      // 自己加入的長／短答記錄也一併清空
-      store.lc = {};                        // 長題答案核對記錄
-      save();
+      progress.clearWrong();
       location.reload();
     };
     updateWrongBadge();

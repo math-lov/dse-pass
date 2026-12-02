@@ -30,6 +30,8 @@ import urllib.parse
 import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
+from learn_material import LearnMaterial
+
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEARN_DATA = os.path.join(BASE, "data", "learn")
 LEARN_SITE = os.path.join(BASE, "learn")
@@ -102,75 +104,19 @@ def py_tool(*args: str) -> list[str]:
 
 
 # ── 資料彙整 ────────────────────────────────────────────────────────────
+def _material() -> LearnMaterial:
+    return LearnMaterial({name: load(name + ".json")
+                          for name in ("bank", "lessons", "concepts", "solutions", "publish")})
+
+
 def status() -> dict:
-    bank = load("bank.json", {"questions": []})
-    lessons = load("lessons.json", {"topics": [], "assessments": []})
-    concepts = load("concepts.json", {"cards": []})
-    sols = (load("solutions.json", {"solutions": {}}) or {}).get("solutions") or {}
-    pub = load("publish.json", {"holdTopics": []})
-
-    questions = bank.get("questions", [])
-    by_id = {q.get("id"): q for q in questions}
-    sols_for = {qid: s for qid, s in sols.items()}
-
-    topics = []
-    for t in lessons.get("topics", []):
-        ids, cards = [], 0
-        for les in t.get("lessons", []):
-            cards += len(les.get("conceptCards", []))
-            ids += les.get("longQuestionIds", [])
-            ids += [x for page in les.get("mcPages", []) for x in page]
-        mc = [i for i in ids if (by_id.get(i) or {}).get("type") == "mc"]
-        lng = [i for i in ids if (by_id.get(i) or {}).get("type") == "long"]
-        topics.append({
-            "id": t.get("id"),
-            "stage": t.get("stage"),
-            "name": t.get("name", {}),
-            "source": t.get("source"),
-            "cards": cards,
-            "mc": len(mc),
-            "long": len(lng),
-            "missingSolutions": [i for i in ids if i not in sols_for],
-            "held": t.get("id") in (pub.get("holdTopics") or []),
-        })
-
-    # 待覆核（review 旗標未清）
-    needs_review = []
-    for q in questions:
-        if q.get("review"):
-            needs_review.append({
-                "id": q.get("id"), "code": q.get("code"), "topic": q.get("topic"),
-                "type": q.get("type"), "source": q.get("source"),
-                "reason": q.get("review"),
-                "stem": ((q.get("stem") or {}).get("text") or "")[:140],
-                "hasSolution": q.get("id") in sols_for,
-            })
-
-    referenced: set[str] = set()
-    for t in lessons.get("topics", []):
-        for les in t.get("lessons", []):
-            referenced |= set(les.get("longQuestionIds", []))
-            referenced |= {x for page in les.get("mcPages", []) for x in page}
-    orphans = [q.get("id") for q in questions if q.get("id") not in referenced]
-
-    return {
-        "topics": topics,
-        "stages": lessons.get("stages", []),
-        "needsReview": needs_review,
-        "orphans": orphans,
-        "holdTopics": pub.get("holdTopics") or [],
-        "counts": {
-            "questions": len(questions),
-            "mc": sum(1 for q in questions if q.get("type") == "mc"),
-            "long": sum(1 for q in questions if q.get("type") == "long"),
-            "solutions": len(sols),
-            "cards": len(concepts.get("cards", [])),
-            "missingSolutions": len([q for q in questions if q.get("id") not in sols_for]),
-        },
+    result = _material().editor_summary()
+    result.update({
         "generated": load_meta(),
         "reviewLog": (load("review_log.json", {"entries": []}) or {}).get("entries", [])[-8:],
         "generatedAt": now_iso(),
-    }
+    })
+    return result
 
 
 def load_meta() -> dict:
@@ -268,56 +214,11 @@ def _other_cmd_hints(topic_id) -> dict:
 
 
 def _topic_bundle(topic_id: str) -> dict:
-    """回傳某課題所有可編輯內容（給編輯器）。"""
-    bank = load("bank.json", {"questions": []})
-    lessons = load("lessons.json", {"topics": []})
-    concepts = load("concepts.json", {"cards": []})
-    sols = (load("solutions.json", {"solutions": {}}) or {}).get("solutions") or {}
-
-    topic = next((t for t in lessons.get("topics", []) if t.get("id") == topic_id), None)
-    if not topic:
-        return {"ok": False, "error": "找不到課題 " + topic_id}
-
-    by_id = {q.get("id"): q for q in bank.get("questions", [])}
-    cards_by_id = {c.get("id"): c for c in concepts.get("cards", [])}
-
-    card_ids, long_ids, mc_ids = [], [], []
-    for les in topic.get("lessons", []):
-        card_ids += les.get("conceptCards", [])
-        long_ids += les.get("longQuestionIds", [])
-        for page in les.get("mcPages", []):
-            mc_ids += page
-
-    def q_payload(qid, kind):
-        q = by_id.get(qid)
-        if not q:
-            return None
-        s = sols.get(qid) or {}
-        return {
-            "kind": kind, "id": qid, "code": q.get("code"), "type": q.get("type"),
-            "source": q.get("source"), "difficulty": q.get("difficulty"),
-            "stem": (q.get("stem") or {}).get("text", ""),
-            "parts": q.get("parts") or [], "options": q.get("options") or {},
-            "answer": s.get("answer"),
-            "steps": ((s.get("solution") or {}).get("steps")) or [],
-            "traps": ((s.get("solution") or {}).get("traps")) or [],
-            "tip": ((s.get("solution") or {}).get("tip")) or {},
-            "review": q.get("review"),
-        }
-
-    return {
-        "ok": True,
-        "topic": {"id": topic.get("id"), "name": topic.get("name", {}),
-                  "intro": topic.get("intro", {}), "source": topic.get("source"),
-                  "stage": topic.get("stage"),
-                  "cmdHints": topic.get("cmdHints") or []},
-        "cards": [cards_by_id[i] for i in card_ids if i in cards_by_id],
-        "long": [x for x in (q_payload(i, "long") for i in long_ids) if x],
-        "mc": [x for x in (q_payload(i, "mc") for i in mc_ids) if x],
-        "files": {k: os.path.join("data", "learn", v) for k, v in EDITABLE_FILES.items()},
-        "topics": [{"id": t.get("id"), "name": t.get("name", {})}
-                   for t in lessons.get("topics", [])],
-    }
+    """教材提供編輯視角；實際檔案位置由面板補上。"""
+    result = _material().editor_topic(topic_id)
+    if result["ok"]:
+        result["files"] = {k: os.path.join("data", "learn", v) for k, v in EDITABLE_FILES.items()}
+    return result
 
 
 def _validate(kind: str, patch: dict, ctx: dict) -> list[str]:

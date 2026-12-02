@@ -140,6 +140,30 @@ window.LEARN_INDEX = {
    ]
   },
   {
+   "id": "ws03",
+   "stage": 1,
+   "unit": 3,
+   "name": {
+    "zh": "公式與恆等式",
+    "en": "Formulas and identities"
+   },
+   "intro": {
+    "zh": "先學會搬項、去分母與抽公因式來轉換公式主項，再掌握展開比較係數與聰明代值法解出恆等式中的未知常數與比例。",
+    "en": "Learn to change the subject of a formula by clearing fractions and factorising, then find unknown constants and ratios in identities by comparing like terms or smart substitution."
+   },
+   "source": "EPH DSE Pass · Worksheet 3",
+   "stats": {
+    "mc": 69,
+    "long": 59,
+    "cards": 8,
+    "pages": 24
+   },
+   "lessonIds": [
+    "ws03-1",
+    "ws03-2"
+   ]
+  },
+  {
    "id": "as01",
    "stage": 2,
    "unit": 1,
@@ -267,6 +291,21 @@ window.LEARN_INDEX = {
      "ws02"
     ],
     "learningMode": "guided"
+   },
+   {
+    "id": "formulas-and-identities",
+    "name": {
+     "zh": "公式與恆等式",
+     "en": "Formulas and identities"
+    },
+    "description": {
+     "zh": "學會搬項、去分母、抽公因式轉公式主項，並用比較係數與代值法求恆等式常數。",
+     "en": "Change the subject of a formula by clearing fractions and factorising, then find unknown constants in identities."
+    },
+    "topicIds": [
+     "ws03"
+    ],
+    "learningMode": "guided"
    }
   ],
   "grades": [
@@ -383,13 +422,13 @@ window.LEARN_INDEX = {
    }
   }
  },
- "generatedAt": "2026-11-26T08:48:35Z",
+ "generatedAt": "2026-12-02T14:17:08Z",
  "counts": {
-  "topics": 8,
+  "topics": 9,
   "held": 0,
-  "mc": 111,
-  "long": 93,
-  "cards": 37,
+  "mc": 180,
+  "long": 152,
+  "cards": 45,
   "blocked": 0
  }
 };

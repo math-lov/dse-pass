@@ -1863,6 +1863,572 @@
           "zh": "路程（速率 × 時間）"
         }
       ]
+    },
+    {
+      "id": "ws03-c1",
+      "topic": "ws03",
+      "title": {
+        "zh": "轉主項：由外到內做逆運算",
+        "en": "Change of subject: peel off operations from the outside in"
+      },
+      "goal": {
+        "zh": "看清目標字母最外層包了哪個運算，用逆運算逐步搬走其他項。",
+        "en": "Spot the outermost operation around the target letter and undo each layer step by step."
+      },
+      "body": {
+        "zh": "把某個字母轉為「主項」，就是令它單獨留在等號左邊、係數變成 $1$，而且等號右邊不能再出現這個字母。\n搬項時像剝洋蔥一樣「由外到內」做逆運算：先移走最外層的加減，再乘走分母或除走係數：{{math:0}}\n當目標在分數裡面、整舊有括號時，先把外面乘以的係數移走（或去分母），最後才拆開裡面的加減：{{math:1}}",
+        "en": "Making a letter the subject means isolating it alone on one side with coefficient $1$, and not leaving that letter on the other side.\nUndo operations from the outside in—clear outer addition or subtraction before multiplying out denominators or dividing by coefficients:{{math:0}}\nWhen a fraction or bracket wraps the target letter, peel off the outer constant factor first before unpacking the inner terms:{{math:1}}"
+      },
+      "math": [
+        "y=\\frac{x}{2}\\hlw{-3}\n\\Rightarrow y\\hlw{+3}=\\frac{x}{\\hl{2}}\n\\Rightarrow \\hlg{x=2(y+3)}",
+        "y=\\hlw{4}(x+5)\n\\Rightarrow \\frac{y}{\\hlw{4}}=x+5\n\\Rightarrow \\hlg{x=\\frac{y}{4}-5}"
+      ],
+      "translate": {
+        "caption": {
+          "zh": "搬過等號時的逆運算對照表",
+          "en": "Inverse operations across the equals sign"
+        },
+        "rows": [
+          {
+            "clue": {
+              "en": "Undo $-3$ by adding $3$ to both sides",
+              "zh": "原本減 $3$ → 兩邊加 $3$"
+            },
+            "math": "\\frac{x}{2}-3\\hlw{+3}=y\\hlw{+3}"
+          },
+          {
+            "clue": {
+              "en": "Undo $\\div 2$ by multiplying both sides by $2$",
+              "zh": "原本除以 $2$ → 整邊乘 $2$"
+            },
+            "math": "x=\\hl{2}(y+3)"
+          },
+          {
+            "clue": {
+              "en": "Undo $\\times 4$ by dividing the other side by $4$",
+              "zh": "原本乘 $4$ → 整邊除以 $4$"
+            },
+            "math": "x+5=\\frac{y}{\\hl{4}}"
+          }
+        ]
+      },
+      "warn": {
+        "zh": "若寫成 $y=3x+1$ 時先除以 $3$，連右邊的 $+1$ 都要除以 $3$；先減 $1$ 再除以 $3$ 就不易計錯分數。",
+        "en": "In $y=3x+1$, dividing by $3$ first forces you to divide $+1$ by $3$ as well. Subtracting $1$ before dividing by $3$ avoids awkward fractions."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "將公式 $y=3x+1$ 中的 $x$ 轉為主項，結果是甚麼？",
+          "en": "Make $x$ the subject of $y=3x+1$. What do you get?"
+        },
+        "options": [
+          {
+            "math": "x=\\frac{y+1}{3}"
+          },
+          {
+            "math": "x=\\frac{y-1}{3}"
+          },
+          {
+            "math": "x=3(y-1)"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "zh": "先兩邊減 $1$ 得 $y-1=3x$，再同除以 $3$ 得 $x=\\frac{y-1}{3}$。",
+          "en": "Subtract $1$ to get $y-1=3x$, then divide by $3$ to get $x=\\frac{y-1}{3}$."
+        }
+      },
+      "vocab": [
+        {
+          "en": "subject of a formula",
+          "zh": "公式的主項"
+        },
+        {
+          "en": "transpose",
+          "zh": "移項"
+        }
+      ]
+    },
+    {
+      "id": "ws03-c2",
+      "topic": "ws03",
+      "title": {
+        "zh": "去分母：整邊同乘或交叉相乘",
+        "en": "Clearing fractions: multiply out or cross-multiply"
+      },
+      "goal": {
+        "zh": "見到分數線或目標在分母時，先消去分母變成整式，再展開整理。",
+        "en": "Eliminate denominators first by multiplying both sides or cross-multiplying, with brackets."
+      },
+      "body": {
+        "zh": "目標字母在分母裡（例如 $\\frac{3+b}{5-a}=b$），最安全的第一步是「兩邊同乘分母」或「交叉相乘」，把分數變成平排整式：{{math:0}}\n當式子有超過一個分數（例如 $\\frac{7}{p}-\\frac{1}{q}=3$），可先抽一個分數獨立到一邊再做倒數／交叉相乘，或整條同乘各分母的積 $pq$：{{math:1}}",
+        "en": "When the target sits in a denominator (such as $\\frac{3+b}{5-a}=b$), multiply both sides by the denominator—or cross-multiply—to turn fractions into flat lines:{{math:0}}\nIf there are two separate fractions (like $\\frac{7}{p}-\\frac{1}{q}=3$), isolate one fraction first or multiply every term by $pq$:{{math:1}}"
+      },
+      "math": [
+        "\\frac{7}{\\hlw{h+k}}=\\frac{k}{\\hl{h-2}}\n\\Rightarrow 7(\\hl{h-2})=k(\\hlw{h+k})",
+        "\\frac{7}{p}-\\frac{1}{q}=3\n\\Rightarrow \\frac{7}{p}-3=\\frac{1}{q}\n\\Rightarrow \\frac{7-3p}{p}=\\frac{1}{q}\n\\Rightarrow \\hlg{q=\\frac{p}{7-3p}}"
+      ],
+      "warn": {
+        "zh": "兩邊同乘時最常忘記加括號！例如 $\\frac{7}{h+k}=\\frac{k}{h-2}$ 交叉相乘後必須寫 $7(h-2)=k(h+k)$，不是 $7h-2=kh+k$。",
+        "en": "Always wrap multi-term denominators in brackets when multiplying out! $\\frac{7}{h+k}=\\frac{k}{h-2}$ gives $7(h-2)=k(h+k)$, never $7h-2=kh+k$."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "將 $\\frac{a+5}{4}=\\frac{b+2}{3}$ 交叉相乘，第一步應寫成甚麼？",
+          "en": "Cross-multiplying $\\frac{a+5}{4}=\\frac{b+2}{3}$ gives which first step?"
+        },
+        "options": [
+          {
+            "math": "3(a+5)=4(b+2)"
+          },
+          {
+            "math": "3a+5=4b+2"
+          },
+          {
+            "math": "4(a+5)=3(b+2)"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "zh": "左分子乘右分母 $=3(a+5)$，右分子乘左分母 $=4(b+2)$，緊記加上括號。",
+          "en": "Left numerator times right denominator gives $3(a+5)=4(b+2)$; keep the brackets."
+        }
+      },
+      "vocab": [
+        {
+          "en": "cross-multiplication",
+          "zh": "交叉相乘"
+        },
+        {
+          "en": "denominator",
+          "zh": "分母"
+        }
+      ]
+    },
+    {
+      "id": "ws03-c3",
+      "topic": "ws03",
+      "title": {
+        "zh": "目標出現兩次：聚在一邊再抽公因式",
+        "en": "Target appears twice: group together and factorise"
+      },
+      "goal": {
+        "zh": "當方程兩邊都有目標字母，懂得展開括號、移到同一邊並抽出公因式。",
+        "en": "Expand brackets, collect all target terms on one side, and factor out the target."
+      },
+      "body": {
+        "zh": "DSE 卷一第 1/2 題幾乎必考「目標出現兩次」（例如 $\\hl{h}$ 同時出現在左邊與右邊）。千萬不可以用 $kx=2(x+1)\\Rightarrow x=\\frac{2(x+1)}{k}$ 就停手，因為右邊仍有 $x$！\n正確四步口訣：「① 展開括號 → ② 有目標全部搬去同一邊、無目標搬另一邊 → ③ 抽公因式 → ④ 除走整個括號」：{{math:0}}\n有時候移項前兩邊剛好有相同項（例如 $m^2-am=2a-am$），先抵消反而更快捷：{{math:1}}",
+        "en": "HKDSE Paper 1 Q1/Q2 almost always puts the target letter in two places. Stopping at $x=\\frac{2(x+1)}{k}$ is wrong because $x$ still remains on the right!\nFollow four steps: (1) expand; (2) group target terms on one side and non-target terms on the other; (3) take out the common factor; (4) divide by the bracket:{{math:0}}\nWait for lucky cancellations too: identical terms on opposite sides cancel straight away:{{math:1}}"
+      },
+      "math": [
+        "k\\hl{x}=2(\\hl{x}+1)\n\\Rightarrow kx=2x+2\n\\Rightarrow kx-2x=2\n\\Rightarrow (\\hlw{k-2})\\hl{x}=2\n\\Rightarrow \\hlg{x=\\frac{2}{k-2}}",
+        "m^2\\xc{-am}=2a\\xc{-am}\n\\Rightarrow m^2=2a\n\\Rightarrow \\hlg{a=\\frac{m^2}{2}}"
+      ],
+      "warn": {
+        "zh": "絕對不可以在主項右邊留下「目標字母本身」！若最後答案寫成 $h=\\frac{hk+k^2+14}{7}$，這個 $h$ 並未獨立成為主項。",
+        "en": "Never leave the subject letter on the right-hand side. Writing $h=\\frac{hk+k^2+14}{7}$ is incomplete because $h$ still appears on the right."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "要把 $7h-14=hk+k^2$ 中的 $h$ 抽出來，下一步應該怎樣移項並抽公因式？",
+          "en": "To isolate $h$ from $7h-14=hk+k^2$, what is the correct grouped form?"
+        },
+        "options": [
+          {
+            "math": "h(7+k)=14+k^2"
+          },
+          {
+            "math": "h(7-k)=14+k^2"
+          },
+          {
+            "math": "h(7-k)=k^2-14"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "zh": "$hk$ 搬過左邊變 $-hk$，$-14$ 搬過右邊變 $+14$，所以得 $7h-hk=14+k^2 \\Rightarrow h(7-k)=14+k^2$。",
+          "en": "Move $hk$ left as $-hk$ and $-14$ right as $+14$ to get $h(7-k)=14+k^2$."
+        }
+      },
+      "vocab": [
+        {
+          "en": "common factor",
+          "zh": "公因式"
+        },
+        {
+          "en": "like terms",
+          "zh": "同類項"
+        }
+      ]
+    },
+    {
+      "id": "ws03-c4",
+      "topic": "ws03",
+      "title": {
+        "zh": "數值變化與負號上下同時變號",
+        "en": "Value changes and flipping signs in fractions"
+      },
+      "goal": {
+        "zh": "會從主項式直接讀出數值增減，並懂把分數分子分母同乘 $-1$ 配對 MC 選項。",
+        "en": "Find the exact change when one variable changes, and multiply top and bottom by $-1$ to match MC options."
+      },
+      "body": {
+        "zh": "DSE 卷一第 5 題常在 (b) 部問：「若 $m$ 增加 $3$，寫出 $n$ 的數值變化。」\n先把 (a) 部的主項式拆成線性項：{{math:0}}\n當 $m$ 增加 $\\Delta m=+3$，$n$ 的變化就是係數 $-\\frac{5}{3}$ 乘以 $+3$，等於 $-5$——即「$n$ 減少 $5$」（不要只寫一個負號，答明增加或減少最穩陣）！\n做卷二 MC 時，若自己算出的分數是 $\\frac{4-x}{-3}$ 但選項全部正分母，記得分子分母同乘 $-1$：{{math:1}}",
+        "en": "Paper 1 Q5(b) often asks: “If $m$ is increased by $3$, write down the change in $n$.”\nSplit the formula from (a) into its constant and linear rate term:{{math:0}}\nWhen $m$ increases by $+3$, the change in $n$ is $\\left(-\\frac{5}{3}\\right)(+3)=-5$, meaning $n$ decreases by $5$ (always state increase or decrease clearly!).\nIn Paper 2 MC, if your fraction has opposite signs from the options, multiply both numerator and denominator by $-1$:{{math:1}}"
+      },
+      "math": [
+        "n=\\frac{9-5m}{3}=3\\hlw{-\\frac{5}{3}}m\n\\Delta n=\\left(-\\frac{5}{3}\\right)(\\hl{+3})=\\hlg{-5}",
+        "\\frac{7-3n}{4}=\\frac{-3n+7}{4}\n\\frac{2-m}{m-3}=\\frac{\\hlw{m-2}}{\\hlw{3-m}}"
+      ],
+      "translate": {
+        "caption": {
+          "zh": "由主項係數讀出變化量（正＝增加、負＝減少）",
+          "en": "Reading change directly from the coefficient"
+        },
+        "rows": [
+          {
+            "clue": {
+              "en": "$n=3-\\frac{5}{3}m$, $m$ increased by $3$",
+              "zh": "$m$ 增加 $3$（$\\Delta m=+3$）"
+            },
+            "math": "\\left(-\\frac{5}{3}\\right)(+3)=-5 \\text{ (dec. }5\\text{)}"
+          },
+          {
+            "clue": {
+              "en": "$y=\\frac{7-4x}{12}$, $x$ decreased by $12$",
+              "zh": "$x$ 減少 $12$（$\\Delta x=-12$）"
+            },
+            "math": "\\left(-\\frac{1}{3}\\right)(-12)=+4 \\text{ (inc. }4\\text{)}"
+          }
+        ]
+      },
+      "warn": {
+        "zh": "題目問「數值的變化 (change)」，如果計出 $\\Delta y=+4$ 要答「增加 $4$」(increase of $4$)，計出 $-5$ 要答「減少 $5$」(decrease of $5$)，以免漏掉方向。",
+        "en": "Always state the direction of change—either “increases by $4$” or “decreases by $5$”—rather than leaving a bare negative sign."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "已知 $a=4-2b$。若 $b$ 增加 $3$，$a$ 的數值變化是多少？",
+          "en": "Given $a=4-2b$, if $b$ increases by $3$, what is the change in $a$?"
+        },
+        "options": [
+          {
+            "zh": "增加 $6$",
+            "en": "Increases by $6$"
+          },
+          {
+            "zh": "減少 $6$",
+            "en": "Decreases by $6$"
+          },
+          {
+            "zh": "減少 $2$",
+            "en": "Decreases by $2$"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "zh": "$b$ 的係數是 $-2$。當 $b$ 增加 $3$，變化 $= (-2)(+3) = -6$，即減少 $6$。",
+          "en": "The coefficient of $b$ is $-2$. Increasing $b$ by $3$ changes $a$ by $(-2)(+3)=-6$, a decrease of $6$."
+        }
+      },
+      "vocab": [
+        {
+          "en": "increase / decrease",
+          "zh": "增加／減少"
+        },
+        {
+          "en": "equivalent fraction",
+          "zh": "等值分式"
+        }
+      ]
+    },
+    {
+      "id": "ws03-c5",
+      "topic": "ws03",
+      "title": {
+        "zh": "恆等號 ≡：左右兩式完全相同",
+        "en": "The identity sign ≡: identical expressions for all x"
+      },
+      "goal": {
+        "zh": "分清普通方程（=）與恆等式（≡），知道兩邊化簡後每一項係數都要完全相同。",
+        "en": "Distinguish an equation (=) from an identity (≡): both sides match term by term after expanding."
+      },
+      "body": {
+        "zh": "普通方程如 $2x+1=5$ 只有某個 $x$（$x=2$）才成立；但恆等式寫上三橫 $\\equiv$，代表不論 $x$ 代入甚麼數值，左式與右式永遠相等！\n把左式與右式徹底展開並合併同類項後，兩邊的 $x^2$ 項、$x$ 項和常數項會一格對一格完全相等：{{math:0}}",
+        "en": "An equation ($=$) only holds for specific values of $x$, whereas an identity ($\\equiv$) is true for every value of $x$.\nAfter expanding both sides and collecting like terms, the $x^2$-term, $x$-term and constant term on the left match those on the right one for one:{{math:0}}"
+      },
+      "math": [
+        "3x+2(x-4)\\equiv Ax+B\n\\Rightarrow \\hl{5}x\\hlw{-8}\\equiv \\hl{A}x+\\hlw{B}\n\\Rightarrow \\hlg{A=5,\\quad B=-8}"
+      ],
+      "align": {
+        "caption": {
+          "zh": "同類項對齊：左式展開後逐欄對應右式",
+          "en": "Column alignment: match each power of $x$ on both sides"
+        },
+        "rows": [
+          {
+            "tag": "L.H.S.",
+            "cols": [
+              "0x^2",
+              "+5x",
+              "-8",
+              "\\equiv"
+            ]
+          },
+          {
+            "op": "≡",
+            "tag": "R.H.S.",
+            "cols": [
+              "0x^2",
+              "+Ax",
+              "+B",
+              ""
+            ]
+          }
+        ],
+        "result": {
+          "tag": "",
+          "cols": [
+            "",
+            "\\hlg{A=5}",
+            "\\hlg{B=-8}",
+            ""
+          ]
+        }
+      },
+      "warn": {
+        "zh": "恆等式題目裡「where $A$ and $B$ are constants」表示 $A,B$ 是要求解的常數，$x$ 才是對所有數值都成立的變數。",
+        "en": "In “where $A$ and $B$ are constants”, $A$ and $B$ are fixed unknowns to find, while the identity must hold for all values of $x$."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "若 $5x-8 \\equiv Ax+B$，則 $(A, B)$ 是多少？",
+          "en": "If $5x-8 \\equiv Ax+B$, what are $(A, B)$?"
+        },
+        "options": [
+          {
+            "math": "A=5,\\ B=8"
+          },
+          {
+            "math": "A=5,\\ B=-8"
+          },
+          {
+            "math": "A=-8,\\ B=5"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "zh": "$x$ 的係數相等得 $A=5$；常數項要連負號一起看，得 $B=-8$。",
+          "en": "Match the $x$-coefficient $A=5$ and keep the minus sign for the constant term $B=-8$."
+        }
+      },
+      "vocab": [
+        {
+          "en": "identity",
+          "zh": "恆等式"
+        },
+        {
+          "en": "constant term",
+          "zh": "常數項"
+        }
+      ]
+    },
+    {
+      "id": "ws03-c6",
+      "topic": "ws03",
+      "title": {
+        "zh": "求常數方法一：展開後比較係數",
+        "en": "Method 1: Expand and compare coefficients"
+      },
+      "goal": {
+        "zh": "用「只乘對應項」加快展開速度，並連同正負號準確配對 $x^2$、$x$ 與常數項。",
+        "en": "Spot the needed terms quickly—especially the $x^2$-term and constant—without losing minus signs."
+      },
+      "body": {
+        "zh": "要找 $a$ 與 $b$ 時，有時不用整條慢慢乘開：觀察「哪兩項相乘才會出現 $x^2$」、「哪兩項相乘才是常數項」，兩眼就看出答案：{{math:0}}\n遇上 $(x+p)(x-8)+16$ 或 $-(x+4)^2$ 等較長式子，先小心寫齊括號展開再合併同類項，就絕不會漏乘或寫錯符號：{{math:1}}",
+        "en": "When finding two constants, you often do not need every term—spot which products form the $x^2$-term and the constant term directly:{{math:0}}\nFor longer expressions like $(x+p)(x-8)+16$ or $-(x+4)^2$, expand carefully inside brackets first before matching each coefficient:{{math:1}}"
+      },
+      "math": [
+        "(\\hl{a}x\\hlw{-2})(\\hl{3}x+\\hlw{b})\\equiv \\hl{9}x^2+6x\\hlw{-8}\n\\Rightarrow \\hl{3a=9},\\quad \\hlw{-2b=-8}\n\\Rightarrow \\hlg{a=3,\\ b=4}",
+        "-(x+4)^2=-(x^2+8x+16)\n=\\hlw{-}x^2\\hlw{-}8x\\hlw{-}16"
+      ],
+      "translate": {
+        "caption": {
+          "zh": "三類必對的係數位置（記得帶正負號）",
+          "en": "Three slots to equate (keep every minus sign)"
+        },
+        "rows": [
+          {
+            "clue": {
+              "en": "Coefficient of $x^2$",
+              "zh": "$x^2$ 項係數（頭 × 頭）"
+            },
+            "math": "\\text{L.H.S. } x^2\\text{-coeff.} = \\text{R.H.S. } x^2\\text{-coeff.}"
+          },
+          {
+            "clue": {
+              "en": "Coefficient of $x$",
+              "zh": "$x$ 項係數（外＋內兩對積）"
+            },
+            "math": "\\text{L.H.S. } x\\text{-coeff.} = \\text{R.H.S. } x\\text{-coeff.}"
+          },
+          {
+            "clue": {
+              "en": "Constant term (no $x$)",
+              "zh": "常數項（尾 × 尾 + 常數）"
+            },
+            "math": "\\text{L.H.S. const.} = \\text{R.H.S. const.}"
+          }
+        ]
+      },
+      "warn": {
+        "zh": "千萬別忘記 $(x+3)^2=x^2+6x+9$ 有中間項 $6x$！常有同學錯寫成 $x^2+9$。",
+        "en": "Never drop the middle term of $(x+3)^2=x^2+6x+9$; it is NOT $x^2+9$."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "已知 $x^2+px+q \\equiv (x+3)(x-9)$，不全部展開，常數項 $q$ 應等於多少？",
+          "en": "In $x^2+px+q \\equiv (x+3)(x-9)$, what is the constant term $q$?"
+        },
+        "options": [
+          {
+            "math": "-6"
+          },
+          {
+            "math": "27"
+          },
+          {
+            "math": "-27"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "zh": "右式常數項由 $(+3)\\times(-9)=-27$ 得來，所以 $q=-27$。",
+          "en": "The constant term on the right is $(+3)\\times(-9)=-27$, so $q=-27$."
+        }
+      },
+      "vocab": [
+        {
+          "en": "coefficient",
+          "zh": "係數"
+        },
+        {
+          "en": "like terms",
+          "zh": "同類項"
+        }
+      ]
+    },
+    {
+      "id": "ws03-c7",
+      "topic": "ws03",
+      "title": {
+        "zh": "求常數方法二：聰明代值法（零化括號）",
+        "en": "Method 2: Smart substitution (make a bracket zero)"
+      },
+      "goal": {
+        "zh": "故意挑選令某個含未知數括號變成 $0$ 的 $x$ 值，一秒消走不需要的常數！",
+        "en": "Pick an $x$-value that turns an unwanted bracket to $0$, eliminating the other unknown in one line."
+      },
+      "body": {
+        "zh": "如果條式裡面有像 $(x+h)(x+7)$ 這種「一個未知數 $h$ 配一個已知括號 $(x+7)$」的積，不用展開！直接代入令 $(x+7)=0$ 的數值 $x=-7$，整塊 $(x+h)$ 都會被 $0$ 乘走：{{math:0}}\n若有兩個未知數都要求，通常「先代 $x=0$」令所有 $x(\\dots)$ 歸零求出第一個，再代入另一個令括號歸零的值求出第二個：{{math:1}}",
+        "en": "When an unwanted unknown sits inside a factor multiplied by a known bracket like $(x+7)$, skip expanding! Substitute $x=-7$ to turn $(x+7)$ to $0$ and wipe out that whole term:{{math:0}}\nWhen two unknowns appear, plugging in $x=0$ first often kills terms with $x$, then a second zero-bracket value finishes the job:{{math:1}}"
+      },
+      "math": [
+        "(x+h)(x+7)\\equiv (x+5)^2+k\n\\text{Put }x=\\hlw{-7}:\n(-7+h)\\xc{(-7+7)}=(-7+5)^2+k\n0=4+k \\Rightarrow \\hlg{k=-4}",
+        "(x+3)(x+c)+5\\equiv x(x+d)+4c(x+1)\n\\text{Put }x=\\hlw{0}:\\ 3c+5=4c \\Rightarrow c=5\n\\text{Put }x=\\hl{-3}:\\ 5=9-3d-40 \\Rightarrow \\hlg{d=-12}"
+      ],
+      "warn": {
+        "zh": "想求 $k$ 時一定要消去含有另一個字母 $h$ 的括號；如果錯代入 $x=-h$（自己本身都是未知數），還是多了一個變數不能直接得出數字。",
+        "en": "Pick a known number that zeroes out the factor carrying the unwanted constant—substituting $x=-5$ here would keep $(x+h)$ alive with $h$ still unknown."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "在 $(x+h)(x+9)\\equiv (x+6)^2+k$ 中，想直接一秒求出 $k$，應代入哪個 $x$ 值？",
+          "en": "In $(x+h)(x+9)\\equiv (x+6)^2+k$, which $x$-value immediately isolates $k$?"
+        },
+        "options": [
+          {
+            "math": "x=-6"
+          },
+          {
+            "math": "x=-9"
+          },
+          {
+            "math": "x=0"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "zh": "代入 $x=-9$ 會令 $(x+9)=0$，把未知的 $h$ 整塊乘走：$0=(-9+6)^2+k \\Rightarrow k=-9$。",
+          "en": "Putting $x=-9$ makes $(x+9)=0$, wiping out $(x+h)$ so $0=9+k \\Rightarrow k=-9$."
+        }
+      },
+      "vocab": [
+        {
+          "en": "substitution",
+          "zh": "代入法"
+        },
+        {
+          "en": "vanish",
+          "zh": "化為零（消失）"
+        }
+      ]
+    },
+    {
+      "id": "ws03-c8",
+      "topic": "ws03",
+      "title": {
+        "zh": "由恆等式求比例 a : b 與 a : b : c",
+        "en": "Finding ratios a : b and a : b : c from identities"
+      },
+      "goal": {
+        "zh": "利用代值消去第三常數 $c$，或用同一個字母表達各常數再化成整數比。",
+        "en": "Kill the third constant $c$ or express $b, c$ in terms of $a$, then clear fractions to get integer ratios."
+      },
+      "body": {
+        "zh": "見到三個常數 $a,b,c$ 的恆等式（DSE 卷二常考），如果只要 $a:b$，最快捷是代入令 $c$ 旁邊的括號變 $0$ 的 $x$ 值：{{math:0}}\n如果要連比 $a:b:c$，把所有 $b,c$ 都用同一個字母（例如 $a$）表示出來，再約去公因式 $a$ 並乘以最小公倍數去分母：{{math:1}}",
+        "en": "For identities with three constants $a,b,c$: if you only need $a:b$, substitute the $x$-value that zeroes out $c$'s bracket:{{math:0}}\nIf you need $a:b:c$, express $b$ and $c$ in terms of the same letter (say $a$), cancel $a$, and multiply by the common denominator:{{math:1}}"
+      },
+      "math": [
+        "a(x+9)+b(2x+9)\\equiv c(x+8)\n\\text{Put }x=\\hlw{-8}:\\ a-7b=\\xc{0}\n\\Rightarrow \\frac{a}{b}=\\frac{7}{1} \\Rightarrow \\hlg{a:b=7:1}",
+        "4a=3b,\\ a=3c\n\\Rightarrow b=\\frac{4}{3}a,\\ c=\\frac{1}{3}a\n\\Rightarrow a:b:c=1:\\frac{4}{3}:\\frac{1}{3}=\\hlg{3:4:1}"
+      ],
+      "warn": {
+        "zh": "由 $2a=3b$ 轉成比例時切記不能直接抄作 $2:3$！先寫成分數 $\\frac{a}{b}=\\frac{3}{2}$，才會一眼看對是 $a:b=3:2$（可以用 $a=3, b=2$ 代回 $2(3)=3(2)$ 驗算）。",
+        "en": "Never read $2a=3b$ as $a:b=2:3$! Rearrange to $\\frac{a}{b}=\\frac{3}{2}$, so $a:b=3:2$ (quick check: $2(3)=3(2)$)."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "已知 $a, b$ 非零且 $4a=3b$，那麼 $a:b$ 是多少？",
+          "en": "If $a, b$ are non-zero and $4a=3b$, what is $a:b$?"
+        },
+        "options": [
+          {
+            "math": "4:3"
+          },
+          {
+            "math": "3:4"
+          },
+          {
+            "math": "1:12"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "zh": "兩邊同除以 $4b$ 得 $\\frac{a}{b}=\\frac{3}{4}$，因此 $a:b=3:4$。",
+          "en": "Divide both sides by $4b$ to get $\\frac{a}{b}=\\frac{3}{4}$, so $a:b=3:4$."
+        }
+      },
+      "vocab": [
+        {
+          "en": "ratio",
+          "zh": "比／比例"
+        },
+        {
+          "en": "non-zero constant",
+          "zh": "非零常數"
+        }
+      ]
     }
   ]
 }

@@ -9,6 +9,7 @@
 const fs = require("fs");
 const path = require("path");
 const katex = require("katex");
+const math = require("../assets/learn-math.js");
 
 const root = path.join(__dirname, "..");
 const dataDir = path.join(root, "data", "learn");
@@ -20,52 +21,13 @@ const checks = (JSON.parse(fs.readFileSync(path.join(dataDir, "checks.json"), "u
 let errors = 0;
 let checked = 0;
 
-/* 剝掉外圍數學分隔符（$...$、\(...\)、\[...\]） */
-function stripDelims(t) {
-  const s = String(t == null ? "" : t).trim();
-  const pairs = [["$", "$"], ["\\(", "\\)"], ["\\[", "\\]"]];
-  for (const [a, b] of pairs) {
-    if (s.length > a.length + b.length - 1 && s.startsWith(a) && s.endsWith(b)) {
-      return s.slice(a.length, s.length - b.length).trim();
-    }
-  }
-  return s;
-}
-
-/* 題解重點標記 \hl{…} \hlw{…} \hlg{…} \xf{…} \xc{…} → KaTeX 的 \htmlClass{…}{…}
-   （同 assets/app.js 的 markHighlights 一致；括號要配對，否則交返 KaTeX 報錯） */
-const HL_CLASS = { hl: "hlk", hlw: "hlw", hlg: "hlg", xf: "xf", xc: "xc" };
-function markHighlights(src) {
-  const s = String(src == null ? "" : src);
-  if (s.indexOf("\\hl") < 0 && s.indexOf("\\xf") < 0 && s.indexOf("\\xc") < 0) return s;
-  let out = "";
-  let i = 0;
-  while (i < s.length) {
-    const m = /^\\(hlw|hlg|hl|xf|xc)\{/.exec(s.slice(i));
-    if (!m) { out += s[i]; i++; continue; }
-    let j = i + m[0].length;
-    let depth = 1;
-    const start = j;
-    while (j < s.length) {
-      const ch = s[j];
-      if (ch === "{") depth++;
-      else if (ch === "}") { depth--; if (!depth) break; }
-      j++;
-    }
-    if (depth) { out += s.slice(i); break; }
-    // 內部可以再夾標記（\hlg{…\xf{…}…}），所以遞歸轉換
-    out += "\\htmlClass{" + HL_CLASS[m[1]] + "}{" + markHighlights(s.slice(start, j)) + "}";
-    i = j + 1;
-  }
-  return out;
-}
-
-function check(tex, where) {
+function check(tex, where, inlineSource = false) {
   if (!tex) return;
   checked++;
   try {
-    katex.renderToString(markHighlights(stripDelims(tex)), {
-      throwOnError: true, strict: false, displayMode: false, trust: true
+    katex.renderToString(math.math(tex), {
+      throwOnError: true, strict: false, displayMode: false,
+      trust: inlineSource ? math.inlineTrust : true
     });
   } catch (e) {
     console.log("[ERROR] " + where);
@@ -75,18 +37,14 @@ function check(tex, where) {
   }
 }
 
-/* 從文字中抽出 $...$ 片段；\$ 是跳脫的錢幣符號，先換成佔位再計數 */
+/* 與畫面使用同一組行內數式／貨幣片段，保留原始欄位及字元位置。 */
 function inlineTex(s, where) {
-  const out = [];
-  const bare = String(s == null ? "" : s).replace(/\\\$/g, "\u0001");
-  const re = /\$([^$]+)\$/g;
-  let m;
-  while ((m = re.exec(bare)) !== null) out.push(m[1]);
-  if ((bare.match(/\$/g) || []).length % 2) {
-    console.log("[ERROR] unbalanced $ delimiters: " + where + " → " + s);
+  const parsed = math.inline(s);
+  parsed.errors.forEach(error => {
+    console.log("[ERROR] " + where + " @" + error.offset + ": " + error.message);
     errors++;
-  }
-  return out;
+  });
+  return parsed.tokens.filter(token => token.kind === "math");
 }
 
 /* 純文字欄位（無 $ 又無任何 LaTeX 特徵）不要當成數學渲染 ——
@@ -98,18 +56,23 @@ const TEX_HINT = /[\\^_{}]/;
 function checkField(v, where) {
   if (!v) return;
   const s = String(v);
-  if (s.indexOf("$") >= 0) { inlineTex(s, where).forEach((t, i) => check(t, `${where} [${i + 1}]`)); return; }
+  if (s.indexOf("$") >= 0) { inlineTex(s, where).forEach(token => check(token.value, `${where} @${token.start}`, true)); return; }
   if (!TEX_HINT.test(s)) return;          // 純文字（中文解說、標題）→ 不是數學
-  check(stripDelims(s), where);
+  check(s, where);
+}
+
+function checkText(value, where) {
+  if (typeof value === "string") { checkField(value, where); return; }
+  if (value) ["text", "zh", "en"].forEach(key => checkField(value[key], `${where}.${key}`));
 }
 
 // ── 題庫 ──
 bank.questions.forEach((q) => {
-  checkField(q.stem && q.stem.text, `${q.id} · stem`);
+  checkText(q.stem, `${q.id} · stem`);
   ["A", "B", "C", "D"].forEach((L) => {
     if (q.options && q.options[L]) checkField(q.options[L], `${q.id} · option ${L}`);
   });
-  (q.parts || []).forEach((p, i) => checkField(p.text, `${q.id} · part ${i + 1}`));
+  (q.parts || []).forEach((p, i) => checkText(p, `${q.id} · part ${i + 1}`));
 });
 
 // ── 概念卡 ──
@@ -140,14 +103,12 @@ bank.questions.forEach((q) => {
     });
   }
   (c.math || []).forEach((t, i) => check(t, `${c.id} · math[${i + 1}]`));
-  if (c.title) checkField(c.title.zh || c.title.en, `${c.id} · title`);
-  if (c.body) checkField(c.body.zh, `${c.id} · body.zh`);
-  if (c.warn) checkField(c.warn.zh, `${c.id} · warn.zh`);
+  checkText(c.title, `${c.id} · title`);
   /* 重點框（選填 box 欄位）：有自己的 math 陣列，一樣要逐條解析 */
   if (c.box) {
     (c.box.math || []).forEach((t, i) => check(t, `${c.id} · box.math[${i + 1}]`));
-    checkField(c.box.zh, `${c.id} · box.zh`);
-    if (c.box.title) checkField(c.box.title.zh || c.box.title.en, `${c.id} · box.title`);
+    checkText(c.box, `${c.id} · box`);
+    checkText(c.box.title, `${c.id} · box.title`);
   }
 });
 
@@ -156,7 +117,7 @@ Object.keys(solutions).forEach((qid) => {
   const s = solutions[qid];
   const sol = s.solution || {};
   ["zh", "en"].forEach((lang) => {
-    (sol.steps || []).forEach((st, i) => checkField(st[lang], `${qid} · step ${i}.${lang}`));
+    (sol.steps || []).forEach((st, i) => checkField(st[lang], `${qid} · step ${i + 1}.${lang}`));
     (sol.traps || []).forEach((t, i) => checkField(t[lang], `${qid} · trap ${i}.${lang}`));
     (sol.alt || []).forEach((a, i) => checkField(a[lang], `${qid} · alternative ${i}.${lang}`));
     ["tip", "reflect"].forEach((key) => checkField(sol[key] && sol[key][lang], `${qid} · ${key}.${lang}`));
@@ -165,8 +126,7 @@ Object.keys(solutions).forEach((qid) => {
     const tag = `${qid} · step ${i + 1}`;
     check(st.math, tag + " math");
     (st.highlight || []).forEach((h, j) => check(h, `${tag} highlight[${j + 1}]`));
-    checkField(st.zh, tag + " zh");
-    if (st.title) checkField(st.title.zh || st.title.en, tag + " title");
+    checkText(st.title, tag + " title");
     if (st.align) {
       ["zh", "en"].forEach((lang) => checkField(st.align.caption && st.align.caption[lang], `${tag} align.caption.${lang}`));
       [...(st.align.rows || []), ...(st.align.result ? [st.align.result] : [])].forEach((r, ri) => {
@@ -196,10 +156,9 @@ Object.keys(solutions).forEach((qid) => {
     }
   });
   (sol.traps || []).forEach((t) => {
-    checkField(t.zh, `${qid} · trap ${t.opt}`);
     if (t.nudge) ["zh", "en"].forEach((lang) => checkField(t.nudge[lang], `${qid} · trap ${t.opt} nudge.${lang}`));
   });
-  if (sol.tip) checkField(sol.tip.zh, `${qid} · tip.zh`);
+  (sol.alt || []).forEach((alternative, i) => checkText(alternative.name, `${qid} · alternative ${i}.name`));
   const q = bank.questions.find((x) => x.id === qid);
   const isMc = q && q.type === "mc";
   if (isMc && !["A", "B", "C", "D"].includes(s.answer)) {

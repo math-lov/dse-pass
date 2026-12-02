@@ -10,8 +10,8 @@
 | 線上 | `https://math-lov.github.io/dse-pass/`（網站就在 repo 根目錄） |
 | Repo | `https://github.com/math-lov/dse-pass` |
 | 本機 | `C:\Code Buddy\DSEPass` |
-| 來源課題 | **第一階段 · 代數基礎**：`ws01`（18 MC ＋ 7 條示範）、`ws01b`（27 題 MC）、`ws01c`（卷一 32 題，四節）<br>**第二階段 · 統測前哨戰**：`as01` 二次方程與複數（兩節）、`as02` 直線方程（讀圖題）、`as03` 不等式、`as04` 排列與組合 |
-| 規模 | 8 個來源課題 · 204 題（MC 111 ＋ 長題 93）· 37 張概念卡 · 204 份題解 |
+| 來源課題 | **第一階段 · 代數基礎**：`ws01`（18 MC ＋ 7 條示範）、`ws01b`（27 題 MC）、`ws01c`（卷一 32 題，四節）、`ws02` 二元一次方程、`ws03` 公式與恆等式<br>**第二階段 · 統測前哨戰**：`as01` 二次方程與複數（兩節）、`as02` 直線方程（讀圖題）、`as03` 不等式、`as04` 排列與組合 |
+| 規模 | 9 個來源課題 · 332 題（MC 180 ＋ 長題 152）· 45 張概念卡 · 332 份題解 |
 | 進度 | 只存學生瀏覽器，不收集任何資料 |
 
 ## 頁面與檔案
@@ -19,7 +19,7 @@
 | 檔案 | 用途 |
 |---|---|
 | `index.html` | 首頁（兩張入口卡、使用指南、工具與設定） |
-| `foundations.html` | 數學拆解：直接列出 6 個課題，因式分解三份原有內容合為一個入口 |
+| `foundations.html` | 數學拆解：直接列出 3 個課程，因式分解三份原有內容合為一個入口 |
 | `revision.html` | 測考溫習：年級清單；`?grade=s5` 列溫習包；`?pack=uniform-test` 開啟溫習包 |
 | `topic.html?course=<course>&p=N` | 合併課程頁，按概念卡／示範／練習編排；仍使用原有題目與進度 key |
 | `data/learn/navigation.json` | 手改：課程與來源課題的對應、年級、溫習包與相關基礎課程 |
@@ -31,16 +31,23 @@
 | `docs/LONG-CHECK-REVIEW.md` | 長題答案核對的覆核表（每批簽核後才 push） |
 | `data/*.js` | ❌ 生成檔（下次生成會覆蓋） |
 | `tools/make_learn_data.py` | 生成 `data/*.js` ＋ 寫版本戳（**內容 hash**；算 hash 時會剔走 `generatedAt`，所以無改動時 `?v=` 不會亂跳） |
+| `tools/learn_material.py` | 生成器、結構檢查器及面板共用的教材規則：引用診斷、題解合併、公開過濾、編輯視角及統計；不讀寫檔案或修改來源 |
+| `tools/learn_material_test.py` | 教材投影與命令列契約測試；以暫存目錄驗證錯誤時保留舊檔、預覽、版本戳及面板讀取 |
 | `tools/learn_check.py` | 結構／契約／雙語／數式／排版規則（S1–S10、I1–I12、R1–R2）→ **必須 0 錯 0 警** |
 | `tools/learn_figure_check.py` | 示意圖 SVG 檢查（只准來源可控的標籤；禁 `script`／事件屬性） |
 | `tools/learn_katex_check.js` | 用真 KaTeX 逐條解析所有數學式 |
 | `tools/learn_smoke_test.js` | 學生全流程測試（jsdom ＋ 真 KaTeX） |
+| `assets/learn-progress.js` | 學習進度及作答 module：沿用 `dse-learn:v1`，集中 MC／長題核對、弱點加入、重練與清空規則；由 `app.js` 呈現結果 |
+| `tools/learn_progress_test.js` | 作答生命週期契約測試（Node 內置測試工具，無額外相依）；覆蓋重開、舊記錄相容、跳過及跨記錄清除 |
+| `assets/learn-reading.js` | 閱讀位置 module：集中網址與返回來源、課程載入、頁序、題／卡定位、分頁導覽及來源提示；畫面維持以邏輯頁碼標記進度 |
+| `assets/learn-math.js` | 瀏覽器與 KaTeX 檢查器共用的數學標記 module：分開散文貨幣與數式內貨幣，處理巢狀重點標記及來源位置診斷 |
+| `tools/learn_reading_test.js`、`tools/learn_math_test.js` | 閱讀與數學契約測試；包含課程部分載入失敗、位置優先序、金額顯示及 KaTeX 延遲載入 |
 | `tools/learn_lang_check.py` | 繁體中文（台灣／大陸字形）檢查 |
 | `docs/LEARN-ADD-TOPICS-HANDOFF.md` | **加課題的完整交接文件**：現況統計、過渡題做法、頁碼對照、硬規則、可直接貼的開場白 |
 
 ## 工作紙移植進度
 
-WS01 因式分解已完成；WS02 二元一次方程新增 70 道原題與示例（A 12 題＋3 個示例、B 31、C 24）、6 道熱身及 8 張概念卡。WS03–WS19 已抽取來源草稿，按工作紙次序逐課整理與驗證；不會先建立空白課程入口。WS09 原檔只有 A、C，沒有 B 部分。
+WS01 因式分解已完成；WS02 二元一次方程新增 70 道原題與示例（A 12 題＋3 個示例、B 31、C 24）、6 道熱身及 8 張概念卡。WS03 公式與恆等式已加入 128 題（59 條示範、69 題 MC）及 8 張概念卡；`python tools/ws03_check.py` 獨立核對通過。WS04–WS19 已抽取來源草稿，按工作紙次序逐課整理與驗證；不會先建立空白課程入口。WS09 原檔只有 A、C，沒有 B 部分。
 
 進度記錄在 `data/learn/migration.json`。WS02 原題對應及數學模型在 `data/learn/source-manifests/ws02.json`；`python tools/ws02_check.py` 以精確分數獨立覆核所有原題、答案及覆蓋數量。新增的 `learningMode: "guided"` 沿用因式分解的概念選單、可選核對與綠色成功按鈕；不同課程的回想紀錄分開儲存。
 
@@ -60,16 +67,25 @@ WS01 因式分解已完成；WS02 二元一次方程新增 70 道原題與示例
 cd "C:\Code Buddy\DSEPass"
 
 python -X utf8 tools/make_learn_data.py      # 生成（同時更新網站 HTML 的版本戳）
+python -X utf8 tools/learn_material_test.py  # 教材規則與生成契約（只寫暫存目錄）
 python -X utf8 tools/learn_check.py          # 0 錯 0 警
 python -X utf8 tools/learn_lang_check.py --site
 python -X utf8 tools/learn_figure_check.py   # 只有加／改過示意圖才需要（例：as02 讀圖題）
 
 $env:NODE_PATH = "C:\Code Buddy\DSEPass\node_modules"
 node tools\learn_katex_check.js              # all LaTeX renders cleanly
+node --test tools\learn_progress_test.js      # 作答與進度契約
+node --test tools\learn_reading_test.js tools\learn_math_test.js # 閱讀及數學契約
 node tools\learn_smoke_test.js               # all DSE Pass smoke tests passed
 
 git add -A; git commit -m "…"; git push      # 約 1 分鐘上線
 ```
+
+公開生成會先檢查全部來源教材的引用、重複 ID 與題型位置；有結構錯誤時回傳非零，
+保留原有生成檔及 HTML 版本戳。`--out` 指向其他目錄時可容錯預覽，並印出診斷；
+未覆核題目與暫緩課題沿用既有過濾規則，`--include-review` 可在預覽時納入未覆核題目。
+`learn_check.py` 仍獨立檢查完整來源的內容契約，`--quiet` 只影響顯示，不改變通過與否。
+教材用語見 [GLOSSARY.md](GLOSSARY.md)。
 
 ## 換電腦／第二部電腦編輯
 
@@ -118,7 +134,7 @@ npm install                    # jsdom 30 ＋ katex 0.16（冒煙測試與 KaTeX
 ## 加課題
 
 見 **`docs/LEARN-ADD-TOPICS-HANDOFF.md`**（先讀它；內有現況、頁碼對照表與硬規則）。
-現時 8 個來源課題已完成（第一階段 `ws01`／`ws01b`／`ws01c`／`ws02`；第二階段 `as01`–`as04`）；
+現時 9 個來源課題已完成（第一階段 `ws01`／`ws01b`／`ws01c`／`ws02`／`ws03`；第二階段 `as01`–`as04`）；
 下一個課題照該文件的流程加入即可。
 （註：該交接文件的頁碼／路徑未必對應本站現況，數字要按本站對照。）
 
