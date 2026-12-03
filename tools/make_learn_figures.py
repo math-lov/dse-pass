@@ -934,6 +934,8 @@ def main() -> int:
     out.update(build_ws04_figures(Frame, frame_for))
     from ws05_figures import build as build_ws05_figures
     out.update(build_ws05_figures(Frame))
+    from ws06_figures import build as build_ws06_figures
+    out.update(build_ws06_figures(Frame))
     with io.open(OUT, "w", encoding="utf-8") as f:
         json.dump({"_note": "自動產生（python tools/make_learn_figures.py），請勿手改。"
                             "一張卡可以有多幅圖（例如變換多於一次）；"

@@ -1,0 +1,6357 @@
+{
+  "worksheet": "WS06",
+  "series": "DSEPass",
+  "sourceFiles": [
+    {
+      "name": "EPH_DSEPass_WS06_e.docx",
+      "sha256": "97462d723f0fc5742c67b0db0334a2c4c27dc6c85e04af2f3a7a77f39cdca416"
+    },
+    {
+      "name": "EPH_DSEPass_WS06_e_sol.docx",
+      "sha256": "aff065290931c9c7fd5194bc77f82d0ed927439c39a5644a96a4409b2fec5bbd"
+    }
+  ],
+  "originalInventory": {
+    "keyPointExamples": 25,
+    "sectionA": 42,
+    "paper1Examples": 2,
+    "paper1Practices": 2,
+    "sectionB": 26,
+    "paper2Examples": 4,
+    "paper2Practices": 4,
+    "sectionC": 50
+  },
+  "longQuestions": 97,
+  "mcQuestions": 66,
+  "warmups": 8,
+  "cards": 8,
+  "normalizations": [
+    "DSEPass series explicitly selected; separate DSEL5 worksheets excluded.",
+    "Embedded formula images transcribed to LaTeX; original arithmetic and option order preserved.",
+    "Paper 2 Practice 2 introductory m normalized to k, matching its polynomial, divisor and question.",
+    "Shared grouped instructions expanded into standalone questions.",
+    "Nested part labels retained as (b)(i) and (b)(ii).",
+    "Unmarked key-point examples and Section A remain unscored.",
+    "Repeated answer-grid decorations and duplicate Word drawing labels excluded."
+  ],
+  "imageTranscriptions": {
+    "image2401.wmf": "\\frac{3x+6}{x^2-2x-3}",
+    "image2402.wmf": "\\frac{2x^2+3x-2}{x-3}",
+    "image24.wmf": "\\frac{3x+6}{x^2-2x-3}\\div\\frac{2x^2+3x-2}{x-3}",
+    "image2801.wmf": "\\frac{2}{x+2}",
+    "image2802.wmf": "\\frac{6}{x^2+7x+10}",
+    "image28.wmf": "\\frac{2}{x+2}-\\frac{6}{x^2+7x+10}",
+    "image3401.wmf": "\\frac{2x-1}{-3x^2+x+2}",
+    "image3402.wmf": "\\frac{3x^2-10x-8}{x-4}",
+    "image34.wmf": "\\frac{2x-1}{-3x^2+x+2}\\times\\frac{3x^2-10x-8}{x-4}",
+    "image3701.wmf": "\\frac{1}{2x^2-x-3}",
+    "image3702.wmf": "\\frac{1}{x^2+2x+1}",
+    "image37.wmf": "\\frac{1}{2x^2-x-3}+\\frac{1}{x^2+2x+1}",
+    "image4901.wmf": "\\frac{4}{3a-8}",
+    "image4902.wmf": "\\frac{3}{a+6}",
+    "image49.wmf": "\\frac{4}{3a-8}+\\frac{3}{a+6}",
+    "image5001.wmf": "\\frac{3}{9n+4}",
+    "image5002.wmf": "\\frac{2}{6n-5}",
+    "image50.wmf": "\\frac{3}{9n+4}-\\frac{2}{6n-5}",
+    "image5101.wmf": "\\frac{2x-5}{(x-3)^2}",
+    "image5102.wmf": "\\frac{2}{3-x}",
+    "image51.wmf": "\\frac{2x-5}{(x-3)^2}+\\frac{2}{3-x}",
+    "image5201.wmf": "\\frac{2}{(p-1)(p+7)}",
+    "image5202.wmf": "\\frac{1}{(p-1)(p+3)}",
+    "image52.wmf": "\\frac{2}{(p-1)(p+7)}-\\frac{1}{(p-1)(p+3)}",
+    "image5301.wmf": "\\frac{4x^2-x-14}{x-2}",
+    "image5302.wmf": "\\frac{5x-1}{4x+7}",
+    "image53.wmf": "\\frac{4x^2-x-14}{x-2}\\times\\frac{5x-1}{4x+7}",
+    "image5501.wmf": "\\frac{6x^2+12x-18}{x+3}",
+    "image5502.wmf": "\\frac{12x^2-9x-3}{2x-5}",
+    "image55.wmf": "\\frac{6x^2+12x-18}{x+3}\\div\\frac{12x^2-9x-3}{2x-5}",
+    "image5701.wmf": "\\frac{5}{m^2-m-6}",
+    "image5702.wmf": "\\frac{1}{m+2}",
+    "image57.wmf": "\\frac{5}{m^2-m-6}+\\frac{1}{m+2}",
+    "image5801.wmf": "\\frac{1}{r^2-2r-3}",
+    "image5802.wmf": "\\frac{1}{r^2-6r+9}",
+    "image58.wmf": "\\frac{1}{r^2-2r-3}-\\frac{1}{r^2-6r+9}",
+    "image6701.wmf": "\\frac{4}{a+6}",
+    "image6702.wmf": "\\frac{6}{4a-9}",
+    "image67.wmf": "\\frac{4}{a+6}+\\frac{6}{4a-9}",
+    "image6801.wmf": "\\frac{2}{5x-4}",
+    "image6802.wmf": "\\frac{3}{7x-6}",
+    "image68.wmf": "\\frac{2}{5x-4}-\\frac{3}{7x-6}",
+    "image6901.wmf": "\\frac{3}{1-6k}",
+    "image6902.wmf": "\\frac{2}{4k-5}",
+    "image69.wmf": "\\frac{3}{1-6k}+\\frac{2}{4k-5}",
+    "image70.wmf": "\\left(\\frac12\\right)",
+    "image7101.wmf": "\\frac{2}{4+3x}",
+    "image7102.wmf": "\\frac{1}{4-3x}",
+    "image71.wmf": "\\frac{2}{4+3x}-\\frac{1}{4-3x}",
+    "image72.wmf": "\\frac{4+3x}{16-9x^2}",
+    "image73.wmf": "\\frac{4-3x}{16-9x^2}",
+    "image74.wmf": "\\frac{4+9x}{16-9x^2}",
+    "image75.wmf": "\\frac{4-9x}{16-9x^2}",
+    "image8501.wmf": "\\frac{5}{4x-7}",
+    "image8502.wmf": "\\frac{2}{4x+7}",
+    "image85.wmf": "\\frac{5}{4x-7}-\\frac{2}{4x+7}",
+    "image86.wmf": "\\frac{12x+21}{16x^2-49}",
+    "image87.wmf": "\\frac{12x-21}{16x^2-49}",
+    "image88.wmf": "\\frac{12x+49}{16x^2-49}",
+    "image89.wmf": "\\frac{12x-49}{16x^2-49}",
+    "image9001.wmf": "\\frac{4}{x+4}",
+    "image9002.wmf": "\\frac{5}{x-5}",
+    "image90.wmf": "\\frac{4}{x+4}-\\frac{5}{x-5}",
+    "image91.wmf": "\\frac{x}{(x+4)(x-5)}",
+    "image92.wmf": "\\frac{x}{(x+4)(5-x)}",
+    "image93.wmf": "\\frac{x+40}{(x+4)(x-5)}",
+    "image94.wmf": "\\frac{x+40}{(x+4)(5-x)}",
+    "image9501.wmf": "\\frac{3}{2-5x}",
+    "image9502.wmf": "\\frac{1}{2+5x}",
+    "image95.wmf": "\\frac{3}{2-5x}-\\frac{1}{2+5x}",
+    "image96.wmf": "\\frac{4-10x}{4-25x^2}",
+    "image97.wmf": "\\frac{4+10x}{4-25x^2}",
+    "image98.wmf": "\\frac{4-20x}{4-25x^2}",
+    "image99.wmf": "\\frac{4+20x}{4-25x^2}",
+    "image10001.wmf": "\\frac{4}{7k+3}",
+    "image10002.wmf": "\\frac{3}{7k-3}",
+    "image100.wmf": "\\frac{4}{7k+3}-\\frac{3}{7k-3}",
+    "image101.wmf": "\\frac{49k-3}{49k^2-9}",
+    "image102.wmf": "\\frac{7k-21}{49k^2-9}",
+    "image103.wmf": "\\frac{7k-9}{49k^2-9}",
+    "image104.wmf": "\\frac{1}{7k+3}",
+    "image10501.wmf": "\\frac{2}{1-x}",
+    "image10502.wmf": "\\frac{x-2}{(x-1)^2}",
+    "image105.wmf": "\\frac{2}{1-x}+\\frac{x-2}{(x-1)^2}",
+    "image106.wmf": "\\frac{-x}{(1-x)^2}",
+    "image107.wmf": "\\frac{x}{(1-x)^2}",
+    "image108.wmf": "\\frac{-x-4}{(1-x)^2}",
+    "image109.wmf": "\\frac{-3x+4}{(1-x)^2}",
+    "image11001.wmf": "\\frac{1-x}{(2x-3)^2}",
+    "image11002.wmf": "\\frac{1}{3-2x}",
+    "image110.wmf": "\\frac{1-x}{(2x-3)^2}-\\frac{1}{3-2x}",
+    "image111.wmf": "\\frac{-3x-2}{(3-2x)^2}",
+    "image112.wmf": "\\frac{-x+2}{(3-2x)^2}",
+    "image113.wmf": "\\frac{x-2}{(3-2x)^2}",
+    "image114.wmf": "\\frac{x+4}{(3-2x)^2}",
+    "image11501.wmf": "\\frac{9}{x^2-x-20}",
+    "image11502.wmf": "\\frac{1}{x-5}",
+    "image115.wmf": "\\frac{9}{x^2-x-20}-\\frac{1}{x-5}",
+    "image116.wmf": "\\frac{-1}{x+4}",
+    "image117.wmf": "\\frac{1}{x+4}",
+    "image118.wmf": "\\frac{14-x}{(x-5)(x+4)}",
+    "image119.wmf": "\\frac{14+x}{(x-5)(x+4)}",
+    "image12001.wmf": "\\frac{1}{x^2-x-2}",
+    "image12002.wmf": "\\frac{1}{x^2+2x+1}",
+    "image120.wmf": "\\frac{1}{x^2-x-2}-\\frac{1}{x^2+2x+1}",
+    "image121.wmf": "\\frac{1}{(x+1)(x-2)}",
+    "image122.wmf": "\\frac{-3}{(x+1)^2(x-2)}",
+    "image123.wmf": "\\frac{3}{(x+1)^2(x-2)}",
+    "image124.wmf": "\\frac{2x-1}{(x+1)^2(x-2)}",
+    "image12501.wmf": "\\frac{2-x}{(x-2)(x-1)}",
+    "image12502.wmf": "\\frac{x-2}{x+1}",
+    "image125.wmf": "\\frac{2-x}{(x-2)(x-1)}+\\frac{x-2}{x+1}",
+    "image126.wmf": "\\frac{x-3}{x-1}",
+    "image127.wmf": "\\frac{x-1}{x+1}",
+    "image128.wmf": "\\frac{x^2-2x+3}{x^2-1}",
+    "image129.wmf": "\\frac{x^2-4x+1}{x^2-1}",
+    "image13001.wmf": "\\frac{x-3}{-x^2+x+6}",
+    "image13002.wmf": "\\frac{3-x}{x+3}",
+    "image130.wmf": "\\frac{x-3}{-x^2+x+6}-\\frac{3-x}{x+3}",
+    "image131.wmf": "\\frac{x^2-3}{(x+2)(x+3)}",
+    "image132.wmf": "\\frac{x^2-2x-9}{(x+2)(x+3)}",
+    "image133.wmf": "\\frac{(x-3)^2}{(x-2)(x+3)}",
+    "image134.wmf": "\\frac{(x-1)(x-3)}{(x+2)(x+3)}",
+    "image135.wmf": "-\\frac{1}{2}",
+    "image136.wmf": "\\frac{1}{2}"
+  },
+  "mcKey": "CDDDBACACDBBABACACDDBCDCACCCCADADDABBDCABAADCDBCCB",
+  "models": {
+    "eph-ws06-a01": {
+      "tasks": [
+        {
+          "kind": "expression",
+          "expression": "x**3 - 6*x**2 + 6*x - 2",
+          "resultExpression": "x**3 - 6*x**2 + 6*x - 2",
+          "result": "x^{3} - 6 x^{2} + 6 x - 2"
+        }
+      ],
+      "source": "a01",
+      "mode": "operations"
+    },
+    "eph-ws06-a02": {
+      "tasks": [
+        {
+          "kind": "expression",
+          "expression": "(x - 3)*(x**2 - 8*x + 1)",
+          "resultExpression": "x**3 - 11*x**2 + 25*x - 3",
+          "result": "x^{3} - 11 x^{2} + 25 x - 3"
+        }
+      ],
+      "source": "a02",
+      "mode": "operations"
+    },
+    "eph-ws06-a03": {
+      "tasks": [
+        {
+          "kind": "expression",
+          "expression": "(3*x + 5)*(x**2 - 2*x + 6) - 9",
+          "resultExpression": "3*x**3 - x**2 + 8*x + 21",
+          "result": "3 x^{3} - x^{2} + 8 x + 21"
+        }
+      ],
+      "source": "a03",
+      "mode": "operations"
+    },
+    "eph-ws06-a04": {
+      "tasks": [
+        {
+          "kind": "expression",
+          "expression": "4*x*(x - 2)**2 - 10*x - 7",
+          "resultExpression": "4*x**3 - 16*x**2 + 6*x - 7",
+          "result": "4 x^{3} - 16 x^{2} + 6 x - 7"
+        }
+      ],
+      "source": "a04",
+      "mode": "operations"
+    },
+    "eph-ws06-a05": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "p + 2",
+            "-3*p + q - 11",
+            "-a - 3*q"
+          ],
+          "unknowns": [
+            "a",
+            "p",
+            "q"
+          ],
+          "values": {
+            "a": "-15",
+            "p": "-2",
+            "q": "5"
+          },
+          "result": "p=-2,\\quad q=5",
+          "identity": {
+            "left": "(x - 3)*(p*x + q)",
+            "right": "a - 2*x**2 + 11*x"
+          },
+          "answerNames": [
+            "p",
+            "q"
+          ]
+        }
+      ],
+      "source": "a05",
+      "mode": "identity"
+    },
+    "eph-ws06-a06": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "3 - a",
+            "-a - b + p",
+            "-b - c + 5",
+            "-c - 2"
+          ],
+          "unknowns": [
+            "a",
+            "b",
+            "c",
+            "p"
+          ],
+          "values": {
+            "a": "3",
+            "b": "7",
+            "c": "-2",
+            "p": "10"
+          },
+          "result": "a=3,\\quad b=7,\\quad c=-2",
+          "identity": {
+            "left": "p*x**2 + 3*x**3 + 5*x - 2",
+            "right": "(x + 1)*(a*x**2 + b*x + c)"
+          },
+          "answerNames": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ],
+      "source": "a06",
+      "mode": "identity"
+    },
+    "eph-ws06-a07": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "-2*a + b + 11",
+            "3*a - 2*b - 18"
+          ],
+          "unknowns": [
+            "a",
+            "b"
+          ],
+          "values": {
+            "a": "4",
+            "b": "-3"
+          },
+          "result": "a=4,\\quad b=-3",
+          "identity": {
+            "left": "a*x + b + (a*x + b)*(x**2 - 2*x + 2)",
+            "right": "a*x**3 + 3*b - 11*x**2 + 18*x"
+          },
+          "answerNames": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "source": "a07",
+      "mode": "identity"
+    },
+    "eph-ws06-a08": {
+      "tasks": [
+        {
+          "kind": "division",
+          "dividend": "7*x**3 - 29*x**2 + 10*x - 6",
+          "divisor": "x - 4",
+          "quotient": "7*x**2 - x + 6",
+          "remainder": "18",
+          "result": "Q(x)=7 x^{2} - x + 6,\\quad R(x)=18"
+        }
+      ],
+      "source": "a08",
+      "mode": "division"
+    },
+    "eph-ws06-a09": {
+      "tasks": [
+        {
+          "kind": "division",
+          "dividend": "2*x**3 - 5*x**2 - 4*x + 7",
+          "divisor": "2*x - 5",
+          "quotient": "x**2 - 2",
+          "remainder": "-3",
+          "result": "Q(x)=x^{2} - 2,\\quad R(x)=-3"
+        }
+      ],
+      "source": "a09",
+      "mode": "division"
+    },
+    "eph-ws06-a10": {
+      "tasks": [
+        {
+          "kind": "division",
+          "dividend": "4*x**3 - 4*x**2 - 9*x - 1",
+          "divisor": "x**2 - 3*x + 2",
+          "quotient": "4*x + 8",
+          "remainder": "7*x - 17",
+          "result": "Q(x)=4 x + 8,\\quad R(x)=7 x - 17"
+        }
+      ],
+      "source": "a10",
+      "mode": "division"
+    },
+    "eph-ws06-a11": {
+      "tasks": [
+        {
+          "kind": "division",
+          "dividend": "6*x**4 - 4*x**3 + 7*x**2 + 2*x - 20",
+          "divisor": "2*x**2 - 2*x + 5",
+          "quotient": "3*x**2 + x - 3",
+          "remainder": "-9*x - 5",
+          "result": "Q(x)=3 x^{2} + x - 3,\\quad R(x)=- 9 x - 5"
+        }
+      ],
+      "source": "a11",
+      "mode": "division"
+    },
+    "eph-ws06-a12": {
+      "tasks": [
+        {
+          "kind": "reconstruct",
+          "divisor": "x + 1",
+          "quotient": "6*x**2 - 7*x + 2",
+          "remainder": "5",
+          "resultExpression": "6*x**3 - x**2 - 5*x + 7",
+          "result": "f(x)=6 x^{3} - x^{2} - 5 x + 7"
+        }
+      ],
+      "source": "a12",
+      "mode": "identity"
+    },
+    "eph-ws06-a13": {
+      "tasks": [
+        {
+          "kind": "reconstruct",
+          "divisor": "x**2 + 9*x - 3",
+          "quotient": "x - 5",
+          "remainder": "0",
+          "resultExpression": "x**3 + 4*x**2 - 48*x + 15",
+          "result": "f(x)=x^{3} + 4 x^{2} - 48 x + 15"
+        }
+      ],
+      "source": "a13",
+      "mode": "identity"
+    },
+    "eph-ws06-a14": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "5 - 5*a",
+            "2*a - k + 5",
+            "15 - 5*b",
+            "2*b - c - 14"
+          ],
+          "unknowns": [
+            "a",
+            "b",
+            "c",
+            "k"
+          ],
+          "values": {
+            "a": "1",
+            "b": "3",
+            "c": "-8",
+            "k": "7"
+          },
+          "result": "a=1,\\quad b=3,\\quad c=-8",
+          "identity": {
+            "left": "-k*x**2 + 5*x**3 + 17*x - 14",
+            "right": "c + (5*x - 2)*(a*x**2 + b - x)"
+          },
+          "answerNames": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ],
+      "source": "a14",
+      "mode": "identity"
+    },
+    "eph-ws06-a15": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "-2*a - 6",
+            "-4*a - b - 8",
+            "-c - 7"
+          ],
+          "unknowns": [
+            "a",
+            "b",
+            "c"
+          ],
+          "values": {
+            "a": "-3",
+            "b": "4",
+            "c": "-7"
+          },
+          "result": "a=-3,\\quad b=4,\\quad c=-7",
+          "identity": {
+            "left": "6*x**3 + 6*x**2 - 10*x - 11",
+            "right": "b*x + c + (2*x + 4)*(a*x + 3*x**2 - 1)"
+          },
+          "answerNames": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ],
+      "source": "a15",
+      "mode": "identity"
+    },
+    "eph-ws06-a16": {
+      "tasks": [
+        {
+          "kind": "evaluation",
+          "polynomial": "x**3 + 4*x**2 - 15*x - 3",
+          "point": "2",
+          "resultExpression": "-9",
+          "result": "-9"
+        }
+      ],
+      "source": "a16",
+      "mode": "theorem"
+    },
+    "eph-ws06-a17": {
+      "tasks": [
+        {
+          "kind": "evaluation",
+          "polynomial": "2*x**4 - 6*x**3 - 5*x**2 + 13*x + 10",
+          "point": "-1",
+          "resultExpression": "0",
+          "result": "0"
+        }
+      ],
+      "source": "a17",
+      "mode": "theorem"
+    },
+    "eph-ws06-a18": {
+      "tasks": [
+        {
+          "kind": "evaluation",
+          "polynomial": "(x + 5)*(2*x - 3)**2 - 8",
+          "point": "1/2",
+          "resultExpression": "14",
+          "result": "14"
+        }
+      ],
+      "source": "a18",
+      "mode": "theorem"
+    },
+    "eph-ws06-a19": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "4 - 2*a"
+          ],
+          "unknowns": [
+            "a"
+          ],
+          "values": {
+            "a": "2"
+          },
+          "result": "a=2",
+          "polynomial": "-2*x**3 + 6*x**2 + 2*x - 5",
+          "originalPolynomial": "a*x - 2*x**3 + 6*x**2 - 5",
+          "answerNames": [
+            "a"
+          ],
+          "conditions": [
+            {
+              "point": "-2",
+              "remainder": "31"
+            }
+          ]
+        }
+      ],
+      "source": "a19",
+      "mode": "theorem"
+    },
+    "eph-ws06-a20": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "135 - 27*k"
+          ],
+          "unknowns": [
+            "k"
+          ],
+          "values": {
+            "k": "5"
+          },
+          "result": "k=5",
+          "polynomial": "x**4 - 5*x**3 - 2*x**2 + 3*x + 11",
+          "originalPolynomial": "-k*x**3 + x**4 - 2*x**2 + 3*x + 11",
+          "answerNames": [
+            "k"
+          ],
+          "conditions": [
+            {
+              "point": "3",
+              "remainder": "-52"
+            }
+          ]
+        }
+      ],
+      "source": "a20",
+      "mode": "theorem"
+    },
+    "eph-ws06-a21": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "a - b - 1",
+            "4*a + 2*b - 22"
+          ],
+          "unknowns": [
+            "a",
+            "b"
+          ],
+          "values": {
+            "a": "4",
+            "b": "3"
+          },
+          "result": "a=4,\\quad b=3",
+          "polynomial": "-4*x**3 + 4*x**2 + 3*x + 20",
+          "originalPolynomial": "a*x**2 + b*x - 4*x**3 + 20",
+          "answerNames": [
+            "a",
+            "b"
+          ],
+          "conditions": [
+            {
+              "point": "-1",
+              "remainder": "25"
+            },
+            {
+              "point": "2",
+              "remainder": "10"
+            }
+          ]
+        }
+      ],
+      "source": "a21",
+      "mode": "theorem"
+    },
+    "eph-ws06-a24": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "4 - 2*p"
+          ],
+          "unknowns": [
+            "p"
+          ],
+          "values": {
+            "p": "2"
+          },
+          "result": "p=2",
+          "polynomial": "-x**3 + 2*x**2 + 2*x - 12",
+          "originalPolynomial": "p*x - x**3 + 2*x**2 - 12",
+          "answerNames": [
+            "p"
+          ],
+          "conditions": [
+            {
+              "point": "-2",
+              "remainder": "0"
+            }
+          ]
+        }
+      ],
+      "source": "a24",
+      "mode": "theorem"
+    },
+    "eph-ws06-a25": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "2*k + 10"
+          ],
+          "unknowns": [
+            "k"
+          ],
+          "values": {
+            "k": "-5"
+          },
+          "result": "k=-5",
+          "polynomial": "x**3 - 5*x**2 - 2*x + 10",
+          "originalPolynomial": "k*x**2 + x**3 - 2*x + 10",
+          "answerNames": [
+            "k"
+          ],
+          "conditions": [
+            {
+              "point": "-k",
+              "remainder": "0"
+            }
+          ]
+        }
+      ],
+      "source": "a25",
+      "mode": "theorem"
+    },
+    "eph-ws06-a26": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "-3*a + b - 32",
+            "2*a + b + 8"
+          ],
+          "unknowns": [
+            "a",
+            "b"
+          ],
+          "values": {
+            "a": "-8",
+            "b": "8"
+          },
+          "result": "a=-8,\\quad b=8",
+          "polynomial": "2*x**3 - 14*x + 12",
+          "originalPolynomial": "a*x + b + (x - 1)**2*(2*x + 4)",
+          "answerNames": [
+            "a",
+            "b"
+          ],
+          "conditions": [
+            {
+              "point": "-3",
+              "remainder": "0"
+            },
+            {
+              "point": "2",
+              "remainder": "0"
+            }
+          ]
+        }
+      ],
+      "source": "a26",
+      "mode": "theorem"
+    },
+    "eph-ws06-a22": {
+      "tasks": [
+        {
+          "kind": "factor_check",
+          "polynomial": "x**3 + 5*x**2 - 2*x - 24",
+          "point": "1",
+          "resultExpression": "-20",
+          "result": "\\text{No},\\quad f(1)=-20",
+          "answer": false,
+          "divisor": "x - 1"
+        },
+        {
+          "kind": "factor_check",
+          "polynomial": "x**3 + 5*x**2 - 2*x - 24",
+          "point": "-4",
+          "resultExpression": "0",
+          "result": "\\text{Yes},\\quad f(-4)=0",
+          "answer": true,
+          "divisor": "x + 4"
+        }
+      ],
+      "source": "a22",
+      "mode": "theorem"
+    },
+    "eph-ws06-a23": {
+      "tasks": [
+        {
+          "kind": "factor_check",
+          "polynomial": "-6*x**3 + 23*x**2 + 5*x - 4",
+          "point": "1/3",
+          "resultExpression": "0",
+          "result": "\\text{Yes},\\quad f(\\frac{1}{3})=0",
+          "answer": true,
+          "divisor": "3*x - 1"
+        },
+        {
+          "kind": "factor_check",
+          "polynomial": "-6*x**3 + 23*x**2 + 5*x - 4",
+          "point": "-3/2",
+          "resultExpression": "121/2",
+          "result": "\\text{No},\\quad f(- \\frac{3}{2})=\\frac{121}{2}",
+          "answer": false,
+          "divisor": "2*x + 3"
+        }
+      ],
+      "source": "a23",
+      "mode": "theorem"
+    },
+    "eph-ws06-a27": {
+      "tasks": [
+        {
+          "kind": "roots",
+          "polynomial": "3*x**3 - 13*x**2 - 28*x - 12",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 6",
+                1
+              ],
+              [
+                "x + 1",
+                1
+              ],
+              [
+                "3*x + 2",
+                1
+              ]
+            ]
+          },
+          "claim": "all_rational",
+          "answer": true,
+          "counts": {
+            "rational": 3,
+            "real": 3,
+            "irrational": 0,
+            "integer": 2
+          },
+          "result": "\\text{Agree}",
+          "checkResult": "\\text{Agree},\\quad N_{\\rm real}=3"
+        }
+      ],
+      "source": "a27",
+      "mode": "roots"
+    },
+    "eph-ws06-a28": {
+      "tasks": [
+        {
+          "kind": "roots",
+          "polynomial": "x**3 - 60*x + 77",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 7",
+                1
+              ],
+              [
+                "x**2 + 7*x - 11",
+                1
+              ]
+            ]
+          },
+          "claim": "count_rational",
+          "answer": 1,
+          "counts": {
+            "rational": 1,
+            "real": 3,
+            "irrational": 2,
+            "integer": 1
+          },
+          "result": "1"
+        }
+      ],
+      "source": "a28",
+      "mode": "roots"
+    },
+    "eph-ws06-a29": {
+      "tasks": [
+        {
+          "kind": "roots",
+          "polynomial": "x**3 + x**2 - 11*x + 45",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x + 5",
+                1
+              ],
+              [
+                "x**2 - 4*x + 9",
+                1
+              ]
+            ]
+          },
+          "claim": "two_irrational",
+          "answer": false,
+          "counts": {
+            "rational": 1,
+            "real": 1,
+            "irrational": 0,
+            "integer": 1
+          },
+          "result": "\\text{Disagree}",
+          "checkResult": "\\text{Disagree},\\quad N_{\\rm real}=1"
+        }
+      ],
+      "source": "a29",
+      "mode": "roots"
+    },
+    "eph-ws06-a30": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "a*b**3",
+            "a**2*b**2"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "a",
+                  1
+                ],
+                [
+                  "b",
+                  3
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "a",
+                  2
+                ],
+                [
+                  "b",
+                  2
+                ]
+              ]
+            }
+          ],
+          "hcf": "a*b**2",
+          "lcm": "a**2*b**3",
+          "result": "H=a b^{2},\\quad L=a^{2} b^{3}"
+        }
+      ],
+      "source": "a30",
+      "mode": "hcf"
+    },
+    "eph-ws06-a31": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "4*p**5*q**3",
+            "6*p**2*q**4*r**6"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "4",
+              "factors": [
+                [
+                  "q",
+                  3
+                ],
+                [
+                  "p",
+                  5
+                ]
+              ]
+            },
+            {
+              "coefficient": "6",
+              "factors": [
+                [
+                  "p",
+                  2
+                ],
+                [
+                  "q",
+                  4
+                ],
+                [
+                  "r",
+                  6
+                ]
+              ]
+            }
+          ],
+          "hcf": "2*p**2*q**3",
+          "lcm": "12*p**5*q**4*r**6",
+          "result": "H=2 p^{2} q^{3},\\quad L=12 p^{5} q^{4} r^{6}"
+        }
+      ],
+      "source": "a31",
+      "mode": "hcf"
+    },
+    "eph-ws06-a32": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "p**2*q**5*r",
+            "p**2*q*r**3",
+            "p**4*q**2*r**2"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "r",
+                  1
+                ],
+                [
+                  "p",
+                  2
+                ],
+                [
+                  "q",
+                  5
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "q",
+                  1
+                ],
+                [
+                  "p",
+                  2
+                ],
+                [
+                  "r",
+                  3
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "q",
+                  2
+                ],
+                [
+                  "r",
+                  2
+                ],
+                [
+                  "p",
+                  4
+                ]
+              ]
+            }
+          ],
+          "hcf": "p**2*q*r",
+          "lcm": "p**4*q**5*r**3",
+          "result": "H=p^{2} q r,\\quad L=p^{4} q^{5} r^{3}"
+        }
+      ],
+      "source": "a32",
+      "mode": "hcf"
+    },
+    "eph-ws06-a33": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "9*a**3*b**4",
+            "6*a*b**2",
+            "15*b**6"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "9",
+              "factors": [
+                [
+                  "a",
+                  3
+                ],
+                [
+                  "b",
+                  4
+                ]
+              ]
+            },
+            {
+              "coefficient": "6",
+              "factors": [
+                [
+                  "a",
+                  1
+                ],
+                [
+                  "b",
+                  2
+                ]
+              ]
+            },
+            {
+              "coefficient": "15",
+              "factors": [
+                [
+                  "b",
+                  6
+                ]
+              ]
+            }
+          ],
+          "hcf": "3*b**2",
+          "lcm": "90*a**3*b**6",
+          "result": "H=3 b^{2},\\quad L=90 a^{3} b^{6}"
+        }
+      ],
+      "source": "a33",
+      "mode": "hcf"
+    },
+    "eph-ws06-a34": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "4*x**2*y*z**4",
+            "12*x**3*z**4",
+            "8*x*y**5*z"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "4",
+              "factors": [
+                [
+                  "y",
+                  1
+                ],
+                [
+                  "x",
+                  2
+                ],
+                [
+                  "z",
+                  4
+                ]
+              ]
+            },
+            {
+              "coefficient": "12",
+              "factors": [
+                [
+                  "x",
+                  3
+                ],
+                [
+                  "z",
+                  4
+                ]
+              ]
+            },
+            {
+              "coefficient": "8",
+              "factors": [
+                [
+                  "x",
+                  1
+                ],
+                [
+                  "z",
+                  1
+                ],
+                [
+                  "y",
+                  5
+                ]
+              ]
+            }
+          ],
+          "hcf": "4*x*z",
+          "lcm": "24*x**3*y**5*z**4",
+          "result": "H=4 x z,\\quad L=24 x^{3} y^{5} z^{4}"
+        }
+      ],
+      "source": "a34",
+      "mode": "hcf"
+    },
+    "eph-ws06-a35": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 49,
+          "operands": [
+            [
+              "4",
+              "3*a - 8"
+            ],
+            [
+              "3",
+              "a + 6"
+            ]
+          ],
+          "operator": "+",
+          "restrictionPolynomials": [
+            "3*a - 8",
+            "a + 6"
+          ],
+          "excluded": [
+            "-6",
+            "8/3"
+          ],
+          "variable": "a",
+          "resultExpression": "13*a/(3*a**2 + 10*a - 48)",
+          "result": "\\frac{13 a}{3 a^{2} + 10 a - 48}",
+          "domainTex": "a\\notin\\{-6,\\frac{8}{3}\\}",
+          "cancelFactor": "1"
+        }
+      ],
+      "source": "a35",
+      "mode": "rational"
+    },
+    "eph-ws06-a36": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 50,
+          "operands": [
+            [
+              "3",
+              "9*n + 4"
+            ],
+            [
+              "2",
+              "6*n - 5"
+            ]
+          ],
+          "operator": "-",
+          "restrictionPolynomials": [
+            "9*n + 4",
+            "6*n - 5"
+          ],
+          "excluded": [
+            "-4/9",
+            "5/6"
+          ],
+          "variable": "n",
+          "resultExpression": "-23/(54*n**2 - 21*n - 20)",
+          "result": "- \\frac{23}{54 n^{2} - 21 n - 20}",
+          "domainTex": "n\\notin\\{- \\frac{4}{9},\\frac{5}{6}\\}",
+          "cancelFactor": "1"
+        }
+      ],
+      "source": "a36",
+      "mode": "rational"
+    },
+    "eph-ws06-a37": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 51,
+          "operands": [
+            [
+              "2*x - 5",
+              "(x - 3)**2"
+            ],
+            [
+              "2",
+              "3 - x"
+            ]
+          ],
+          "operator": "+",
+          "restrictionPolynomials": [
+            "(x - 3)**2",
+            "3 - x"
+          ],
+          "excluded": [
+            "3"
+          ],
+          "variable": "x",
+          "resultExpression": "1/(x**2 - 6*x + 9)",
+          "result": "\\frac{1}{x^{2} - 6 x + 9}",
+          "domainTex": "x\\notin\\{3\\}",
+          "cancelFactor": "1"
+        }
+      ],
+      "source": "a37",
+      "mode": "rational"
+    },
+    "eph-ws06-a38": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 52,
+          "operands": [
+            [
+              "2",
+              "(p - 1)*(p + 7)"
+            ],
+            [
+              "1",
+              "(p - 1)*(p + 3)"
+            ]
+          ],
+          "operator": "-",
+          "restrictionPolynomials": [
+            "(p - 1)*(p + 7)",
+            "(p - 1)*(p + 3)"
+          ],
+          "excluded": [
+            "-7",
+            "-3",
+            "1"
+          ],
+          "variable": "p",
+          "resultExpression": "1/(p**2 + 10*p + 21)",
+          "result": "\\frac{1}{p^{2} + 10 p + 21}",
+          "domainTex": "p\\notin\\{-7,-3,1\\}",
+          "cancelFactor": "p - 1"
+        }
+      ],
+      "source": "a38",
+      "mode": "rational"
+    },
+    "eph-ws06-a39": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 53,
+          "operands": [
+            [
+              "4*x**2 - x - 14",
+              "x - 2"
+            ],
+            [
+              "5*x - 1",
+              "4*x + 7"
+            ]
+          ],
+          "operator": "*",
+          "restrictionPolynomials": [
+            "x - 2",
+            "4*x + 7"
+          ],
+          "excluded": [
+            "-7/4",
+            "2"
+          ],
+          "variable": "x",
+          "resultExpression": "5*x - 1",
+          "result": "5 x - 1",
+          "domainTex": "x\\notin\\{- \\frac{7}{4},2\\}",
+          "cancelFactor": "4*x**2 - x - 14"
+        }
+      ],
+      "source": "a39",
+      "mode": "rational"
+    },
+    "eph-ws06-a40": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 55,
+          "operands": [
+            [
+              "6*x**2 + 12*x - 18",
+              "x + 3"
+            ],
+            [
+              "12*x**2 - 9*x - 3",
+              "2*x - 5"
+            ]
+          ],
+          "operator": "/",
+          "restrictionPolynomials": [
+            "x + 3",
+            "2*x - 5",
+            "12*x**2 - 9*x - 3"
+          ],
+          "excluded": [
+            "-3",
+            "-1/4",
+            "1",
+            "5/2"
+          ],
+          "variable": "x",
+          "resultExpression": "(4*x - 10)/(4*x + 1)",
+          "result": "\\frac{4 x - 10}{4 x + 1}",
+          "domainTex": "x\\notin\\{-3,- \\frac{1}{4},1,\\frac{5}{2}\\}",
+          "cancelFactor": "3*x**2 + 6*x - 9"
+        }
+      ],
+      "source": "a40",
+      "mode": "rational"
+    },
+    "eph-ws06-a41": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 57,
+          "operands": [
+            [
+              "5",
+              "m**2 - m - 6"
+            ],
+            [
+              "1",
+              "m + 2"
+            ]
+          ],
+          "operator": "+",
+          "restrictionPolynomials": [
+            "m**2 - m - 6",
+            "m + 2"
+          ],
+          "excluded": [
+            "-2",
+            "3"
+          ],
+          "variable": "m",
+          "resultExpression": "1/(m - 3)",
+          "result": "\\frac{1}{m - 3}",
+          "domainTex": "m\\notin\\{-2,3\\}",
+          "cancelFactor": "m + 2"
+        }
+      ],
+      "source": "a41",
+      "mode": "rational"
+    },
+    "eph-ws06-a42": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 58,
+          "operands": [
+            [
+              "1",
+              "r**2 - 2*r - 3"
+            ],
+            [
+              "1",
+              "r**2 - 6*r + 9"
+            ]
+          ],
+          "operator": "-",
+          "restrictionPolynomials": [
+            "r**2 - 2*r - 3",
+            "r**2 - 6*r + 9"
+          ],
+          "excluded": [
+            "-1",
+            "3"
+          ],
+          "variable": "r",
+          "resultExpression": "-4/(r**3 - 5*r**2 + 3*r + 9)",
+          "result": "- \\frac{4}{r^{3} - 5 r^{2} + 3 r + 9}",
+          "domainTex": "r\\notin\\{-1,3\\}",
+          "cancelFactor": "1"
+        }
+      ],
+      "source": "a42",
+      "mode": "rational"
+    },
+    "eph-ws06-b01": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 67,
+          "operands": [
+            [
+              "4",
+              "a + 6"
+            ],
+            [
+              "6",
+              "4*a - 9"
+            ]
+          ],
+          "operator": "+",
+          "restrictionPolynomials": [
+            "a + 6",
+            "4*a - 9"
+          ],
+          "excluded": [
+            "-6",
+            "9/4"
+          ],
+          "variable": "a",
+          "resultExpression": "22*a/(4*a**2 + 15*a - 54)",
+          "result": "\\frac{22 a}{4 a^{2} + 15 a - 54}",
+          "domainTex": "a\\notin\\{-6,\\frac{9}{4}\\}",
+          "cancelFactor": "1"
+        }
+      ],
+      "source": "b01",
+      "mode": "rational"
+    },
+    "eph-ws06-b02": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 68,
+          "operands": [
+            [
+              "2",
+              "5*x - 4"
+            ],
+            [
+              "3",
+              "7*x - 6"
+            ]
+          ],
+          "operator": "-",
+          "restrictionPolynomials": [
+            "5*x - 4",
+            "7*x - 6"
+          ],
+          "excluded": [
+            "4/5",
+            "6/7"
+          ],
+          "variable": "x",
+          "resultExpression": "-x/(35*x**2 - 58*x + 24)",
+          "result": "- \\frac{x}{35 x^{2} - 58 x + 24}",
+          "domainTex": "x\\notin\\{\\frac{4}{5},\\frac{6}{7}\\}",
+          "cancelFactor": "1"
+        }
+      ],
+      "source": "b02",
+      "mode": "rational"
+    },
+    "eph-ws06-b03": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 69,
+          "operands": [
+            [
+              "3",
+              "1 - 6*k"
+            ],
+            [
+              "2",
+              "4*k - 5"
+            ]
+          ],
+          "operator": "+",
+          "restrictionPolynomials": [
+            "1 - 6*k",
+            "4*k - 5"
+          ],
+          "excluded": [
+            "1/6",
+            "5/4"
+          ],
+          "variable": "k",
+          "resultExpression": "13/(24*k**2 - 34*k + 5)",
+          "result": "\\frac{13}{24 k^{2} - 34 k + 5}",
+          "domainTex": "k\\notin\\{\\frac{1}{6},\\frac{5}{4}\\}",
+          "cancelFactor": "1"
+        }
+      ],
+      "source": "b03",
+      "mode": "rational"
+    },
+    "eph-ws06-b04": {
+      "tasks": [
+        {
+          "kind": "quotient",
+          "dividend": "4*x**3 + 4*x**2 - 29*x - 15",
+          "divisor": "2*x - 5",
+          "quotient": "2*x**2 + 7*x + 3",
+          "remainder": "0",
+          "result": "Q(x)=2 x^{2} + 7 x + 3"
+        },
+        {
+          "kind": "system",
+          "equations": [
+            "3 - a"
+          ],
+          "unknowns": [
+            "a"
+          ],
+          "values": {
+            "a": "3"
+          },
+          "result": "a=3",
+          "polynomial": "4*x**3 + 4*x**2 - 29*x - 15",
+          "originalPolynomial": "-a + 4*x**3 + 4*x**2 - 29*x - 12"
+        },
+        {
+          "kind": "solve_polynomial",
+          "polynomial": "4*x**3 + 4*x**2 - 29*x - 15",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x + 3",
+                1
+              ],
+              [
+                "2*x - 5",
+                1
+              ],
+              [
+                "2*x + 1",
+                1
+              ]
+            ]
+          },
+          "roots": [
+            "-3",
+            "-1/2",
+            "5/2"
+          ],
+          "result": "x=-3\\ \\text{or}\\ x=- \\frac{1}{2}\\ \\text{or}\\ x=\\frac{5}{2}"
+        }
+      ],
+      "source": "b04",
+      "mode": "division"
+    },
+    "eph-ws06-b05": {
+      "tasks": [
+        {
+          "kind": "quotient",
+          "dividend": "4*x**3 - 9*x**2 - 12*x + 5",
+          "divisor": "x**2 - 2*x - 3",
+          "quotient": "4*x - 1",
+          "remainder": "2 - 2*x",
+          "result": "Q(x)=4 x - 1"
+        },
+        {
+          "kind": "system",
+          "equations": [
+            "-a - 2",
+            "2 - b"
+          ],
+          "unknowns": [
+            "a",
+            "b"
+          ],
+          "values": {
+            "a": "-2",
+            "b": "2"
+          },
+          "result": "a=-2,\\quad b=2",
+          "polynomial": "4*x**3 - 9*x**2 - 10*x + 3",
+          "originalPolynomial": "-a*x - b + 4*x**3 - 9*x**2 - 12*x + 5"
+        },
+        {
+          "kind": "solve_polynomial",
+          "polynomial": "4*x**3 - 9*x**2 - 10*x + 3",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 3",
+                1
+              ],
+              [
+                "x + 1",
+                1
+              ],
+              [
+                "4*x - 1",
+                1
+              ]
+            ]
+          },
+          "roots": [
+            "-1",
+            "1/4",
+            "3"
+          ],
+          "result": "x=-1\\ \\text{or}\\ x=\\frac{1}{4}\\ \\text{or}\\ x=3"
+        }
+      ],
+      "source": "b05",
+      "mode": "division"
+    },
+    "eph-ws06-b06": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "3 - a",
+            "-2*a + m + 1",
+            "-b + n + 2",
+            "-2*b - 4"
+          ],
+          "unknowns": [
+            "a",
+            "b",
+            "m",
+            "n"
+          ],
+          "values": {
+            "a": "3",
+            "b": "-2",
+            "m": "5",
+            "n": "-4"
+          },
+          "result": "a=3,\\quad b=-2",
+          "identity": {
+            "left": "m*x**2 + n*x + 3*x**3 - 4",
+            "right": "(x + 2)*(a*x**2 + b - x)"
+          },
+          "answerNames": [
+            "a",
+            "b"
+          ],
+          "polynomial": "3*x**3 + 5*x**2 - 4*x - 4"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "3*x**3 + 5*x**2 - 4*x - 4",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 1",
+                1
+              ],
+              [
+                "x + 2",
+                1
+              ],
+              [
+                "3*x + 2",
+                1
+              ]
+            ]
+          },
+          "claim": "all_rational",
+          "answer": true,
+          "counts": {
+            "rational": 3,
+            "real": 3,
+            "irrational": 0,
+            "integer": 2
+          },
+          "result": "\\text{Agree}",
+          "checkResult": "\\text{Agree},\\quad N_{\\rm real}=3"
+        }
+      ],
+      "source": "b06",
+      "mode": "roots"
+    },
+    "eph-ws06-b07": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "2 - a",
+            "-4*a - b + 6",
+            "-4*b - c + k",
+            "12 - 4*c"
+          ],
+          "unknowns": [
+            "a",
+            "b",
+            "c",
+            "k"
+          ],
+          "values": {
+            "a": "2",
+            "b": "-2",
+            "c": "3",
+            "k": "-5"
+          },
+          "result": "a=2,\\quad b=-2,\\quad c=3",
+          "identity": {
+            "left": "k*x + 2*x**3 + 6*x**2 + 12",
+            "right": "(x + 4)*(a*x**2 + b*x + c)"
+          },
+          "answerNames": [
+            "a",
+            "b",
+            "c"
+          ],
+          "polynomial": "2*x**3 + 6*x**2 - 5*x + 12"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "2*x**3 + 6*x**2 - 5*x + 12",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x + 4",
+                1
+              ],
+              [
+                "2*x**2 - 2*x + 3",
+                1
+              ]
+            ]
+          },
+          "claim": "all_real",
+          "answer": false,
+          "counts": {
+            "rational": 1,
+            "real": 1,
+            "irrational": 0,
+            "integer": 1
+          },
+          "result": "\\text{Disagree}",
+          "checkResult": "\\text{Disagree},\\quad N_{\\rm real}=1"
+        }
+      ],
+      "source": "b07",
+      "mode": "roots"
+    },
+    "eph-ws06-b08": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "3 - a",
+            "-a*c - b + 1",
+            "-b*c + k + 8",
+            "8*c + 24"
+          ],
+          "unknowns": [
+            "a",
+            "b",
+            "c",
+            "k"
+          ],
+          "values": {
+            "a": "3",
+            "b": "10",
+            "c": "-3",
+            "k": "-38"
+          },
+          "result": "a=3,\\quad b=10,\\quad c=-3",
+          "identity": {
+            "left": "k*x + 3*x**3 + x**2 + 24",
+            "right": "(c + x)*(a*x**2 + b*x - 8)"
+          },
+          "answerNames": [
+            "a",
+            "b",
+            "c"
+          ],
+          "polynomial": "3*x**3 + x**2 - 38*x + 24"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "3*x**3 + x**2 - 38*x + 24",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 3",
+                1
+              ],
+              [
+                "x + 4",
+                1
+              ],
+              [
+                "3*x - 2",
+                1
+              ]
+            ]
+          },
+          "claim": "all_integer",
+          "answer": false,
+          "counts": {
+            "rational": 3,
+            "real": 3,
+            "irrational": 0,
+            "integer": 2
+          },
+          "result": "\\text{Disagree}",
+          "checkResult": "\\text{Disagree},\\quad N_{\\rm real}=3"
+        }
+      ],
+      "source": "b08",
+      "mode": "roots"
+    },
+    "eph-ws06-b09": {
+      "tasks": [
+        {
+          "kind": "factor_check",
+          "polynomial": "3*x**3 - x**2 + x - 22",
+          "point": "2",
+          "resultExpression": "0",
+          "result": "\\text{Yes},\\quad f(2)=0",
+          "answer": true,
+          "divisor": "x - 2",
+          "precedingSystem": {
+            "kind": "system",
+            "equations": [
+              "c + 22"
+            ],
+            "unknowns": [
+              "c"
+            ],
+            "values": {
+              "c": "-22"
+            },
+            "result": "c=-22",
+            "polynomial": "3*x**3 - x**2 + x - 22",
+            "originalPolynomial": "c + 3*x**3 - x**2 + x"
+          }
+        },
+        {
+          "kind": "roots",
+          "polynomial": "3*x**3 - x**2 + x - 22",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 2",
+                1
+              ],
+              [
+                "3*x**2 + 5*x + 11",
+                1
+              ]
+            ]
+          },
+          "claim": "all_rational",
+          "answer": false,
+          "counts": {
+            "rational": 1,
+            "real": 1,
+            "irrational": 0,
+            "integer": 1
+          },
+          "result": "\\text{Disagree}",
+          "checkResult": "\\text{Disagree},\\quad N_{\\rm real}=1"
+        }
+      ],
+      "source": "b09",
+      "mode": "roots"
+    },
+    "eph-ws06-b10": {
+      "tasks": [
+        {
+          "kind": "factor_check",
+          "polynomial": "4*x**3 + 7*x**2 - 34*x + 8",
+          "point": "-4",
+          "resultExpression": "0",
+          "result": "\\text{Yes},\\quad f(-4)=0",
+          "answer": true,
+          "divisor": "x + 4",
+          "precedingSystem": {
+            "kind": "system",
+            "equations": [
+              "100 - 25*k"
+            ],
+            "unknowns": [
+              "k"
+            ],
+            "values": {
+              "k": "4"
+            },
+            "result": "k=4",
+            "polynomial": "4*x**3 + 7*x**2 - 34*x + 8",
+            "originalPolynomial": "k*x**3 + 2*k + 7*x**2 - 34*x"
+          }
+        },
+        {
+          "kind": "roots",
+          "polynomial": "4*x**3 + 7*x**2 - 34*x + 8",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 2",
+                1
+              ],
+              [
+                "x + 4",
+                1
+              ],
+              [
+                "4*x - 1",
+                1
+              ]
+            ]
+          },
+          "claim": "all_rational",
+          "answer": true,
+          "counts": {
+            "rational": 3,
+            "real": 3,
+            "irrational": 0,
+            "integer": 2
+          },
+          "result": "\\text{Agree}",
+          "checkResult": "\\text{Agree},\\quad N_{\\rm real}=3"
+        }
+      ],
+      "source": "b10",
+      "mode": "roots"
+    },
+    "eph-ws06-b11": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "4*b + 2*c + 74",
+            "9*b + 3*c + 123"
+          ],
+          "unknowns": [
+            "b",
+            "c"
+          ],
+          "values": {
+            "b": "-4",
+            "c": "-29"
+          },
+          "result": "b=-4,\\quad c=-29",
+          "polynomial": "4*x**3 - 4*x**2 - 29*x + 15",
+          "originalPolynomial": "b*x**2 + c*x + 4*x**3 + 15"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "4*x**3 - 4*x**2 - 29*x + 15",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 3",
+                1
+              ],
+              [
+                "2*x - 1",
+                1
+              ],
+              [
+                "2*x + 5",
+                1
+              ]
+            ]
+          },
+          "claim": "all_integer",
+          "answer": false,
+          "counts": {
+            "rational": 3,
+            "real": 3,
+            "irrational": 0,
+            "integer": 1
+          },
+          "result": "\\text{Disagree}",
+          "checkResult": "\\text{Disagree},\\quad N_{\\rm real}=3"
+        }
+      ],
+      "source": "b11",
+      "mode": "roots"
+    },
+    "eph-ws06-b12": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "9*a + b + 20",
+            "a + b - 4"
+          ],
+          "unknowns": [
+            "a",
+            "b"
+          ],
+          "values": {
+            "a": "-3",
+            "b": "7"
+          },
+          "result": "a=-3,\\quad b=7",
+          "polynomial": "x**3 + 3*x**2 - 9*x - 20",
+          "originalPolynomial": "b + (a + x)*(x + 3)**2"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "x**3 + 3*x**2 - 9*x - 20",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x + 4",
+                1
+              ],
+              [
+                "x**2 - x - 5",
+                1
+              ]
+            ]
+          },
+          "claim": "all_rational",
+          "answer": false,
+          "counts": {
+            "rational": 1,
+            "real": 3,
+            "irrational": 2,
+            "integer": 1
+          },
+          "result": "\\text{Disagree}",
+          "checkResult": "\\text{Disagree},\\quad N_{\\rm real}=3"
+        }
+      ],
+      "source": "b12",
+      "mode": "roots"
+    },
+    "eph-ws06-b13": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "-4*a + b + 38",
+            "2*a + b - 100"
+          ],
+          "unknowns": [
+            "a",
+            "b"
+          ],
+          "values": {
+            "a": "23",
+            "b": "54"
+          },
+          "result": "a=23,\\quad b=54",
+          "polynomial": "2*x**3 + 4*x**2 - 7*x - 18",
+          "originalPolynomial": "a*x + b + (x + 3)**2*(2*x - 8)"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "2*x**3 + 4*x**2 - 7*x - 18",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 2",
+                1
+              ],
+              [
+                "2*x**2 + 8*x + 9",
+                1
+              ]
+            ]
+          },
+          "claim": "atleast_irrational",
+          "answer": false,
+          "counts": {
+            "rational": 1,
+            "real": 1,
+            "irrational": 0,
+            "integer": 1
+          },
+          "result": "\\text{Disagree}",
+          "checkResult": "\\text{Disagree},\\quad N_{\\rm real}=1"
+        }
+      ],
+      "source": "b13",
+      "mode": "roots"
+    },
+    "eph-ws06-b14": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "10 - 2*p",
+            "p - 2*q + 1",
+            "a - p*r + q - 2",
+            "b - q*r + 1",
+            "c - r",
+            "c + 6"
+          ],
+          "unknowns": [
+            "a",
+            "b",
+            "c",
+            "p",
+            "q",
+            "r"
+          ],
+          "values": {
+            "a": "-31",
+            "b": "-19",
+            "c": "-6",
+            "p": "5",
+            "q": "3",
+            "r": "-6"
+          },
+          "result": "p=5,\\quad q=3,\\quad r=-6",
+          "polynomial": "10*x**4 + x**3 - 31*x**2 - 19*x - 6",
+          "originalPolynomial": "a*x**2 + b*x + c + 10*x**4 + x**3",
+          "identity": {
+            "left": "a*x**2 + b*x + c + 10*x**4 + x**3",
+            "right": "(r + 2*x**2 - x)*(p*x**2 + q*x + 1)"
+          },
+          "answerNames": [
+            "p",
+            "q",
+            "r"
+          ],
+          "function": "g"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "10*x**4 + x**3 - 31*x**2 - 19*x - 6",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 2",
+                1
+              ],
+              [
+                "2*x + 3",
+                1
+              ],
+              [
+                "5*x**2 + 3*x + 1",
+                1
+              ]
+            ]
+          },
+          "claim": "count_real",
+          "answer": 2,
+          "counts": {
+            "rational": 2,
+            "real": 2,
+            "irrational": 0,
+            "integer": 1
+          },
+          "result": "2",
+          "function": "g"
+        }
+      ],
+      "source": "b14",
+      "mode": "roots"
+    },
+    "eph-ws06-b15": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "6 - 3*k",
+            "-k*m - 8",
+            "a - k*n + m + 12",
+            "b + 4*m + n",
+            "c + 4*n",
+            "22 - 2*b"
+          ],
+          "unknowns": [
+            "a",
+            "b",
+            "c",
+            "k",
+            "m",
+            "n"
+          ],
+          "values": {
+            "a": "2",
+            "b": "11",
+            "c": "-20",
+            "k": "2",
+            "m": "-4",
+            "n": "5"
+          },
+          "result": "k=2,\\quad m=-4,\\quad n=5",
+          "polynomial": "6*x**4 - 11*x**3 + 2*x**2 + 11*x - 20",
+          "originalPolynomial": "a*x**2 + b*x + c + 6*x**4 - 11*x**3",
+          "identity": {
+            "left": "a*x**2 + b*x + c + 6*x**4 - 11*x**3",
+            "right": "(k*x**2 - x - 4)*(m*x + n + 3*x**2)"
+          },
+          "answerNames": [
+            "k",
+            "m",
+            "n"
+          ],
+          "function": "h"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "6*x**4 - 11*x**3 + 2*x**2 + 11*x - 20",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "2*x**2 - x - 4",
+                1
+              ],
+              [
+                "3*x**2 - 4*x + 5",
+                1
+              ]
+            ]
+          },
+          "claim": "count_real",
+          "answer": 2,
+          "counts": {
+            "rational": 0,
+            "real": 2,
+            "irrational": 2,
+            "integer": 0
+          },
+          "result": "2",
+          "function": "h"
+        }
+      ],
+      "source": "b15",
+      "mode": "roots"
+    },
+    "eph-ws06-b16": {
+      "tasks": [
+        {
+          "kind": "evaluation",
+          "polynomial": "4*x**3 - 16*x**2 + 9*x + 9",
+          "point": "3",
+          "resultExpression": "0",
+          "result": "0"
+        },
+        {
+          "kind": "factorization",
+          "polynomial": "4*x**3 - 16*x**2 + 9*x + 9",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 3",
+                1
+              ],
+              [
+                "2*x - 3",
+                1
+              ],
+              [
+                "2*x + 1",
+                1
+              ]
+            ]
+          },
+          "result": "f(x)=(x - 3) (2 x - 3) (2 x + 1)"
+        }
+      ],
+      "source": "b16",
+      "mode": "identity"
+    },
+    "eph-ws06-b17": {
+      "tasks": [
+        {
+          "kind": "evaluation",
+          "polynomial": "2*x**3 + 9*x**2 - 23*x - 30",
+          "point": "-1",
+          "resultExpression": "0",
+          "result": "0"
+        },
+        {
+          "kind": "factorization",
+          "polynomial": "2*x**3 + 9*x**2 - 23*x - 30",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x + 1",
+                1
+              ],
+              [
+                "x + 6",
+                1
+              ],
+              [
+                "2*x - 5",
+                1
+              ]
+            ]
+          },
+          "result": "f(x)=(x + 1) (x + 6) (2 x - 5)"
+        }
+      ],
+      "source": "b17",
+      "mode": "identity"
+    },
+    "eph-ws06-b18": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "21*k + 63"
+          ],
+          "unknowns": [
+            "k"
+          ],
+          "values": {
+            "k": "-3"
+          },
+          "result": "k=-3",
+          "polynomial": "4*x**3 - 9*x**2 - 24*x - 16",
+          "originalPolynomial": "5*k*x + k + 4*x**3 - 9*x**2 - 9*x - 13",
+          "function": "p"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "4*x**3 - 9*x**2 - 24*x - 16",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 4",
+                1
+              ],
+              [
+                "4*x**2 + 7*x + 4",
+                1
+              ]
+            ]
+          },
+          "claim": "only_one_real",
+          "answer": true,
+          "counts": {
+            "rational": 1,
+            "real": 1,
+            "irrational": 0,
+            "integer": 1
+          },
+          "result": "\\text{Agree}",
+          "function": "p",
+          "checkResult": "\\text{Agree},\\quad N_{\\rm real}=1"
+        }
+      ],
+      "source": "b18",
+      "mode": "roots"
+    },
+    "eph-ws06-b19": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "2*k - 20"
+          ],
+          "unknowns": [
+            "k"
+          ],
+          "values": {
+            "k": "10"
+          },
+          "result": "k=10",
+          "polynomial": "4*x**4 + 4*x**3 - 49*x**2 - 31*x + 102",
+          "originalPolynomial": "k*x - k + 4*x**4 + 4*x**3 - 49*x**2 - 41*x + 112",
+          "function": "p"
+        },
+        {
+          "kind": "factor_check",
+          "polynomial": "4*x**4 + 4*x**3 - 49*x**2 - 31*x + 102",
+          "point": "-2",
+          "resultExpression": "0",
+          "result": "\\text{Yes},\\quad p(-2)=0",
+          "answer": true,
+          "divisor": "x + 2",
+          "function": "p"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "4*x**4 + 4*x**3 - 49*x**2 - 31*x + 102",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 3",
+                1
+              ],
+              [
+                "x + 2",
+                1
+              ],
+              [
+                "4*x**2 + 8*x - 17",
+                1
+              ]
+            ]
+          },
+          "claim": "all_rational",
+          "answer": false,
+          "counts": {
+            "rational": 2,
+            "real": 4,
+            "irrational": 2,
+            "integer": 2
+          },
+          "result": "\\text{Disagree}",
+          "function": "p",
+          "checkResult": "\\text{Disagree},\\quad N_{\\rm real}=4"
+        }
+      ],
+      "source": "b19",
+      "mode": "roots"
+    },
+    "eph-ws06-b20": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "a + 12",
+            "b - 32"
+          ],
+          "unknowns": [
+            "a",
+            "b"
+          ],
+          "values": {
+            "a": "-12",
+            "b": "32"
+          },
+          "result": "a=-12,\\quad b=32",
+          "polynomial": "2*x**3 + 3*x**2 - 12*x + 32",
+          "originalPolynomial": "a*x + b + 2*x**3 + 3*x**2",
+          "function": "p"
+        },
+        {
+          "kind": "factor_check",
+          "polynomial": "2*x**3 + 3*x**2 - 12*x + 32",
+          "point": "-4",
+          "resultExpression": "0",
+          "result": "\\text{Yes},\\quad p(-4)=0",
+          "answer": true,
+          "divisor": "x + 4",
+          "function": "p"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "2*x**3 + 3*x**2 - 12*x + 32",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x + 4",
+                1
+              ],
+              [
+                "2*x**2 - 5*x + 8",
+                1
+              ]
+            ]
+          },
+          "claim": "two_irrational",
+          "answer": false,
+          "counts": {
+            "rational": 1,
+            "real": 1,
+            "irrational": 0,
+            "integer": 1
+          },
+          "result": "\\text{Disagree}",
+          "function": "p",
+          "checkResult": "\\text{Disagree},\\quad N_{\\rm real}=1"
+        }
+      ],
+      "source": "b20",
+      "mode": "roots"
+    },
+    "eph-ws06-b21": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "29*p/4 + 29/2",
+            "-5*p/2 + q - 45"
+          ],
+          "unknowns": [
+            "p",
+            "q"
+          ],
+          "values": {
+            "p": "-2",
+            "q": "40"
+          },
+          "result": "p=-2,\\quad q=40",
+          "polynomial": "-2*x**3 - 17*x**2 - 27*x + 40",
+          "originalPolynomial": "p*x**3 + q - 17*x**2 - 27*x"
+        },
+        {
+          "kind": "factor_check",
+          "polynomial": "-2*x**3 - 17*x**2 - 27*x + 40",
+          "point": "-5",
+          "resultExpression": "0",
+          "result": "\\text{Yes},\\quad f(-5)=0",
+          "answer": true,
+          "divisor": "x + 5"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "-2*x**3 - 17*x**2 - 27*x + 40",
+          "factorization": {
+            "coefficient": "-1",
+            "factors": [
+              [
+                "x + 5",
+                1
+              ],
+              [
+                "2*x**2 + 7*x - 8",
+                1
+              ]
+            ]
+          },
+          "claim": "two_irrational",
+          "answer": true,
+          "counts": {
+            "rational": 1,
+            "real": 3,
+            "irrational": 2,
+            "integer": 1
+          },
+          "result": "\\text{Agree}",
+          "checkResult": "\\text{Agree},\\quad N_{\\rm real}=3"
+        }
+      ],
+      "source": "b21",
+      "mode": "roots"
+    },
+    "eph-ws06-b22": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "-4*a + p",
+            "-4*b - 16",
+            "7*a - 7",
+            "7*b + q",
+            "r"
+          ],
+          "unknowns": [
+            "a",
+            "b",
+            "p",
+            "q",
+            "r"
+          ],
+          "values": {
+            "a": "1",
+            "b": "-4",
+            "p": "4",
+            "q": "28",
+            "r": "0"
+          },
+          "result": "a=1,\\quad b=-4",
+          "identity": {
+            "left": "p*x**4 + q*x + r - 16*x**3 - 7*x**2",
+            "right": "(4*x**3 - 7*x)*(a*x + b)"
+          },
+          "answerNames": [
+            "a",
+            "b"
+          ],
+          "quotient": "x - 4",
+          "function": "h"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "4*x**4 - 16*x**3 - 7*x**2 + 28*x",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 4",
+                1
+              ],
+              [
+                "x",
+                1
+              ],
+              [
+                "4*x**2 - 7",
+                1
+              ]
+            ]
+          },
+          "claim": "all_rational",
+          "answer": false,
+          "counts": {
+            "rational": 2,
+            "real": 4,
+            "irrational": 2,
+            "integer": 2
+          },
+          "result": "\\text{Disagree}",
+          "function": "h",
+          "checkResult": "\\text{Disagree},\\quad N_{\\rm real}=4"
+        }
+      ],
+      "source": "b22",
+      "mode": "identity"
+    },
+    "eph-ws06-b23": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "5 - u",
+            "5*u - v - 27",
+            "a - 3*u + 5*v",
+            "b - 3*v",
+            "c"
+          ],
+          "unknowns": [
+            "a",
+            "b",
+            "c",
+            "u",
+            "v"
+          ],
+          "values": {
+            "a": "25",
+            "b": "-6",
+            "c": "0",
+            "u": "5",
+            "v": "-2"
+          },
+          "result": "Q(x)=5 x - 2",
+          "identity": {
+            "left": "a*x**2 + b*x + c + 5*x**4 - 27*x**3",
+            "right": "(u*x + v)*(x**3 - 5*x**2 + 3*x)"
+          },
+          "answerNames": [
+            "u",
+            "v"
+          ],
+          "quotient": "5*x - 2",
+          "function": "h"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "5*x**4 - 27*x**3 + 25*x**2 - 6*x",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x",
+                1
+              ],
+              [
+                "5*x - 2",
+                1
+              ],
+              [
+                "x**2 - 5*x + 3",
+                1
+              ]
+            ]
+          },
+          "claim": "count_rational",
+          "answer": 2,
+          "counts": {
+            "rational": 2,
+            "real": 4,
+            "irrational": 2,
+            "integer": 1
+          },
+          "result": "2",
+          "function": "h"
+        }
+      ],
+      "source": "b23",
+      "mode": "identity"
+    },
+    "eph-ws06-b24": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "-a - b + 4",
+            "-276*a + 69*b + 69"
+          ],
+          "unknowns": [
+            "a",
+            "b"
+          ],
+          "values": {
+            "a": "1",
+            "b": "3"
+          },
+          "result": "Q(x)=x + 3",
+          "polynomial": "2*x**3 - 2*x**2 - 19*x + 15",
+          "originalPolynomial": "(a*x + b)*(2*x**2 - 8*x + 5)",
+          "quotient": "x + 3",
+          "function": "p"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "2*x**3 - 2*x**2 - 19*x + 15",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x + 3",
+                1
+              ],
+              [
+                "2*x**2 - 8*x + 5",
+                1
+              ]
+            ]
+          },
+          "claim": "count_rational",
+          "answer": 1,
+          "counts": {
+            "rational": 1,
+            "real": 3,
+            "irrational": 2,
+            "integer": 1
+          },
+          "result": "1",
+          "function": "p"
+        }
+      ],
+      "source": "b24",
+      "mode": "roots"
+    },
+    "eph-ws06-b25": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "76*a + 38*b - 38",
+            "-54*a + 18*b + 252"
+          ],
+          "unknowns": [
+            "a",
+            "b"
+          ],
+          "values": {
+            "a": "3",
+            "b": "-5"
+          },
+          "result": "Q(x)=3 x - 5",
+          "polynomial": "9*x**3 + 6*x**2 + x - 60",
+          "originalPolynomial": "(a*x + b)*(3*x**2 + 7*x + 12)",
+          "quotient": "3*x - 5",
+          "function": "p"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "9*x**3 + 6*x**2 + x - 60",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "3*x - 5",
+                1
+              ],
+              [
+                "3*x**2 + 7*x + 12",
+                1
+              ]
+            ]
+          },
+          "claim": "count_rational",
+          "answer": 1,
+          "counts": {
+            "rational": 1,
+            "real": 1,
+            "irrational": 0,
+            "integer": 0
+          },
+          "result": "1",
+          "function": "p"
+        }
+      ],
+      "source": "b25",
+      "mode": "roots"
+    },
+    "eph-ws06-b26": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "8*k - 16"
+          ],
+          "unknowns": [
+            "k"
+          ],
+          "values": {
+            "k": "2"
+          },
+          "result": "k=2"
+        },
+        {
+          "kind": "expression",
+          "expression": "m*(6*m**2 - 21*m + 21)",
+          "resultExpression": "6*m**3 - 21*m**2 + 21*m",
+          "result": "6 m^{3} - 21 m^{2} + 21 m"
+        },
+        {
+          "kind": "area_positions",
+          "polynomial": "6*m**3 - 21*m**2 + 21*m - 6",
+          "factorization": {
+            "coefficient": "3",
+            "factors": [
+              [
+                "x - 2",
+                1
+              ],
+              [
+                "x - 1",
+                1
+              ],
+              [
+                "2*x - 1",
+                1
+              ]
+            ]
+          },
+          "positions": [
+            [
+              "1/2",
+              "12"
+            ],
+            [
+              "1",
+              "6"
+            ],
+            [
+              "2",
+              "3"
+            ]
+          ],
+          "result": "\\text{Yes},\\quad 3\\ \\text{positions}"
+        }
+      ],
+      "source": "b26",
+      "mode": "roots"
+    },
+    "eph-ws06-bex01": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "2*a + b + 10",
+            "-a - 2*b - 77"
+          ],
+          "unknowns": [
+            "a",
+            "b"
+          ],
+          "values": {
+            "a": "19",
+            "b": "-48"
+          },
+          "result": "a=19,\\quad b=-48",
+          "polynomial": "5*x**3 - 30*x**2 + 64*x - 48",
+          "originalPolynomial": "a*x + b + 5*x*(x - 3)**2"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "5*x**3 - 30*x**2 + 64*x - 48",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 2",
+                1
+              ],
+              [
+                "5*x**2 - 20*x + 24",
+                1
+              ]
+            ]
+          },
+          "claim": "atleast_irrational",
+          "answer": false,
+          "counts": {
+            "rational": 1,
+            "real": 1,
+            "irrational": 0,
+            "integer": 1
+          },
+          "result": "\\text{Disagree}",
+          "checkResult": "\\text{Disagree},\\quad N_{\\rm real}=1"
+        }
+      ],
+      "source": "bex01",
+      "mode": "roots"
+    },
+    "eph-ws06-bpr01": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "9*a + b - 108",
+            "3*a + b - 42"
+          ],
+          "unknowns": [
+            "a",
+            "b"
+          ],
+          "values": {
+            "a": "11",
+            "b": "9"
+          },
+          "result": "a=11,\\quad b=9",
+          "polynomial": "4*x**3 + 11*x**2 + 9",
+          "originalPolynomial": "b + x**2*(a + 4*x)"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "4*x**3 + 11*x**2 + 9",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x + 3",
+                1
+              ],
+              [
+                "4*x**2 - x + 3",
+                1
+              ]
+            ]
+          },
+          "claim": "two_irrational",
+          "answer": false,
+          "counts": {
+            "rational": 1,
+            "real": 1,
+            "irrational": 0,
+            "integer": 1
+          },
+          "result": "\\text{Disagree}",
+          "checkResult": "\\text{Disagree},\\quad N_{\\rm real}=1"
+        }
+      ],
+      "source": "bpr01",
+      "mode": "roots"
+    },
+    "eph-ws06-bex02": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "-3*a + p",
+            "5*a - 3*b - 19",
+            "3*a + 5*b + q",
+            "3*b + 9",
+            "r"
+          ],
+          "unknowns": [
+            "a",
+            "b",
+            "p",
+            "q",
+            "r"
+          ],
+          "values": {
+            "a": "2",
+            "b": "-3",
+            "p": "6",
+            "q": "9",
+            "r": "0"
+          },
+          "result": "Q(x)=2 x - 3",
+          "identity": {
+            "left": "p*x**4 + q*x**2 + r - 19*x**3 + 9*x",
+            "right": "(a*x + b)*(3*x**3 - 5*x**2 - 3*x)"
+          },
+          "quotient": "2*x - 3",
+          "function": "g"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "6*x**4 - 19*x**3 + 9*x**2 + 9*x",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x",
+                1
+              ],
+              [
+                "2*x - 3",
+                1
+              ],
+              [
+                "3*x**2 - 5*x - 3",
+                1
+              ]
+            ]
+          },
+          "claim": "count_rational",
+          "answer": 2,
+          "counts": {
+            "rational": 2,
+            "real": 4,
+            "irrational": 2,
+            "integer": 1
+          },
+          "result": "2",
+          "function": "g"
+        }
+      ],
+      "source": "bex02",
+      "mode": "identity"
+    },
+    "eph-ws06-bpr02": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "2 - u",
+            "a + 8*u - v",
+            "-10*u + 8*v - 4",
+            "b - 10*v",
+            "c"
+          ],
+          "unknowns": [
+            "a",
+            "b",
+            "c",
+            "u",
+            "v"
+          ],
+          "values": {
+            "a": "-13",
+            "b": "30",
+            "c": "0",
+            "u": "2",
+            "v": "3"
+          },
+          "result": "Q(x)=2 x + 3",
+          "identity": {
+            "left": "a*x**3 + b*x + c + 2*x**4 - 4*x**2",
+            "right": "(u*x + v)*(x**3 - 8*x**2 + 10*x)"
+          },
+          "quotient": "2*x + 3"
+        },
+        {
+          "kind": "roots",
+          "polynomial": "2*x**4 - 13*x**3 - 4*x**2 + 30*x",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x",
+                1
+              ],
+              [
+                "2*x + 3",
+                1
+              ],
+              [
+                "x**2 - 8*x + 10",
+                1
+              ]
+            ]
+          },
+          "claim": "count_rational",
+          "answer": 2,
+          "counts": {
+            "rational": 2,
+            "real": 4,
+            "irrational": 2,
+            "integer": 1
+          },
+          "result": "2"
+        }
+      ],
+      "source": "bpr02",
+      "mode": "identity"
+    },
+    "eph-ws06-key01": {
+      "tasks": [
+        {
+          "kind": "expression",
+          "expression": "3*x**2 + 5*x - 1",
+          "resultExpression": "3*x**2 + 5*x - 1",
+          "result": "3 x^{2} + 5 x - 1"
+        }
+      ],
+      "source": "key01",
+      "mode": "operations"
+    },
+    "eph-ws06-key02": {
+      "tasks": [
+        {
+          "kind": "expression",
+          "expression": "4*x**3 + 6*x**2 - 13*x - 16",
+          "resultExpression": "4*x**3 + 6*x**2 - 13*x - 16",
+          "result": "4 x^{3} + 6 x^{2} - 13 x - 16"
+        }
+      ],
+      "source": "key02",
+      "mode": "operations"
+    },
+    "eph-ws06-key03": {
+      "tasks": [
+        {
+          "kind": "expression",
+          "expression": "(x + 2)*(x**2 - 3*x + 4)",
+          "resultExpression": "x**3 - x**2 - 2*x + 8",
+          "result": "x^{3} - x^{2} - 2 x + 8"
+        }
+      ],
+      "source": "key03",
+      "mode": "operations"
+    },
+    "eph-ws06-key04": {
+      "tasks": [
+        {
+          "kind": "expression",
+          "expression": "(2*x + 6)*(4*x**2 - 5*x + 3)",
+          "resultExpression": "8*x**3 + 14*x**2 - 24*x + 18",
+          "result": "8 x^{3} + 14 x^{2} - 24 x + 18"
+        }
+      ],
+      "source": "key04",
+      "mode": "operations"
+    },
+    "eph-ws06-key05": {
+      "tasks": [
+        {
+          "kind": "division",
+          "dividend": "2*x**3 - 7*x**2 + 5*x - 2",
+          "divisor": "x - 2",
+          "quotient": "2*x**2 - 3*x - 1",
+          "remainder": "-4",
+          "result": "Q(x)=2 x^{2} - 3 x - 1,\\quad R(x)=-4"
+        }
+      ],
+      "source": "key05",
+      "mode": "division"
+    },
+    "eph-ws06-key06": {
+      "tasks": [
+        {
+          "kind": "division",
+          "dividend": "x**3 + 8*x**2 - 8",
+          "divisor": "x + 1",
+          "quotient": "x**2 + 7*x - 7",
+          "remainder": "-1",
+          "result": "Q(x)=x^{2} + 7 x - 7,\\quad R(x)=-1"
+        }
+      ],
+      "source": "key06",
+      "mode": "division"
+    },
+    "eph-ws06-key07": {
+      "tasks": [
+        {
+          "kind": "reconstruct",
+          "divisor": "x - 2",
+          "quotient": "2*x**2 - 3*x - 3",
+          "remainder": "-8",
+          "resultExpression": "2*x**3 - 7*x**2 + 3*x - 2",
+          "result": "f(x)=2 x^{3} - 7 x^{2} + 3 x - 2"
+        }
+      ],
+      "source": "key07",
+      "mode": "identity"
+    },
+    "eph-ws06-key08": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "a - b + 4",
+            "4*b - 8"
+          ],
+          "unknowns": [
+            "a",
+            "b"
+          ],
+          "values": {
+            "a": "-2",
+            "b": "2"
+          },
+          "result": "a=-2,\\quad b=2",
+          "identity": {
+            "left": "a*x**2 + x**3 + 4*x - 3",
+            "right": "12*x + (x - 4)*(b*x + x**2) - 3"
+          }
+        }
+      ],
+      "source": "key08",
+      "mode": "identity"
+    },
+    "eph-ws06-key09": {
+      "tasks": [
+        {
+          "kind": "evaluation",
+          "polynomial": "2*x**3 + 3*x**2 - 1",
+          "point": "-3",
+          "resultExpression": "-28",
+          "result": "-28"
+        },
+        {
+          "kind": "evaluation",
+          "polynomial": "2*x**3 + 3*x**2 - 1",
+          "point": "1/2",
+          "resultExpression": "0",
+          "result": "0"
+        }
+      ],
+      "source": "key09",
+      "mode": "theorem"
+    },
+    "eph-ws06-key22": {
+      "tasks": [
+        {
+          "kind": "evaluation",
+          "polynomial": "x**3 - 6*x**2 + 3*x + 14",
+          "point": "3",
+          "resultExpression": "-4",
+          "result": "-4"
+        }
+      ],
+      "source": "key22",
+      "mode": "theorem"
+    },
+    "eph-ws06-key23": {
+      "tasks": [
+        {
+          "kind": "evaluation",
+          "polynomial": "16*x**3 + 6*x**2 - 5*x - 11",
+          "point": "-1/2",
+          "resultExpression": "-9",
+          "result": "-9"
+        }
+      ],
+      "source": "key23",
+      "mode": "theorem"
+    },
+    "eph-ws06-key10": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "-2*k - 10"
+          ],
+          "unknowns": [
+            "k"
+          ],
+          "values": {
+            "k": "-5"
+          },
+          "result": "k=-5",
+          "polynomial": "x**3 + x**2 - 5*x + 3",
+          "originalPolynomial": "k*x + x**3 + x**2 + 3"
+        }
+      ],
+      "source": "key10",
+      "mode": "theorem"
+    },
+    "eph-ws06-key11": {
+      "tasks": [
+        {
+          "kind": "factor_check",
+          "polynomial": "2*x**3 - 7*x**2 - 7*x + 12",
+          "point": "4",
+          "resultExpression": "0",
+          "result": "\\text{Yes},\\quad f(4)=0",
+          "answer": true,
+          "divisor": "x - 4"
+        },
+        {
+          "kind": "factor_check",
+          "polynomial": "2*x**3 - 7*x**2 - 7*x + 12",
+          "point": "-1/2",
+          "resultExpression": "27/2",
+          "result": "\\text{No},\\quad f(- \\frac{1}{2})=\\frac{27}{2}",
+          "answer": false,
+          "divisor": "2*x + 1"
+        },
+        {
+          "kind": "factor_check",
+          "polynomial": "2*x**3 - 7*x**2 - 7*x + 12",
+          "point": "-1",
+          "resultExpression": "10",
+          "result": "\\text{No},\\quad f(-1)=10",
+          "answer": false,
+          "divisor": "x + 1"
+        }
+      ],
+      "source": "key11",
+      "mode": "theorem"
+    },
+    "eph-ws06-key24": {
+      "tasks": [
+        {
+          "kind": "factor_check",
+          "polynomial": "2*x**3 + 7*x**2 - 7*x - 12",
+          "point": "-1/2",
+          "resultExpression": "-7",
+          "result": "\\text{No},\\quad f(- \\frac{1}{2})=-7",
+          "answer": false,
+          "divisor": "2*x + 1"
+        },
+        {
+          "kind": "factor_check",
+          "polynomial": "2*x**3 + 7*x**2 - 7*x - 12",
+          "point": "3/2",
+          "resultExpression": "0",
+          "result": "\\text{Yes},\\quad f(\\frac{3}{2})=0",
+          "answer": true,
+          "divisor": "2*x - 3"
+        }
+      ],
+      "source": "key24",
+      "mode": "theorem"
+    },
+    "eph-ws06-key12": {
+      "tasks": [
+        {
+          "kind": "system",
+          "equations": [
+            "25*k - 400"
+          ],
+          "unknowns": [
+            "k"
+          ],
+          "values": {
+            "k": "16"
+          },
+          "result": "k=16",
+          "polynomial": "3*x**3 + 16*x**2 + x - 20",
+          "originalPolynomial": "k*x**2 + 3*x**3 + x - 20"
+        },
+        {
+          "kind": "factorization",
+          "polynomial": "3*x**3 + 16*x**2 + x - 20",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 1",
+                1
+              ],
+              [
+                "x + 5",
+                1
+              ],
+              [
+                "3*x + 4",
+                1
+              ]
+            ]
+          },
+          "result": "f(x)=(x - 1) (x + 5) (3 x + 4)"
+        }
+      ],
+      "source": "key12",
+      "mode": "theorem"
+    },
+    "eph-ws06-key13": {
+      "tasks": [
+        {
+          "kind": "roots",
+          "polynomial": "4*x**3 + 5*x**2 - 18*x + 9",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 1",
+                1
+              ],
+              [
+                "x + 3",
+                1
+              ],
+              [
+                "4*x - 3",
+                1
+              ]
+            ]
+          },
+          "claim": "all_rational",
+          "answer": true,
+          "counts": {
+            "rational": 3,
+            "real": 3,
+            "irrational": 0,
+            "integer": 2
+          },
+          "result": "\\text{Agree}",
+          "checkResult": "\\text{Agree},\\quad N_{\\rm real}=3"
+        }
+      ],
+      "source": "key13",
+      "mode": "roots"
+    },
+    "eph-ws06-key14": {
+      "tasks": [
+        {
+          "kind": "roots",
+          "polynomial": "x**3 + 2*x**2 - 17*x + 6",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 3",
+                1
+              ],
+              [
+                "x**2 + 5*x - 2",
+                1
+              ]
+            ]
+          },
+          "claim": "count_rational",
+          "answer": 1,
+          "counts": {
+            "rational": 1,
+            "real": 3,
+            "irrational": 2,
+            "integer": 1
+          },
+          "result": "1",
+          "function": "g"
+        }
+      ],
+      "source": "key14",
+      "mode": "roots"
+    },
+    "eph-ws06-key15": {
+      "tasks": [
+        {
+          "kind": "roots",
+          "polynomial": "x**3 - 2*x**2 - x + 14",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x + 2",
+                1
+              ],
+              [
+                "x**2 - 4*x + 7",
+                1
+              ]
+            ]
+          },
+          "claim": "count_real",
+          "answer": 1,
+          "counts": {
+            "rational": 1,
+            "real": 1,
+            "irrational": 0,
+            "integer": 1
+          },
+          "result": "1",
+          "function": "g"
+        }
+      ],
+      "source": "key15",
+      "mode": "roots"
+    },
+    "eph-ws06-key16": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "a**2*b**3",
+            "a**4*b*c**2"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "a",
+                  2
+                ],
+                [
+                  "b",
+                  3
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "b",
+                  1
+                ],
+                [
+                  "c",
+                  2
+                ],
+                [
+                  "a",
+                  4
+                ]
+              ]
+            }
+          ],
+          "hcf": "a**2*b",
+          "lcm": "a**4*b**3*c**2",
+          "result": "H=a^{2} b,\\quad L=a^{4} b^{3} c^{2}"
+        }
+      ],
+      "source": "key16",
+      "mode": "hcf"
+    },
+    "eph-ws06-key17": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "2*x**2*y*z**5",
+            "8*x**3*y**4*z**2",
+            "6*x**4*y**2"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "2",
+              "factors": [
+                [
+                  "y",
+                  1
+                ],
+                [
+                  "x",
+                  2
+                ],
+                [
+                  "z",
+                  5
+                ]
+              ]
+            },
+            {
+              "coefficient": "8",
+              "factors": [
+                [
+                  "z",
+                  2
+                ],
+                [
+                  "x",
+                  3
+                ],
+                [
+                  "y",
+                  4
+                ]
+              ]
+            },
+            {
+              "coefficient": "6",
+              "factors": [
+                [
+                  "y",
+                  2
+                ],
+                [
+                  "x",
+                  4
+                ]
+              ]
+            }
+          ],
+          "hcf": "2*x**2*y",
+          "lcm": "24*x**4*y**4*z**5",
+          "result": "H=2 x^{2} y,\\quad L=24 x^{4} y^{4} z^{5}"
+        }
+      ],
+      "source": "key17",
+      "mode": "hcf"
+    },
+    "eph-ws06-key25": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "a**4*b**3*c**2",
+            "a*c**5"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "c",
+                  2
+                ],
+                [
+                  "b",
+                  3
+                ],
+                [
+                  "a",
+                  4
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "a",
+                  1
+                ],
+                [
+                  "c",
+                  5
+                ]
+              ]
+            }
+          ],
+          "hcf": "a*c**2",
+          "lcm": "a**4*b**3*c**5",
+          "result": "H=a c^{2},\\quad L=a^{4} b^{3} c^{5}"
+        }
+      ],
+      "source": "key25",
+      "mode": "hcf"
+    },
+    "eph-ws06-key18": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 24,
+          "operands": [
+            [
+              "3*x + 6",
+              "x**2 - 2*x - 3"
+            ],
+            [
+              "2*x**2 + 3*x - 2",
+              "x - 3"
+            ]
+          ],
+          "operator": "/",
+          "restrictionPolynomials": [
+            "x**2 - 2*x - 3",
+            "x - 3",
+            "2*x**2 + 3*x - 2"
+          ],
+          "excluded": [
+            "-2",
+            "-1",
+            "1/2",
+            "3"
+          ],
+          "variable": "x",
+          "resultExpression": "3/(2*x**2 + x - 1)",
+          "result": "\\frac{3}{2 x^{2} + x - 1}",
+          "domainTex": "x\\notin\\{-2,-1,\\frac{1}{2},3\\}",
+          "cancelFactor": "x**2 - x - 6"
+        }
+      ],
+      "source": "key18",
+      "mode": "rational"
+    },
+    "eph-ws06-key19": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 28,
+          "operands": [
+            [
+              "2",
+              "x + 2"
+            ],
+            [
+              "6",
+              "x**2 + 7*x + 10"
+            ]
+          ],
+          "operator": "-",
+          "restrictionPolynomials": [
+            "x + 2",
+            "x**2 + 7*x + 10"
+          ],
+          "excluded": [
+            "-5",
+            "-2"
+          ],
+          "variable": "x",
+          "resultExpression": "2/(x + 5)",
+          "result": "\\frac{2}{x + 5}",
+          "domainTex": "x\\notin\\{-5,-2\\}",
+          "cancelFactor": "x + 2"
+        }
+      ],
+      "source": "key19",
+      "mode": "rational"
+    },
+    "eph-ws06-key20": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 34,
+          "operands": [
+            [
+              "2*x - 1",
+              "-3*x**2 + x + 2"
+            ],
+            [
+              "3*x**2 - 10*x - 8",
+              "x - 4"
+            ]
+          ],
+          "operator": "*",
+          "restrictionPolynomials": [
+            "-3*x**2 + x + 2",
+            "x - 4"
+          ],
+          "excluded": [
+            "-2/3",
+            "1",
+            "4"
+          ],
+          "variable": "x",
+          "resultExpression": "(1 - 2*x)/(x - 1)",
+          "result": "\\frac{1 - 2 x}{x - 1}",
+          "domainTex": "x\\notin\\{- \\frac{2}{3},1,4\\}",
+          "cancelFactor": "3*x**2 - 10*x - 8"
+        }
+      ],
+      "source": "key20",
+      "mode": "rational"
+    },
+    "eph-ws06-key21": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 37,
+          "operands": [
+            [
+              "1",
+              "2*x**2 - x - 3"
+            ],
+            [
+              "1",
+              "x**2 + 2*x + 1"
+            ]
+          ],
+          "operator": "+",
+          "restrictionPolynomials": [
+            "2*x**2 - x - 3",
+            "x**2 + 2*x + 1"
+          ],
+          "excluded": [
+            "-1",
+            "3/2"
+          ],
+          "variable": "x",
+          "resultExpression": "(3*x - 2)/(2*x**3 + x**2 - 4*x - 3)",
+          "result": "\\frac{3 x - 2}{2 x^{3} + x^{2} - 4 x - 3}",
+          "domainTex": "x\\notin\\{-1,\\frac{3}{2}\\}",
+          "cancelFactor": "1"
+        }
+      ],
+      "source": "key21",
+      "mode": "rational"
+    },
+    "eph-ws06-m01": {
+      "tasks": [
+        {
+          "kind": "expression",
+          "expression": "(x - 1)*(x**2 - x - 1)",
+          "resultExpression": "x**3 - 2*x**2 + 1",
+          "result": "x^{3} - 2 x^{2} + 1",
+          "options": {
+            "A": "x**3 - 1",
+            "B": "(x - 1)**3",
+            "C": "x**3 - 2*x**2 + 1",
+            "D": "x**3 - 2*x**2 - 2*x - 1"
+          },
+          "optionAnswer": "C"
+        }
+      ],
+      "source": "m01",
+      "mode": "operations"
+    },
+    "eph-ws06-m02": {
+      "tasks": [
+        {
+          "kind": "expression",
+          "expression": "(a - b)*(a**2 - 2*a*b - b**2)",
+          "resultExpression": "a**3 - 3*a**2*b + a*b**2 + b**3",
+          "result": "a^{3} - 3 a^{2} b + a b^{2} + b^{3}",
+          "options": {
+            "A": "(a - b)**3",
+            "B": "a**3 - 3*a**2*b - 3*a*b**2 - b**3",
+            "C": "a**3 - 3*a**2*b - 3*a*b**2 + b**3",
+            "D": "a**3 - 3*a**2*b + a*b**2 + b**3"
+          },
+          "optionAnswer": "D"
+        }
+      ],
+      "source": "m02",
+      "mode": "operations"
+    },
+    "eph-ws06-m03": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 90,
+          "operands": [
+            [
+              "4",
+              "x + 4"
+            ],
+            [
+              "5",
+              "x - 5"
+            ]
+          ],
+          "operator": "-",
+          "restrictionPolynomials": [
+            "x + 4",
+            "x - 5"
+          ],
+          "excluded": [
+            "-4",
+            "5"
+          ],
+          "variable": "x",
+          "resultExpression": "(-x - 40)/(x**2 - x - 20)",
+          "result": "\\frac{- x - 40}{x^{2} - x - 20}",
+          "domainTex": "x\\notin\\{-4,5\\}",
+          "cancelFactor": "1",
+          "options": {
+            "A": "x/((x - 5)*(x + 4))",
+            "B": "x/((5 - x)*(x + 4))",
+            "C": "(x + 40)/((x - 5)*(x + 4))",
+            "D": "(x + 40)/((5 - x)*(x + 4))"
+          },
+          "optionAnswer": "D"
+        }
+      ],
+      "source": "m03",
+      "mode": "rational"
+    },
+    "eph-ws06-m04": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 95,
+          "operands": [
+            [
+              "3",
+              "2 - 5*x"
+            ],
+            [
+              "1",
+              "5*x + 2"
+            ]
+          ],
+          "operator": "-",
+          "restrictionPolynomials": [
+            "2 - 5*x",
+            "5*x + 2"
+          ],
+          "excluded": [
+            "-2/5",
+            "2/5"
+          ],
+          "variable": "x",
+          "resultExpression": "(-20*x - 4)/(25*x**2 - 4)",
+          "result": "\\frac{- 20 x - 4}{25 x^{2} - 4}",
+          "domainTex": "x\\notin\\{- \\frac{2}{5},\\frac{2}{5}\\}",
+          "cancelFactor": "1",
+          "options": {
+            "A": "(4 - 10*x)/(4 - 25*x**2)",
+            "B": "(10*x + 4)/(4 - 25*x**2)",
+            "C": "(4 - 20*x)/(4 - 25*x**2)",
+            "D": "(20*x + 4)/(4 - 25*x**2)"
+          },
+          "optionAnswer": "D"
+        }
+      ],
+      "source": "m04",
+      "mode": "rational"
+    },
+    "eph-ws06-m05": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 100,
+          "operands": [
+            [
+              "4",
+              "7*k + 3"
+            ],
+            [
+              "3",
+              "7*k - 3"
+            ]
+          ],
+          "operator": "-",
+          "restrictionPolynomials": [
+            "7*k + 3",
+            "7*k - 3"
+          ],
+          "excluded": [
+            "-3/7",
+            "3/7"
+          ],
+          "variable": "k",
+          "resultExpression": "(7*k - 21)/(49*k**2 - 9)",
+          "result": "\\frac{7 k - 21}{49 k^{2} - 9}",
+          "domainTex": "k\\notin\\{- \\frac{3}{7},\\frac{3}{7}\\}",
+          "cancelFactor": "1",
+          "options": {
+            "A": "(49*k - 3)/(49*k**2 - 9)",
+            "B": "(7*k - 21)/(49*k**2 - 9)",
+            "C": "(7*k - 9)/(49*k**2 - 9)",
+            "D": "1/(7*k + 3)"
+          },
+          "optionAnswer": "B"
+        }
+      ],
+      "source": "m05",
+      "mode": "rational"
+    },
+    "eph-ws06-m06": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 105,
+          "operands": [
+            [
+              "2",
+              "1 - x"
+            ],
+            [
+              "x - 2",
+              "(x - 1)**2"
+            ]
+          ],
+          "operator": "+",
+          "restrictionPolynomials": [
+            "1 - x",
+            "(x - 1)**2"
+          ],
+          "excluded": [
+            "1"
+          ],
+          "variable": "x",
+          "resultExpression": "-x/(x**2 - 2*x + 1)",
+          "result": "- \\frac{x}{x^{2} - 2 x + 1}",
+          "domainTex": "x\\notin\\{1\\}",
+          "cancelFactor": "1",
+          "options": {
+            "A": "-x/(1 - x)**2",
+            "B": "x/(1 - x)**2",
+            "C": "(-x - 4)/(1 - x)**2",
+            "D": "(4 - 3*x)/(1 - x)**2"
+          },
+          "optionAnswer": "A"
+        }
+      ],
+      "source": "m06",
+      "mode": "rational"
+    },
+    "eph-ws06-m07": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 110,
+          "operands": [
+            [
+              "1 - x",
+              "(2*x - 3)**2"
+            ],
+            [
+              "1",
+              "3 - 2*x"
+            ]
+          ],
+          "operator": "-",
+          "restrictionPolynomials": [
+            "(2*x - 3)**2",
+            "3 - 2*x"
+          ],
+          "excluded": [
+            "3/2"
+          ],
+          "variable": "x",
+          "resultExpression": "(x - 2)/(4*x**2 - 12*x + 9)",
+          "result": "\\frac{x - 2}{4 x^{2} - 12 x + 9}",
+          "domainTex": "x\\notin\\{\\frac{3}{2}\\}",
+          "cancelFactor": "1",
+          "options": {
+            "A": "(-3*x - 2)/(3 - 2*x)**2",
+            "B": "(2 - x)/(3 - 2*x)**2",
+            "C": "(x - 2)/(3 - 2*x)**2",
+            "D": "(x + 4)/(3 - 2*x)**2"
+          },
+          "optionAnswer": "C"
+        }
+      ],
+      "source": "m07",
+      "mode": "rational"
+    },
+    "eph-ws06-m08": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 115,
+          "operands": [
+            [
+              "9",
+              "x**2 - x - 20"
+            ],
+            [
+              "1",
+              "x - 5"
+            ]
+          ],
+          "operator": "-",
+          "restrictionPolynomials": [
+            "x**2 - x - 20",
+            "x - 5"
+          ],
+          "excluded": [
+            "-4",
+            "5"
+          ],
+          "variable": "x",
+          "resultExpression": "-1/(x + 4)",
+          "result": "- \\frac{1}{x + 4}",
+          "domainTex": "x\\notin\\{-4,5\\}",
+          "cancelFactor": "x - 5",
+          "options": {
+            "A": "-1/(x + 4)",
+            "B": "1/(x + 4)",
+            "C": "(14 - x)/((x - 5)*(x + 4))",
+            "D": "(x + 14)/((x - 5)*(x + 4))"
+          },
+          "optionAnswer": "A"
+        }
+      ],
+      "source": "m08",
+      "mode": "rational"
+    },
+    "eph-ws06-m09": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 120,
+          "operands": [
+            [
+              "1",
+              "x**2 - x - 2"
+            ],
+            [
+              "1",
+              "x**2 + 2*x + 1"
+            ]
+          ],
+          "operator": "-",
+          "restrictionPolynomials": [
+            "x**2 - x - 2",
+            "x**2 + 2*x + 1"
+          ],
+          "excluded": [
+            "-1",
+            "2"
+          ],
+          "variable": "x",
+          "resultExpression": "3/(x**3 - 3*x - 2)",
+          "result": "\\frac{3}{x^{3} - 3 x - 2}",
+          "domainTex": "x\\notin\\{-1,2\\}",
+          "cancelFactor": "1",
+          "options": {
+            "A": "1/((x - 2)*(x + 1))",
+            "B": "-3/((x - 2)*(x + 1)**2)",
+            "C": "3/((x - 2)*(x + 1)**2)",
+            "D": "(2*x - 1)/((x - 2)*(x + 1)**2)"
+          },
+          "optionAnswer": "C"
+        }
+      ],
+      "source": "m09",
+      "mode": "rational"
+    },
+    "eph-ws06-m10": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 125,
+          "operands": [
+            [
+              "2 - x",
+              "(x - 2)*(x - 1)"
+            ],
+            [
+              "x - 2",
+              "x + 1"
+            ]
+          ],
+          "operator": "+",
+          "restrictionPolynomials": [
+            "(x - 2)*(x - 1)",
+            "x + 1"
+          ],
+          "excluded": [
+            "-1",
+            "1",
+            "2"
+          ],
+          "variable": "x",
+          "resultExpression": "(x**2 - 4*x + 1)/(x**2 - 1)",
+          "result": "\\frac{x^{2} - 4 x + 1}{x^{2} - 1}",
+          "domainTex": "x\\notin\\{-1,1,2\\}",
+          "cancelFactor": "x - 2",
+          "options": {
+            "A": "(x - 3)/(x - 1)",
+            "B": "(x - 1)/(x + 1)",
+            "C": "(x**2 - 2*x + 3)/(x**2 - 1)",
+            "D": "(x**2 - 4*x + 1)/(x**2 - 1)"
+          },
+          "optionAnswer": "D"
+        }
+      ],
+      "source": "m10",
+      "mode": "rational"
+    },
+    "eph-ws06-m11": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 130,
+          "operands": [
+            [
+              "x - 3",
+              "-x**2 + x + 6"
+            ],
+            [
+              "3 - x",
+              "x + 3"
+            ]
+          ],
+          "operator": "-",
+          "restrictionPolynomials": [
+            "-x**2 + x + 6",
+            "x + 3"
+          ],
+          "excluded": [
+            "-3",
+            "-2",
+            "3"
+          ],
+          "variable": "x",
+          "resultExpression": "(x**2 - 2*x - 9)/(x**2 + 5*x + 6)",
+          "result": "\\frac{x^{2} - 2 x - 9}{x^{2} + 5 x + 6}",
+          "domainTex": "x\\notin\\{-3,-2,3\\}",
+          "cancelFactor": "x - 3",
+          "options": {
+            "A": "(x**2 - 3)/((x + 2)*(x + 3))",
+            "B": "(x**2 - 2*x - 9)/((x + 2)*(x + 3))",
+            "C": "(x - 3)**2/((x - 2)*(x + 3))",
+            "D": "(x - 3)*(x - 1)/((x + 2)*(x + 3))"
+          },
+          "optionAnswer": "B"
+        }
+      ],
+      "source": "m11",
+      "mode": "rational"
+    },
+    "eph-ws06-m12": {
+      "tasks": [
+        {
+          "kind": "evaluation",
+          "polynomial": "x**3 + 2*x**2 - x + 5",
+          "point": "-3",
+          "resultExpression": "-1",
+          "result": "-1",
+          "options": {
+            "A": "-7",
+            "B": "-1",
+            "C": "11",
+            "D": "47"
+          },
+          "optionAnswer": "B"
+        }
+      ],
+      "source": "m12",
+      "mode": "theorem"
+    },
+    "eph-ws06-m13": {
+      "tasks": [
+        {
+          "kind": "evaluation",
+          "polynomial": "x**4 - 2*x**3 + 3*x**2 - 2*x + 1",
+          "point": "2",
+          "resultExpression": "9",
+          "result": "9",
+          "options": {
+            "A": "9",
+            "B": "17",
+            "C": "41",
+            "D": "49"
+          },
+          "optionAnswer": "A"
+        }
+      ],
+      "source": "m13",
+      "mode": "theorem"
+    },
+    "eph-ws06-m14": {
+      "tasks": [
+        {
+          "kind": "parameter",
+          "polynomial": "k*x + x**3 + 5*x**2 - 24",
+          "divisor": "x - 2",
+          "point": "2",
+          "remainder": "0",
+          "condition": "2*k + 4",
+          "parameter": "k",
+          "nonzero": false,
+          "value": "-2",
+          "resultExpression": "-2",
+          "result": "k=-2",
+          "options": {
+            "A": "-6",
+            "B": "-2",
+            "C": "18",
+            "D": "26"
+          },
+          "optionAnswer": "B"
+        }
+      ],
+      "source": "m14",
+      "mode": "theorem"
+    },
+    "eph-ws06-m15": {
+      "tasks": [
+        {
+          "kind": "parameter",
+          "polynomial": "k*x**3 + x**4 + 2*x - 16",
+          "divisor": "k + x",
+          "point": "-k",
+          "remainder": "0",
+          "condition": "-2*k - 16",
+          "parameter": "k",
+          "nonzero": false,
+          "value": "-8",
+          "resultExpression": "-8",
+          "result": "k=-8",
+          "options": {
+            "A": "-8",
+            "B": "2",
+            "C": "4",
+            "D": "8"
+          },
+          "optionAnswer": "A"
+        }
+      ],
+      "source": "m15",
+      "mode": "theorem"
+    },
+    "eph-ws06-m16": {
+      "tasks": [
+        {
+          "kind": "parameter",
+          "polynomial": "-k*x**2 - 4*k*x + 3*k + x**3",
+          "divisor": "-k + x",
+          "point": "k",
+          "remainder": "k",
+          "condition": "-4*k**2 + 2*k",
+          "parameter": "k",
+          "nonzero": true,
+          "value": "1/2",
+          "resultExpression": "1/2",
+          "result": "k=\\frac{1}{2}",
+          "options": {
+            "A": "-2",
+            "B": "-1/2",
+            "C": "1/2",
+            "D": "2"
+          },
+          "optionAnswer": "C"
+        }
+      ],
+      "source": "m16",
+      "mode": "theorem"
+    },
+    "eph-ws06-m17": {
+      "tasks": [
+        {
+          "kind": "parameter",
+          "polynomial": "k*x**3 + 2*k*x - 3*k + 2*x**4",
+          "divisor": "k + 2*x",
+          "point": "-k/2",
+          "remainder": "2*k",
+          "condition": "-k**2 - 5*k",
+          "parameter": "k",
+          "nonzero": true,
+          "value": "-5",
+          "resultExpression": "-5",
+          "result": "k=-5",
+          "options": {
+            "A": "-5",
+            "B": "-1",
+            "C": "1",
+            "D": "5"
+          },
+          "optionAnswer": "A"
+        }
+      ],
+      "source": "m17",
+      "mode": "theorem"
+    },
+    "eph-ws06-m18": {
+      "tasks": [
+        {
+          "kind": "conditional_evaluation",
+          "polynomial": "k + x**3 - 3*x**2",
+          "knownPoint": "-2",
+          "knownValue": "0",
+          "substitutions": {
+            "k": "20"
+          },
+          "point": "2",
+          "resultExpression": "16",
+          "result": "16",
+          "options": {
+            "A": "-24",
+            "B": "0",
+            "C": "16",
+            "D": "20"
+          },
+          "optionAnswer": "C"
+        }
+      ],
+      "source": "m18",
+      "mode": "theorem"
+    },
+    "eph-ws06-m19": {
+      "tasks": [
+        {
+          "kind": "conditional_evaluation",
+          "polynomial": "k*x**3 + 2*x**4 - 1",
+          "knownPoint": "1",
+          "knownValue": "0",
+          "substitutions": {
+            "k": "-1"
+          },
+          "point": "-1",
+          "resultExpression": "2",
+          "result": "2",
+          "options": {
+            "A": "-2",
+            "B": "-1",
+            "C": "0",
+            "D": "2"
+          },
+          "optionAnswer": "D",
+          "function": "g"
+        }
+      ],
+      "source": "m19",
+      "mode": "theorem"
+    },
+    "eph-ws06-m20": {
+      "tasks": [
+        {
+          "kind": "conditional_evaluation",
+          "polynomial": "a*x**3 + 3*a*x**2 - 8",
+          "knownPoint": "-1",
+          "knownValue": "0",
+          "substitutions": {
+            "a": "4"
+          },
+          "point": "1",
+          "resultExpression": "8",
+          "result": "8",
+          "options": {
+            "A": "-24",
+            "B": "0",
+            "C": "4",
+            "D": "8"
+          },
+          "optionAnswer": "D",
+          "function": "h"
+        }
+      ],
+      "source": "m20",
+      "mode": "theorem"
+    },
+    "eph-ws06-m21": {
+      "tasks": [
+        {
+          "kind": "conditional_evaluation",
+          "polynomial": "c*x**4 - 4*c + 15*x**2",
+          "knownPoint": "2",
+          "knownValue": "0",
+          "substitutions": {
+            "c": "-5"
+          },
+          "point": "-2",
+          "resultExpression": "0",
+          "result": "0",
+          "options": {
+            "A": "-5",
+            "B": "0",
+            "C": "96",
+            "D": "120"
+          },
+          "optionAnswer": "B",
+          "function": "g"
+        }
+      ],
+      "source": "m21",
+      "mode": "theorem"
+    },
+    "eph-ws06-m22": {
+      "tasks": [
+        {
+          "kind": "conditional_evaluation",
+          "polynomial": "k - 2*x**2 + 9*x",
+          "knownPoint": "6",
+          "knownValue": "0",
+          "substitutions": {
+            "k": "18"
+          },
+          "point": "-1/2",
+          "resultExpression": "13",
+          "result": "13",
+          "options": {
+            "A": "-22",
+            "B": "-13",
+            "C": "13",
+            "D": "22"
+          },
+          "optionAnswer": "C"
+        }
+      ],
+      "source": "m22",
+      "mode": "theorem"
+    },
+    "eph-ws06-m23": {
+      "tasks": [
+        {
+          "kind": "conditional_evaluation",
+          "polynomial": "-a*x**2 + 2*x**3 - 3",
+          "knownPoint": "-1/2",
+          "knownValue": "0",
+          "substitutions": {
+            "a": "-13"
+          },
+          "point": "1",
+          "resultExpression": "12",
+          "result": "12",
+          "options": {
+            "A": "-13",
+            "B": "6",
+            "C": "8",
+            "D": "12"
+          },
+          "optionAnswer": "D",
+          "function": "g"
+        }
+      ],
+      "source": "m23",
+      "mode": "theorem"
+    },
+    "eph-ws06-m24": {
+      "tasks": [
+        {
+          "kind": "conditional_evaluation",
+          "polynomial": "k + x**23 - 4*x",
+          "knownPoint": "1",
+          "knownValue": "0",
+          "substitutions": {
+            "k": "3"
+          },
+          "point": "-1",
+          "resultExpression": "6",
+          "result": "6",
+          "options": {
+            "A": "-6",
+            "B": "3",
+            "C": "6",
+            "D": "8"
+          },
+          "optionAnswer": "C",
+          "function": "p"
+        }
+      ],
+      "source": "m24",
+      "mode": "theorem"
+    },
+    "eph-ws06-m25": {
+      "tasks": [
+        {
+          "kind": "conditional_evaluation",
+          "polynomial": "k + x**32 - 5*x**21",
+          "knownPoint": "-1",
+          "knownValue": "0",
+          "substitutions": {
+            "k": "-6"
+          },
+          "point": "1",
+          "resultExpression": "-10",
+          "result": "-10",
+          "options": {
+            "A": "-10",
+            "B": "-6",
+            "C": "-3",
+            "D": "2"
+          },
+          "optionAnswer": "A",
+          "function": "g"
+        }
+      ],
+      "source": "m25",
+      "mode": "theorem"
+    },
+    "eph-ws06-m26": {
+      "tasks": [
+        {
+          "kind": "conditional_evaluation",
+          "polynomial": "k*x**2 + 3*x - 2",
+          "knownPoint": "2",
+          "knownValue": "0",
+          "substitutions": {
+            "k": "-1"
+          },
+          "point": "-k",
+          "resultExpression": "0",
+          "result": "0",
+          "options": {
+            "A": "-6",
+            "B": "-3",
+            "C": "0",
+            "D": "3"
+          },
+          "optionAnswer": "C",
+          "function": "h"
+        }
+      ],
+      "source": "m26",
+      "mode": "theorem"
+    },
+    "eph-ws06-m27": {
+      "tasks": [
+        {
+          "kind": "conditional_evaluation",
+          "polynomial": "a*x + 3*x**2 - 1",
+          "knownPoint": "1/3",
+          "knownValue": "0",
+          "substitutions": {
+            "a": "2"
+          },
+          "point": "a",
+          "resultExpression": "15",
+          "result": "15",
+          "options": {
+            "A": "-9",
+            "B": "7",
+            "C": "15",
+            "D": "63"
+          },
+          "optionAnswer": "C"
+        }
+      ],
+      "source": "m27",
+      "mode": "theorem"
+    },
+    "eph-ws06-m28": {
+      "tasks": [
+        {
+          "kind": "conditional_evaluation",
+          "polynomial": "m*x**5 + n + x**4",
+          "knownPoint": "-1",
+          "knownValue": "0",
+          "substitutions": {
+            "n": "m - 1"
+          },
+          "point": "1",
+          "resultExpression": "2*m",
+          "result": "2 m",
+          "options": {
+            "A": "0",
+            "B": "2",
+            "C": "2*m",
+            "D": "-2*m"
+          },
+          "optionAnswer": "C",
+          "function": "h"
+        }
+      ],
+      "source": "m28",
+      "mode": "theorem"
+    },
+    "eph-ws06-m29": {
+      "tasks": [
+        {
+          "kind": "conditional_evaluation",
+          "polynomial": "a*x**5 + b + x**10",
+          "knownPoint": "1",
+          "knownValue": "0",
+          "substitutions": {
+            "a": "-b - 1"
+          },
+          "point": "-1",
+          "resultExpression": "2*b + 2",
+          "result": "2 b + 2",
+          "options": {
+            "A": "0",
+            "B": "2*b",
+            "C": "2*b + 2",
+            "D": "-2*b - 2"
+          },
+          "optionAnswer": "C"
+        }
+      ],
+      "source": "m29",
+      "mode": "theorem"
+    },
+    "eph-ws06-m30": {
+      "tasks": [
+        {
+          "kind": "conditional_evaluation",
+          "polynomial": "a*x**3 + b*x - 2",
+          "knownPoint": "3",
+          "knownValue": "0",
+          "substitutions": {
+            "b": "2/3 - 9*a"
+          },
+          "point": "-3",
+          "resultExpression": "-4",
+          "result": "-4",
+          "options": {
+            "A": "-4",
+            "B": "0",
+            "C": "2",
+            "D": "4"
+          },
+          "optionAnswer": "A"
+        }
+      ],
+      "source": "m30",
+      "mode": "theorem"
+    },
+    "eph-ws06-m31": {
+      "tasks": [
+        {
+          "kind": "conditional_evaluation",
+          "polynomial": "a*x**6 + b + 8*x**3",
+          "knownPoint": "-1/2",
+          "knownValue": "0",
+          "substitutions": {
+            "b": "1 - a/64"
+          },
+          "point": "1/2",
+          "resultExpression": "2",
+          "result": "2",
+          "options": {
+            "A": "-2",
+            "B": "-1",
+            "C": "1",
+            "D": "2"
+          },
+          "optionAnswer": "D",
+          "function": "g"
+        }
+      ],
+      "source": "m31",
+      "mode": "theorem"
+    },
+    "eph-ws06-m32": {
+      "tasks": [
+        {
+          "kind": "conditional_evaluation",
+          "polynomial": "-p*x - q + x**2",
+          "knownPoint": "-p",
+          "knownValue": "0",
+          "substitutions": {
+            "q": "2*p**2"
+          },
+          "point": "p",
+          "resultExpression": "-2*p**2",
+          "result": "- 2 p^{2}",
+          "options": {
+            "A": "-2*p**2",
+            "B": "0",
+            "C": "p**2",
+            "D": "2*p**2"
+          },
+          "optionAnswer": "A",
+          "function": "g"
+        }
+      ],
+      "source": "m32",
+      "mode": "theorem"
+    },
+    "eph-ws06-m33": {
+      "tasks": [
+        {
+          "kind": "conditional_evaluation",
+          "polynomial": "3*a*x + b + x**2",
+          "knownPoint": "-2*a",
+          "knownValue": "0",
+          "substitutions": {
+            "b": "2*a**2"
+          },
+          "point": "2*a",
+          "resultExpression": "12*a**2",
+          "result": "12 a^{2}",
+          "options": {
+            "A": "-2*a**2",
+            "B": "2*a**2",
+            "C": "8*a**2",
+            "D": "12*a**2"
+          },
+          "optionAnswer": "D",
+          "function": "p"
+        }
+      ],
+      "source": "m33",
+      "mode": "theorem"
+    },
+    "eph-ws06-m34": {
+      "tasks": [
+        {
+          "kind": "parameter_division",
+          "polynomial": "x**3 - 5*x - 12",
+          "divisor": "k + x**2 + 3*x",
+          "parameter": "k",
+          "value": "4",
+          "resultExpression": "4",
+          "result": "k=4",
+          "options": {
+            "A": "-4",
+            "B": "-3",
+            "C": "3",
+            "D": "4"
+          },
+          "optionAnswer": "D"
+        }
+      ],
+      "source": "m34",
+      "mode": "division"
+    },
+    "eph-ws06-m35": {
+      "tasks": [
+        {
+          "kind": "parameter_division",
+          "polynomial": "2*x**3 - 11*x**2 + 3",
+          "divisor": "m*x + x**2 + 3",
+          "parameter": "m",
+          "value": "-6",
+          "resultExpression": "-6",
+          "result": "m=-6",
+          "options": {
+            "A": "-6",
+            "B": "-2",
+            "C": "2",
+            "D": "6"
+          },
+          "optionAnswer": "A"
+        }
+      ],
+      "source": "m35",
+      "mode": "division"
+    },
+    "eph-ws06-m36": {
+      "tasks": [
+        {
+          "kind": "factorization",
+          "polynomial": "x**3 - 3*x**2 - 6*x + 8",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 4",
+                1
+              ],
+              [
+                "x - 1",
+                1
+              ],
+              [
+                "x + 2",
+                1
+              ]
+            ]
+          },
+          "resultExpression": "x**3 - 3*x**2 - 6*x + 8",
+          "result": "(x - 4) (x - 1) (x + 2)",
+          "options": {
+            "A": "(x - 1)*(x + 2)*(x + 4)",
+            "B": "(x - 4)*(x - 1)*(x + 2)",
+            "C": "(x - 2)*(x - 1)*(x + 2)",
+            "D": "(x - 1)*(x + 2)**2"
+          },
+          "optionAnswer": "B"
+        }
+      ],
+      "source": "m36",
+      "mode": "roots"
+    },
+    "eph-ws06-m37": {
+      "tasks": [
+        {
+          "kind": "factorization",
+          "polynomial": "x**3 - x**2 - 24*x - 36",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 6",
+                1
+              ],
+              [
+                "x + 2",
+                1
+              ],
+              [
+                "x + 3",
+                1
+              ]
+            ]
+          },
+          "resultExpression": "x**3 - x**2 - 24*x - 36",
+          "result": "(x - 6) (x + 2) (x + 3)",
+          "options": {
+            "A": "(x - 6)*(x - 2)*(x + 3)",
+            "B": "(x - 6)*(x + 2)*(x + 3)",
+            "C": "(x - 14)*(x - 6)*(x + 3)",
+            "D": "(x - 6)*(x + 3)*(x + 14)"
+          },
+          "optionAnswer": "B"
+        }
+      ],
+      "source": "m37",
+      "mode": "roots"
+    },
+    "eph-ws06-m38": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "a*b**3*c**2",
+            "b*c**3"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "a",
+                  1
+                ],
+                [
+                  "c",
+                  2
+                ],
+                [
+                  "b",
+                  3
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "b",
+                  1
+                ],
+                [
+                  "c",
+                  3
+                ]
+              ]
+            }
+          ],
+          "hcf": "b*c**2",
+          "lcm": "a*b**3*c**3",
+          "result": "a b^{3} c^{3}",
+          "target": "lcm",
+          "resultExpression": "a*b**3*c**3",
+          "options": {
+            "A": "a*b*c",
+            "B": "b*c**2",
+            "C": "a*b**4*c**5",
+            "D": "a*b**3*c**3"
+          },
+          "optionAnswer": "D"
+        }
+      ],
+      "source": "m38",
+      "mode": "hcf"
+    },
+    "eph-ws06-m39": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "12*x**3*y**2*z",
+            "8*x*y**3*z**2"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "12",
+              "factors": [
+                [
+                  "z",
+                  1
+                ],
+                [
+                  "y",
+                  2
+                ],
+                [
+                  "x",
+                  3
+                ]
+              ]
+            },
+            {
+              "coefficient": "8",
+              "factors": [
+                [
+                  "x",
+                  1
+                ],
+                [
+                  "z",
+                  2
+                ],
+                [
+                  "y",
+                  3
+                ]
+              ]
+            }
+          ],
+          "hcf": "4*x*y**2*z",
+          "lcm": "24*x**3*y**3*z**2",
+          "result": "24 x^{3} y^{3} z^{2}",
+          "target": "lcm",
+          "resultExpression": "24*x**3*y**3*z**2",
+          "options": {
+            "A": "4*x*y*z",
+            "B": "4*x*y**2*z",
+            "C": "24*x**3*y**3*z**2",
+            "D": "48*x**4*y**5*z**3"
+          },
+          "optionAnswer": "C"
+        }
+      ],
+      "source": "m39",
+      "mode": "hcf"
+    },
+    "eph-ws06-m40": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "a*(a + 1)**3*(a + 2)",
+            "(a + 1)*(a + 2)**2"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "a",
+                  1
+                ],
+                [
+                  "a + 2",
+                  1
+                ],
+                [
+                  "a + 1",
+                  3
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "a + 1",
+                  1
+                ],
+                [
+                  "a + 2",
+                  2
+                ]
+              ]
+            }
+          ],
+          "hcf": "a**2 + 3*a + 2",
+          "lcm": "a**6 + 7*a**5 + 19*a**4 + 25*a**3 + 16*a**2 + 4*a",
+          "result": "(a + 1) (a + 2)",
+          "target": "hcf",
+          "resultExpression": "a**2 + 3*a + 2",
+          "options": {
+            "A": "(a + 1)*(a + 2)",
+            "B": "a*(a + 1)*(a + 2)",
+            "C": "(a + 1)**3*(a + 2)**2",
+            "D": "a*(a + 1)**3*(a + 2)**2"
+          },
+          "optionAnswer": "A"
+        }
+      ],
+      "source": "m40",
+      "mode": "hcf"
+    },
+    "eph-ws06-m41": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "18*x**2*y*z",
+            "90*x*z**2"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "18",
+              "factors": [
+                [
+                  "y",
+                  1
+                ],
+                [
+                  "z",
+                  1
+                ],
+                [
+                  "x",
+                  2
+                ]
+              ]
+            },
+            {
+              "coefficient": "90",
+              "factors": [
+                [
+                  "x",
+                  1
+                ],
+                [
+                  "z",
+                  2
+                ]
+              ]
+            }
+          ],
+          "hcf": "18*x*z",
+          "lcm": "90*x**2*y*z**2",
+          "result": "18 x z",
+          "target": "hcf",
+          "resultExpression": "18*x*z",
+          "options": {
+            "A": "9*x*y*z",
+            "B": "18*x*z",
+            "C": "90*x**2*y*z**2",
+            "D": "180*x**3*y*z**3"
+          },
+          "optionAnswer": "B"
+        }
+      ],
+      "source": "m41",
+      "mode": "hcf"
+    },
+    "eph-ws06-m42": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "2*a*b**3",
+            "9*b",
+            "6*a*b**4"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "2",
+              "factors": [
+                [
+                  "a",
+                  1
+                ],
+                [
+                  "b",
+                  3
+                ]
+              ]
+            },
+            {
+              "coefficient": "9",
+              "factors": [
+                [
+                  "b",
+                  1
+                ]
+              ]
+            },
+            {
+              "coefficient": "6",
+              "factors": [
+                [
+                  "a",
+                  1
+                ],
+                [
+                  "b",
+                  4
+                ]
+              ]
+            }
+          ],
+          "hcf": "b",
+          "lcm": "18*a*b**4",
+          "result": "b",
+          "target": "hcf",
+          "resultExpression": "b",
+          "options": {
+            "A": "b",
+            "B": "a*b",
+            "C": "18*a*b**4",
+            "D": "18*a**2*b**8"
+          },
+          "optionAnswer": "A"
+        }
+      ],
+      "source": "m42",
+      "mode": "hcf"
+    },
+    "eph-ws06-m43": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "4*p*r**3",
+            "10*p**4*q**2*r",
+            "6*p**3*r**3"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "4",
+              "factors": [
+                [
+                  "p",
+                  1
+                ],
+                [
+                  "r",
+                  3
+                ]
+              ]
+            },
+            {
+              "coefficient": "10",
+              "factors": [
+                [
+                  "r",
+                  1
+                ],
+                [
+                  "q",
+                  2
+                ],
+                [
+                  "p",
+                  4
+                ]
+              ]
+            },
+            {
+              "coefficient": "6",
+              "factors": [
+                [
+                  "p",
+                  3
+                ],
+                [
+                  "r",
+                  3
+                ]
+              ]
+            }
+          ],
+          "hcf": "2*p*r",
+          "lcm": "60*p**4*q**2*r**3",
+          "result": "2 p r",
+          "target": "hcf",
+          "resultExpression": "2*p*r",
+          "options": {
+            "A": "2*p*r",
+            "B": "2*p*r**3",
+            "C": "60*p**4*q**2*r**3",
+            "D": "60*p**8*q**2*r**7"
+          },
+          "optionAnswer": "A"
+        }
+      ],
+      "source": "m43",
+      "mode": "hcf"
+    },
+    "eph-ws06-m44": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "a*b**3*c**3",
+            "a**2*b**4*c",
+            "a*b**5*c**2"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "a",
+                  1
+                ],
+                [
+                  "b",
+                  3
+                ],
+                [
+                  "c",
+                  3
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "c",
+                  1
+                ],
+                [
+                  "a",
+                  2
+                ],
+                [
+                  "b",
+                  4
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "a",
+                  1
+                ],
+                [
+                  "c",
+                  2
+                ],
+                [
+                  "b",
+                  5
+                ]
+              ]
+            }
+          ],
+          "hcf": "a*b**3*c",
+          "lcm": "a**2*b**5*c**3",
+          "result": "a^{2} b^{5} c^{3}",
+          "target": "lcm",
+          "resultExpression": "a**2*b**5*c**3",
+          "options": {
+            "A": "a*b**3*c",
+            "B": "a**2*b**3*c",
+            "C": "a*b**5*c**3",
+            "D": "a**2*b**5*c**3"
+          },
+          "optionAnswer": "D"
+        }
+      ],
+      "source": "m44",
+      "mode": "hcf"
+    },
+    "eph-ws06-m45": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "10*y**3",
+            "8*x*y",
+            "6*x**5*y"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "10",
+              "factors": [
+                [
+                  "y",
+                  3
+                ]
+              ]
+            },
+            {
+              "coefficient": "8",
+              "factors": [
+                [
+                  "x",
+                  1
+                ],
+                [
+                  "y",
+                  1
+                ]
+              ]
+            },
+            {
+              "coefficient": "6",
+              "factors": [
+                [
+                  "y",
+                  1
+                ],
+                [
+                  "x",
+                  5
+                ]
+              ]
+            }
+          ],
+          "hcf": "2*y",
+          "lcm": "120*x**5*y**3",
+          "result": "120 x^{5} y^{3}",
+          "target": "lcm",
+          "resultExpression": "120*x**5*y**3",
+          "options": {
+            "A": "2*y",
+            "B": "2*x*y",
+            "C": "120*x**5*y**3",
+            "D": "120*x**6*y**5"
+          },
+          "optionAnswer": "C"
+        }
+      ],
+      "source": "m45",
+      "mode": "hcf"
+    },
+    "eph-ws06-m46": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "6*a**3*b**2",
+            "4*a**4*b**3*c",
+            "3*a*b**4*c"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "6",
+              "factors": [
+                [
+                  "b",
+                  2
+                ],
+                [
+                  "a",
+                  3
+                ]
+              ]
+            },
+            {
+              "coefficient": "4",
+              "factors": [
+                [
+                  "c",
+                  1
+                ],
+                [
+                  "b",
+                  3
+                ],
+                [
+                  "a",
+                  4
+                ]
+              ]
+            },
+            {
+              "coefficient": "3",
+              "factors": [
+                [
+                  "a",
+                  1
+                ],
+                [
+                  "c",
+                  1
+                ],
+                [
+                  "b",
+                  4
+                ]
+              ]
+            }
+          ],
+          "hcf": "a*b**2",
+          "lcm": "12*a**4*b**4*c",
+          "result": "12 a^{4} b^{4} c",
+          "target": "lcm",
+          "resultExpression": "12*a**4*b**4*c",
+          "options": {
+            "A": "a*b**2",
+            "B": "a*b**2*c**2",
+            "C": "12*a**4*b**4",
+            "D": "12*a**4*b**4*c"
+          },
+          "optionAnswer": "D"
+        }
+      ],
+      "source": "m46",
+      "mode": "hcf"
+    },
+    "eph-ws06-m47": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "x**2 - x - 2",
+            "x**2 - 4",
+            "x**2 - 4*x + 4"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "x - 2",
+                  1
+                ],
+                [
+                  "x + 1",
+                  1
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "x - 2",
+                  1
+                ],
+                [
+                  "x + 2",
+                  1
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "x - 2",
+                  2
+                ]
+              ]
+            }
+          ],
+          "hcf": "x - 2",
+          "lcm": "x**4 - x**3 - 6*x**2 + 4*x + 8",
+          "result": "x - 2",
+          "target": "hcf",
+          "resultExpression": "x - 2",
+          "options": {
+            "A": "x + 2",
+            "B": "x - 2",
+            "C": "(x - 2)*(x + 1)*(x + 2)",
+            "D": "(x - 2)**2*(x + 1)*(x + 2)"
+          },
+          "optionAnswer": "B"
+        }
+      ],
+      "source": "m47",
+      "mode": "hcf"
+    },
+    "eph-ws06-m48": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "a**2 - 9",
+            "a**2 + 6*a + 9",
+            "a**3 + 3*a**2"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "a - 3",
+                  1
+                ],
+                [
+                  "a + 3",
+                  1
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "a + 3",
+                  2
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "a + 3",
+                  1
+                ],
+                [
+                  "a",
+                  2
+                ]
+              ]
+            }
+          ],
+          "hcf": "a + 3",
+          "lcm": "a**5 + 3*a**4 - 9*a**3 - 27*a**2",
+          "result": "a^{2} (a - 3) (a + 3)^{2}",
+          "target": "lcm",
+          "resultExpression": "a**5 + 3*a**4 - 9*a**3 - 27*a**2",
+          "options": {
+            "A": "a + 3",
+            "B": "a*(a - 3)*(a + 3)**2",
+            "C": "a**2*(a - 3)*(a + 3)**2",
+            "D": "a**2*(a - 3)**2*(a + 3)"
+          },
+          "optionAnswer": "C"
+        }
+      ],
+      "source": "m48",
+      "mode": "hcf"
+    },
+    "eph-ws06-m49": {
+      "tasks": [
+        {
+          "kind": "missing_factor",
+          "first": "a**4*b*c**4",
+          "second": "a**2*b**3*c**4",
+          "hcf": "a**2*c**3",
+          "lcm": "a**5*b**3*c**4",
+          "resultExpression": "a**5*c**3",
+          "result": "a^{5} c^{3}",
+          "factorizations": [
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "b",
+                  1
+                ],
+                [
+                  "a",
+                  4
+                ],
+                [
+                  "c",
+                  4
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "a",
+                  2
+                ],
+                [
+                  "b",
+                  3
+                ],
+                [
+                  "c",
+                  4
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "a",
+                  2
+                ],
+                [
+                  "c",
+                  3
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "b",
+                  3
+                ],
+                [
+                  "c",
+                  4
+                ],
+                [
+                  "a",
+                  5
+                ]
+              ]
+            }
+          ],
+          "options": {
+            "A": "a**2*c**4",
+            "B": "a**2*b*c**4",
+            "C": "a**5*c**3",
+            "D": "a**5*b*c**3"
+          },
+          "optionAnswer": "C"
+        }
+      ],
+      "source": "m49",
+      "mode": "hcf"
+    },
+    "eph-ws06-m50": {
+      "tasks": [
+        {
+          "kind": "missing_factor",
+          "first": "2*x**2*y**3*z**4",
+          "second": "2*x*y**4*z**2",
+          "hcf": "2*x*y**2",
+          "lcm": "6*x**3*y**4*z**4",
+          "resultExpression": "6*x**3*y**2",
+          "result": "6 x^{3} y^{2}",
+          "factorizations": [
+            {
+              "coefficient": "2",
+              "factors": [
+                [
+                  "x",
+                  2
+                ],
+                [
+                  "y",
+                  3
+                ],
+                [
+                  "z",
+                  4
+                ]
+              ]
+            },
+            {
+              "coefficient": "2",
+              "factors": [
+                [
+                  "x",
+                  1
+                ],
+                [
+                  "z",
+                  2
+                ],
+                [
+                  "y",
+                  4
+                ]
+              ]
+            },
+            {
+              "coefficient": "2",
+              "factors": [
+                [
+                  "x",
+                  1
+                ],
+                [
+                  "y",
+                  2
+                ]
+              ]
+            },
+            {
+              "coefficient": "6",
+              "factors": [
+                [
+                  "x",
+                  3
+                ],
+                [
+                  "y",
+                  4
+                ],
+                [
+                  "z",
+                  4
+                ]
+              ]
+            }
+          ],
+          "options": {
+            "A": "3*x**3*y**2",
+            "B": "6*x**3*y**2",
+            "C": "6*x**3*y**2*z",
+            "D": "6*x**3*y**4*z"
+          },
+          "optionAnswer": "B"
+        }
+      ],
+      "source": "m50",
+      "mode": "hcf"
+    },
+    "eph-ws06-cex01": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 71,
+          "operands": [
+            [
+              "2",
+              "3*x + 4"
+            ],
+            [
+              "1",
+              "4 - 3*x"
+            ]
+          ],
+          "operator": "-",
+          "restrictionPolynomials": [
+            "3*x + 4",
+            "4 - 3*x"
+          ],
+          "excluded": [
+            "-4/3",
+            "4/3"
+          ],
+          "variable": "x",
+          "resultExpression": "(9*x - 4)/(9*x**2 - 16)",
+          "result": "\\frac{9 x - 4}{9 x^{2} - 16}",
+          "domainTex": "x\\notin\\{- \\frac{4}{3},\\frac{4}{3}\\}",
+          "cancelFactor": "1",
+          "options": {
+            "A": "(3*x + 4)/(16 - 9*x**2)",
+            "B": "(4 - 3*x)/(16 - 9*x**2)",
+            "C": "(9*x + 4)/(16 - 9*x**2)",
+            "D": "(4 - 9*x)/(16 - 9*x**2)"
+          },
+          "optionAnswer": "D"
+        }
+      ],
+      "source": "cex01",
+      "mode": "rational"
+    },
+    "eph-ws06-cpr01": {
+      "tasks": [
+        {
+          "kind": "rational",
+          "image": 85,
+          "operands": [
+            [
+              "5",
+              "4*x - 7"
+            ],
+            [
+              "2",
+              "4*x + 7"
+            ]
+          ],
+          "operator": "-",
+          "restrictionPolynomials": [
+            "4*x - 7",
+            "4*x + 7"
+          ],
+          "excluded": [
+            "-7/4",
+            "7/4"
+          ],
+          "variable": "x",
+          "resultExpression": "(12*x + 49)/(16*x**2 - 49)",
+          "result": "\\frac{12 x + 49}{16 x^{2} - 49}",
+          "domainTex": "x\\notin\\{- \\frac{7}{4},\\frac{7}{4}\\}",
+          "cancelFactor": "1",
+          "options": {
+            "A": "(12*x + 21)/(16*x**2 - 49)",
+            "B": "(12*x - 21)/(16*x**2 - 49)",
+            "C": "(12*x + 49)/(16*x**2 - 49)",
+            "D": "(12*x - 49)/(16*x**2 - 49)"
+          },
+          "optionAnswer": "C"
+        }
+      ],
+      "source": "cpr01",
+      "mode": "rational"
+    },
+    "eph-ws06-cex02": {
+      "tasks": [
+        {
+          "kind": "parameter",
+          "polynomial": "-k*x**3 + 2*x**4 - 8*x + 24",
+          "divisor": "-k + 2*x",
+          "point": "k/2",
+          "remainder": "0",
+          "condition": "24 - 4*k",
+          "parameter": "k",
+          "nonzero": false,
+          "value": "6",
+          "resultExpression": "6",
+          "result": "k=6",
+          "options": {
+            "A": "-3",
+            "B": "3",
+            "C": "6",
+            "D": "12"
+          },
+          "optionAnswer": "C"
+        }
+      ],
+      "source": "cex02",
+      "mode": "theorem"
+    },
+    "eph-ws06-cpr02": {
+      "tasks": [
+        {
+          "kind": "parameter",
+          "polynomial": "k*x**3 + 3*x**4 + 6*x + 16",
+          "divisor": "k + 3*x",
+          "point": "-k/3",
+          "remainder": "0",
+          "condition": "16 - 2*k",
+          "parameter": "k",
+          "nonzero": false,
+          "value": "8",
+          "resultExpression": "8",
+          "result": "k=8",
+          "options": {
+            "A": "-8",
+            "B": "-3",
+            "C": "3",
+            "D": "8"
+          },
+          "optionAnswer": "D"
+        }
+      ],
+      "source": "cpr02",
+      "mode": "theorem"
+    },
+    "eph-ws06-cex03": {
+      "tasks": [
+        {
+          "kind": "conditional_evaluation",
+          "polynomial": "a*x + b + x**2",
+          "knownPoint": "2*a",
+          "knownValue": "0",
+          "substitutions": {
+            "b": "-6*a**2"
+          },
+          "point": "-2*a",
+          "resultExpression": "-4*a**2",
+          "result": "- 4 a^{2}",
+          "options": {
+            "A": "-4*a**2",
+            "B": "-2*a**2",
+            "C": "0",
+            "D": "4*a**2"
+          },
+          "optionAnswer": "A"
+        }
+      ],
+      "source": "cex03",
+      "mode": "theorem"
+    },
+    "eph-ws06-cpr03": {
+      "tasks": [
+        {
+          "kind": "conditional_evaluation",
+          "polynomial": "a*x + b + 4*x**2",
+          "knownPoint": "-a/2",
+          "knownValue": "0",
+          "substitutions": {
+            "b": "-a**2/2"
+          },
+          "point": "a/2",
+          "resultExpression": "a**2",
+          "result": "a^{2}",
+          "options": {
+            "A": "-2*a**2",
+            "B": "-a**2",
+            "C": "0",
+            "D": "a**2"
+          },
+          "optionAnswer": "D"
+        }
+      ],
+      "source": "cpr03",
+      "mode": "theorem"
+    },
+    "eph-ws06-cex04": {
+      "tasks": [
+        {
+          "kind": "missing_factor",
+          "first": "x**3*y**4*z",
+          "second": "x*y**2*z**5",
+          "hcf": "x*y",
+          "lcm": "x**4*y**4*z**5",
+          "resultExpression": "x**4*y",
+          "result": "x^{4} y",
+          "factorizations": [
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "z",
+                  1
+                ],
+                [
+                  "x",
+                  3
+                ],
+                [
+                  "y",
+                  4
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "x",
+                  1
+                ],
+                [
+                  "y",
+                  2
+                ],
+                [
+                  "z",
+                  5
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "x",
+                  1
+                ],
+                [
+                  "y",
+                  1
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "x",
+                  4
+                ],
+                [
+                  "y",
+                  4
+                ],
+                [
+                  "z",
+                  5
+                ]
+              ]
+            }
+          ],
+          "options": {
+            "A": "x**4*y",
+            "B": "x**4*y*z",
+            "C": "x**3*y**4",
+            "D": "x**3*y**4*z"
+          },
+          "optionAnswer": "A"
+        }
+      ],
+      "source": "cex04",
+      "mode": "hcf"
+    },
+    "eph-ws06-cpr04": {
+      "tasks": [
+        {
+          "kind": "missing_factor",
+          "first": "a**4*b*c**3",
+          "second": "a**2*b**2*c**3",
+          "hcf": "a*b*c**2",
+          "lcm": "a**4*b**3*c**3",
+          "resultExpression": "a*b**3*c**2",
+          "result": "a b^{3} c^{2}",
+          "factorizations": [
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "b",
+                  1
+                ],
+                [
+                  "c",
+                  3
+                ],
+                [
+                  "a",
+                  4
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "a",
+                  2
+                ],
+                [
+                  "b",
+                  2
+                ],
+                [
+                  "c",
+                  3
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "a",
+                  1
+                ],
+                [
+                  "b",
+                  1
+                ],
+                [
+                  "c",
+                  2
+                ]
+              ]
+            },
+            {
+              "coefficient": "1",
+              "factors": [
+                [
+                  "b",
+                  3
+                ],
+                [
+                  "c",
+                  3
+                ],
+                [
+                  "a",
+                  4
+                ]
+              ]
+            }
+          ],
+          "options": {
+            "A": "a*b**2*c**3",
+            "B": "a*b**3*c**2",
+            "C": "a**2*b**2*c**3",
+            "D": "a**2*b**3*c**2"
+          },
+          "optionAnswer": "B"
+        }
+      ],
+      "source": "cpr04",
+      "mode": "hcf"
+    },
+    "eph-ws06-w01": {
+      "tasks": [
+        {
+          "kind": "expression",
+          "expression": "x**2 - 4*x + 3",
+          "resultExpression": "x**2 - 4*x + 3",
+          "result": "x^{2} - 4 x + 3",
+          "options": {
+            "A": "x**2 - 4*x + 3",
+            "B": "x**2 - 4*x + 4",
+            "C": "x**2 - 4*x + 2",
+            "D": "-x**2 + 4*x - 3"
+          },
+          "optionAnswer": "A"
+        }
+      ],
+      "source": "w01",
+      "mode": "operations"
+    },
+    "eph-ws06-w02": {
+      "tasks": [
+        {
+          "kind": "expression",
+          "expression": "(x - 3)*(x + 2)",
+          "resultExpression": "x**2 - x - 6",
+          "result": "x^{2} - x - 6",
+          "options": {
+            "A": "x**2 - x - 6",
+            "B": "x**2 - x - 5",
+            "C": "x**2 - x - 7",
+            "D": "-x**2 + x + 6"
+          },
+          "optionAnswer": "A"
+        }
+      ],
+      "source": "w02",
+      "mode": "operations"
+    },
+    "eph-ws06-w03": {
+      "tasks": [
+        {
+          "kind": "expression",
+          "expression": "(x - 1)*(x**2 + x + 1)",
+          "resultExpression": "x**3 - 1",
+          "result": "x^{3} - 1",
+          "options": {
+            "A": "x**3 - 1",
+            "B": "x**3",
+            "C": "x**3 - 2",
+            "D": "1 - x**3"
+          },
+          "optionAnswer": "A"
+        }
+      ],
+      "source": "w03",
+      "mode": "operations"
+    },
+    "eph-ws06-w04": {
+      "tasks": [
+        {
+          "kind": "evaluation",
+          "polynomial": "x**2 + 2*x + 3",
+          "point": "-1",
+          "resultExpression": "2",
+          "result": "2",
+          "options": {
+            "A": "2",
+            "B": "3",
+            "C": "1",
+            "D": "4"
+          },
+          "optionAnswer": "A"
+        }
+      ],
+      "source": "w04",
+      "mode": "theorem"
+    },
+    "eph-ws06-w05": {
+      "tasks": [
+        {
+          "kind": "evaluation",
+          "polynomial": "2*x**2 - 3*x + 1",
+          "point": "1/2",
+          "resultExpression": "0",
+          "result": "0",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "-1",
+            "D": "2"
+          },
+          "optionAnswer": "A"
+        }
+      ],
+      "source": "w05",
+      "mode": "theorem"
+    },
+    "eph-ws06-w06": {
+      "tasks": [
+        {
+          "kind": "roots",
+          "polynomial": "x**3 - 2*x**2 + x - 2",
+          "factorization": {
+            "coefficient": "1",
+            "factors": [
+              [
+                "x - 2",
+                1
+              ],
+              [
+                "x**2 + 1",
+                1
+              ]
+            ]
+          },
+          "claim": "count_real",
+          "answer": 1,
+          "counts": {
+            "rational": 1,
+            "real": 1,
+            "irrational": 0,
+            "integer": 1
+          },
+          "result": "1",
+          "resultExpression": "1",
+          "options": {
+            "A": "0",
+            "B": "1",
+            "C": "2",
+            "D": "3"
+          },
+          "optionAnswer": "B"
+        }
+      ],
+      "source": "w06",
+      "mode": "roots"
+    },
+    "eph-ws06-w07": {
+      "tasks": [
+        {
+          "kind": "hcf_lcm",
+          "expressions": [
+            "6*x**2*y",
+            "9*x*y**3"
+          ],
+          "factorizations": [
+            {
+              "coefficient": "6",
+              "factors": [
+                [
+                  "y",
+                  1
+                ],
+                [
+                  "x",
+                  2
+                ]
+              ]
+            },
+            {
+              "coefficient": "9",
+              "factors": [
+                [
+                  "x",
+                  1
+                ],
+                [
+                  "y",
+                  3
+                ]
+              ]
+            }
+          ],
+          "hcf": "3*x*y",
+          "lcm": "18*x**2*y**3",
+          "result": "3 x y",
+          "target": "hcf",
+          "resultExpression": "3*x*y",
+          "options": {
+            "A": "3*x*y",
+            "B": "18*x**2*y**3",
+            "C": "3*x**2*y",
+            "D": "x*y"
+          },
+          "optionAnswer": "A"
+        }
+      ],
+      "source": "w07",
+      "mode": "hcf"
+    },
+    "eph-ws06-w08": {
+      "tasks": [
+        {
+          "kind": "rational_single",
+          "numerator": "x**2-1",
+          "denominator": "x-1",
+          "resultExpression": "x+1",
+          "result": "x+1",
+          "excluded": [
+            "1"
+          ],
+          "variable": "x",
+          "options": {
+            "A": "x + 1",
+            "B": "x - 1",
+            "C": "1",
+            "D": "x"
+          },
+          "optionAnswer": "A"
+        }
+      ],
+      "source": "w08",
+      "mode": "rational"
+    }
+  },
+  "lessons": [
+    {
+      "long": 23,
+      "mc": 5,
+      "mcPages": 2
+    },
+    {
+      "long": 51,
+      "mc": 33,
+      "mcPages": 11
+    },
+    {
+      "long": 23,
+      "mc": 28,
+      "mcPages": 10
+    }
+  ]
+}

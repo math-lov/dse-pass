@@ -304,6 +304,31 @@ window.LEARN_INDEX = {
     "ws05-1",
     "ws05-2"
    ]
+  },
+  {
+   "id": "ws06",
+   "stage": 1,
+   "unit": 3,
+   "name": {
+    "zh": "多項式的進一步探討",
+    "en": "More about polynomials"
+   },
+   "intro": {
+    "zh": "由按次方整理及長除法開始，運用餘式與因式定理求常數及判斷根的性質，最後處理最高公因式、最低公倍式與分式的定義限制。",
+    "en": "Start with collecting powers and long division, use remainder and factor theorems to find constants and classify roots, then handle HCF, LCM and domain restrictions in rational operations."
+   },
+   "source": "EPH DSE Pass · Worksheet 6",
+   "stats": {
+    "mc": 66,
+    "long": 97,
+    "cards": 8,
+    "pages": 23
+   },
+   "lessonIds": [
+    "ws06-1",
+    "ws06-2",
+    "ws06-3"
+   ]
   }
  ],
  "assessments": [],
@@ -383,6 +408,21 @@ window.LEARN_INDEX = {
     },
     "topicIds": [
      "ws05"
+    ],
+    "learningMode": "guided"
+   },
+   {
+    "id": "polynomials",
+    "name": {
+     "zh": "多項式的進一步探討",
+     "en": "More about polynomials"
+    },
+    "description": {
+     "zh": "由按次方整理及長除法開始，運用餘式與因式定理求常數及判斷根的性質，最後處理最高公因式、最低公倍式與分式的定義限制。",
+     "en": "Start with collecting powers and long division, use remainder and factor theorems to find constants and classify roots, then handle HCF, LCM and domain restrictions in rational operations."
+    },
+    "topicIds": [
+     "ws06"
     ],
     "learningMode": "guided"
    }
@@ -501,13 +541,13 @@ window.LEARN_INDEX = {
    }
   }
  },
- "generatedAt": "2026-12-03T03:40:28Z",
+ "generatedAt": "2026-12-03T08:12:19Z",
  "counts": {
-  "topics": 11,
+  "topics": 12,
   "held": 0,
-  "mc": 257,
-  "long": 261,
-  "cards": 61,
+  "mc": 323,
+  "long": 358,
+  "cards": 69,
   "blocked": 0
  }
 };

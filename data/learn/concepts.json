@@ -3303,6 +3303,414 @@
           "en": "reject a root"
         }
       ]
+    },
+    {
+      "id": "ws06-c1",
+      "topic": "ws06",
+      "title": {
+        "zh": "多項式加減乘：先分配符號",
+        "en": "Add, subtract and multiply polynomials"
+      },
+      "goal": {
+        "zh": "加減只合併同類項；乘法要讓每項相乘，再依次方整理。",
+        "en": "Combine like terms for addition and subtraction. For multiplication, distribute every term and then collect powers."
+      },
+      "body": {
+        "zh": "加減只合併同類項；乘法要讓每項相乘，再依次方整理。{{math:0}}",
+        "en": "Combine like terms for addition and subtraction. For multiplication, distribute every term and then collect powers.{{math:0}}"
+      },
+      "math": [
+        "(3x^2-x+2)-(x^2+4x-3)=2x^2-5x+5(x+2)(x\n-3)=x^2-x-6"
+      ],
+      "warn": {
+        "zh": "括號前的減號要改變括號內每項的符號；乘積的一次項往往來自兩個交叉乘積。",
+        "en": "A minus before a bracket changes every sign. The linear term in a product often comes from two cross-products."
+      },
+      "vocab": [
+        {
+          "zh": "同類項",
+          "en": "like terms"
+        }
+      ],
+      "recall": {
+        "prompt": {
+          "zh": "化簡 $(2x^2+x)-(x^2-3x)$。",
+          "en": "Simplify $(2x^2+x)-(x^2-3x)$."
+        },
+        "options": [
+          {
+            "math": "x^2+4x"
+          },
+          {
+            "math": "x^2-2x"
+          },
+          {
+            "math": "3x^2-2x"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "zh": "按本卡的規則逐步計算，正確結果是 $x^2+4x$。括號前的減號要改變括號內每項的符號；乘積的一次項往往來自兩個交叉乘積。",
+          "en": "Apply the rule in this card to obtain $x^2+4x$. A minus before a bracket changes every sign. The linear term in a product often comes from two cross-products."
+        }
+      }
+    },
+    {
+      "id": "ws06-c2",
+      "topic": "ws06",
+      "title": {
+        "zh": "多項式長除法：按次方對齊",
+        "en": "Polynomial long division: align powers"
+      },
+      "goal": {
+        "zh": "每一輪都依次做最高次項相除、乘回整個除式、整組相減。缺項要補零，餘式次數低於除式才停止。",
+        "en": "At each round, divide leading terms, multiply the entire divisor, then subtract the whole product. Insert missing zero terms and stop when the remainder degree is lower."
+      },
+      "body": {
+        "zh": "每一輪都依次做最高次項相除、乘回整個除式、整組相減。缺項要補零，餘式次數低於除式才停止。{{math:0}}",
+        "en": "At each round, divide leading terms, multiply the entire divisor, then subtract the whole product. Insert missing zero terms and stop when the remainder degree is lower.{{math:0}}"
+      },
+      "math": [
+        "x^3+0x^2-1=(x-1)(x^2+x+1)+0"
+      ],
+      "warn": {
+        "zh": "相減時要把下一整行加括號；負項也要一起變號。",
+        "en": "Bracket the whole row being subtracted, including negative terms."
+      },
+      "vocab": [
+        {
+          "zh": "商與餘式",
+          "en": "quotient and remainder"
+        }
+      ],
+      "recall": {
+        "prompt": {
+          "zh": "三次式除以一次式，商通常是幾次式？",
+          "en": "What is the quotient degree when a cubic is divided by a linear polynomial?"
+        },
+        "options": [
+          {
+            "math": "1"
+          },
+          {
+            "math": "2"
+          },
+          {
+            "math": "3"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "zh": "按本卡的規則逐步計算，正確結果是 $2$。相減時要把下一整行加括號；負項也要一起變號。",
+          "en": "Apply the rule in this card to obtain $2$. Bracket the whole row being subtracted, including negative terms."
+        }
+      }
+    },
+    {
+      "id": "ws06-c3",
+      "topic": "ws06",
+      "title": {
+        "zh": "除法恆等式與比較係數",
+        "en": "Division identity and coefficient comparison"
+      },
+      "goal": {
+        "zh": "被除式等於除式乘商加餘式。已知商餘式可還原原式；恆等式對所有自變量成立，所以每個同次項係數都相同。",
+        "en": "Dividend equals divisor times quotient plus remainder. Reconstruct the dividend from these pieces. An identity holds for every variable value, so coefficients of like powers agree."
+      },
+      "body": {
+        "zh": "被除式等於除式乘商加餘式。已知商餘式可還原原式；恆等式對所有自變量成立，所以每個同次項係數都相同。{{math:0}}",
+        "en": "Dividend equals divisor times quotient plus remainder. Reconstruct the dividend from these pieces. An identity holds for every variable value, so coefficients of like powers agree.{{math:0}}"
+      },
+      "math": [
+        "f(x)=g(x)Q(x)+R(x)\\deg R<\\deg g"
+      ],
+      "warn": {
+        "zh": "餘式不應乘入除式；「商等於餘式」可抽出共同的商，不能把餘式當作零。",
+        "en": "Do not multiply the remainder into the divisor. Equal quotient and remainder allow a common factor; the remainder is not zero."
+      },
+      "vocab": [
+        {
+          "zh": "恆等式",
+          "en": "identity"
+        }
+      ],
+      "recall": {
+        "prompt": {
+          "zh": "除式是 $x+1$，商是 $x-2$，餘式是 $3$。原式是？",
+          "en": "The divisor is $x+1$, quotient $x-2$, remainder $3$. What is the dividend?"
+        },
+        "options": [
+          {
+            "math": "x^2-x-2"
+          },
+          {
+            "math": "x^2-x+1"
+          },
+          {
+            "math": "(x+1)(x+1)"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "zh": "按本卡的規則逐步計算，正確結果是 $x^2-x+1$。餘式不應乘入除式；「商等於餘式」可抽出共同的商，不能把餘式當作零。",
+          "en": "Apply the rule in this card to obtain $x^2-x+1$. Do not multiply the remainder into the divisor. Equal quotient and remainder allow a common factor; the remainder is not zero."
+        }
+      }
+    },
+    {
+      "id": "ws06-c4",
+      "topic": "ws06",
+      "title": {
+        "zh": "餘式定理：代入除式的零點",
+        "en": "Remainder theorem: use the divisor zero"
+      },
+      "goal": {
+        "zh": "一次式的餘式可直接求值。先令除式等於零，再把這個數代入多項式；兩個餘式相等，代表兩個對應函數值相等。",
+        "en": "Find a linear-division remainder by evaluation. Set the divisor to zero, then substitute that value. Equal remainders give equal corresponding function values."
+      },
+      "body": {
+        "zh": "一次式的餘式可直接求值。先令除式等於零，再把這個數代入多項式；兩個餘式相等，代表兩個對應函數值相等。{{math:0}}",
+        "en": "Find a linear-division remainder by evaluation. Set the divisor to zero, then substitute that value. Equal remainders give equal corresponding function values.{{math:0}}"
+      },
+      "math": [
+        "ax-b=0\\Rightarrow x=\\frac ba\nR=f(\\frac ba)\\quad(a\\ne0)"
+      ],
+      "warn": {
+        "zh": "除以二倍自變量減一時，要代入二分之一，不能直接代入一。",
+        "en": "For divisor two times the variable minus one, substitute one half, not one."
+      },
+      "vocab": [
+        {
+          "zh": "餘式定理",
+          "en": "remainder theorem"
+        }
+      ],
+      "recall": {
+        "prompt": {
+          "zh": "求 $f(x)=4x^2+3$ 除以 $2x-1$ 的餘式。",
+          "en": "Find the remainder when $f(x)=4x^2+3$ is divided by $2x-1$."
+        },
+        "options": [
+          {
+            "math": "4"
+          },
+          {
+            "math": "7"
+          },
+          {
+            "math": "2"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "zh": "按本卡的規則逐步計算，正確結果是 $4$。除以二倍自變量減一時，要代入二分之一，不能直接代入一。",
+          "en": "Apply the rule in this card to obtain $4$. For divisor two times the variable minus one, substitute one half, not one."
+        }
+      }
+    },
+    {
+      "id": "ws06-c5",
+      "topic": "ws06",
+      "title": {
+        "zh": "因式定理：餘式必須等於零",
+        "en": "Factor theorem: the remainder must be zero"
+      },
+      "goal": {
+        "zh": "一次式是多項式的因式，當且僅當它的零點令多項式等於零。先用條件求常數，再以除法抽出因式。",
+        "en": "A linear expression is a polynomial factor exactly when its zero makes the polynomial zero. Find any constant first, then divide out the factor."
+      },
+      "body": {
+        "zh": "一次式是多項式的因式，當且僅當它的零點令多項式等於零。先用條件求常數，再以除法抽出因式。{{math:0}}",
+        "en": "A linear expression is a polynomial factor exactly when its zero makes the polynomial zero. Find any constant first, then divide out the factor.{{math:0}}"
+      },
+      "math": [
+        "x-c\\mid f(x)\\quad\\Longleftrightarrow\\quad f(c)=0"
+      ],
+      "warn": {
+        "zh": "餘式等於某個非零常數，只能說明不整除；不要把已知餘式誤當作零。",
+        "en": "A nonzero remainder disproves divisibility. Do not replace a stated remainder by zero."
+      },
+      "vocab": [
+        {
+          "zh": "因式定理",
+          "en": "factor theorem"
+        }
+      ],
+      "recall": {
+        "prompt": {
+          "zh": "若 $x+2$ 是 $f(x)$ 的因式，哪條式成立？",
+          "en": "If $x+2$ is a factor of $f(x)$, which equation holds?"
+        },
+        "options": [
+          {
+            "math": "f(2)=0"
+          },
+          {
+            "math": "f(-2)=0"
+          },
+          {
+            "math": "f(0)=-2"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "zh": "按本卡的規則逐步計算，正確結果是 $f(-2)=0$。餘式等於某個非零常數，只能說明不整除；不要把已知餘式誤當作零。",
+          "en": "Apply the rule in this card to obtain $f(-2)=0$. A nonzero remainder disproves divisibility. Do not replace a stated remainder by zero."
+        }
+      }
+    },
+    {
+      "id": "ws06-c6",
+      "topic": "ws06",
+      "title": {
+        "zh": "三次與四次方程：逐個因式分類",
+        "en": "Cubic and quartic roots: classify each factor"
+      },
+      "goal": {
+        "zh": "先分解成一次及二次因式。一次因式提供有理根；二次因式以判別式判斷實根及有理性，再合併全部相異根。",
+        "en": "Split into linear and quadratic factors. Linear factors give rational roots; use quadratic discriminants to classify real and rational roots, then combine distinct roots."
+      },
+      "body": {
+        "zh": "先分解成一次及二次因式。一次因式提供有理根；二次因式以判別式判斷實根及有理性，再合併全部相異根。{{math:0}}",
+        "en": "Split into linear and quadratic factors. Linear factors give rational roots; use quadratic discriminants to classify real and rational roots, then combine distinct roots.{{math:0}}"
+      },
+      "math": [
+        "\\Delta>0,\\ \\sqrt\\Delta\\notin\\mathbb Q:\\text{ two irrational roots}\n\\Delta=0:\\text{ one repeated real root}\n\\Delta<0:\\text{ no real roots}"
+      ],
+      "warn": {
+        "zh": "無理數必須是實數。非實根不是無理根；抽出自變量因式時也不要漏掉零根。",
+        "en": "Irrational numbers are real. Nonreal roots are not irrational. Do not lose the zero root from a variable factor."
+      },
+      "vocab": [
+        {
+          "zh": "無理根與非實根",
+          "en": "irrational and nonreal roots"
+        }
+      ],
+      "recall": {
+        "prompt": {
+          "zh": "方程 $(x-1)(x^2+4)=0$ 有多少個有理根？",
+          "en": "How many rational roots does $(x-1)(x^2+4)=0$ have?"
+        },
+        "options": [
+          {
+            "math": "0"
+          },
+          {
+            "math": "1"
+          },
+          {
+            "math": "3"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "zh": "按本卡的規則逐步計算，正確結果是 $1$。無理數必須是實數。非實根不是無理根；抽出自變量因式時也不要漏掉零根。",
+          "en": "Apply the rule in this card to obtain $1$. Irrational numbers are real. Nonreal roots are not irrational. Do not lose the zero root from a variable factor."
+        }
+      }
+    },
+    {
+      "id": "ws06-c7",
+      "topic": "ws06",
+      "title": {
+        "zh": "最高公因式與最低公倍式",
+        "en": "Highest common factor and lowest common multiple"
+      },
+      "goal": {
+        "zh": "先完全分解每式。最高公因式取各因式共同的最低次方，最低公倍式取所有因式的最高次方；數字係數也要計算。",
+        "en": "Factor every expression completely. The HCF uses minimum common powers; the LCM uses maximum powers of every factor. Include numerical coefficients."
+      },
+      "body": {
+        "zh": "先完全分解每式。最高公因式取各因式共同的最低次方，最低公倍式取所有因式的最高次方；數字係數也要計算。{{math:0}}",
+        "en": "Factor every expression completely. The HCF uses minimum common powers; the LCM uses maximum powers of every factor. Include numerical coefficients.{{math:0}}"
+      },
+      "math": [
+        "6x^2y=2\\cdot3\\cdot x^2y\n9xy^3=3^2xy^3\nH=3xy,\\quad L=18x^2y^3"
+      ],
+      "warn": {
+        "zh": "沒有出現的因式視為零次方；第三式必須同時符合公因式及公倍式的限制。",
+        "en": "An absent factor has exponent zero. A missing third expression must satisfy both HCF and LCM constraints."
+      },
+      "vocab": [
+        {
+          "zh": "最低公倍式",
+          "en": "lowest common multiple"
+        }
+      ],
+      "recall": {
+        "prompt": {
+          "zh": "求 $x^2y$ 與 $xy^3$ 的最低公倍式。",
+          "en": "Find the LCM of $x^2y$ and $xy^3$."
+        },
+        "options": [
+          {
+            "math": "xy"
+          },
+          {
+            "math": "x^3y^4"
+          },
+          {
+            "math": "x^2y^3"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "zh": "按本卡的規則逐步計算，正確結果是 $x^2y^3$。沒有出現的因式視為零次方；第三式必須同時符合公因式及公倍式的限制。",
+          "en": "Apply the rule in this card to obtain $x^2y^3$. An absent factor has exponent zero. A missing third expression must satisfy both HCF and LCM constraints."
+        }
+      }
+    },
+    {
+      "id": "ws06-c8",
+      "topic": "ws06",
+      "title": {
+        "zh": "分式運算與原來的定義域",
+        "en": "Rational operations and original domains"
+      },
+      "goal": {
+        "zh": "加減先通分，乘法先分解，除法改成乘倒數。只能約去整個因式，並保留原分母及除式分子不為零的限制。",
+        "en": "Use a common denominator for sums, factor before products, and invert for division. Cancel only whole factors. Retain exclusions from original denominators and the divisor numerator."
+      },
+      "body": {
+        "zh": "加減先通分，乘法先分解，除法改成乘倒數。只能約去整個因式，並保留原分母及除式分子不為零的限制。{{math:0}}",
+        "en": "Use a common denominator for sums, factor before products, and invert for division. Cancel only whole factors. Retain exclusions from original denominators and the divisor numerator.{{math:0}}"
+      },
+      "math": [
+        "\\frac{x^2-1}{x-1}=x+1,\\quad x\\ne1\n\\frac AB\\div\\frac CD=\\frac{AD}{BC},\\quad B,C,D\\ne0"
+      ],
+      "warn": {
+        "zh": "約簡後分母消失，不會令原本排除的值重新有效；減法的負號作用於整個分子。",
+        "en": "Cancellation does not restore an excluded input. A subtraction sign applies to the entire second numerator."
+      },
+      "vocab": [
+        {
+          "zh": "定義限制",
+          "en": "domain restrictions"
+        }
+      ],
+      "recall": {
+        "prompt": {
+          "zh": "化簡 $\\frac{x^2-4}{x-2}$，原有甚麼限制？",
+          "en": "After simplifying $\\frac{x^2-4}{x-2}$, what restriction remains?"
+        },
+        "options": [
+          {
+            "math": "x\\ne-2"
+          },
+          {
+            "math": "x\\ne2"
+          },
+          {
+            "math": "x\\ne0"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "zh": "按本卡的規則逐步計算，正確結果是 $x\\ne2$。約簡後分母消失，不會令原本排除的值重新有效；減法的負號作用於整個分子。",
+          "en": "Apply the rule in this card to obtain $x\\ne2$. Cancellation does not restore an excluded input. A subtraction sign applies to the entire second numerator."
+        }
+      }
     }
   ]
 }

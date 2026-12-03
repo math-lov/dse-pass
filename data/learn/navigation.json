@@ -76,6 +76,21 @@
         "ws05"
       ],
       "learningMode": "guided"
+    },
+    {
+      "id": "polynomials",
+      "name": {
+        "zh": "多項式的進一步探討",
+        "en": "More about polynomials"
+      },
+      "description": {
+        "zh": "由按次方整理及長除法開始，運用餘式與因式定理求常數及判斷根的性質，最後處理最高公因式、最低公倍式與分式的定義限制。",
+        "en": "Start with collecting powers and long division, use remainder and factor theorems to find constants and classify roots, then handle HCF, LCM and domain restrictions in rational operations."
+      },
+      "topicIds": [
+        "ws06"
+      ],
+      "learningMode": "guided"
     }
   ],
   "grades": [

@@ -4223,6 +4223,1570 @@
         ],
         "answer": "B"
       }
+    ],
+    "eph-ws06-a01": [
+      {
+        "part": "",
+        "options": [
+          "x^{3} - 6 x^{2} + 6 x",
+          "x^{3} - 6 x^{2} + 6 x - 2",
+          "x^{3} - 6 x^{2} + 6 x - 1",
+          "x^{3} - 6 x^{2} + 6 x - 3"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a02": [
+      {
+        "part": "",
+        "options": [
+          "x^{3} - 11 x^{2} + 25 x - 1",
+          "x^{3} - 11 x^{2} + 25 x - 3",
+          "x^{3} - 11 x^{2} + 25 x - 2",
+          "x^{3} - 11 x^{2} + 25 x - 4"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a03": [
+      {
+        "part": "",
+        "options": [
+          "3 x^{3} - x^{2} + 8 x + 23",
+          "3 x^{3} - x^{2} + 8 x + 21",
+          "3 x^{3} - x^{2} + 8 x + 22",
+          "3 x^{3} - x^{2} + 8 x + 20"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a04": [
+      {
+        "part": "",
+        "options": [
+          "4 x^{3} - 16 x^{2} + 6 x - 5",
+          "4 x^{3} - 16 x^{2} + 6 x - 7",
+          "4 x^{3} - 16 x^{2} + 6 x - 6",
+          "4 x^{3} - 16 x^{2} + 6 x - 8"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a05": [
+      {
+        "part": "",
+        "options": [
+          "p=0,\\quad q=5",
+          "p=-2,\\quad q=5",
+          "p=-1,\\quad q=5",
+          "p=-3,\\quad q=5"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a06": [
+      {
+        "part": "",
+        "options": [
+          "a=5,\\quad b=7,\\quad c=-2",
+          "a=3,\\quad b=7,\\quad c=-2",
+          "a=4,\\quad b=7,\\quad c=-2",
+          "a=2,\\quad b=7,\\quad c=-2"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a07": [
+      {
+        "part": "",
+        "options": [
+          "a=6,\\quad b=-3",
+          "a=4,\\quad b=-3",
+          "a=5,\\quad b=-3",
+          "a=3,\\quad b=-3"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a08": [
+      {
+        "part": "",
+        "options": [
+          "Q(x)=7 x^{2} - x + 8,\\quad R(x)=18",
+          "Q(x)=7 x^{2} - x + 6,\\quad R(x)=18",
+          "Q(x)=7 x^{2} - x + 7,\\quad R(x)=18",
+          "Q(x)=7 x^{2} - x + 5,\\quad R(x)=18"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a09": [
+      {
+        "part": "",
+        "options": [
+          "Q(x)=x^{2},\\quad R(x)=-3",
+          "Q(x)=x^{2} - 2,\\quad R(x)=-3",
+          "Q(x)=x^{2} - 1,\\quad R(x)=-3",
+          "Q(x)=x^{2} - 3,\\quad R(x)=-3"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a10": [
+      {
+        "part": "",
+        "options": [
+          "Q(x)=4 x + 10,\\quad R(x)=7 x - 17",
+          "Q(x)=4 x + 8,\\quad R(x)=7 x - 17",
+          "Q(x)=4 x + 9,\\quad R(x)=7 x - 17",
+          "Q(x)=4 x + 7,\\quad R(x)=7 x - 17"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a11": [
+      {
+        "part": "",
+        "options": [
+          "Q(x)=3 x^{2} + x - 1,\\quad R(x)=- 9 x - 5",
+          "Q(x)=3 x^{2} + x - 3,\\quad R(x)=- 9 x - 5",
+          "Q(x)=3 x^{2} + x - 2,\\quad R(x)=- 9 x - 5",
+          "Q(x)=3 x^{2} + x - 4,\\quad R(x)=- 9 x - 5"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a12": [
+      {
+        "part": "",
+        "options": [
+          "f(x)=6 x^{3} - x^{2} - 5 x + 9",
+          "f(x)=6 x^{3} - x^{2} - 5 x + 7",
+          "f(x)=6 x^{3} - x^{2} - 5 x + 8",
+          "f(x)=6 x^{3} - x^{2} - 5 x + 6"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a13": [
+      {
+        "part": "",
+        "options": [
+          "f(x)=x^{3} + 4 x^{2} - 48 x + 17",
+          "f(x)=x^{3} + 4 x^{2} - 48 x + 15",
+          "f(x)=x^{3} + 4 x^{2} - 48 x + 16",
+          "f(x)=x^{3} + 4 x^{2} - 48 x + 14"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a14": [
+      {
+        "part": "",
+        "options": [
+          "a=3,\\quad b=3,\\quad c=-8",
+          "a=1,\\quad b=3,\\quad c=-8",
+          "a=2,\\quad b=3,\\quad c=-8",
+          "a=0,\\quad b=3,\\quad c=-8"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a15": [
+      {
+        "part": "",
+        "options": [
+          "a=-1,\\quad b=4,\\quad c=-7",
+          "a=-3,\\quad b=4,\\quad c=-7",
+          "a=-2,\\quad b=4,\\quad c=-7",
+          "a=-4,\\quad b=4,\\quad c=-7"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a16": [
+      {
+        "part": "",
+        "options": [
+          "-7",
+          "-9",
+          "-8",
+          "-10"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a17": [
+      {
+        "part": "",
+        "options": [
+          "2",
+          "0",
+          "1",
+          "-1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a18": [
+      {
+        "part": "",
+        "options": [
+          "16",
+          "14",
+          "15",
+          "13"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a19": [
+      {
+        "part": "",
+        "options": [
+          "a=4",
+          "a=2",
+          "a=3",
+          "a=1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a20": [
+      {
+        "part": "",
+        "options": [
+          "k=7",
+          "k=5",
+          "k=6",
+          "k=4"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a21": [
+      {
+        "part": "",
+        "options": [
+          "a=6,\\quad b=3",
+          "a=4,\\quad b=3",
+          "a=5,\\quad b=3",
+          "a=3,\\quad b=3"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a24": [
+      {
+        "part": "",
+        "options": [
+          "p=4",
+          "p=2",
+          "p=3",
+          "p=1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a25": [
+      {
+        "part": "",
+        "options": [
+          "k=-3",
+          "k=-5",
+          "k=-4",
+          "k=-6"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a26": [
+      {
+        "part": "",
+        "options": [
+          "a=-6,\\quad b=8",
+          "a=-8,\\quad b=8",
+          "a=-7,\\quad b=8",
+          "a=-9,\\quad b=8"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a22": [
+      {
+        "part": "(a)",
+        "options": [
+          "\\text{Yes},\\quad f(1)=-21",
+          "\\text{No},\\quad f(1)=-20",
+          "\\text{Yes},\\quad f(1)=-20",
+          "\\text{No},\\quad f(1)=-19"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{No},\\quad f(-4)=-1",
+          "\\text{Yes},\\quad f(-4)=0",
+          "\\text{No},\\quad f(-4)=0",
+          "\\text{Yes},\\quad f(-4)=1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a23": [
+      {
+        "part": "(a)",
+        "options": [
+          "\\text{No},\\quad f(\\frac{1}{3})=-1",
+          "\\text{Yes},\\quad f(\\frac{1}{3})=0",
+          "\\text{No},\\quad f(\\frac{1}{3})=0",
+          "\\text{Yes},\\quad f(\\frac{1}{3})=1"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{Yes},\\quad f(- \\frac{3}{2})=\\frac{119}{2}",
+          "\\text{No},\\quad f(- \\frac{3}{2})=\\frac{121}{2}",
+          "\\text{Yes},\\quad f(- \\frac{3}{2})=\\frac{121}{2}",
+          "\\text{No},\\quad f(- \\frac{3}{2})=\\frac{123}{2}"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a27": [
+      {
+        "part": "",
+        "options": [
+          "\\text{Disagree},\\quad N_{\\rm real}=5",
+          "\\text{Agree},\\quad N_{\\rm real}=3",
+          "\\text{Disagree},\\quad N_{\\rm real}=3",
+          "\\text{Agree},\\quad N_{\\rm real}=4"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a28": [
+      {
+        "part": "",
+        "options": [
+          "3",
+          "1",
+          "2",
+          "0"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a29": [
+      {
+        "part": "",
+        "options": [
+          "\\text{Agree},\\quad N_{\\rm real}=3",
+          "\\text{Disagree},\\quad N_{\\rm real}=1",
+          "\\text{Agree},\\quad N_{\\rm real}=1",
+          "\\text{Disagree},\\quad N_{\\rm real}=2"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a30": [
+      {
+        "part": "",
+        "options": [
+          "H=a b^{2},\\quad L=a^{2} b^{3} + 2",
+          "H=a b^{2},\\quad L=a^{2} b^{3}",
+          "H=a b^{2},\\quad L=a^{2} b^{3} + 1",
+          "H=a b^{2},\\quad L=a^{2} b^{3} - 1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a31": [
+      {
+        "part": "",
+        "options": [
+          "H=2 p^{2} q^{3},\\quad L=12 p^{5} q^{4} r^{6} + 2",
+          "H=2 p^{2} q^{3},\\quad L=12 p^{5} q^{4} r^{6}",
+          "H=2 p^{2} q^{3},\\quad L=12 p^{5} q^{4} r^{6} + 1",
+          "H=2 p^{2} q^{3},\\quad L=12 p^{5} q^{4} r^{6} - 1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a32": [
+      {
+        "part": "",
+        "options": [
+          "H=p^{2} q r,\\quad L=p^{4} q^{5} r^{3} + 2",
+          "H=p^{2} q r,\\quad L=p^{4} q^{5} r^{3}",
+          "H=p^{2} q r,\\quad L=p^{4} q^{5} r^{3} + 1",
+          "H=p^{2} q r,\\quad L=p^{4} q^{5} r^{3} - 1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a33": [
+      {
+        "part": "",
+        "options": [
+          "H=3 b^{2},\\quad L=90 a^{3} b^{6} + 2",
+          "H=3 b^{2},\\quad L=90 a^{3} b^{6}",
+          "H=3 b^{2},\\quad L=90 a^{3} b^{6} + 1",
+          "H=3 b^{2},\\quad L=90 a^{3} b^{6} - 1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a34": [
+      {
+        "part": "",
+        "options": [
+          "H=4 x z,\\quad L=24 x^{3} y^{5} z^{4} + 2",
+          "H=4 x z,\\quad L=24 x^{3} y^{5} z^{4}",
+          "H=4 x z,\\quad L=24 x^{3} y^{5} z^{4} + 1",
+          "H=4 x z,\\quad L=24 x^{3} y^{5} z^{4} - 1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a35": [
+      {
+        "part": "",
+        "options": [
+          "\\frac{13 a}{3 a^{2} + 10 a - 48} + 2",
+          "\\frac{13 a}{3 a^{2} + 10 a - 48}",
+          "\\frac{13 a}{3 a^{2} + 10 a - 48} + 1",
+          "\\frac{13 a}{3 a^{2} + 10 a - 48} - 1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a36": [
+      {
+        "part": "",
+        "options": [
+          "2 - \\frac{23}{54 n^{2} - 21 n - 20}",
+          "- \\frac{23}{54 n^{2} - 21 n - 20}",
+          "1 - \\frac{23}{54 n^{2} - 21 n - 20}",
+          "-1 - \\frac{23}{54 n^{2} - 21 n - 20}"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a37": [
+      {
+        "part": "",
+        "options": [
+          "2 + \\frac{1}{x^{2} - 6 x + 9}",
+          "\\frac{1}{x^{2} - 6 x + 9}",
+          "1 + \\frac{1}{x^{2} - 6 x + 9}",
+          "-1 + \\frac{1}{x^{2} - 6 x + 9}"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a38": [
+      {
+        "part": "",
+        "options": [
+          "2 + \\frac{1}{p^{2} + 10 p + 21}",
+          "\\frac{1}{p^{2} + 10 p + 21}",
+          "1 + \\frac{1}{p^{2} + 10 p + 21}",
+          "-1 + \\frac{1}{p^{2} + 10 p + 21}"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a39": [
+      {
+        "part": "",
+        "options": [
+          "5 x + 1",
+          "5 x - 1",
+          "5 x",
+          "5 x - 2"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a40": [
+      {
+        "part": "",
+        "options": [
+          "\\frac{4 x - 10}{4 x + 1} + 2",
+          "\\frac{4 x - 10}{4 x + 1}",
+          "\\frac{4 x - 10}{4 x + 1} + 1",
+          "\\frac{4 x - 10}{4 x + 1} - 1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a41": [
+      {
+        "part": "",
+        "options": [
+          "2 + \\frac{1}{m - 3}",
+          "\\frac{1}{m - 3}",
+          "1 + \\frac{1}{m - 3}",
+          "-1 + \\frac{1}{m - 3}"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-a42": [
+      {
+        "part": "",
+        "options": [
+          "2 - \\frac{4}{r^{3} - 5 r^{2} + 3 r + 9}",
+          "- \\frac{4}{r^{3} - 5 r^{2} + 3 r + 9}",
+          "1 - \\frac{4}{r^{3} - 5 r^{2} + 3 r + 9}",
+          "-1 - \\frac{4}{r^{3} - 5 r^{2} + 3 r + 9}"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b01": [
+      {
+        "part": "",
+        "options": [
+          "\\frac{22 a}{4 a^{2} + 15 a - 54} + 2",
+          "\\frac{22 a}{4 a^{2} + 15 a - 54}",
+          "\\frac{22 a}{4 a^{2} + 15 a - 54} + 1",
+          "\\frac{22 a}{4 a^{2} + 15 a - 54} - 1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b02": [
+      {
+        "part": "",
+        "options": [
+          "- \\frac{x}{35 x^{2} - 58 x + 24} + 2",
+          "- \\frac{x}{35 x^{2} - 58 x + 24}",
+          "- \\frac{x}{35 x^{2} - 58 x + 24} + 1",
+          "- \\frac{x}{35 x^{2} - 58 x + 24} - 1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b03": [
+      {
+        "part": "",
+        "options": [
+          "2 + \\frac{13}{24 k^{2} - 34 k + 5}",
+          "\\frac{13}{24 k^{2} - 34 k + 5}",
+          "1 + \\frac{13}{24 k^{2} - 34 k + 5}",
+          "-1 + \\frac{13}{24 k^{2} - 34 k + 5}"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b04": [
+      {
+        "part": "(a)",
+        "options": [
+          "Q(x)=2 x^{2} + 7 x + 5",
+          "Q(x)=2 x^{2} + 7 x + 3",
+          "Q(x)=2 x^{2} + 7 x + 4",
+          "Q(x)=2 x^{2} + 7 x + 2"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)(i)",
+        "options": [
+          "a=5",
+          "a=3",
+          "a=4",
+          "a=2"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)(ii)",
+        "options": [
+          "x=-1\\ \\text{or}\\ x=\\frac{3}{2}\\ \\text{or}\\ x=\\frac{9}{2}",
+          "x=-3\\ \\text{or}\\ x=- \\frac{1}{2}\\ \\text{or}\\ x=\\frac{5}{2}",
+          "x=-2\\ \\text{or}\\ x=\\frac{1}{2}\\ \\text{or}\\ x=\\frac{7}{2}",
+          "x=-4\\ \\text{or}\\ x=- \\frac{3}{2}\\ \\text{or}\\ x=\\frac{3}{2}"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b05": [
+      {
+        "part": "(a)",
+        "options": [
+          "Q(x)=4 x + 1",
+          "Q(x)=4 x - 1",
+          "Q(x)=4 x",
+          "Q(x)=4 x - 2"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)(i)",
+        "options": [
+          "a=0,\\quad b=2",
+          "a=-2,\\quad b=2",
+          "a=-1,\\quad b=2",
+          "a=-3,\\quad b=2"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)(ii)",
+        "options": [
+          "x=1\\ \\text{or}\\ x=\\frac{9}{4}\\ \\text{or}\\ x=5",
+          "x=-1\\ \\text{or}\\ x=\\frac{1}{4}\\ \\text{or}\\ x=3",
+          "x=0\\ \\text{or}\\ x=\\frac{5}{4}\\ \\text{or}\\ x=4",
+          "x=-2\\ \\text{or}\\ x=- \\frac{3}{4}\\ \\text{or}\\ x=2"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b06": [
+      {
+        "part": "(a)",
+        "options": [
+          "a=5,\\quad b=-2",
+          "a=3,\\quad b=-2",
+          "a=4,\\quad b=-2",
+          "a=2,\\quad b=-2"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{Disagree},\\quad N_{\\rm real}=5",
+          "\\text{Agree},\\quad N_{\\rm real}=3",
+          "\\text{Disagree},\\quad N_{\\rm real}=3",
+          "\\text{Agree},\\quad N_{\\rm real}=4"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b07": [
+      {
+        "part": "(a)",
+        "options": [
+          "a=4,\\quad b=-2,\\quad c=3",
+          "a=2,\\quad b=-2,\\quad c=3",
+          "a=3,\\quad b=-2,\\quad c=3",
+          "a=1,\\quad b=-2,\\quad c=3"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{Agree},\\quad N_{\\rm real}=3",
+          "\\text{Disagree},\\quad N_{\\rm real}=1",
+          "\\text{Agree},\\quad N_{\\rm real}=1",
+          "\\text{Disagree},\\quad N_{\\rm real}=2"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b08": [
+      {
+        "part": "(a)",
+        "options": [
+          "a=5,\\quad b=10,\\quad c=-3",
+          "a=3,\\quad b=10,\\quad c=-3",
+          "a=4,\\quad b=10,\\quad c=-3",
+          "a=2,\\quad b=10,\\quad c=-3"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{Agree},\\quad N_{\\rm real}=5",
+          "\\text{Disagree},\\quad N_{\\rm real}=3",
+          "\\text{Agree},\\quad N_{\\rm real}=3",
+          "\\text{Disagree},\\quad N_{\\rm real}=4"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b09": [
+      {
+        "part": "(a)",
+        "options": [
+          "\\text{No},\\quad f(2)=-1",
+          "\\text{Yes},\\quad f(2)=0",
+          "\\text{No},\\quad f(2)=0",
+          "\\text{Yes},\\quad f(2)=1"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{Agree},\\quad N_{\\rm real}=3",
+          "\\text{Disagree},\\quad N_{\\rm real}=1",
+          "\\text{Agree},\\quad N_{\\rm real}=1",
+          "\\text{Disagree},\\quad N_{\\rm real}=2"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b10": [
+      {
+        "part": "(a)",
+        "options": [
+          "\\text{No},\\quad f(-4)=-1",
+          "\\text{Yes},\\quad f(-4)=0",
+          "\\text{No},\\quad f(-4)=0",
+          "\\text{Yes},\\quad f(-4)=1"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{Disagree},\\quad N_{\\rm real}=5",
+          "\\text{Agree},\\quad N_{\\rm real}=3",
+          "\\text{Disagree},\\quad N_{\\rm real}=3",
+          "\\text{Agree},\\quad N_{\\rm real}=4"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b11": [
+      {
+        "part": "(a)",
+        "options": [
+          "b=-2,\\quad c=-29",
+          "b=-4,\\quad c=-29",
+          "b=-3,\\quad c=-29",
+          "b=-5,\\quad c=-29"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{Agree},\\quad N_{\\rm real}=5",
+          "\\text{Disagree},\\quad N_{\\rm real}=3",
+          "\\text{Agree},\\quad N_{\\rm real}=3",
+          "\\text{Disagree},\\quad N_{\\rm real}=4"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b12": [
+      {
+        "part": "(a)",
+        "options": [
+          "a=-1,\\quad b=7",
+          "a=-3,\\quad b=7",
+          "a=-2,\\quad b=7",
+          "a=-4,\\quad b=7"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{Agree},\\quad N_{\\rm real}=5",
+          "\\text{Disagree},\\quad N_{\\rm real}=3",
+          "\\text{Agree},\\quad N_{\\rm real}=3",
+          "\\text{Disagree},\\quad N_{\\rm real}=4"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b13": [
+      {
+        "part": "(a)",
+        "options": [
+          "a=25,\\quad b=54",
+          "a=23,\\quad b=54",
+          "a=24,\\quad b=54",
+          "a=22,\\quad b=54"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{Agree},\\quad N_{\\rm real}=3",
+          "\\text{Disagree},\\quad N_{\\rm real}=1",
+          "\\text{Agree},\\quad N_{\\rm real}=1",
+          "\\text{Disagree},\\quad N_{\\rm real}=2"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b14": [
+      {
+        "part": "(a)",
+        "options": [
+          "p=7,\\quad q=3,\\quad r=-6",
+          "p=5,\\quad q=3,\\quad r=-6",
+          "p=6,\\quad q=3,\\quad r=-6",
+          "p=4,\\quad q=3,\\quad r=-6"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "4",
+          "2",
+          "3",
+          "1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b15": [
+      {
+        "part": "(a)",
+        "options": [
+          "k=4,\\quad m=-4,\\quad n=5",
+          "k=2,\\quad m=-4,\\quad n=5",
+          "k=3,\\quad m=-4,\\quad n=5",
+          "k=1,\\quad m=-4,\\quad n=5"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "4",
+          "2",
+          "3",
+          "1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b16": [
+      {
+        "part": "(a)",
+        "options": [
+          "2",
+          "0",
+          "1",
+          "-1"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "f(x)=4 x^{3} - 16 x^{2} + 9 x + 11",
+          "f(x)=(x - 3) (2 x - 3) (2 x + 1)",
+          "f(x)=4 x^{3} - 16 x^{2} + 9 x + 10",
+          "f(x)=4 x^{3} - 16 x^{2} + 9 x + 8"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b17": [
+      {
+        "part": "(a)",
+        "options": [
+          "2",
+          "0",
+          "1",
+          "-1"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "f(x)=2 x^{3} + 9 x^{2} - 23 x - 28",
+          "f(x)=(x + 1) (x + 6) (2 x - 5)",
+          "f(x)=2 x^{3} + 9 x^{2} - 23 x - 29",
+          "f(x)=2 x^{3} + 9 x^{2} - 23 x - 31"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b18": [
+      {
+        "part": "(a)",
+        "options": [
+          "k=-1",
+          "k=-3",
+          "k=-2",
+          "k=-4"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{Disagree},\\quad N_{\\rm real}=3",
+          "\\text{Agree},\\quad N_{\\rm real}=1",
+          "\\text{Disagree},\\quad N_{\\rm real}=1",
+          "\\text{Agree},\\quad N_{\\rm real}=2"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b19": [
+      {
+        "part": "(a)",
+        "options": [
+          "k=12",
+          "k=10",
+          "k=11",
+          "k=9"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{No},\\quad p(-2)=-1",
+          "\\text{Yes},\\quad p(-2)=0",
+          "\\text{No},\\quad p(-2)=0",
+          "\\text{Yes},\\quad p(-2)=1"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(c)",
+        "options": [
+          "\\text{Agree},\\quad N_{\\rm real}=6",
+          "\\text{Disagree},\\quad N_{\\rm real}=4",
+          "\\text{Agree},\\quad N_{\\rm real}=4",
+          "\\text{Disagree},\\quad N_{\\rm real}=5"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b20": [
+      {
+        "part": "(a)",
+        "options": [
+          "a=-10,\\quad b=32",
+          "a=-12,\\quad b=32",
+          "a=-11,\\quad b=32",
+          "a=-13,\\quad b=32"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{No},\\quad p(-4)=-1",
+          "\\text{Yes},\\quad p(-4)=0",
+          "\\text{No},\\quad p(-4)=0",
+          "\\text{Yes},\\quad p(-4)=1"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(c)",
+        "options": [
+          "\\text{Agree},\\quad N_{\\rm real}=3",
+          "\\text{Disagree},\\quad N_{\\rm real}=1",
+          "\\text{Agree},\\quad N_{\\rm real}=1",
+          "\\text{Disagree},\\quad N_{\\rm real}=2"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b21": [
+      {
+        "part": "(a)",
+        "options": [
+          "p=0,\\quad q=40",
+          "p=-2,\\quad q=40",
+          "p=-1,\\quad q=40",
+          "p=-3,\\quad q=40"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{No},\\quad f(-5)=-1",
+          "\\text{Yes},\\quad f(-5)=0",
+          "\\text{No},\\quad f(-5)=0",
+          "\\text{Yes},\\quad f(-5)=1"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(c)",
+        "options": [
+          "\\text{Disagree},\\quad N_{\\rm real}=5",
+          "\\text{Agree},\\quad N_{\\rm real}=3",
+          "\\text{Disagree},\\quad N_{\\rm real}=3",
+          "\\text{Agree},\\quad N_{\\rm real}=4"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b22": [
+      {
+        "part": "(a)",
+        "options": [
+          "a=3,\\quad b=-4",
+          "a=1,\\quad b=-4",
+          "a=2,\\quad b=-4",
+          "a=0,\\quad b=-4"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{Agree},\\quad N_{\\rm real}=6",
+          "\\text{Disagree},\\quad N_{\\rm real}=4",
+          "\\text{Agree},\\quad N_{\\rm real}=4",
+          "\\text{Disagree},\\quad N_{\\rm real}=5"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b23": [
+      {
+        "part": "(a)",
+        "options": [
+          "Q(x)=5 x",
+          "Q(x)=5 x - 2",
+          "Q(x)=5 x - 1",
+          "Q(x)=5 x - 3"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "4",
+          "2",
+          "3",
+          "1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b24": [
+      {
+        "part": "(a)",
+        "options": [
+          "Q(x)=x + 5",
+          "Q(x)=x + 3",
+          "Q(x)=x + 4",
+          "Q(x)=x + 2"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "3",
+          "1",
+          "2",
+          "0"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b25": [
+      {
+        "part": "(a)",
+        "options": [
+          "Q(x)=3 x - 3",
+          "Q(x)=3 x - 5",
+          "Q(x)=3 x - 4",
+          "Q(x)=3 x - 6"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "3",
+          "1",
+          "2",
+          "0"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-b26": [
+      {
+        "part": "(a)",
+        "options": [
+          "k=4",
+          "k=2",
+          "k=3",
+          "k=1"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)(i)",
+        "options": [
+          "6 m^{3} - 21 m^{2} + 21 m + 2",
+          "6 m^{3} - 21 m^{2} + 21 m",
+          "6 m^{3} - 21 m^{2} + 21 m + 1",
+          "6 m^{3} - 21 m^{2} + 21 m - 1"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)(ii)",
+        "options": [
+          "\\text{Yes},\\quad 1\\ \\text{position}",
+          "\\text{Yes},\\quad 3\\ \\text{positions}",
+          "\\text{No},\\quad 3\\ \\text{positions}",
+          "\\text{Yes},\\quad 2\\ \\text{positions}"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-bex01": [
+      {
+        "part": "(a)",
+        "options": [
+          "a=21,\\quad b=-48",
+          "a=19,\\quad b=-48",
+          "a=20,\\quad b=-48",
+          "a=18,\\quad b=-48"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{Agree},\\quad N_{\\rm real}=3",
+          "\\text{Disagree},\\quad N_{\\rm real}=1",
+          "\\text{Agree},\\quad N_{\\rm real}=1",
+          "\\text{Disagree},\\quad N_{\\rm real}=2"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-bpr01": [
+      {
+        "part": "(a)",
+        "options": [
+          "a=13,\\quad b=9",
+          "a=11,\\quad b=9",
+          "a=12,\\quad b=9",
+          "a=10,\\quad b=9"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{Agree},\\quad N_{\\rm real}=3",
+          "\\text{Disagree},\\quad N_{\\rm real}=1",
+          "\\text{Agree},\\quad N_{\\rm real}=1",
+          "\\text{Disagree},\\quad N_{\\rm real}=2"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-bex02": [
+      {
+        "part": "(a)",
+        "options": [
+          "Q(x)=2 x - 1",
+          "Q(x)=2 x - 3",
+          "Q(x)=2 x - 2",
+          "Q(x)=2 x - 4"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "4",
+          "2",
+          "3",
+          "1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-bpr02": [
+      {
+        "part": "(a)",
+        "options": [
+          "Q(x)=2 x + 5",
+          "Q(x)=2 x + 3",
+          "Q(x)=2 x + 4",
+          "Q(x)=2 x + 2"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "4",
+          "2",
+          "3",
+          "1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key01": [
+      {
+        "part": "",
+        "options": [
+          "3 x^{2} + 5 x + 1",
+          "3 x^{2} + 5 x - 1",
+          "3 x^{2} + 5 x",
+          "3 x^{2} + 5 x - 2"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key02": [
+      {
+        "part": "",
+        "options": [
+          "4 x^{3} + 6 x^{2} - 13 x - 14",
+          "4 x^{3} + 6 x^{2} - 13 x - 16",
+          "4 x^{3} + 6 x^{2} - 13 x - 15",
+          "4 x^{3} + 6 x^{2} - 13 x - 17"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key03": [
+      {
+        "part": "",
+        "options": [
+          "x^{3} - x^{2} - 2 x + 10",
+          "x^{3} - x^{2} - 2 x + 8",
+          "x^{3} - x^{2} - 2 x + 9",
+          "x^{3} - x^{2} - 2 x + 7"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key04": [
+      {
+        "part": "",
+        "options": [
+          "8 x^{3} + 14 x^{2} - 24 x + 20",
+          "8 x^{3} + 14 x^{2} - 24 x + 18",
+          "8 x^{3} + 14 x^{2} - 24 x + 19",
+          "8 x^{3} + 14 x^{2} - 24 x + 17"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key05": [
+      {
+        "part": "",
+        "options": [
+          "Q(x)=2 x^{2} - 3 x + 1,\\quad R(x)=-4",
+          "Q(x)=2 x^{2} - 3 x - 1,\\quad R(x)=-4",
+          "Q(x)=2 x^{2} - 3 x,\\quad R(x)=-4",
+          "Q(x)=2 x^{2} - 3 x - 2,\\quad R(x)=-4"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key06": [
+      {
+        "part": "",
+        "options": [
+          "Q(x)=x^{2} + 7 x - 5,\\quad R(x)=-1",
+          "Q(x)=x^{2} + 7 x - 7,\\quad R(x)=-1",
+          "Q(x)=x^{2} + 7 x - 6,\\quad R(x)=-1",
+          "Q(x)=x^{2} + 7 x - 8,\\quad R(x)=-1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key07": [
+      {
+        "part": "",
+        "options": [
+          "f(x)=2 x^{3} - 7 x^{2} + 3 x",
+          "f(x)=2 x^{3} - 7 x^{2} + 3 x - 2",
+          "f(x)=2 x^{3} - 7 x^{2} + 3 x - 1",
+          "f(x)=2 x^{3} - 7 x^{2} + 3 x - 3"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key08": [
+      {
+        "part": "",
+        "options": [
+          "a=0,\\quad b=2",
+          "a=-2,\\quad b=2",
+          "a=-1,\\quad b=2",
+          "a=-3,\\quad b=2"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key09": [
+      {
+        "part": "(a)",
+        "options": [
+          "-26",
+          "-28",
+          "-27",
+          "-29"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "2",
+          "0",
+          "1",
+          "-1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key22": [
+      {
+        "part": "",
+        "options": [
+          "-2",
+          "-4",
+          "-3",
+          "-5"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key23": [
+      {
+        "part": "",
+        "options": [
+          "-7",
+          "-9",
+          "-8",
+          "-10"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key10": [
+      {
+        "part": "",
+        "options": [
+          "k=-3",
+          "k=-5",
+          "k=-4",
+          "k=-6"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key11": [
+      {
+        "part": "(a)",
+        "options": [
+          "\\text{No},\\quad f(4)=-1",
+          "\\text{Yes},\\quad f(4)=0",
+          "\\text{No},\\quad f(4)=0",
+          "\\text{Yes},\\quad f(4)=1"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{Yes},\\quad f(- \\frac{1}{2})=\\frac{25}{2}",
+          "\\text{No},\\quad f(- \\frac{1}{2})=\\frac{27}{2}",
+          "\\text{Yes},\\quad f(- \\frac{1}{2})=\\frac{27}{2}",
+          "\\text{No},\\quad f(- \\frac{1}{2})=\\frac{29}{2}"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(c)",
+        "options": [
+          "\\text{Yes},\\quad f(-1)=9",
+          "\\text{No},\\quad f(-1)=10",
+          "\\text{Yes},\\quad f(-1)=10",
+          "\\text{No},\\quad f(-1)=11"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key24": [
+      {
+        "part": "(a)",
+        "options": [
+          "\\text{Yes},\\quad f(- \\frac{1}{2})=-8",
+          "\\text{No},\\quad f(- \\frac{1}{2})=-7",
+          "\\text{Yes},\\quad f(- \\frac{1}{2})=-7",
+          "\\text{No},\\quad f(- \\frac{1}{2})=-6"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{No},\\quad f(\\frac{3}{2})=-1",
+          "\\text{Yes},\\quad f(\\frac{3}{2})=0",
+          "\\text{No},\\quad f(\\frac{3}{2})=0",
+          "\\text{Yes},\\quad f(\\frac{3}{2})=1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key12": [
+      {
+        "part": "(a)",
+        "options": [
+          "k=18",
+          "k=16",
+          "k=17",
+          "k=15"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "f(x)=3 x^{3} + 16 x^{2} + x - 18",
+          "f(x)=(x - 1) (x + 5) (3 x + 4)",
+          "f(x)=3 x^{3} + 16 x^{2} + x - 19",
+          "f(x)=3 x^{3} + 16 x^{2} + x - 21"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key13": [
+      {
+        "part": "",
+        "options": [
+          "\\text{Disagree},\\quad N_{\\rm real}=5",
+          "\\text{Agree},\\quad N_{\\rm real}=3",
+          "\\text{Disagree},\\quad N_{\\rm real}=3",
+          "\\text{Agree},\\quad N_{\\rm real}=4"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key14": [
+      {
+        "part": "",
+        "options": [
+          "3",
+          "1",
+          "2",
+          "0"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key15": [
+      {
+        "part": "",
+        "options": [
+          "3",
+          "1",
+          "2",
+          "0"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key16": [
+      {
+        "part": "",
+        "options": [
+          "H=a^{2} b,\\quad L=a^{4} b^{3} c^{2} + 2",
+          "H=a^{2} b,\\quad L=a^{4} b^{3} c^{2}",
+          "H=a^{2} b,\\quad L=a^{4} b^{3} c^{2} + 1",
+          "H=a^{2} b,\\quad L=a^{4} b^{3} c^{2} - 1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key17": [
+      {
+        "part": "",
+        "options": [
+          "H=2 x^{2} y,\\quad L=24 x^{4} y^{4} z^{5} + 2",
+          "H=2 x^{2} y,\\quad L=24 x^{4} y^{4} z^{5}",
+          "H=2 x^{2} y,\\quad L=24 x^{4} y^{4} z^{5} + 1",
+          "H=2 x^{2} y,\\quad L=24 x^{4} y^{4} z^{5} - 1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key25": [
+      {
+        "part": "",
+        "options": [
+          "H=a c^{2},\\quad L=a^{4} b^{3} c^{5} + 2",
+          "H=a c^{2},\\quad L=a^{4} b^{3} c^{5}",
+          "H=a c^{2},\\quad L=a^{4} b^{3} c^{5} + 1",
+          "H=a c^{2},\\quad L=a^{4} b^{3} c^{5} - 1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key18": [
+      {
+        "part": "",
+        "options": [
+          "2 + \\frac{3}{2 x^{2} + x - 1}",
+          "\\frac{3}{2 x^{2} + x - 1}",
+          "1 + \\frac{3}{2 x^{2} + x - 1}",
+          "-1 + \\frac{3}{2 x^{2} + x - 1}"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key19": [
+      {
+        "part": "",
+        "options": [
+          "2 + \\frac{2}{x + 5}",
+          "\\frac{2}{x + 5}",
+          "1 + \\frac{2}{x + 5}",
+          "-1 + \\frac{2}{x + 5}"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key20": [
+      {
+        "part": "",
+        "options": [
+          "\\frac{1 - 2 x}{x - 1} + 2",
+          "\\frac{1 - 2 x}{x - 1}",
+          "\\frac{1 - 2 x}{x - 1} + 1",
+          "\\frac{1 - 2 x}{x - 1} - 1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "eph-ws06-key21": [
+      {
+        "part": "",
+        "options": [
+          "\\frac{3 x - 2}{2 x^{3} + x^{2} - 4 x - 3} + 2",
+          "\\frac{3 x - 2}{2 x^{3} + x^{2} - 4 x - 3}",
+          "\\frac{3 x - 2}{2 x^{3} + x^{2} - 4 x - 3} + 1",
+          "\\frac{3 x - 2}{2 x^{3} + x^{2} - 4 x - 3} - 1"
+        ],
+        "answer": "B"
+      }
     ]
   }
 }

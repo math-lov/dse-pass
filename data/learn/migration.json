@@ -39,7 +39,13 @@
     },
     {
       "worksheet": "WS06",
-      "status": "source-extracted"
+      "status": "published",
+      "course": "polynomials",
+      "questions": 163,
+      "originalQuestions": 155,
+      "warmups": 8,
+      "conceptCards": 8,
+      "series": "DSEPass"
     },
     {
       "worksheet": "WS07",

@@ -1034,6 +1034,62 @@ ok(/does not prove an identity/.test(SOLS["eph-ws01b-m12"].solution.alt[0].en),
    "numerical checking explains that one match does not prove an identity");
 ok(/Expand/.test(SOLS["eph-ws01-ex01"].solution.alt[0].en),
    "ex01 offers a reproducible expansion check without model-specific calculator menus");
+
+/* WS06: polynomial course, exact long division, domains and source diagram. */
+const polynomialSeed = JSON.stringify({ mc: {}, long: {}, cards: {}, study: {
+  "quadratic-equations": { cards: {}, recall: { "ws05-c1": true } }
+} });
+const polynomialCourse = boot("topic.html", "?course=polynomials", polynomialSeed);
+ok(polynomialCourse.$$("#factor-jump option").length === 8 && /多項式/.test(polynomialCourse.$("#topic-name").textContent),
+   "WS06 opens as a guided course with eight polynomial concepts");
+polynomialCourse.$$(".recall-option")[0].click(); polynomialCourse.$(".recall-actions button").click();
+ok(polynomialCourse.store().study.polynomials.recall["ws06-c1"] &&
+   polynomialCourse.store().study["quadratic-equations"].recall["ws05-c1"],
+   "polynomial recall is isolated from quadratic progress");
+const polynomialDivision = boot("topic.html", "?course=polynomials&q=eph-ws06-a08");
+polynomialDivision.$(".demo-try button").click();
+ok(!!polynomialDivision.$(".step-think.pending"), "long division offers a leading-term decision before revealing work");
+polynomialDivision.$$(".think-opt")[1].click();
+ok(!!polynomialDivision.$(".think-hint"), "wrong leading-term decision receives a concrete hint");
+polynomialDivision.$(".think-skip").click();
+ok(polynomialDivision.$$(".align-table").length === 1, "skipping the decision reveals the aligned subtraction");
+polynomialDivision.$$("button").find(b => /全部顯示/.test(b.textContent)).click();
+ok(polynomialDivision.$$(".align-table").length === 3 && !polynomialDivision.$(".katex-error"),
+   "all three long-division rounds render with zero columns and clean maths");
+const polynomialDomain = boot("topic.html", "?course=polynomials&q=eph-ws06-key20");
+polynomialDomain.$(".demo-try button").click();
+polynomialDomain.$$("button").find(b => /全部顯示/.test(b.textContent)).click();
+const domainSource = SOLS["eph-ws06-key20"].solution.steps.slice(-1)[0].math;
+ok(/notin/.test(domainSource) && /4/.test(domainSource) && /原式/.test(polynomialDomain.$(".steps").textContent),
+   "cancelled factors retain every original excluded input");
+const polynomialCurve = boot("topic.html", "?course=polynomials&q=eph-ws06-b26");
+const curveGiven = polynomialCurve.$(".fig svg");
+ok(!!curveGiven && !/12|\(1,6\)|\(2,3\)/.test(curveGiven.textContent),
+   "area problem supplies its given variable-point diagram without answer positions");
+polynomialCurve.$(".demo-try button").click();
+polynomialCurve.$$("button").find(b => /全部顯示/.test(b.textContent)).click();
+ok(polynomialCurve.$$(".fig svg").length === 1 && polynomialCurve.$(".fig svg") === curveGiven &&
+   /三個不同/.test(polynomialCurve.$(".steps").textContent),
+   "worked area solution retains one given diagram and checks all three valid positions");
+polynomialCurve.$$(".lcheck").forEach((box,i) => pickLc(box,CHECKS["eph-ws06-b26"][i].answer));
+ok(["(a)","(b)(i)","(b)(ii)"].every(part => polynomialCurve.store().lc["eph-ws06-b26|"+part].correct),
+   "nested source-part checks save independently");
+const polynomialMc = boot("topic.html", "?course=polynomials&q=eph-ws06-m16");
+const polynomialMcCard = polynomialMc.$('.card[data-qid="eph-ws06-m16"]');
+answerCard(polynomialMcCard,"A");
+ok(!polynomialMc.store().mc["eph-ws06-m16"].correct && !!polynomialMcCard.querySelector('[role="status"]'),
+   "nonzero-parameter MC supports a wrong-answer retry");
+answerCard(polynomialMcCard,"C");
+ok(polynomialMc.store().mc["eph-ws06-m16"].correct, "correct one-half parameter is saved after retry");
+const polynomialEnglish = bootLang("topic.html", "?course=polynomials&q=eph-ws06-b13", null, "en");
+ok(/irrational/.test(polynomialEnglish.$(".card").textContent) && !polynomialEnglish.$(".katex-error"),
+   "English root-classification source and maths render cleanly");
+const polynomialBoth = bootLang("topic.html", "?course=polynomials&q=eph-ws06-m03", null, "both");
+const polynomialBothCard = polynomialBoth.$('.card[data-qid="eph-ws06-m03"]');
+polynomialBothCard.querySelector('.btn-ai').click();
+ok(/frac/.test(polynomialBoth.$('.pm-preview').value),
+   "polynomial AI prompt includes the original transcribed fraction");
+
 /* 卷一長題也要有另解／驗算（老師第二輪審查） */
 const longAlt = BANK.filter((q) => q.type === "long" && q.topic === "ws01c");
 ok(longAlt.length === 32 && longAlt.every((q) => (((SOLS[q.id] || {}).solution || {}).alt || []).length >= 1),

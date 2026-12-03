@@ -1498,6 +1498,305 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ws06",
+      "stage": 1,
+      "unit": 3,
+      "subtopic": "polynomials",
+      "source": "EPH DSE Pass · Worksheet 6",
+      "name": {
+        "zh": "多項式的進一步探討",
+        "en": "More about polynomials"
+      },
+      "intro": {
+        "zh": "由按次方整理及長除法開始，運用餘式與因式定理求常數及判斷根的性質，最後處理最高公因式、最低公倍式與分式的定義限制。",
+        "en": "Start with collecting powers and long division, use remainder and factor theorems to find constants and classify roots, then handle HCF, LCM and domain restrictions in rational operations."
+      },
+      "cmdHints": [
+        {
+          "zh": "求商與餘式：次方對齊，每輪相除、乘回及相減。",
+          "en": "find the quotient and remainder"
+        },
+        {
+          "zh": "可被整除：餘式整個等於零，不只是某一點為零。",
+          "en": "is divisible by"
+        },
+        {
+          "zh": "兩個餘式相等：令兩個對應函數值相等。",
+          "en": "the two remainders are equal"
+        },
+        {
+          "zh": "求有理根數目：分解後檢查全部因式，不要漏掉零根。",
+          "en": "how many rational roots"
+        },
+        {
+          "zh": "最高公因式與最低公倍式：先分解，再比較各次方。",
+          "en": "the H.C.F. and the L.C.M."
+        },
+        {
+          "zh": "化簡分式：只約整個因式，保留原式定義限制。",
+          "en": "simplify the rational expression"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "ws06-1",
+          "title": {
+            "zh": "多項式運算與除法恆等式",
+            "en": "Polynomial operations and division identities"
+          },
+          "conceptCards": [
+            "ws06-c1",
+            "ws06-c2",
+            "ws06-c3"
+          ],
+          "longQuestionIds": [
+            "eph-ws06-key01",
+            "eph-ws06-key02",
+            "eph-ws06-key03",
+            "eph-ws06-key04",
+            "eph-ws06-key05",
+            "eph-ws06-key06",
+            "eph-ws06-key07",
+            "eph-ws06-key08",
+            "eph-ws06-a01",
+            "eph-ws06-a02",
+            "eph-ws06-a03",
+            "eph-ws06-a04",
+            "eph-ws06-a05",
+            "eph-ws06-a06",
+            "eph-ws06-a07",
+            "eph-ws06-a08",
+            "eph-ws06-a09",
+            "eph-ws06-a10",
+            "eph-ws06-a11",
+            "eph-ws06-a12",
+            "eph-ws06-a13",
+            "eph-ws06-a14",
+            "eph-ws06-a15"
+          ],
+          "mcPages": [
+            [
+              "eph-ws06-m01",
+              "eph-ws06-m02",
+              "eph-ws06-w01"
+            ],
+            [
+              "eph-ws06-w02",
+              "eph-ws06-w03"
+            ]
+          ]
+        },
+        {
+          "id": "ws06-2",
+          "title": {
+            "zh": "餘式、因式與根的性質",
+            "en": "Remainders, factors and root classification"
+          },
+          "conceptCards": [
+            "ws06-c4",
+            "ws06-c5",
+            "ws06-c6"
+          ],
+          "longQuestionIds": [
+            "eph-ws06-key09",
+            "eph-ws06-key10",
+            "eph-ws06-key11",
+            "eph-ws06-key12",
+            "eph-ws06-key13",
+            "eph-ws06-key14",
+            "eph-ws06-key15",
+            "eph-ws06-key22",
+            "eph-ws06-key23",
+            "eph-ws06-key24",
+            "eph-ws06-a16",
+            "eph-ws06-a17",
+            "eph-ws06-a18",
+            "eph-ws06-a19",
+            "eph-ws06-a20",
+            "eph-ws06-a21",
+            "eph-ws06-a22",
+            "eph-ws06-a23",
+            "eph-ws06-a24",
+            "eph-ws06-a25",
+            "eph-ws06-a26",
+            "eph-ws06-a27",
+            "eph-ws06-a28",
+            "eph-ws06-a29",
+            "eph-ws06-bex01",
+            "eph-ws06-bex02",
+            "eph-ws06-bpr01",
+            "eph-ws06-bpr02",
+            "eph-ws06-b04",
+            "eph-ws06-b05",
+            "eph-ws06-b06",
+            "eph-ws06-b07",
+            "eph-ws06-b08",
+            "eph-ws06-b09",
+            "eph-ws06-b10",
+            "eph-ws06-b11",
+            "eph-ws06-b12",
+            "eph-ws06-b13",
+            "eph-ws06-b14",
+            "eph-ws06-b15",
+            "eph-ws06-b16",
+            "eph-ws06-b17",
+            "eph-ws06-b18",
+            "eph-ws06-b19",
+            "eph-ws06-b20",
+            "eph-ws06-b21",
+            "eph-ws06-b22",
+            "eph-ws06-b23",
+            "eph-ws06-b24",
+            "eph-ws06-b25",
+            "eph-ws06-b26"
+          ],
+          "mcPages": [
+            [
+              "eph-ws06-cex02",
+              "eph-ws06-cex03",
+              "eph-ws06-cpr02"
+            ],
+            [
+              "eph-ws06-cpr03",
+              "eph-ws06-m12",
+              "eph-ws06-m13"
+            ],
+            [
+              "eph-ws06-m14",
+              "eph-ws06-m15",
+              "eph-ws06-m16"
+            ],
+            [
+              "eph-ws06-m17",
+              "eph-ws06-m18",
+              "eph-ws06-m19"
+            ],
+            [
+              "eph-ws06-m20",
+              "eph-ws06-m21",
+              "eph-ws06-m22"
+            ],
+            [
+              "eph-ws06-m23",
+              "eph-ws06-m24",
+              "eph-ws06-m25"
+            ],
+            [
+              "eph-ws06-m26",
+              "eph-ws06-m27",
+              "eph-ws06-m28"
+            ],
+            [
+              "eph-ws06-m29",
+              "eph-ws06-m30",
+              "eph-ws06-m31"
+            ],
+            [
+              "eph-ws06-m32",
+              "eph-ws06-m33",
+              "eph-ws06-m34"
+            ],
+            [
+              "eph-ws06-m35",
+              "eph-ws06-m36",
+              "eph-ws06-m37"
+            ],
+            [
+              "eph-ws06-w04",
+              "eph-ws06-w05",
+              "eph-ws06-w06"
+            ]
+          ]
+        },
+        {
+          "id": "ws06-3",
+          "title": {
+            "zh": "公因式、公倍式與分式",
+            "en": "HCF, LCM and rational operations"
+          },
+          "conceptCards": [
+            "ws06-c7",
+            "ws06-c8"
+          ],
+          "longQuestionIds": [
+            "eph-ws06-key16",
+            "eph-ws06-key17",
+            "eph-ws06-key18",
+            "eph-ws06-key19",
+            "eph-ws06-key20",
+            "eph-ws06-key21",
+            "eph-ws06-key25",
+            "eph-ws06-a30",
+            "eph-ws06-a31",
+            "eph-ws06-a32",
+            "eph-ws06-a33",
+            "eph-ws06-a34",
+            "eph-ws06-a35",
+            "eph-ws06-a36",
+            "eph-ws06-a37",
+            "eph-ws06-a38",
+            "eph-ws06-a39",
+            "eph-ws06-a40",
+            "eph-ws06-a41",
+            "eph-ws06-a42",
+            "eph-ws06-b01",
+            "eph-ws06-b02",
+            "eph-ws06-b03"
+          ],
+          "mcPages": [
+            [
+              "eph-ws06-cex01",
+              "eph-ws06-cex04",
+              "eph-ws06-cpr01"
+            ],
+            [
+              "eph-ws06-cpr04",
+              "eph-ws06-m03",
+              "eph-ws06-m04"
+            ],
+            [
+              "eph-ws06-m05",
+              "eph-ws06-m06",
+              "eph-ws06-m07"
+            ],
+            [
+              "eph-ws06-m08",
+              "eph-ws06-m09",
+              "eph-ws06-m10"
+            ],
+            [
+              "eph-ws06-m11",
+              "eph-ws06-m38",
+              "eph-ws06-m39"
+            ],
+            [
+              "eph-ws06-m40",
+              "eph-ws06-m41",
+              "eph-ws06-m42"
+            ],
+            [
+              "eph-ws06-m43",
+              "eph-ws06-m44",
+              "eph-ws06-m45"
+            ],
+            [
+              "eph-ws06-m46",
+              "eph-ws06-m47",
+              "eph-ws06-m48"
+            ],
+            [
+              "eph-ws06-m49",
+              "eph-ws06-m50"
+            ],
+            [
+              "eph-ws06-w07",
+              "eph-ws06-w08"
+            ]
+          ]
+        }
+      ]
     }
   ],
   "assessments": []

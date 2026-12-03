@@ -11399,6 +11399,3618 @@
         "C": "$\\frac{3}{2}$",
         "D": "$3$"
       }
+    },
+    {
+      "id": "eph-ws06-a01",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E01",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "化簡 $(2x^3-9x^2+6x+4)-(x^3-3x^2+6)$。",
+        "en": "Simplify $(2x^3 - 9x^2 + 6x + 4) - (x^3 - 3x^2 + 6)$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a02",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E02",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "化簡 $(x-3)(x^2-8x+1)$。",
+        "en": "Simplify $(x - 3)(x^2 - 8x + 1)$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a03",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E03",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "化簡 $(3x+5)(x^2-2x+6)-9$。",
+        "en": "Simplify $(3x + 5)(x^2 - 2x + 6) - 9$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a04",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E04",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "化簡 $4x(x-2)^2-10x-7$。",
+        "en": "Simplify $4x(x - 2)^2 - 10x - 7$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a05",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E01",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "已知恆等式 $(x - 3) (p x + q)\\equiv a - 2 x^{2} + 11 x$，求 $p,q$。",
+        "en": "Let $a, p$ and $q$ be constants. If$(x - 3)(px + q) \\equiv -2x^2 + 11x + a$, find $p$ and $q$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a06",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E02",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "已知恆等式 $p x^{2} + 3 x^{3} + 5 x - 2\\equiv (x + 1) (a x^{2} + b x + c)$，求 $a,b,c$。",
+        "en": "Let $a, b, c$ and $p$ be constants. If $3x^3 + px^2 + 5x - 2 \\equiv (x + 1)(ax^2 + bx + c)$, find $a, b$ and $c$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a07",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E03",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "已知恆等式 $a x + b + (a x + b) (x^{2} - 2 x + 2)\\equiv a x^{3} + 3 b - 11 x^{2} + 18 x$，求 $a,b$。",
+        "en": "Let $a$ and $b$ be constants. If$(ax + b)(x^2 - 2x + 2) + (ax + b) \\equiv ax^3 - 11x^2 + 18x + 3b$, find $a$ and $b$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a08",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E04",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "求 $7x^3-29x^2+10x-6$ 除以 $x-4$ 所得的商及餘式。",
+        "en": "Find the quotient and remainder when $7x^3 - 29x^2 + 10x - 6$ is divided by $x - 4$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a09",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E05",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "求 $2x^3-5x^2-4x+7$ 除以 $2x-5$ 所得的商及餘式。",
+        "en": "Find the quotient and remainder when $2x^3 - 5x^2 - 4x + 7$ is divided by $2x - 5$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a10",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E06",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "求 $4x^3-4x^2-9x-1$ 除以 $x^2-3x+2$ 所得的商及餘式。",
+        "en": "Find the quotient and remainder when $4x^3 - 4x^2 - 9x - 1$ is divided by $x^2 - 3x + 2$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a11",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E07",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "求 $6x^4-4x^3+7x^2+2x-20$ 除以 $2x^2-2x+5$ 所得的商及餘式。",
+        "en": "Find the quotient and remainder when $6x^4 - 4x^3 + 7x^2 + 2x - 20$ is divided by $2x^2 - 2x + 5$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a12",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E05",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "多項式 $f(x)$ 除以 $x+1$ 的商為 $6x^2-7x+2$、餘式為 $5$。求 $f(x)$。",
+        "en": "Let $f(x)$ be a polynomial. When $f(x)$ is divided by $x + 1$, the quotient is $6x^2 - 7x + 2$ and the remainder is $5$. Find $f(x)$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a13",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E06",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "多項式 $f(x)$ 除以 $x^2+9x-3$ 的商為 $x-5$、餘式為 $0$。求 $f(x)$。",
+        "en": "Let $f(x)$ be a polynomial. It is given that $f(x)$ is divisible by $x^2 + 9x - 3$ and the corresponding quotient is $x - 5$. Find $f(x)$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a14",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E08",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "利用除法關係 $- k x^{2} + 5 x^{3} + 17 x - 14\\equiv c + (5 x - 2) (a x^{2} + b - x)$，求 $a,b,c$。",
+        "en": "Let $f(x) = 5x^3 - kx^2 + 17x - 14$, where $k$ is a constant. When $f(x)$ is divided by $5x - 2$, the quotient and the remainder are $ax^2 - x + b$ and $c$ respectively, where $a, b$ and $c$ are constants. Find $a, b$ and $c$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a15",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E09",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "利用除法關係 $6 x^{3} + 6 x^{2} - 10 x - 11\\equiv b x + c + (2 x + 4) (a x + 3 x^{2} - 1)$，求 $a,b,c$。",
+        "en": "Let $f(x) = 6x^3 + 6x^2 - 10x - 11$. When $f(x)$ is divided by $3x^2 + ax - 1$, the quotient and the remainder are $2x + 4$ and $bx + c$ respectively, where $a, b$ and $c$ are constants. Find $a, b$ and $c$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a16",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E07",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "用餘式定理求 $x^3+4x^2-15x-3$ 除以 $x-2$ 的餘式。",
+        "en": "Use the remainder theorem to find the remainder when $f(x) = x^3 + 4x^2 - 15x - 3$ is divided by $x - 2$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a17",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E08",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "用餘式定理求 $2x^4-6x^3-5x^2+13x+10$ 除以 $x+1$ 的餘式。",
+        "en": "Use the remainder theorem to find the remainder when $f(x) = 2x^4 - 6x^3 - 5x^2 + 13x + 10$ is divided by $x + 1$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a18",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E09",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "用餘式定理求 $(2x-3)^2(x+5)-8$ 除以 $2x-1$ 的餘式。",
+        "en": "Use the remainder theorem to find the remainder when $f(x) = (2x - 3)^2(x + 5) - 8$ is divided by $2x - 1$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a19",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E10",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "設 $f(x)=a x - 2 x^{3} + 6 x^{2} - 5$；$f(-2)=31$。求 $a$。",
+        "en": "Let $f(x) = -2x^3 + 6x^2 + ax - 5$, where $a$ is a constant. When $f(x)$ is divided by $x + 2$, the remainder is $31$. Find $a$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a20",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E11",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "設 $f(x)=- k x^{3} + x^{4} - 2 x^{2} + 3 x + 11$；$f(3)=-52$。求 $k$。",
+        "en": "Let $f(x) = x^4 - kx^3 - 2x^2 + 3x + 11$, where $k$ is a constant. When $f(x)$ is divided by $3 - x$, the remainder is $-52$. Find $k$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a21",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E12",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "設 $f(x)=a x^{2} + b x - 4 x^{3} + 20$；$f(-1)=25$；$f(2)=10$。求 $a,b$。",
+        "en": "Let $f(x) = -4x^3 + ax^2 + bx + 20$, where $a$ and $b$ are constants. When $f(x)$ is divided by $x + 1$, the remainder is $25$. When $f(x)$ is divided by $x - 2$, the remainder is $10$. Find $a$ and $b$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a24",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E13",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "設 $f(x)=p x - x^{3} + 2 x^{2} - 12$；$f(-2)=0$。求 $p$。",
+        "en": "Let $f(x) = -x^3 + 2x^2 + px - 12$, where $p$ is a constant. If $x + 2$ is a factor of $f(x)$, find $p$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a25",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E14",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "設 $f(x)=k x^{2} + x^{3} - 2 x + 10$；$f(- k)=0$。求 $k$。",
+        "en": "Let $f(x) = x^3 + kx^2 - 2x + 10$, where $k$ is a constant. If $f(x)$ is divisible by $x + k$, find $k$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a26",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E15",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "設 $f(x)=a x + b + (x - 1)^{2} (2 x + 4)$；$f(-3)=0$；$f(2)=0$。求 $a,b$。",
+        "en": "Let $f(x) = 2(x + 2)(x - 1)^2 + ax + b$, where $a$ and $b$ are constants. If $f(x)$ is divisible by $x + 3$ and $x - 2$, find $a$ and $b$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a22",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E10",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "設 $f(x)=x^3+5x^2-2x-24$。用因式定理判斷各式是否為因式。",
+        "en": "$f(x) = x^3 + 5x^2 - 2x - 24$ Use the factor theorem to determine whether each expression below is a factor of $f(x)$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "判斷 $x-1$ 是否為 $f(x)$ 的因式。",
+          "en": "Determine whether $x-1$ is a factor of $f(x)$ .",
+          "text": "Determine whether $x-1$ is a factor of $f(x)$ .",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "zh": "判斷 $x+4$ 是否為 $f(x)$ 的因式。",
+          "en": "Determine whether $x+4$ is a factor of $f(x)$ .",
+          "text": "Determine whether $x+4$ is a factor of $f(x)$ .",
+          "marks": 0
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-a23",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E11",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "設 $f(x)=-6x^3+23x^2+5x-4$。用因式定理判斷各式是否為因式。",
+        "en": "$f(x) = -6x^3 + 23x^2 + 5x - 4$ Use the factor theorem to determine whether each expression below is a factor of $f(x)$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "判斷 $3x-1$ 是否為 $f(x)$ 的因式。",
+          "en": "Determine whether $3x-1$ is a factor of $f(x)$ .",
+          "text": "Determine whether $3x-1$ is a factor of $f(x)$ .",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "zh": "判斷 $2x+3$ 是否為 $f(x)$ 的因式。",
+          "en": "Determine whether $2x+3$ is a factor of $f(x)$ .",
+          "text": "Determine whether $2x+3$ is a factor of $f(x)$ .",
+          "marks": 0
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-a27",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E16",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "考慮 $f(x)=(x+1)(x-6)(3x+2)$。判斷所有根都是有理數的說法是否正確，並解釋。",
+        "en": "Consider $f(x) = (x + 1)(x - 6)(3x + 2)$. Someone claims that all the roots of the equation $f(x) = 0$ are rational numbers. Do you agree? Explain your answer."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a28",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E17",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "考慮 $f(x)=(x-7)(x^2+7x-11)$。方程 $f(x)=0$ 有多少個有理根？解釋答案。",
+        "en": "Consider $f(x) = (x - 7)(x^2 + 7x - 11)$. How many rational roots does the equation $f(x) = 0$ have? Explain your answer."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a29",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E18",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "考慮 $f(x)=(x+5)(x^2-4x+9)$。判斷方程有兩個無理根的說法是否正確，並解釋。",
+        "en": "Consider $f(x) = (x + 5)(x^2 - 4x + 9)$. Someone claims that the equation $f(x) = 0$ has two irrational roots. Do you agree? Explain your answer."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a30",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E12",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "求下列各式的最高公因式與最低公倍式：$a b^{3}$、$a^{2} b^{2}$。",
+        "en": "Find the H.C.F. and L.C.M. of $a b^{3}$ , $a^{2} b^{2}$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a31",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E13",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "求下列各式的最高公因式與最低公倍式：$4 p^{5} q^{3}$、$6 p^{2} q^{4} r^{6}$。",
+        "en": "Find the H.C.F. and L.C.M. of $4 p^{5} q^{3}$ , $6 p^{2} q^{4} r^{6}$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a32",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E14",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "求下列各式的最高公因式與最低公倍式：$p^{2} q^{5} r$、$p^{2} q r^{3}$、$p^{4} q^{2} r^{2}$。",
+        "en": "Find the H.C.F. and L.C.M. of $p^{2} q^{5} r$ , $p^{2} q r^{3}$ , $p^{4} q^{2} r^{2}$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a33",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E15",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "求下列各式的最高公因式與最低公倍式：$9 a^{3} b^{4}$、$6 a b^{2}$、$15 b^{6}$。",
+        "en": "Find the H.C.F. and L.C.M. of $9 a^{3} b^{4}$ , $6 a b^{2}$ , $15 b^{6}$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a34",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E16",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "求下列各式的最高公因式與最低公倍式：$4 x^{2} y z^{4}$、$12 x^{3} z^{4}$、$8 x y^{5} z$。",
+        "en": "Find the H.C.F. and L.C.M. of $4 x^{2} y z^{4}$ , $12 x^{3} z^{4}$ , $8 x y^{5} z$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a35",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E19",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "化簡 $\\frac{4}{3a-8}+\\frac{3}{a+6}$。",
+        "en": "Simplify $\\frac{4}{3a-8}+\\frac{3}{a+6}$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a36",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E20",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "化簡 $\\frac{3}{9n+4}-\\frac{2}{6n-5}$。",
+        "en": "Simplify $\\frac{3}{9n+4}-\\frac{2}{6n-5}$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a37",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E21",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "化簡 $\\frac{2x-5}{(x-3)^2}+\\frac{2}{3-x}$。",
+        "en": "Simplify $\\frac{2x-5}{(x-3)^2}+\\frac{2}{3-x}$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a38",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E22",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "化簡 $\\frac{2}{(p-1)(p+7)}-\\frac{1}{(p-1)(p+3)}$。",
+        "en": "Simplify $\\frac{2}{(p-1)(p+7)}-\\frac{1}{(p-1)(p+3)}$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a39",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E23",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "化簡 $\\frac{4x^2-x-14}{x-2}\\times\\frac{5x-1}{4x+7}$。",
+        "en": "Simplify $\\frac{4x^2-x-14}{x-2}\\times\\frac{5x-1}{4x+7}$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a40",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E24",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "化簡 $\\frac{6x^2+12x-18}{x+3}\\div\\frac{12x^2-9x-3}{2x-5}$。",
+        "en": "Simplify $\\frac{6x^2+12x-18}{x+3}\\div\\frac{12x^2-9x-3}{2x-5}$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a41",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E25",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "化簡 $\\frac{5}{m^2-m-6}+\\frac{1}{m+2}$。",
+        "en": "Simplify $\\frac{5}{m^2-m-6}+\\frac{1}{m+2}$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-a42",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E26",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "化簡 $\\frac{1}{r^2-2r-3}-\\frac{1}{r^2-6r+9}$。",
+        "en": "Simplify $\\frac{1}{r^2-2r-3}-\\frac{1}{r^2-6r+9}$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-b01",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E27",
+      "source": "卷一練習 [HKDSE 2022 Paper 1 Q3, HKDSE 2019 Paper 1 Q2, HKDSE 2016 Paper 1 Q3]",
+      "stem": {
+        "zh": "化簡 $\\frac{4}{a+6}+\\frac{6}{4a-9}$。",
+        "en": "Simplify $\\frac{4}{a+6}+\\frac{6}{4a-9}$ ."
+      },
+      "review": null,
+      "marks": 3,
+      "kind": "long"
+    },
+    {
+      "id": "eph-ws06-b02",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E28",
+      "source": "卷一練習 [HKDSE 2022 Paper 1 Q3, HKDSE 2019 Paper 1 Q2, HKDSE 2016 Paper 1 Q3]",
+      "stem": {
+        "zh": "化簡 $\\frac{2}{5x-4}-\\frac{3}{7x-6}$。",
+        "en": "Simplify $\\frac{2}{5x-4}-\\frac{3}{7x-6}$ ."
+      },
+      "review": null,
+      "marks": 3,
+      "kind": "long"
+    },
+    {
+      "id": "eph-ws06-b03",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E29",
+      "source": "卷一練習 [HKDSE 2022 Paper 1 Q3, HKDSE 2019 Paper 1 Q2, HKDSE 2016 Paper 1 Q3]",
+      "stem": {
+        "zh": "化簡 $\\frac{3}{1-6k}+\\frac{2}{4k-5}$。",
+        "en": "Simplify $\\frac{3}{1-6k}+\\frac{2}{4k-5}$ ."
+      },
+      "review": null,
+      "marks": 3,
+      "kind": "long"
+    },
+    {
+      "id": "eph-ws06-b04",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E30",
+      "source": "卷一練習 [Modified from HKDSE Sample Paper 1 Q10]",
+      "stem": {
+        "zh": "求商後，再處理整除與方程。",
+        "en": "Complete the following."
+      },
+      "review": null,
+      "marks": 6,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $4x^3+4x^2-29x-15$ 除以 $2x-5$ 的商。",
+          "en": "Find the quotient when $4x^3 + 4x^2 - 29x - 15$ is divided by $2x - 5$.",
+          "text": "Find the quotient when $4x^3 + 4x^2 - 29x - 15$ is divided by $2x - 5$.",
+          "marks": 2
+        },
+        {
+          "label": "(b)(i)",
+          "zh": "設 $f(x)=4x^3+4x^2-29x-12-a$，其中 $a$ 為常數。已知 $f(x)$ 可被 $2x-5$ 整除，寫出 $a$ 的值。",
+          "en": "Let $f(x) = 4x^3 + 4x^2 - 29x - 12 - a$, where $a$ is a constant. It is given that $f(x)$ is divisible by $2x - 5$. $(i)$ Write $down$ the value of $a$.",
+          "text": "Let $f(x) = 4x^3 + 4x^2 - 29x - 12 - a$, where $a$ is a constant. It is given that $f(x)$ is divisible by $2x - 5$. $(i)$ Write $down$ the value of $a$.",
+          "marks": 1
+        },
+        {
+          "label": "(b)(ii)",
+          "zh": "解所得多項式等於零的方程。",
+          "en": "Solve the equation $f(x) = 0$.",
+          "text": "Solve the equation $f(x) = 0$.",
+          "marks": 3
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b05",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E31",
+      "source": "卷一練習 [HKDSE Sample Paper 1 Q10]",
+      "stem": {
+        "zh": "求商後，再處理整除與方程。",
+        "en": "Complete the following."
+      },
+      "review": null,
+      "marks": 6,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $4x^3-9x^2-12x+5$ 除以 $x^2-2x-3$ 的商。",
+          "en": "Find the quotient when $4x^3 - 9x^2 - 12x + 5$ is divided by $x^2 - 2x - 3$.",
+          "text": "Find the quotient when $4x^3 - 9x^2 - 12x + 5$ is divided by $x^2 - 2x - 3$.",
+          "marks": 2
+        },
+        {
+          "label": "(b)(i)",
+          "zh": "設 $f(x)=(4x^3-9x^2-12x+5)-(ax+b)$，其中 $a,b$ 為常數。已知 $f(x)$ 可被 $x^2-2x-3$ 整除，寫出 $a,b$ 的值。",
+          "en": "Let $f(x) = (4x^3 - 9x^2 - 12x + 5) - (ax + b)$, where $a$ and $b$ are constants. It is given that $f(x)$ is divisible by $x^2 - 2x - 3$. $(i)$ Write $down$ the values of $a$ and $b$.",
+          "text": "Let $f(x) = (4x^3 - 9x^2 - 12x + 5) - (ax + b)$, where $a$ and $b$ are constants. It is given that $f(x)$ is divisible by $x^2 - 2x - 3$. $(i)$ Write $down$ the values of $a$ and $b$.",
+          "marks": 1
+        },
+        {
+          "label": "(b)(ii)",
+          "zh": "解所得多項式等於零的方程。",
+          "en": "Solve the equation $f(x) = 0$.",
+          "text": "Solve the equation $f(x) = 0$.",
+          "marks": 3
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b06",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E32",
+      "source": "卷一練習 [Modified from HKDSE 2013 Paper 1 Q12]",
+      "stem": {
+        "zh": "設 $f(x)=3x^3+mx^2+nx-4$，$m,n$ 為常數。已知 $f(x)\\equiv(x+2)(ax^2-x+b)$，$a,b$ 為常數。",
+        "en": "Let $f(x) = 3x^3 + mx^2 + nx - 4$, where $m$ and $n$ are constants. It is given that $f(x) \\equiv (x + 2)(ax^2 - x + b)$, where $a$ and $b$ are constants."
+      },
+      "review": null,
+      "marks": 6,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $a,b$。",
+          "en": "Find $a$ and $b$.",
+          "text": "Find $a$ and $b$.",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "有人聲稱該多項式等於零的方程所有根都是有理數。你是否同意？解釋答案。",
+          "en": "Someone claims that all the roots of the equation $f(x) = 0$ are rational numbers. Do you agree? Explain your answer.",
+          "text": "Someone claims that all the roots of the equation $f(x) = 0$ are rational numbers. Do you agree? Explain your answer.",
+          "marks": 3
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b07",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E33",
+      "source": "卷一練習 [HKDSE 2013 Paper 1 Q12]",
+      "stem": {
+        "zh": "設 $f(x)=2x^3+6x^2+kx+12$，$k$ 為常數。已知 $f(x)\\equiv(x+4)(ax^2+bx+c)$，$a,b,c$ 為常數。",
+        "en": "Let $f(x) = 2x^3 + 6x^2 + kx + 12$, where $k$ is a constant. It is given that $f(x) \\equiv (x + 4)(ax^2 + bx + c)$, where $a, b$ and $c$ are constants."
+      },
+      "review": null,
+      "marks": 7,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $a,b,c$。",
+          "en": "Find $a, b$ and $c$.",
+          "text": "Find $a, b$ and $c$.",
+          "marks": 4
+        },
+        {
+          "label": "(b)",
+          "zh": "有人聲稱該多項式等於零的方程所有根都是實數。你是否同意？解釋答案。",
+          "en": "Someone claims that all the roots of the equation $f(x) = 0$ are real numbers. Do you agree? Explain your answer.",
+          "text": "Someone claims that all the roots of the equation $f(x) = 0$ are real numbers. Do you agree? Explain your answer.",
+          "marks": 3
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b08",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E34",
+      "source": "卷一練習 [HKDSE 2013 Paper 1 Q12]",
+      "stem": {
+        "zh": "設 $f(x)=3x^3+x^2+kx+24$，$k$ 為常數。已知 $f(x)\\equiv(ax^2+bx-8)(x+c)$，$a,b,c$ 為常數。",
+        "en": "Let $f(x) = 3x^3 + x^2 + kx + 24$, where $k$ is a constant. It is given that $f(x) \\equiv (ax^2 + bx - 8)(x + c)$, where $a, b$ and $c$ are constants."
+      },
+      "review": null,
+      "marks": 7,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $a,b,c$。",
+          "en": "Find $a, b$ and $c$.",
+          "text": "Find $a, b$ and $c$.",
+          "marks": 4
+        },
+        {
+          "label": "(b)",
+          "zh": "有人聲稱該多項式等於零的方程所有根都是整數。你是否同意？解釋答案。",
+          "en": "Someone claims that all the roots of the equation $f(x) = 0$ are integers. Do you agree? Explain your answer.",
+          "text": "Someone claims that all the roots of the equation $f(x) = 0$ are integers. Do you agree? Explain your answer.",
+          "marks": 3
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b09",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E35",
+      "source": "卷一練習 [HKDSE 2014 Paper 1 Q7]",
+      "stem": {
+        "zh": "設 $f(x)=3x^3-x^2+x+c$，$c$ 為常數。$f(x)$ 除以 $x+2$ 的餘式是 $-52$。",
+        "en": "Let $f(x) = 3x^3 - x^2 + x + c$, where $c$ is a constant. When $f(x)$ is divided by $x + 2$, the remainder is $-52$."
+      },
+      "review": null,
+      "marks": 5,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "判斷 $x - 2$ 是不是該多項式的因式，並解釋。",
+          "en": "Is $x - 2 a$ factor of $f(x)$? Explain your answer.",
+          "text": "Is $x - 2 a$ factor of $f(x)$? Explain your answer.",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "有人聲稱該多項式等於零的方程所有根都是有理數。你是否同意？解釋答案。",
+          "en": "Someone claims that all the roots of the equation $f(x) = 0$ are rational numbers. Do you agree? Explain your answer.",
+          "text": "Someone claims that all the roots of the equation $f(x) = 0$ are rational numbers. Do you agree? Explain your answer.",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b10",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E36",
+      "source": "卷一練習 [HKDSE 2014 Paper 1 Q7]",
+      "stem": {
+        "zh": "設 $f(x)=kx^3+7x^2-34x+2k$，$k$ 為常數。$f(x)$ 除以 $x+3$ 的餘式是 $65$。",
+        "en": "Let $f(x) = kx^3 + 7x^2 - 34x + 2k$, where $k$ is a constant. When $f(x)$ is divided by $x + 3$, the remainder is $65$."
+      },
+      "review": null,
+      "marks": 5,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "判斷 $x + 4$ 是不是該多項式的因式，並解釋。",
+          "en": "Is $x + 4 a$ factor of $f(x)$? Explain your answer.",
+          "text": "Is $x + 4 a$ factor of $f(x)$? Explain your answer.",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "有人聲稱該多項式等於零的方程所有根都是有理數。你是否同意？解釋答案。",
+          "en": "Someone claims that all the roots of the equation $f(x) = 0$ are rational numbers. Do you agree? Explain your answer.",
+          "text": "Someone claims that all the roots of the equation $f(x) = 0$ are rational numbers. Do you agree? Explain your answer.",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b11",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E37",
+      "source": "卷一練習 [HKDSE 2018 Paper 1 Q12, HKDSE 2015 Paper 1 Q11]",
+      "stem": {
+        "zh": "設 $f(x)=4x^3+bx^2+cx+15$，$b,c$ 為常數。除以 $x-2$ 的餘式是 $-27$，且 $x-3$ 是 $f(x)$ 的因式。",
+        "en": "Let $f(x) = 4x^3 + bx^2 + cx + 15$, where $b$ and $c$ are constants. When $f(x)$ is divided by $x - 2$, the remainder is $-27$. It is given that $x - 3$ is a factor of $f(x)$."
+      },
+      "review": null,
+      "marks": 6,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $b,c$。",
+          "en": "Find $b$ and $c$.",
+          "text": "Find $b$ and $c$.",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "有人聲稱該多項式等於零的方程所有根都是整數。你是否同意？解釋答案。",
+          "en": "Someone claims that all the roots of the equation $f(x) = 0$ are integers. Do you agree? Explain your answer.",
+          "text": "Someone claims that all the roots of the equation $f(x) = 0$ are integers. Do you agree? Explain your answer.",
+          "marks": 3
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b12",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E38",
+      "source": "卷一練習 [HKDSE 2018 Paper 1 Q12, HKDSE 2015 Paper 1 Q11]",
+      "stem": {
+        "zh": "設 $f(x)=(x+3)^2(x+a)+b$，$a,b$ 為常數。除以 $x$ 的餘式是 $-20$，且 $f(x)$ 可被 $x+4$ 整除。",
+        "en": "Let $f(x) = (x + 3)^2(x + a) + b$, where $a$ and $b$ are constants. When $f(x)$ is divided by $x$, the remainder is $-20$. It is given that $f(x)$ is divisible by $x + 4$."
+      },
+      "review": null,
+      "marks": 6,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $a,b$。",
+          "en": "Find $a$ and $b$.",
+          "text": "Find $a$ and $b$.",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "有人聲稱該多項式等於零的方程所有根都是有理數。你是否同意？解釋答案。",
+          "en": "Someone claims that all the roots of the equation $f(x) = 0$ are rational numbers. Do you agree? Explain your answer.",
+          "text": "Someone claims that all the roots of the equation $f(x) = 0$ are rational numbers. Do you agree? Explain your answer.",
+          "marks": 3
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b13",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-E39",
+      "source": "卷一練習 [HKDSE 2018 Paper 1 Q12, HKDSE 2015 Paper 1 Q11]",
+      "stem": {
+        "zh": "設 $f(x)=2(x-4)(x+3)^2+ax+b$，$a,b$ 為常數。除以 $x+2$ 的餘式是 $2a-50$，且 $x-2$ 是因式。",
+        "en": "Let $f(x) = 2(x - 4)(x + 3)^2 + ax + b$, where $a$ and $b$ are constants. When $f(x)$ is divided by $x + 2$, the remainder is $2a - 50$. It is given that $x - 2$ is a factor of $f(x)$."
+      },
+      "review": null,
+      "marks": 7,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $a,b$。",
+          "en": "Find $a$ and $b$.",
+          "text": "Find $a$ and $b$.",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "有人聲稱該多項式等於零的方程至少有一個無理根。你是否同意？解釋答案。",
+          "en": "Someone claims that the equation $f(x) = 0$ has at least one irrational root. Do you agree? Explain your answer.",
+          "text": "Someone claims that the equation $f(x) = 0$ has at least one irrational root. Do you agree? Explain your answer.",
+          "marks": 4
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b14",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 3,
+      "code": "LV3-E01",
+      "source": "卷一練習 [Modified from HKDSE 2016 Paper 1 Q14]",
+      "stem": {
+        "zh": "設 $g(x)=10x^4+x^3+ax^2+bx+c$，$a,b,c$ 為常數。除以 $x$ 的餘式是 $-6$。已知 $g(x)\\equiv(px^2+qx+1)(2x^2-x+r)$，$p,q,r$ 為常數。",
+        "en": "Let $g(x) = 10x^4 + x^3 + ax^2 + bx + c$, where $a, b$ and $c$ are constants. When $g(x)$ is divided by $x$, the remainder is $-6$. It is given that $g(x) \\equiv (px^2 + qx + 1)(2x^2 - x + r)$, where $p, q$ and $r$ are constants."
+      },
+      "review": null,
+      "marks": 10,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $p,q,r$。",
+          "en": "Find $p, q$ and $r$.",
+          "text": "Find $p, q$ and $r$.",
+          "marks": 5
+        },
+        {
+          "label": "(b)",
+          "zh": "方程有多少個實根？解釋答案。",
+          "en": "How many real roots does the equation $g(x) = 0$ have? Explain your answer.",
+          "text": "How many real roots does the equation $g(x) = 0$ have? Explain your answer.",
+          "marks": 5
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b15",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 3,
+      "code": "LV3-E02",
+      "source": "卷一練習 [HKDSE 2016 Paper 1 Q14]",
+      "stem": {
+        "zh": "設 $h(x)=6x^4-11x^3+ax^2+bx+c$，$a,b,c$ 為常數。除以 $x+1$ 及 $x-1$ 的兩個餘式相等。已知 $h(x)\\equiv(kx^2-x-4)(3x^2+mx+n)$，$k,m,n$ 為常數。",
+        "en": "Let $h(x) = 6x^4 - 11x^3 + ax^2 + bx + c$, where $a, b$ and $c$ are constants. When $h(x)$ is divided by $x + 1$ and when $h(x)$ is divided by $x - 1$, the two remainders are equal. It is given that $h(x) \\equiv (kx^2 - x - 4)(3x^2 + mx + n)$, where $k, m$ and $n$ are constants."
+      },
+      "review": null,
+      "marks": 10,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $k,m,n$。",
+          "en": "Find $k, m$ and $n$.",
+          "text": "Find $k, m$ and $n$.",
+          "marks": 5
+        },
+        {
+          "label": "(b)",
+          "zh": "方程有多少個實根？解釋答案。",
+          "en": "How many real roots does the equation $h(x) = 0$ have? Explain your answer.",
+          "text": "How many real roots does the equation $h(x) = 0$ have? Explain your answer.",
+          "marks": 5
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b16",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 3,
+      "code": "LV3-E03",
+      "source": "卷一練習 [HKDSE Practice Paper 1 Q10]",
+      "stem": {
+        "zh": "多項式 $f(x)$ 除以 $x+1$ 的商為 $4x^2-20x+29$，且 $f(-1)=-20$。",
+        "en": "Let $f(x)$ be a polynomial. When $f(x)$ is divided by $x + 1$, the quotient is $4x^2 - 20x + 29$. It is given that $f(-1) = -20$."
+      },
+      "review": null,
+      "marks": 6,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $f(3)$。",
+          "en": "Find $f(3)$.",
+          "text": "Find $f(3)$.",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "完全分解 $f(x)$。",
+          "en": "Factorize $f(x)$.",
+          "text": "Factorize $f(x)$.",
+          "marks": 3
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b17",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 3,
+      "code": "LV3-E04",
+      "source": "卷一練習 [HKDSE Practice Paper 1 Q10]",
+      "stem": {
+        "zh": "多項式 $f(x)$ 除以 $2x-1$ 的商為 $x^2+5x-9$，且 $f(1/2)=-39$。",
+        "en": "Let $f(x)$ be a polynomial. When $f(x)$ is divided by $2x - 1$, the quotient is $x^2 + 5x - 9$. It is given that $f\\left(\\frac{1}{2}\\right)$ $= -39$."
+      },
+      "review": null,
+      "marks": 6,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $f(-1)$。",
+          "en": "Find $f(-1)$.",
+          "text": "Find $f(-1)$.",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "完全分解 $f(x)$。",
+          "en": "Factorize $f(x)$.",
+          "text": "Factorize $f(x)$.",
+          "marks": 3
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b18",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 3,
+      "code": "LV3-E05",
+      "source": "卷一練習 [Modified from HKDSE 2021 Paper 1 Q12]",
+      "stem": {
+        "zh": "多項式 $p(x)$ 可被 $x-4$ 整除。除以 $x^2+x+1$ 時，商為 $4x-13$、餘式為 $5kx+k$，$k$ 為常數。",
+        "en": "The polynomial $p(x)$ is divisible by $x - 4$. When $p(x)$ is divided by $x^2 + x + 1$, the quotient and the remainder are $4x - 13$ and $5kx + k$ respectively, where $k$ is a constant."
+      },
+      "review": null,
+      "marks": 6,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $k$。",
+          "en": "Find $k$.",
+          "text": "Find $k$.",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "有人聲稱該多項式等於零的方程只有一個實根。你是否同意？解釋答案。",
+          "en": "Someone claims that the equation $p(x) = 0$ has only $1$ real root. Do you agree? Explain your answer.",
+          "text": "Someone claims that the equation $p(x) = 0$ has only $1$ real root. Do you agree? Explain your answer.",
+          "marks": 3
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b19",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 3,
+      "code": "LV3-E06",
+      "source": "卷一練習 [HKDSE 2021 Paper 1 Q12]",
+      "stem": {
+        "zh": "多項式 $p(x)$ 可被 $x-3$ 整除。除以 $x^2+x-2$ 時，商為 $4x^2-41$、餘式為 $kx-k+30$，$k$ 為常數。",
+        "en": "The polynomial $p(x)$ is divisible by $x - 3$. When $p(x)$ is divided by $x^2 + x - 2$, the quotient and the remainder are $4x^2 - 41$ and $kx - k + 30$ respectively, where $k$ is a constant."
+      },
+      "review": null,
+      "marks": 7,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $k$。",
+          "en": "Find $k$.",
+          "text": "Find $k$.",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "證明 $x + 2$ 是不是該多項式的因式，並解釋。",
+          "en": "Prove that $x + 2$ is a factor of $p(x)$.",
+          "text": "Prove that $x + 2$ is a factor of $p(x)$.",
+          "marks": 1
+        },
+        {
+          "label": "(c)",
+          "zh": "有人聲稱該多項式等於零的方程所有根都是有理數。你是否同意？解釋答案。",
+          "en": "Someone claims that all the roots of the equation $p(x) = 0$ are rational numbers. Do you agree? Explain your answer.",
+          "text": "Someone claims that all the roots of the equation $p(x) = 0$ are rational numbers. Do you agree? Explain your answer.",
+          "marks": 3
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b20",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 3,
+      "code": "LV3-E07",
+      "source": "卷一練習 [HKDSE 2022 Paper 1 Q14]",
+      "stem": {
+        "zh": "設 $p(x)=2x^3+3x^2+ax+b$，$a,b$ 為常數。除以 $x^2-2x+2$ 的餘式為 $18-2x$。",
+        "en": "Let $p(x) = 2x^3 + 3x^2 + ax + b$, where $a$ and $b$ are constants. When $p(x)$ is divided by $x^2 - 2x + 2$, the remainder is $18 - 2x$."
+      },
+      "review": null,
+      "marks": 8,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $a,b$。",
+          "en": "Find $a$ and $b$.",
+          "text": "Find $a$ and $b$.",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "判斷 $x + 4$ 是不是該多項式的因式，並解釋。",
+          "en": "Is $x + 4 a$ factor of $p(x)$? Explain your answer.",
+          "text": "Is $x + 4 a$ factor of $p(x)$? Explain your answer.",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "zh": "有人聲稱該多項式等於零的方程有兩個無理根。你是否同意？解釋答案。",
+          "en": "Someone claims that the equation $p(x) = 0$ has two irrational roots. Do you agree? Explain your answer.",
+          "text": "Someone claims that the equation $p(x) = 0$ has two irrational roots. Do you agree? Explain your answer.",
+          "marks": 3
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b21",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 3,
+      "code": "LV3-E08",
+      "source": "卷一練習 [HKDSE 2022 Paper 1 Q14]",
+      "stem": {
+        "zh": "設 $f(x)=px^3-17x^2-27x+q$，$p,q$ 為常數。除以 $2x^2+5x-2$ 的餘式為 $x+28$。",
+        "en": "Let $f(x) = px^3 - 17x^2 - 27x + q$, where $p$ and $q$ are constants. When $f(x)$ is divided by $2x^2 + 5x - 2$, the remainder is $x + 28$."
+      },
+      "review": null,
+      "marks": 8,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $p,q$。",
+          "en": "Find $p$ and $q$.",
+          "text": "Find $p$ and $q$.",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "判斷 $x + 5$ 是不是該多項式的因式，並解釋。",
+          "en": "Is $x + 5 a$ factor of $f(x)$? Explain your answer.",
+          "text": "Is $x + 5 a$ factor of $f(x)$? Explain your answer.",
+          "marks": 2
+        },
+        {
+          "label": "(c)",
+          "zh": "有人聲稱該多項式等於零的方程有兩個無理根。你是否同意？解釋答案。",
+          "en": "Someone claims that the equation $f(x) = 0$ has two irrational roots. Do you agree? Explain your answer.",
+          "text": "Someone claims that the equation $f(x) = 0$ has two irrational roots. Do you agree? Explain your answer.",
+          "marks": 3
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b22",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 3,
+      "code": "LV3-E09",
+      "source": "卷一練習 [Modified from HKDSE 2023 Paper 1 Q13]",
+      "stem": {
+        "zh": "定義 $g(x)=4x^3-7x-1$。設 $h(x)=px^4-16x^3-7x^2+qx+r$，$p,q,r$ 為常數。$h(x)$ 除以 $g(x)$ 的商及餘式均為 $ax+b$，$a,b$ 為常數。",
+        "en": "Define $g(x) = 4x^3 - 7x - 1$ . Let $h(x) = px^4 - 16x^3 - 7x^2 + qx + r$, where $p, q$ and $r$ are constants. When $h(x)$ is divided by $g(x)$, the quotient and the remainder are both equal to $ax + b$, where $a$ and $b$ are constants."
+      },
+      "review": null,
+      "marks": 7,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $a,b$。",
+          "en": "Find $a$ and $b$.",
+          "text": "Find $a$ and $b$.",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "有人聲稱該多項式等於零的方程所有根都是有理數。你是否同意？解釋答案。",
+          "en": "Someone claims that all the roots of the equation $h(x) = 0$ are rational numbers. Do you agree? Explain your answer.",
+          "text": "Someone claims that all the roots of the equation $h(x) = 0$ are rational numbers. Do you agree? Explain your answer.",
+          "marks": 4
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b23",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 3,
+      "code": "LV3-E10",
+      "source": "卷一練習 [HKDSE 2023 Paper 1 Q13]",
+      "stem": {
+        "zh": "定義 $g(x)=x^3-5x^2+3x-1$。設 $h(x)=5x^4-27x^3+ax^2+bx+c$，$a,b,c$ 為常數。$h(x)$ 除以 $g(x)$ 的商與餘式相等。",
+        "en": "Define $g(x) = x^3 - 5x^2 + 3x - 1$. Let $h(x) = 5x^4 - 27x^3 + ax^2 + bx + c$, where $a, b$ and $c$ are constants. When $h(x)$ is divided by $g(x)$, the quotient and the remainder are equal."
+      },
+      "review": null,
+      "marks": 7,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求上述除法的商。",
+          "en": "Find the quotient when $h(x)$ is divided by $g(x)$.",
+          "text": "Find the quotient when $h(x)$ is divided by $g(x)$.",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "方程有多少個有理根？解釋答案。",
+          "en": "How many rational roots does the equation $h(x) = 0$ have? Explain your answer.",
+          "text": "How many rational roots does the equation $h(x) = 0$ have? Explain your answer.",
+          "marks": 4
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b24",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 3,
+      "code": "LV3-E11",
+      "source": "卷一練習 [HKDSE 2019 Paper 1 Q11]",
+      "stem": {
+        "zh": "三次多項式 $p(x)$ 除以 $x-1$ 的餘式為 $-4$，除以 $x+4$ 的餘式為 $-69$，且可被 $2x^2-8x+5$ 整除。",
+        "en": "Let $p(x)$ be a cubic polynomial. When $p(x)$ is divided by $x - 1$, the remainder is $-4$. When $p(x)$ is divided by $x + 4$, the remainder is $-69$. It is given that $p(x)$ is divisible by $2x^2 - 8x + 5$."
+      },
+      "review": null,
+      "marks": 6,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求上述除法的商。",
+          "en": "Find the quotient when $p(x)$ is divided by $2x^2 - 8x + 5$.",
+          "text": "Find the quotient when $p(x)$ is divided by $2x^2 - 8x + 5$.",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "方程有多少個有理根？解釋答案。",
+          "en": "How many rational roots does the equation $p(x) = 0$ have? Explain your answer.",
+          "text": "How many rational roots does the equation $p(x) = 0$ have? Explain your answer.",
+          "marks": 3
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b25",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 3,
+      "code": "LV3-E12",
+      "source": "卷一練習 [HKDSE 2019 Paper 1 Q11]",
+      "stem": {
+        "zh": "三次多項式 $p(x)$ 除以 $x-2$ 的餘式為 $38$，除以 $x+3$ 的餘式為 $-252$，且可被 $3x^2+7x+12$ 整除。",
+        "en": "Let $p(x)$ be a cubic polynomial. When $p(x)$ is divided by $x - 2$, the remainder is $38$. When $p(x)$ is divided by $x + 3$, the remainder is $-252$. It is given that $p(x)$ is divisible by $3x^2 + 7x + 12$."
+      },
+      "review": null,
+      "marks": 6,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求上述除法的商。",
+          "en": "Find the quotient when $p(x)$ is divided by $3x^2 + 7x + 12$.",
+          "text": "Find the quotient when $p(x)$ is divided by $3x^2 + 7x + 12$.",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "方程有多少個有理根？解釋答案。",
+          "en": "How many rational roots does the equation $p(x) = 0$ have? Explain your answer.",
+          "text": "How many rational roots does the equation $p(x) = 0$ have? Explain your answer.",
+          "marks": 3
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-b26",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 2,
+      "subtopic": "coordinate-geometry",
+      "difficulty": 3,
+      "code": "LV3-E13",
+      "source": "卷一練習 [HKDSE 2012 Paper 1 Q13]",
+      "stem": {
+        "zh": "完成因式定理及坐標面積的兩部分。",
+        "en": "Complete the factor-theorem and coordinate-area parts below."
+      },
+      "review": null,
+      "marks": 7,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求常數 $k$，使 $x-2$ 是 $kx^3-7x^2+7x-2$ 的因式。",
+          "en": "Find the value of $k$ such that $x - 2$ is a factor of $kx^3 - 7x^2 + 7x - 2$.",
+          "text": "Find the value of $k$ such that $x - 2$ is a factor of $kx^3 - 7x^2 + 7x - 2$.",
+          "marks": 2
+        },
+        {
+          "label": "(b)(i)",
+          "zh": "圖中 $Q$ 是曲線 $y=6x^2-21x+21$ 上的第一象限動點，$P,R$ 是它在兩坐標軸的垂足。設 $P=(m,0)$，以 $m$ 表示矩形 $OPQR$ 的面積。",
+          "en": "The figure shows $y=6x^2-21x+21$ . $Q$ is a variable point on the graph in the first quadrant; $P$ and $R$ are its perpendicular feet on the $x$ - and $y$ -axes. Let $P=(m,0)$ . Express the area of rectangle $OPQR$ in terms of $m$ .",
+          "text": "The figure shows $y=6x^2-21x+21$ . $Q$ is a variable point on the graph in the first quadrant; $P$ and $R$ are its perpendicular feet on the $x$ - and $y$ -axes. Let $P=(m,0)$ . Express the area of rectangle $OPQR$ in terms of $m$ .",
+          "marks": 1
+        },
+        {
+          "label": "(b)(ii)",
+          "zh": "是否有三個不同的 $Q$ 位置，使矩形面積為 $6$？解釋答案。",
+          "en": "Are there three different positions of $Q$ such that the rectangle area is $6$ ? Explain your answer.",
+          "text": "Are there three different positions of $Q$ such that the rectangle area is $6$ ? Explain your answer.",
+          "marks": 4
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-bex01",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 3,
+      "code": "LV3-E14",
+      "source": "卷一例題",
+      "stem": {
+        "zh": "設 $f(x)=5x(x-3)^2+a*x+b$，其中 $a,b$ 為常數。已知 $x-2$ 是因式，而除以 $x+1$ 的餘式是 $3b-3$。",
+        "en": "Let $f(x) = 5x(x - 3)^2 + ax + b$, where $a$ and $b$ are constants. It is given that $x - 2$ is a factor of $f(x)$. When $f(x)$ is divided by $x + 1$, the remainder is $3b - 3$."
+      },
+      "review": null,
+      "marks": 7,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $a,b$。",
+          "en": "Find $a$ and $b$ .",
+          "text": "Find $a$ and $b$ .",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "有人聲稱方程 $f(x)=0$ 至少有一個無理根。你是否同意？解釋答案。",
+          "en": "Someone claims that $f(x)=0$ has at least one irrational root. Do you agree? Explain your answer.",
+          "text": "Someone claims that $f(x)=0$ has at least one irrational root. Do you agree? Explain your answer.",
+          "marks": 4
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-bpr01",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 3,
+      "code": "LV3-E15",
+      "source": "卷一配對練習",
+      "stem": {
+        "zh": "設 $f(x)=x^2(4x+a)+b$，其中 $a,b$ 為常數。已知 $f(x)$ 可被 $x+3$ 整除，而除以 $x-2$ 的餘式是 $a+74$。",
+        "en": "Let $f(x) = x^2(4x + a) + b$, where $a$ and $b$ are constants. It is given that $f(x)$ is divisible by $x + 3$. When $f(x)$ is divided by $x - 2$, the remainder is $a + 74$."
+      },
+      "review": null,
+      "marks": 7,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $a,b$。",
+          "en": "Find $a$ and $b$ .",
+          "text": "Find $a$ and $b$ .",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "有人聲稱方程 $f(x)=0$ 有兩個無理根。你是否同意？解釋答案。",
+          "en": "Someone claims that $f(x)=0$ has two irrational roots. Do you agree? Explain your answer.",
+          "text": "Someone claims that $f(x)=0$ has two irrational roots. Do you agree? Explain your answer.",
+          "marks": 4
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-bex02",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 3,
+      "code": "LV3-E16",
+      "source": "卷一例題 · HKDSE 2023 Paper 1 Q13",
+      "stem": {
+        "zh": "定義 $f(x)=3x^3-5x^2-3x-1$。設 $g(x)=px^4-19x^3+qx^2+9x+r$，$p,q,r$ 為常數。$g(x)$ 除以 $f(x)$ 的商與餘式相等。",
+        "en": "Define $f(x) = 3x^3 - 5x^2 - 3x - 1$. Let $g(x) = px^4 - 19x^3 + qx^2 + 9x + r$, where $p, q$ and $r$ are constants. When $g(x)$ is divided by $f(x)$, the quotient and the remainder are equal."
+      },
+      "review": null,
+      "marks": 7,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求上述除法的商。",
+          "en": "Find the quotient in the stated division.",
+          "text": "Find the quotient in the stated division.",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "被除多項式等於零的方程有多少個有理根？解釋答案。",
+          "en": "How many rational roots does the dividend equation have? Explain your answer.",
+          "text": "How many rational roots does the dividend equation have? Explain your answer.",
+          "marks": 4
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-bpr02",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 3,
+      "code": "LV3-E17",
+      "source": "卷一配對練習",
+      "stem": {
+        "zh": "設除式 $g(x)=x^3-8x^2+10x-1$，被除式 $f(x)=2x^4+ax^3-4x^2+bx+c$。各字母參數為常數，已知 $f(x)$ 除以 $g(x)$ 的商與餘式相等。",
+        "en": "Define $g(x) = x^3 - 8x^2 + 10x - 1$. Let $f(x) = 2x^4 + ax^3 - 4x^2 + bx + c$, where $a, b$ and $c$ are constants. When $f(x)$ is divided by $g(x)$, the quotient and the remainder are equal."
+      },
+      "review": null,
+      "marks": 7,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求上述除法的商。",
+          "en": "Find the quotient in the stated division.",
+          "text": "Find the quotient in the stated division.",
+          "marks": 3
+        },
+        {
+          "label": "(b)",
+          "zh": "被除多項式等於零的方程有多少個有理根？解釋答案。",
+          "en": "How many rational roots does the dividend equation have? Explain your answer.",
+          "text": "How many rational roots does the dividend equation have? Explain your answer.",
+          "marks": 4
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-key01",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E17",
+      "source": "重點例題",
+      "stem": {
+        "zh": "化簡 $(5x^2-2x+3)+(-2x^2+7x-4)$。",
+        "en": "Simplify $(5x^2-2x+3)+(-2x^2+7x-4)$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key02",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E18",
+      "source": "重點例題",
+      "stem": {
+        "zh": "化簡 $(3x^3+6x^2-5x-10)-(-x^3+8x+6)$。",
+        "en": "Simplify $(3x^3+6x^2-5x-10)-(-x^3+8x+6)$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key03",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E19",
+      "source": "重點例題",
+      "stem": {
+        "zh": "化簡 $(x+2)(x^2-3x+4)$。",
+        "en": "Simplify $(x+2)(x^2-3x+4)$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key04",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E20",
+      "source": "重點例題",
+      "stem": {
+        "zh": "化簡 $(3-5x+4x^2)(2x+6)$。",
+        "en": "Simplify $(3-5x+4x^2)(2x+6)$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key05",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E21",
+      "source": "重點例題",
+      "stem": {
+        "zh": "求 $2x^3-7x^2+5x-2$ 除以 $x-2$ 的商及餘式。",
+        "en": "Find the quotient and remainder when $2x^3-7x^2+5x-2$ is divided by $x-2$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key06",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E22",
+      "source": "重點例題",
+      "stem": {
+        "zh": "求 $x^3+8x^2-8$ 除以 $x+1$ 的商及餘式。",
+        "en": "Find the quotient and remainder when $x^3+8x^2-8$ is divided by $x+1$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key07",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E23",
+      "source": "重點例題",
+      "stem": {
+        "zh": "多項式除以 $x-2$，商為 $2x^2-3x-3$、餘式為 $-8$。求原多項式。",
+        "en": "A polynomial divided by $x-2$ has quotient $2x^2-3x-3$ and remainder $-8$ . Find the polynomial."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key08",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E24",
+      "source": "重點例題",
+      "stem": {
+        "zh": "已知 $x^3+ax^2+4x-3\\equiv(x^2+bx)(x-4)+12x-3$，求 $a,b$。",
+        "en": "Given $x^3+ax^2+4x-3\\equiv(x^2+bx)(x-4)+12x-3$ , find $a,b$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key09",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E25",
+      "source": "重點例題",
+      "stem": {
+        "zh": "用餘式定理求 $2x^3+3x^2-1$ 在以下除法的餘式。",
+        "en": "Use the remainder theorem to find the remainders for $2x^3+3x^2-1$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "除以 $x+3$。",
+          "en": "Divided by $x+3$ .",
+          "text": "Divided by $x+3$ .",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "zh": "除以 $2x-1$。",
+          "en": "Divided by $2x-1$ .",
+          "text": "Divided by $2x-1$ .",
+          "marks": 0
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-key22",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E26",
+      "source": "重點例題",
+      "stem": {
+        "zh": "用餘式定理求 $x^3-6x^2+3x+14$ 在以下除法的餘式。",
+        "en": "Use the remainder theorem to find the remainders for $x^3-6x^2+3x+14$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key23",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E27",
+      "source": "重點例題",
+      "stem": {
+        "zh": "用餘式定理求 $16x^3+6x^2-5x-11$ 在以下除法的餘式。",
+        "en": "Use the remainder theorem to find the remainders for $16x^3+6x^2-5x-11$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key10",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E28",
+      "source": "重點例題",
+      "stem": {
+        "zh": "多項式 $x^3+x^2+kx+3$ 除以 $x+2$ 的餘式為 $9$，求 $k$。",
+        "en": "The remainder when $x^3+x^2+kx+3$ is divided by $x+2$ is $9$ . Find $k$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key11",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E29",
+      "source": "重點例題",
+      "stem": {
+        "zh": "用因式定理判斷以下一次式是否為 $2x^3-7x^2-7x+12$ 的因式，並解釋。",
+        "en": "Use the factor theorem to $test$ the following linear factors of $2x^3-7x^2-7x+12$ . Explain."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "$x-4$ 是否為因式？",
+          "en": "Is $x-4$ a factor?",
+          "text": "Is $x-4$ a factor?",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "zh": "$2x+1$ 是否為因式？",
+          "en": "Is $2x+1$ a factor?",
+          "text": "Is $2x+1$ a factor?",
+          "marks": 0
+        },
+        {
+          "label": "(c)",
+          "zh": "$x+1$ 是否為因式？",
+          "en": "Is $x+1$ a factor?",
+          "text": "Is $x+1$ a factor?",
+          "marks": 0
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-key24",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E30",
+      "source": "重點例題",
+      "stem": {
+        "zh": "用因式定理判斷以下一次式是否為 $2x^3+7x^2-7x-12$ 的因式，並解釋。",
+        "en": "Use the factor theorem to $test$ the following linear factors of $2x^3+7x^2-7x-12$ . Explain."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "$2x+1$ 是否為因式？",
+          "en": "Is $2x+1$ a factor?",
+          "text": "Is $2x+1$ a factor?",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "zh": "$2x-3$ 是否為因式？",
+          "en": "Is $2x-3$ a factor?",
+          "text": "Is $2x-3$ a factor?",
+          "marks": 0
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-key12",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E31",
+      "source": "重點例題",
+      "stem": {
+        "zh": "設 $f(x)=3x^3+kx^2+x-20$，$k$ 為常數。已知 $x+5$ 是 $f(x)$ 的因式。",
+        "en": "Let $f(x)=3x^3+kx^2+x-20$ , where $k$ is a constant. It is given that $x+5$ is a factor of $f(x)$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "求 $k$。",
+          "en": "Find $k$ .",
+          "text": "Find $k$ .",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "zh": "完全分解 $f(x)$。",
+          "en": "Factorize $f(x)$ .",
+          "text": "Factorize $f(x)$ .",
+          "marks": 0
+        }
+      ]
+    },
+    {
+      "id": "eph-ws06-key13",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E32",
+      "source": "重點例題",
+      "stem": {
+        "zh": "考慮 $(x-1)(x+3)(4x-3)=0$。方程的所有根是否均為有理數？ 解釋答案。",
+        "en": "Consider $(x-1)(x+3)(4x-3)=0$ . Are all roots rational? Explain."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key14",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E33",
+      "source": "重點例題",
+      "stem": {
+        "zh": "考慮 $(x-3)(x^2+5x-2)=0$。方程有多少個有理根？ 解釋答案。",
+        "en": "Consider $(x-3)(x^2+5x-2)=0$ . How many rational roots are there? Explain."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key15",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E34",
+      "source": "重點例題",
+      "stem": {
+        "zh": "考慮 $(x+2)(x^2-4x+7)=0$。方程有多少個實根？ 解釋答案。",
+        "en": "Consider $(x+2)(x^2-4x+7)=0$ . How many real roots are there? Explain."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key16",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E35",
+      "source": "重點例題",
+      "stem": {
+        "zh": "求 $a^{2} b^{3}$, $a^{4} b c^{2}$ 的最高公因式及最低公倍式。",
+        "en": "Find the HCF and LCM of $a^{2} b^{3}$ , $a^{4} b c^{2}$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key17",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E36",
+      "source": "重點例題",
+      "stem": {
+        "zh": "求 $2 x^{2} y z^{5}$, $8 x^{3} y^{4} z^{2}$, $6 x^{4} y^{2}$ 的最高公因式及最低公倍式。",
+        "en": "Find the HCF and LCM of $2 x^{2} y z^{5}$ , $8 x^{3} y^{4} z^{2}$ , $6 x^{4} y^{2}$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key25",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E37",
+      "source": "重點例題",
+      "stem": {
+        "zh": "求 $a^{4} b^{3} c^{2}$, $a c^{5}$ 的最高公因式及最低公倍式。",
+        "en": "Find the HCF and LCM of $a^{4} b^{3} c^{2}$ , $a c^{5}$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key18",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E38",
+      "source": "重點例題",
+      "stem": {
+        "zh": "化簡 $\\frac{3x+6}{x^2-2x-3}\\div\\frac{2x^2+3x-2}{x-3}$。",
+        "en": "Simplify $\\frac{3x+6}{x^2-2x-3}\\div\\frac{2x^2+3x-2}{x-3}$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key19",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E39",
+      "source": "重點例題",
+      "stem": {
+        "zh": "化簡 $\\frac{2}{x+2}-\\frac{6}{x^2+7x+10}$。",
+        "en": "Simplify $\\frac{2}{x+2}-\\frac{6}{x^2+7x+10}$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key20",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E40",
+      "source": "重點例題",
+      "stem": {
+        "zh": "化簡 $\\frac{2x-1}{-3x^2+x+2}\\times\\frac{3x^2-10x-8}{x-4}$。",
+        "en": "Simplify $\\frac{2x-1}{-3x^2+x+2}\\times\\frac{3x^2-10x-8}{x-4}$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-key21",
+      "type": "long",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-E41",
+      "source": "重點例題",
+      "stem": {
+        "zh": "化簡 $\\frac{1}{2x^2-x-3}+\\frac{1}{x^2+2x+1}$。",
+        "en": "Simplify $\\frac{1}{2x^2-x-3}+\\frac{1}{x^2+2x+1}$ ."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws06-m01",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-01",
+      "source": "卷二練習 [HKDSE 2015 Paper 2 Q1]",
+      "stem": {
+        "zh": "展開 $(x-1)(x^2-x-1)$，結果是甚麼？",
+        "en": "$(x - 1)(x^2 - x - 1) =$ MCQ ANSWER SHEET MCQ ANSWER SHEET"
+      },
+      "review": null,
+      "options": {
+        "A": "x^3 - 1",
+        "B": "(x - 1)^3",
+        "C": "x^3 - 2x^2 + 1",
+        "D": "x^3 - 2x^2 - 2x - 1"
+      }
+    },
+    {
+      "id": "eph-ws06-m02",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-02",
+      "source": "卷二練習 [HKDSE 2019 Paper 2 Q1]",
+      "stem": {
+        "zh": "展開 $(a-b)(a^2-2a*b-b^2)$，結果是甚麼？",
+        "en": "$(a - b)(a^2 - 2ab - b^2) =$"
+      },
+      "review": null,
+      "options": {
+        "A": "(a - b)^3",
+        "B": "a^3 - 3a^2b - 3ab^2 - b^3",
+        "C": "a^3 - 3a^2b - 3ab^2 + b^3",
+        "D": "a^3 - 3a^2b + ab^2 + b^3"
+      }
+    },
+    {
+      "id": "eph-ws06-m03",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-01",
+      "source": "卷二練習 [HKDSE 2023 Paper 2 Q2, 2021 Paper 2 Q4, 2020 Paper 2 Q3, 2018 Paper 2 Q4]",
+      "stem": {
+        "zh": "化簡 $\\frac{4}{x+4}-\\frac{5}{x-5}$。",
+        "en": "$\\frac{4}{x+4}-\\frac{5}{x-5}$ ="
+      },
+      "review": null,
+      "options": {
+        "A": "\\frac{x}{(x+4)(x-5)}",
+        "B": "\\frac{x}{(x+4)(5-x)}",
+        "C": "\\frac{x+40}{(x+4)(x-5)}",
+        "D": "\\frac{x+40}{(x+4)(5-x)}"
+      }
+    },
+    {
+      "id": "eph-ws06-m04",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-02",
+      "source": "卷二練習 [HKDSE 2023 Paper 2 Q2, 2021 Paper 2 Q4, 2020 Paper 2 Q3, 2018 Paper 2 Q4]",
+      "stem": {
+        "zh": "化簡 $\\frac{3}{2-5x}-\\frac{1}{2+5x}$。",
+        "en": "$\\frac{3}{2-5x}-\\frac{1}{2+5x}$ ="
+      },
+      "review": null,
+      "options": {
+        "A": "\\frac{4-10x}{4-25x^2}",
+        "B": "\\frac{4+10x}{4-25x^2}",
+        "C": "\\frac{4-20x}{4-25x^2}",
+        "D": "\\frac{4+20x}{4-25x^2}"
+      }
+    },
+    {
+      "id": "eph-ws06-m05",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-03",
+      "source": "卷二練習 [HKDSE 2023 Paper 2 Q2, 2021 Paper 2 Q4, 2020 Paper 2 Q3, 2018 Paper 2 Q4]",
+      "stem": {
+        "zh": "化簡 $\\frac{4}{7k+3}-\\frac{3}{7k-3}$。",
+        "en": "$\\frac{4}{7k+3}-\\frac{3}{7k-3}$ = MCQ ANSWER SHEET MCQ ANSWER SHEET"
+      },
+      "review": null,
+      "options": {
+        "A": "\\frac{49k-3}{49k^2-9}",
+        "B": "\\frac{7k-21}{49k^2-9}",
+        "C": "\\frac{7k-9}{49k^2-9}",
+        "D": "\\frac{1}{7k+3}"
+      }
+    },
+    {
+      "id": "eph-ws06-m06",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-04",
+      "source": "卷二練習 [HKDSE Sample Paper 2 Q31]",
+      "stem": {
+        "zh": "化簡 $\\frac{2}{1-x}+\\frac{x-2}{(x-1)^2}$。",
+        "en": "$\\frac{2}{1-x}+\\frac{x-2}{(x-1)^2}$ ="
+      },
+      "review": null,
+      "options": {
+        "A": "\\frac{-x}{(1-x)^2}",
+        "B": "\\frac{x}{(1-x)^2}",
+        "C": "\\frac{-x-4}{(1-x)^2}",
+        "D": "\\frac{-3x+4}{(1-x)^2}"
+      }
+    },
+    {
+      "id": "eph-ws06-m07",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-05",
+      "source": "卷二練習 [HKDSE Sample Paper 2 Q31]",
+      "stem": {
+        "zh": "化簡 $\\frac{1-x}{(2x-3)^2}-\\frac{1}{3-2x}$。",
+        "en": "$\\frac{1-x}{(2x-3)^2}-\\frac{1}{3-2x}$ ="
+      },
+      "review": null,
+      "options": {
+        "A": "\\frac{-3x-2}{(3-2x)^2}",
+        "B": "\\frac{-x+2}{(3-2x)^2}",
+        "C": "\\frac{x-2}{(3-2x)^2}",
+        "D": "\\frac{x+4}{(3-2x)^2}"
+      }
+    },
+    {
+      "id": "eph-ws06-m08",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-06",
+      "source": "卷二練習 [Modified from HKDSE 2015 Paper 2 Q31]",
+      "stem": {
+        "zh": "化簡 $\\frac{9}{x^2-x-20}-\\frac{1}{x-5}$。",
+        "en": "$\\frac{9}{x^2-x-20}-\\frac{1}{x-5}$ = MCQ ANSWER SHEET MCQ ANSWER SHEET"
+      },
+      "review": null,
+      "options": {
+        "A": "\\frac{-1}{x+4}",
+        "B": "\\frac{1}{x+4}",
+        "C": "\\frac{14-x}{(x-5)(x+4)}",
+        "D": "\\frac{14+x}{(x-5)(x+4)}"
+      }
+    },
+    {
+      "id": "eph-ws06-m09",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-07",
+      "source": "卷二練習 [HKDSE 2015 Paper 2 Q31]",
+      "stem": {
+        "zh": "化簡 $\\frac{1}{x^2-x-2}-\\frac{1}{x^2+2x+1}$。",
+        "en": "$\\frac{1}{x^2-x-2}-\\frac{1}{x^2+2x+1}$ ="
+      },
+      "review": null,
+      "options": {
+        "A": "\\frac{1}{(x+1)(x-2)}",
+        "B": "\\frac{-3}{(x+1)^2(x-2)}",
+        "C": "\\frac{3}{(x+1)^2(x-2)}",
+        "D": "\\frac{2x-1}{(x+1)^2(x-2)}"
+      }
+    },
+    {
+      "id": "eph-ws06-m10",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-08",
+      "source": "卷二練習 [Modified from HKCEE 2001 Paper 2 Q47]",
+      "stem": {
+        "zh": "化簡 $\\frac{2-x}{(x-2)(x-1)}+\\frac{x-2}{x+1}$。",
+        "en": "$\\frac{2-x}{(x-2)(x-1)}+\\frac{x-2}{x+1}$ ="
+      },
+      "review": null,
+      "options": {
+        "A": "\\frac{x-3}{x-1}",
+        "B": "\\frac{x-1}{x+1}",
+        "C": "\\frac{x^2-2x+3}{x^2-1}",
+        "D": "\\frac{x^2-4x+1}{x^2-1}"
+      }
+    },
+    {
+      "id": "eph-ws06-m11",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-09",
+      "source": "卷二練習 [HKCEE 2001 Paper 2 Q47]",
+      "stem": {
+        "zh": "化簡 $\\frac{x-3}{-x^2+x+6}-\\frac{3-x}{x+3}$。",
+        "en": "$\\frac{x-3}{-x^2+x+6}-\\frac{3-x}{x+3}$ = MCQ ANSWER SHEET MCQ ANSWER SHEET"
+      },
+      "review": null,
+      "options": {
+        "A": "\\frac{x^2-3}{(x+2)(x+3)}",
+        "B": "\\frac{x^2-2x-9}{(x+2)(x+3)}",
+        "C": "\\frac{(x-3)^2}{(x-2)(x+3)}",
+        "D": "\\frac{(x-1)(x-3)}{(x+2)(x+3)}"
+      }
+    },
+    {
+      "id": "eph-ws06-m12",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-03",
+      "source": "卷二練習 [HKDSE Practice Paper 2 Q5, Sample Paper 2 Q5]",
+      "stem": {
+        "zh": "設 $f(x)=x^3+2x^2-x+5$。求它除以 $x+3$ 的餘式。",
+        "en": "Let $f(x) = x^3 + 2x^2 - x + 5$. When $f(x)$ is divided by $x + 3$, the remainder is"
+      },
+      "review": null,
+      "options": {
+        "A": "-7",
+        "B": "-1",
+        "C": "11",
+        "D": "47"
+      }
+    },
+    {
+      "id": "eph-ws06-m13",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-04",
+      "source": "卷二練習 [HKDSE Practice Paper 2 Q5, Sample Paper 2 Q5]",
+      "stem": {
+        "zh": "設 $f(x)=x^4-2x^3+3x^2-2x+1$。求它除以 $x-2$ 的餘式。",
+        "en": "Let $f(x) = x^4 - 2x^3 + 3x^2 - 2x + 1$. When $f(x)$ is divided by $x - 2$, the remainder is"
+      },
+      "review": null,
+      "options": {
+        "A": "9",
+        "B": "17",
+        "C": "41",
+        "D": "49"
+      }
+    },
+    {
+      "id": "eph-ws06-m14",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-10",
+      "source": "卷二練習 [HKDSE 2019 Paper 2 Q9, 2012 Paper 2 Q4]",
+      "stem": {
+        "zh": "設 $k$ 為常數。$x^3+5x^2+k*x-24$ 除以 $x-2$ 的餘式為 $0$，求 $k$。",
+        "en": "If $k$ is a constant such that $x^3 + 5x^2 + kx - 24$ is divisible by $x - 2$, then $k =$"
+      },
+      "review": null,
+      "options": {
+        "A": "-6",
+        "B": "-2",
+        "C": "18",
+        "D": "26"
+      }
+    },
+    {
+      "id": "eph-ws06-m15",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-11",
+      "source": "卷二練習 [HKDSE 2019 Paper 2 Q9, 2012 Paper 2 Q4]",
+      "stem": {
+        "zh": "設 $k$ 為常數。$x^4+k*x^3+2x-16$ 除以 $x+k$ 的餘式為 $0$，求 $k$。",
+        "en": "Let $k$ be a constant such that $x^4 + kx^3 + 2x - 16$ is divisible by $x + k$. Find $k$."
+      },
+      "review": null,
+      "options": {
+        "A": "-8",
+        "B": "2",
+        "C": "4",
+        "D": "8"
+      }
+    },
+    {
+      "id": "eph-ws06-m16",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-12",
+      "source": "卷二練習 [HKCEE 2006 Paper 2 Q40]",
+      "stem": {
+        "zh": "設 $k$ 是非零常數。$x^3-k*x^2-4k*x+3k$ 除以 $x-k$ 的餘式為 $k$，求 $k$。",
+        "en": "Let $k$ be a non-zero constant. When $x^3 - kx^2 - 4kx + 3k$ is divided MCQ ANSWER SHEET MCQ ANSWER SHEET by $x - k$, the remainder is $k$. Find $k$."
+      },
+      "review": null,
+      "options": {
+        "A": "-2",
+        "B": "-\\frac{1}{2}",
+        "C": "\\frac{1}{2}",
+        "D": "2"
+      }
+    },
+    {
+      "id": "eph-ws06-m17",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-13",
+      "source": "卷二練習 [HKCEE 2006 Paper 2 Q40]",
+      "stem": {
+        "zh": "設 $k$ 是非零常數。$2x^4+k*x^3+2k*x-3k$ 除以 $2x+k$ 的餘式為 $2k$，求 $k$。",
+        "en": "Let $k$ be a non-zero constant. When $2x^4 + kx^3 + 2kx - 3k$ is divided by $2x + k$, the remainder is $2k$. Find $k$."
+      },
+      "review": null,
+      "options": {
+        "A": "-5",
+        "B": "-1",
+        "C": "1",
+        "D": "5"
+      }
+    },
+    {
+      "id": "eph-ws06-m18",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-14",
+      "source": "卷二練習 [HKCEE 2003 Paper 2 Q2]",
+      "stem": {
+        "zh": "設 $f(x)=x^3-3x^2+k$，其中參數為常數。已知 $f(-2)=0$，求 $f(2)$（即題述目標餘式或函數值）。",
+        "en": "Let $f(x) = x^3 - 3x^2 + k$, where $k$ is a constant. If $f(-2) = 0$, find the remainder when $f(x)$ is divided by $x - 2$."
+      },
+      "review": null,
+      "options": {
+        "A": "-24",
+        "B": "0",
+        "C": "16",
+        "D": "20"
+      }
+    },
+    {
+      "id": "eph-ws06-m19",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-15",
+      "source": "卷二練習 [HKCEE 2003 Paper 2 Q2]",
+      "stem": {
+        "zh": "設 $g(x)=2x^4+kx^3-1$，其中參數為常數。已知 $g(1)=0$，求 $g(-1)$（即題述目標餘式或函數值）。",
+        "en": "Let $g(x) = 2x^4 + kx^3 - 1$, where $k$ is a constant. If $g(1) = 0$, find the remainder when $g(x)$ is divided by $x + 1$."
+      },
+      "review": null,
+      "options": {
+        "A": "-2",
+        "B": "-1",
+        "C": "0",
+        "D": "2"
+      }
+    },
+    {
+      "id": "eph-ws06-m20",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-16",
+      "source": "卷二練習 [HKDSE 2020 Paper 2 Q6]",
+      "stem": {
+        "zh": "設 $h(x)=ax^3+3ax^2-8$，其中參數為常數。已知 $h(-1)=0$，求 $h(1)$（即題述目標餘式或函數值）。",
+        "en": "Let $h(x) = ax^3 + 3ax^2 - 8$, where $a$ is a constant. If $x + 1$ is a factor of $h(x)$, then $h(1) =$"
+      },
+      "review": null,
+      "options": {
+        "A": "-24",
+        "B": "0",
+        "C": "4",
+        "D": "8"
+      }
+    },
+    {
+      "id": "eph-ws06-m21",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-17",
+      "source": "卷二練習 [HKDSE 2020 Paper 2 Q6]",
+      "stem": {
+        "zh": "設 $g(x)=cx^4+15x^2-4c$，其中參數為常數。已知 $g(2)=0$，求 $g(-2)$（即題述目標餘式或函數值）。",
+        "en": "Let $g(x) = cx^4 + 15x^2 - 4c$, where $c$ is a constant. If $x - 2$ is a factor MCQ ANSWER SHEET MCQ ANSWER SHEET of $g(x)$, then $g(-2) =$"
+      },
+      "review": null,
+      "options": {
+        "A": "-5",
+        "B": "0",
+        "C": "96",
+        "D": "120"
+      }
+    },
+    {
+      "id": "eph-ws06-m22",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-18",
+      "source": "卷二練習 [HKDSE 2017 Paper 2 Q7, 2016 Paper 2 Q6]",
+      "stem": {
+        "zh": "設 $f(x)=-2x^2+9x+k$，其中參數為常數。已知 $f(6)=0$，求 $f(-1/2)$（即題述目標餘式或函數值）。",
+        "en": "Let $f(x) = -2x^2 + 9x + k$, where $k$ is a constant. If $f(x)$ is divisible by $x - 6$, find the remainder when $f(x)$ is divided by $2x + 1$."
+      },
+      "review": null,
+      "options": {
+        "A": "-22",
+        "B": "-13",
+        "C": "13",
+        "D": "22"
+      }
+    },
+    {
+      "id": "eph-ws06-m23",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-19",
+      "source": "卷二練習 [HKDSE 2017 Paper 2 Q7, 2016 Paper 2 Q6]",
+      "stem": {
+        "zh": "設 $g(x)=2x^3-ax^2-3$，其中參數為常數。已知 $g(-1/2)=0$，求 $g(1)$（即題述目標餘式或函數值）。",
+        "en": "Let $g(x) = 2x^3 - ax^2 - 3$, where $a$ is a constant. If $g(x)$ is divisible by $2x + 1$, find the remainder when $g(x)$ is divided by $x - 1$."
+      },
+      "review": null,
+      "options": {
+        "A": "-13",
+        "B": "6",
+        "C": "8",
+        "D": "12"
+      }
+    },
+    {
+      "id": "eph-ws06-m24",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-20",
+      "source": "卷二練習 [HKDSE 2017 Paper 2 Q7, 2016 Paper 2 Q6, 2013 Paper 2 Q9]",
+      "stem": {
+        "zh": "設 $p(x)=x^23-4x+k$，其中參數為常數。已知 $p(1)=0$，求 $p(-1)$（即題述目標餘式或函數值）。",
+        "en": "Let $p(x) = x^23 - 4x + k$, where $k$ is a constant. If $p(x)$ is divisible by $x - 1$, find the remainder when $p(x)$ is divided by $x + 1$."
+      },
+      "review": null,
+      "options": {
+        "A": "-6",
+        "B": "3",
+        "C": "6",
+        "D": "8"
+      }
+    },
+    {
+      "id": "eph-ws06-m25",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-21",
+      "source": "卷二練習 [HKDSE 2013 Paper 2 Q9]",
+      "stem": {
+        "zh": "設 $g(x)=x^32-5x^21+k$，其中參數為常數。已知 $g(-1)=0$，求 $g(1)$（即題述目標餘式或函數值）。",
+        "en": "Let $g(x) = x^32 - 5x^21 + k$, where $k$ is a constant. If $g(x)$ is divisible by $x + 1$, find the remainder when $g(x)$ is divided by $x - 1$."
+      },
+      "review": null,
+      "options": {
+        "A": "-10",
+        "B": "-6",
+        "C": "-3",
+        "D": "2"
+      }
+    },
+    {
+      "id": "eph-ws06-m26",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-22",
+      "source": "卷二練習 [HKCEE 2011 Paper 2 Q40]",
+      "stem": {
+        "zh": "設 $h(x)=kx^2+3x-2$，其中參數為常數。已知 $h(2)=0$，求 $h(-k)$（即題述目標餘式或函數值）。",
+        "en": "Let $h(x) = kx^2 + 3x - 2$, where $k$ is a constant. If $x - 2$ is a factor MCQ ANSWER SHEET MCQ ANSWER SHEET of $h(x)$, find the remainder when $h(x)$ is divided by $x + k$."
+      },
+      "review": null,
+      "options": {
+        "A": "-6",
+        "B": "-3",
+        "C": "0",
+        "D": "3"
+      }
+    },
+    {
+      "id": "eph-ws06-m27",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-23",
+      "source": "卷二練習 [HKCEE 2011 Paper 2 Q40]",
+      "stem": {
+        "zh": "設 $f(x)=3x^2+ax-1$，其中參數為常數。已知 $f(1/3)=0$，求 $f(a)$（即題述目標餘式或函數值）。",
+        "en": "Let $f(x) = 3x^2 + ax - 1$, where $a$ is a constant. If $f(x)$ is divisible by $3x - 1$, find the remainder when $f(x)$ is divided by $x - a$."
+      },
+      "review": null,
+      "options": {
+        "A": "-9",
+        "B": "7",
+        "C": "15",
+        "D": "63"
+      }
+    },
+    {
+      "id": "eph-ws06-m28",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-24",
+      "source": "卷二練習 [HKDSE 2018 Paper 2 Q8]",
+      "stem": {
+        "zh": "設 $h(x)=mx^5+x^4+n$，其中參數為常數。已知 $h(-1)=0$，求 $h(1)$（即題述目標餘式或函數值）。",
+        "en": "Let $h(x) = mx^5 + x^4 + n$, where $m$ and $n$ are constants. If $h(x)$ is divisible by $x + 1$, find the remainder when $h(x)$ is divided by $x - 1$."
+      },
+      "review": null,
+      "options": {
+        "A": "0",
+        "B": "2",
+        "C": "2m",
+        "D": "-2m"
+      }
+    },
+    {
+      "id": "eph-ws06-m29",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-25",
+      "source": "卷二練習 [HKDSE 2018 Paper 2 Q8]",
+      "stem": {
+        "zh": "設 $f(x)=x^10+ax^5+b$，其中參數為常數。已知 $f(1)=0$，求 $f(-1)$（即題述目標餘式或函數值）。",
+        "en": "Let $f(x) = x^10 + ax^5 + b$, where $a$ and $b$ are constants. If $f(x)$ is divisible by $x - 1$, find the remainder when $f(x)$ is divided by $x + 1$."
+      },
+      "review": null,
+      "options": {
+        "A": "0",
+        "B": "2b",
+        "C": "2b + 2",
+        "D": "-2b - 2"
+      }
+    },
+    {
+      "id": "eph-ws06-m30",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-26",
+      "source": "卷二練習 [HKDSE 2023 Paper 2 Q9]",
+      "stem": {
+        "zh": "設 $f(x)=ax^3+bx-2$，其中參數為常數。已知 $f(3)=0$，求 $f(-3)$（即題述目標餘式或函數值）。",
+        "en": "Let $f(x) = ax^3 + bx - 2$, where $a$ and $b$ are constants. If $x - 3$ is a factor of $f(x)$, find the remainder when $f(x)$ is divided by $x + 3$."
+      },
+      "review": null,
+      "options": {
+        "A": "-4",
+        "B": "0",
+        "C": "2",
+        "D": "4"
+      }
+    },
+    {
+      "id": "eph-ws06-m31",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-27",
+      "source": "卷二練習 [HKDSE 2023 Paper 2 Q9]",
+      "stem": {
+        "zh": "設 $g(x)=ax^6+8x^3+b$，其中參數為常數。已知 $g(-1/2)=0$，求 $g(1/2)$（即題述目標餘式或函數值）。",
+        "en": "Let $g(x) = ax^6 + 8x^3 + b$, where $a$ and $b$ are constants. If $g(x)$ is divisible MCQ ANSWER SHEET MCQ ANSWER SHEET by $2x + 1$, find the remainder when $g(x)$ is divided by $2x - 1$."
+      },
+      "review": null,
+      "options": {
+        "A": "-2",
+        "B": "-1",
+        "C": "1",
+        "D": "2"
+      }
+    },
+    {
+      "id": "eph-ws06-m32",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-28",
+      "source": "卷二練習 [HKDSE 2022 Paper 2 Q9]",
+      "stem": {
+        "zh": "設 $g(x)=x^2-px-q$，其中參數為常數。已知 $g(-p)=0$，求 $g(p)$（即題述目標餘式或函數值）。",
+        "en": "Let $g(x) = x^2 - px - q$, where $p$ and $q$ are constants. If $g(x)$ is divisible by $x + p$, find the remainder when $g(x)$ is divided by $x - p$."
+      },
+      "review": null,
+      "options": {
+        "A": "-2p^2",
+        "B": "0",
+        "C": "p^2",
+        "D": "2p^2"
+      }
+    },
+    {
+      "id": "eph-ws06-m33",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-29",
+      "source": "卷二練習 [HKDSE 2022 Paper 2 Q9]",
+      "stem": {
+        "zh": "設 $p(x)=x^2+3ax+b$，其中參數為常數。已知 $p(-2a)=0$，求 $p(2a)$（即題述目標餘式或函數值）。",
+        "en": "Let $p(x) = x^2 + 3ax + b$, where $a$ and $b$ are constants. If $p(x)$ is divisible by $x + 2a$, find the remainder when $p(x)$ is divided by $x - 2a$."
+      },
+      "review": null,
+      "options": {
+        "A": "-2a^2",
+        "B": "2a^2",
+        "C": "8a^2",
+        "D": "12a^2"
+      }
+    },
+    {
+      "id": "eph-ws06-m34",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-30",
+      "source": "卷二練習 [HKCEE 2004 Paper 2 Q40]",
+      "stem": {
+        "zh": "若 $x^3-5x-12$ 可被 $x^2+3x+k$ 整除，求常數 $k$。",
+        "en": "Let $k$ be a constant. If $f(x) = x^3 - 5x - 12$ is divisible by $x^2 + 3x + k$, then $k =$"
+      },
+      "review": null,
+      "options": {
+        "A": "-4",
+        "B": "-3",
+        "C": "3",
+        "D": "4"
+      }
+    },
+    {
+      "id": "eph-ws06-m35",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-31",
+      "source": "卷二練習 [HKCEE 2004 Paper 2 Q40]",
+      "stem": {
+        "zh": "若 $2x^3-11x^2+3$ 可被 $x^2+m*x+3$ 整除，求常數 $m$。",
+        "en": "Let $m$ be a constant. If $g(x) = 2x^3 - 11x^2 + 3$ is divisible by $x^2 + mx + 3$, then $m =$"
+      },
+      "review": null,
+      "options": {
+        "A": "-6",
+        "B": "-2",
+        "C": "2",
+        "D": "6"
+      }
+    },
+    {
+      "id": "eph-ws06-m36",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-32",
+      "source": "卷二練習 [HKCEE 2001 Paper 2 Q48]",
+      "stem": {
+        "zh": "設 $f(x)=x^3-3x^2+ax+b$，且 $x-(1)$, $x-(-2)$ 均是因式。完全分解 $f(x)$。",
+        "en": "Let $f(x) = x^3 - 3x^2 + ax + b$, where $a$ and $b$ are constants. If $f(x)$ is MCQ ANSWER SHEET MCQ ANSWER SHEET divisible by $x - 1$ and $x + 2, f(x)$ can be factorized as"
+      },
+      "review": null,
+      "options": {
+        "A": "(x - 1)(x + 2)(x + 4)",
+        "B": "(x - 1)(x + 2)(x - 4)",
+        "C": "(x - 1)(x - 2)(x + 2)",
+        "D": "(x - 1)(x + 2)^2"
+      }
+    },
+    {
+      "id": "eph-ws06-m37",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-33",
+      "source": "卷二練習 [HKCEE 2001 Paper 2 Q48]",
+      "stem": {
+        "zh": "設 $f(x)=x^3+ax^2-24x+b$，且 $x-(-3)$, $x-(6)$ 均是因式。完全分解 $f(x)$。",
+        "en": "Let $g(x) = x^3 + ax^2 - 24x + b$, where $a$ and $b$ are constants. If $g(x)$ is divisible by $x + 3$ and $x - 6, g(x)$ can be factorized as"
+      },
+      "review": null,
+      "options": {
+        "A": "(x - 2)(x + 3)(x - 6)",
+        "B": "(x + 2)(x + 3)(x - 6)",
+        "C": "(x + 3)(x - 6)(x - 14)",
+        "D": "(x + 3)(x - 6)(x + 14)"
+      }
+    },
+    {
+      "id": "eph-ws06-m38",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-34",
+      "source": "卷二練習 [Modified from HKCEE 2003 Paper 2 Q38]",
+      "stem": {
+        "zh": "求 $a b^{3} c^{2}$, $b c^{3}$ 的最低公倍式。",
+        "en": "The L.C.M. of $ab^3c^2$ and $bc^3$ is"
+      },
+      "review": null,
+      "options": {
+        "A": "abc",
+        "B": "bc^2",
+        "C": "ab^4c^5",
+        "D": "ab^3c^3"
+      }
+    },
+    {
+      "id": "eph-ws06-m39",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-35",
+      "source": "卷二練習 [HKCEE 2003 Paper 2 Q38]",
+      "stem": {
+        "zh": "求 $12 x^{3} y^{2} z$, $8 x y^{3} z^{2}$ 的最低公倍式。",
+        "en": "The L.C.M. of $12x^3y^2z$ and $8xy^3z^2$ is"
+      },
+      "review": null,
+      "options": {
+        "A": "4xyz",
+        "B": "4xy^2z",
+        "C": "24x^3y^3z^2",
+        "D": "48x^4y^5z^3"
+      }
+    },
+    {
+      "id": "eph-ws06-m40",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-36",
+      "source": "卷二練習 [HKCEE 2005 Paper 2 Q38]",
+      "stem": {
+        "zh": "求 $a (a + 1)^{3} (a + 2)$, $(a + 1) (a + 2)^{2}$ 的最高公因式。",
+        "en": "The H.C.F. of $a(a + 1)^3(a + 2)$ and $(a + 1)(a + 2)^2$ is"
+      },
+      "review": null,
+      "options": {
+        "A": "(a + 1)(a + 2)",
+        "B": "a(a + 1)(a + 2)",
+        "C": "(a + 1)^3(a + 2)^2",
+        "D": "a(a + 1)^3(a + 2)^2"
+      }
+    },
+    {
+      "id": "eph-ws06-m41",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-37",
+      "source": "卷二練習 [Modified from HKCEE 2005 Paper 2 Q38]",
+      "stem": {
+        "zh": "求 $18 x^{2} y z$, $90 x z^{2}$ 的最高公因式。",
+        "en": "The H.C.F. of $18x^2yz$ and $90xz^2$ is"
+      },
+      "review": null,
+      "options": {
+        "A": "9xyz",
+        "B": "18xz",
+        "C": "90x^2yz^2",
+        "D": "180x^3yz^3"
+      }
+    },
+    {
+      "id": "eph-ws06-m42",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-38",
+      "source": "卷二練習 [HKDSE 2014 Paper 2 Q31]",
+      "stem": {
+        "zh": "求 $2 a b^{3}$, $9 b$, $6 a b^{4}$ 的最高公因式。",
+        "en": "The H.C.F. of $2ab^3, 9b$ and $6ab^4$ is MCQ ANSWER SHEET MCQ ANSWER SHEET"
+      },
+      "review": null,
+      "options": {
+        "A": "b",
+        "B": "ab",
+        "C": "18ab^4",
+        "D": "18a^2b^8"
+      }
+    },
+    {
+      "id": "eph-ws06-m43",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-39",
+      "source": "卷二練習 [HKDSE 2014 Paper 2 Q31]",
+      "stem": {
+        "zh": "求 $4 p r^{3}$, $10 p^{4} q^{2} r$, $6 p^{3} r^{3}$ 的最高公因式。",
+        "en": "The H.C.F. of $4pr^3, 10p^4q^2r$ and $6p^3r^3$ is"
+      },
+      "review": null,
+      "options": {
+        "A": "2pr",
+        "B": "2pr^3",
+        "C": "60p^4q^2r^3",
+        "D": "60p^8q^2r^7"
+      }
+    },
+    {
+      "id": "eph-ws06-m44",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-40",
+      "source": "卷二練習 [HKDSE 2023 Paper 2 Q32, 2016 Paper 2 Q31]",
+      "stem": {
+        "zh": "求 $a b^{3} c^{3}$, $a^{2} b^{4} c$, $a b^{5} c^{2}$ 的最低公倍式。",
+        "en": "The L.C.M. of $ab^3c^3, a^2b^4c$ and $ab^5c^2$ is"
+      },
+      "review": null,
+      "options": {
+        "A": "ab^3c",
+        "B": "a^2b^3c",
+        "C": "ab^5c^3",
+        "D": "a^2b^5c^3"
+      }
+    },
+    {
+      "id": "eph-ws06-m45",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-41",
+      "source": "卷二練習 [HKDSE 2023 Paper 2 Q32, 2016 Paper 2 Q31]",
+      "stem": {
+        "zh": "求 $10 y^{3}$, $8 x y$, $6 x^{5} y$ 的最低公倍式。",
+        "en": "The L.C.M. of $10y^3, 8xy$ and $6x^5y$ is"
+      },
+      "review": null,
+      "options": {
+        "A": "2y",
+        "B": "2xy",
+        "C": "120x^5y^3",
+        "D": "120x^6y^5"
+      }
+    },
+    {
+      "id": "eph-ws06-m46",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-42",
+      "source": "卷二練習 [HKDSE 2023 Paper 2 Q32, 2016 Paper 2 Q31]",
+      "stem": {
+        "zh": "求 $6 a^{3} b^{2}$, $4 a^{4} b^{3} c$, $3 a b^{4} c$ 的最低公倍式。",
+        "en": "The L.C.M. of $6a^3b^2, 4a^4b^3c$ and $3ab^4c$ is"
+      },
+      "review": null,
+      "options": {
+        "A": "ab^2",
+        "B": "ab^2c^2",
+        "C": "12a^4b^4",
+        "D": "12a^4b^4c"
+      }
+    },
+    {
+      "id": "eph-ws06-m47",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-43",
+      "source": "卷二練習 [Modified from HKDSE 2013 Paper 2 Q31]",
+      "stem": {
+        "zh": "求 $x^{2} - x - 2$, $x^{2} - 4$, $x^{2} - 4 x + 4$ 的最高公因式。",
+        "en": "The H.C.F. of $x^2 - x - 2, x^2 - 4$ and $x^2 - 4x + 4$ is"
+      },
+      "review": null,
+      "options": {
+        "A": "x + 2",
+        "B": "x - 2",
+        "C": "(x + 1)(x + 2)(x - 2)",
+        "D": "(x + 1)(x + 2)(x - 2)^2"
+      }
+    },
+    {
+      "id": "eph-ws06-m48",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-44",
+      "source": "卷二練習 [Modified from HKDSE 2013 Paper 2 Q31]",
+      "stem": {
+        "zh": "求 $a^{2} - 9$, $a^{2} + 6 a + 9$, $a^{3} + 3 a^{2}$ 的最低公倍式。",
+        "en": "The L.C.M. of $a^2 - 9, a^2 + 6a + 9$ and $a^3 + 3a^2$ is MCQ ANSWER SHEET MCQ ANSWER SHEET"
+      },
+      "review": null,
+      "options": {
+        "A": "a + 3",
+        "B": "a(a + 3)^2(a - 3)",
+        "C": "a^2(a + 3)^2(a - 3)",
+        "D": "a^2(a + 3)(a - 3)^2"
+      }
+    },
+    {
+      "id": "eph-ws06-m49",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-45",
+      "source": "卷二練習 [HKDSE 2021 Paper 2 Q31, 2012 Paper 2 Q31]",
+      "stem": {
+        "zh": "三式的最高公因式為 $a^{2} c^{3}$，最低公倍式為 $a^{5} b^{3} c^{4}$。前兩式是 $a^{4} b c^{4}$ 及 $a^{2} b^{3} c^{4}$，求第三式。",
+        "en": "The H.C.F. and the L.C.M. of three expressions are $a^2c^3$ and $a^5b^3c^4$ respectively. If the first expression and the second expression are $a^4bc^4$ and $a^2b^3c^4$ respectively, then the third expression is"
+      },
+      "review": null,
+      "options": {
+        "A": "a^2c^4",
+        "B": "a^2bc^4",
+        "C": "a^5c^3",
+        "D": "a^5bc^3"
+      }
+    },
+    {
+      "id": "eph-ws06-m50",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-46",
+      "source": "卷二練習 [HKDSE 2021 Paper 2 Q31, 2012 Paper 2 Q31]",
+      "stem": {
+        "zh": "三式的最高公因式為 $2 x y^{2}$，最低公倍式為 $6 x^{3} y^{4} z^{4}$。前兩式是 $2 x^{2} y^{3} z^{4}$ 及 $2 x y^{4} z^{2}$，求第三式。",
+        "en": "The H.C.F. and the L.C.M. of three expressions are $2xy^2$ and $6x^3y^4z^4$ respectively. If the first expression and the second expression are $2x^2y^3z^4$ and $2xy^4z^2$ respectively, then the third expression is"
+      },
+      "review": null,
+      "options": {
+        "A": "3x^3y^2",
+        "B": "6x^3y^2",
+        "C": "6x^3y^2z",
+        "D": "6x^3y^4z"
+      }
+    },
+    {
+      "id": "eph-ws06-cex01",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-47",
+      "source": "卷二例題 · HKDSE 2023 Paper 2 Q2",
+      "stem": {
+        "zh": "化簡 $\\frac{2}{4+3x}-\\frac{1}{4-3x}$。",
+        "en": "$\\frac{2}{4+3x}-\\frac{1}{4-3x}$ ="
+      },
+      "review": null,
+      "options": {
+        "A": "\\frac{4+3x}{16-9x^2}",
+        "B": "\\frac{4-3x}{16-9x^2}",
+        "C": "\\frac{4+9x}{16-9x^2}",
+        "D": "\\frac{4-9x}{16-9x^2}"
+      }
+    },
+    {
+      "id": "eph-ws06-cpr01",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-48",
+      "source": "卷二配對練習",
+      "stem": {
+        "zh": "化簡 $\\frac{5}{4x-7}-\\frac{2}{4x+7}$。",
+        "en": "$\\frac{5}{4x-7}-\\frac{2}{4x+7}$ ="
+      },
+      "review": null,
+      "options": {
+        "A": "\\frac{12x+21}{16x^2-49}",
+        "B": "\\frac{12x-21}{16x^2-49}",
+        "C": "\\frac{12x+49}{16x^2-49}",
+        "D": "\\frac{12x-49}{16x^2-49}"
+      }
+    },
+    {
+      "id": "eph-ws06-cex02",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-49",
+      "source": "卷二例題 · HKDSE 2019 Paper 2 Q9",
+      "stem": {
+        "zh": "設 $k$ 為常數。若 $2x^4-k*x^3-8x+24$ 可被 $2x-k$ 整除，求 $k$。",
+        "en": "Let $k$ be a constant such that $2x^4 - kx^3 - 8x + 24$ is divisible by $2x - k$. Find $k$."
+      },
+      "review": null,
+      "options": {
+        "A": "-3",
+        "B": "3",
+        "C": "6",
+        "D": "12"
+      }
+    },
+    {
+      "id": "eph-ws06-cpr02",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-50",
+      "source": "卷二配對練習",
+      "stem": {
+        "zh": "設 $k$ 為常數。若 $3x^4+k*x^3+6x+16$ 可被 $3x+k$ 整除，求 $k$。",
+        "en": "Let $k$ be a constant such that $3x^4 + kx^3 + 6x + 16$ is divisible by $3x + k$. Find $k$."
+      },
+      "review": null,
+      "options": {
+        "A": "-8",
+        "B": "-3",
+        "C": "3",
+        "D": "8"
+      }
+    },
+    {
+      "id": "eph-ws06-cex03",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-51",
+      "source": "卷二例題 · HKDSE 2022 Paper 2 Q9",
+      "stem": {
+        "zh": "設 $f(x)=x^2+ax+b$，$a,b$ 為常數。已知 $f(2a)=0$，求 $f(-2a)$。",
+        "en": "Let $f(x) = x^2 + ax + b$, where $a$ and $b$ are constants. If $f(x)$ is divisible by $x - 2a$, find the remainder when $f(x)$ is divided by $x + 2a$."
+      },
+      "review": null,
+      "options": {
+        "A": "-4a^2",
+        "B": "-2a^2",
+        "C": "0",
+        "D": "4a^2"
+      }
+    },
+    {
+      "id": "eph-ws06-cpr03",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-52",
+      "source": "卷二配對練習",
+      "stem": {
+        "zh": "設 $f(x)=4x^2+ax+b$，$a,b$ 為常數。已知 $f(-a/2)=0$，求 $f(a/2)$。",
+        "en": "Let $g(x) = 4x^2 + ax + b$, where $a$ and $b$ are constants. If $g(x)$ is divisible by $2x + a$, find the remainder when $g(x)$ is divided by $2x - a$."
+      },
+      "review": null,
+      "options": {
+        "A": "-2a^2",
+        "B": "-a^2",
+        "C": "0",
+        "D": "a^2"
+      }
+    },
+    {
+      "id": "eph-ws06-cex04",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-53",
+      "source": "卷二例題 · HKDSE 2021 Paper 2 Q31",
+      "stem": {
+        "zh": "三式的最高公因式及最低公倍式分別為 $x y$ 及 $x^{4} y^{4} z^{5}$；前兩式為 $x^{3} y^{4} z$ 及 $x y^{2} z^{5}$。求第三式。",
+        "en": "The H.C.F. and the L.C.M. of three expressions are $xy$ and $x^4y^4z^5$ respectively. If the first expression and the second expression are $x^3y^4z$ and $xy^2z^5$ respectively, then the third expression is"
+      },
+      "review": null,
+      "options": {
+        "A": "x^{4} y",
+        "B": "x^{4} y z",
+        "C": "x^{3} y^{4}",
+        "D": "x^{3} y^{4} z"
+      }
+    },
+    {
+      "id": "eph-ws06-cpr04",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 2,
+      "code": "LV2-54",
+      "source": "卷二配對練習",
+      "stem": {
+        "zh": "三式的最高公因式及最低公倍式分別為 $a b c^{2}$ 及 $a^{4} b^{3} c^{3}$；前兩式為 $a^{4} b c^{3}$ 及 $a^{2} b^{2} c^{3}$。求第三式。",
+        "en": "The H.C.F. and the L.C.M. of three expressions are $abc^2$ and $a^4b^3c^3$ respectively. If the first expression and the second expression are $a^4bc^3$ and $a^2b^2c^3$ respectively, then the third expression is"
+      },
+      "review": null,
+      "options": {
+        "A": "a b^{2} c^{3}",
+        "B": "a b^{3} c^{2}",
+        "C": "a^{2} b^{2} c^{3}",
+        "D": "a^{2} b^{3} c^{2}"
+      }
+    },
+    {
+      "id": "eph-ws06-w01",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-05",
+      "source": "課前練習",
+      "stem": {
+        "zh": "化簡 $(2x^2-x+1)-(x^2+3x-2)$。",
+        "en": "Simplify $(2x^2-x+1)-(x^2+3x-2)$ ."
+      },
+      "review": null,
+      "options": {
+        "A": "x^{2} - 4 x + 3",
+        "B": "x^{2} - 4 x + 4",
+        "C": "x^{2} - 4 x + 2",
+        "D": "- x^{2} + 4 x - 3"
+      }
+    },
+    {
+      "id": "eph-ws06-w02",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-06",
+      "source": "課前練習",
+      "stem": {
+        "zh": "化簡 $(x+2)(x-3)$。",
+        "en": "Simplify $(x+2)(x-3)$ ."
+      },
+      "review": null,
+      "options": {
+        "A": "x^{2} - x - 6",
+        "B": "x^{2} - x - 5",
+        "C": "x^{2} - x - 7",
+        "D": "- x^{2} + x + 6"
+      }
+    },
+    {
+      "id": "eph-ws06-w03",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-07",
+      "source": "課前練習",
+      "stem": {
+        "zh": "化簡 $(x-1)(x^2+x+1)$。",
+        "en": "Simplify $(x-1)(x^2+x+1)$ ."
+      },
+      "review": null,
+      "options": {
+        "A": "x^{3} - 1",
+        "B": "x^{3}",
+        "C": "x^{3} - 2",
+        "D": "1 - x^{3}"
+      }
+    },
+    {
+      "id": "eph-ws06-w04",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-08",
+      "source": "課前練習",
+      "stem": {
+        "zh": "求 $x^2+2x+3$ 除以 $x+1$ 的餘式。",
+        "en": "Find the remainder when $x^2+2x+3$ is divided by $x+1$ ."
+      },
+      "review": null,
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "1",
+        "D": "4"
+      }
+    },
+    {
+      "id": "eph-ws06-w05",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-09",
+      "source": "課前練習",
+      "stem": {
+        "zh": "求 $2x^2-3x+1$ 除以 $2x-1$ 的餘式。",
+        "en": "Find the remainder when $2x^2-3x+1$ is divided by $2x-1$ ."
+      },
+      "review": null,
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "-1",
+        "D": "2"
+      }
+    },
+    {
+      "id": "eph-ws06-w06",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-10",
+      "source": "課前練習",
+      "stem": {
+        "zh": "方程 $(x-2)(x^2+1)=0$ 有多少個實根？",
+        "en": "How many real roots does $(x-2)(x^2+1)=0$ have?"
+      },
+      "review": null,
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      }
+    },
+    {
+      "id": "eph-ws06-w07",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-11",
+      "source": "課前練習",
+      "stem": {
+        "zh": "求 $6x^2y$ 與 $9xy^3$ 的最高公因式。",
+        "en": "Find the HCF of $6x^2y$ and $9xy^3$ ."
+      },
+      "review": null,
+      "options": {
+        "A": "3 x y",
+        "B": "18 x^{2} y^{3}",
+        "C": "3 x^{2} y",
+        "D": "x y"
+      }
+    },
+    {
+      "id": "eph-ws06-w08",
+      "type": "mc",
+      "topic": "ws06",
+      "unit": 3,
+      "subtopic": "polynomials",
+      "difficulty": 1,
+      "code": "LV1-12",
+      "source": "課前練習",
+      "stem": {
+        "zh": "化簡 $\\frac{x^2-1}{x-1}$，其中 $x\\ne1$。",
+        "en": "Simplify $\\frac{x^2-1}{x-1}$ , where $x\\ne1$ ."
+      },
+      "review": null,
+      "options": {
+        "A": "x + 1",
+        "B": "x - 1",
+        "C": "1",
+        "D": "x"
+      }
     }
   ]
 }
