@@ -7207,6 +7207,2409 @@
         "C": "$6 : 9 : 8$",
         "D": "$12 : 8 : 9$"
       }
+    },
+    {
+      "id": "eph-ws04-key01",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E01",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $A(3,6)$ 向右平移 $5$ 單位 至 $A'$。求影像坐標。",
+        "en": "Point A$(3,6)$ is translated rightwards by 5 units to A'. Find the coordinates of A'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key02",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E02",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $B(8,4)$ 向左平移 $5$ 單位 至 $B'$。求影像坐標。",
+        "en": "Point B$(8,4)$ is translated leftwards by 5 units to B'. Find the coordinates of B'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key03",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E03",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $C(-4,1)$ 向右平移 $6$ 單位 至 $C'$。求影像坐標。",
+        "en": "Point C$(-4,1)$ is translated rightwards by 6 units to C'. Find the coordinates of C'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key04",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E04",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $D(-7,-3)$ 向左平移 $6$ 單位 至 $D'$。求影像坐標。",
+        "en": "Point D$(-7,-3)$ is translated leftwards by 6 units to D'. Find the coordinates of D'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key05",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E05",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $P(3,1)$ 向上平移 $6$ 單位 至 $P'$。求影像坐標。",
+        "en": "Point P$(3,1)$ is translated upwards by 6 units to P'. Find the coordinates of P'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key06",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E06",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $Q(-8,2)$ 向下平移 $3$ 單位 至 $Q'$。求影像坐標。",
+        "en": "Point Q$(-8,2)$ is translated downwards by 3 units to Q'. Find the coordinates of Q'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key07",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E07",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $R(-2,-6)$ 向上平移 $3$ 單位 至 $R'$。求影像坐標。",
+        "en": "Point R$(-2,-6)$ is translated upwards by 3 units to R'. Find the coordinates of R'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key08",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E08",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $S(0,-2)$ 向下平移 $6$ 單位 至 $S'$。求影像坐標。",
+        "en": "Point S$(0,-2)$ is translated downwards by 6 units to S'. Find the coordinates of S'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key09",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E09",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $A(2,3)$ 以$x$ 軸為軸反射 至 $A'$。求影像坐標。",
+        "en": "Point A$(2,3)$ is reflected with respect to the x-axis to A'. Find the coordinates of A'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key10",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E10",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $B(-4,2)$ 以$y$ 軸為軸反射 至 $B'$。求影像坐標。",
+        "en": "Point B$(-4,2)$ is reflected with respect to the y-axis to B'. Find the coordinates of B'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key11",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E11",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $C(-4,-6)$ 以$x$ 軸為軸反射 至 $C'$。求影像坐標。",
+        "en": "Point C$(-4,-6)$ is reflected with respect to the x-axis to C'. Find the coordinates of C'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key12",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E12",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $D(3,1)$ 以$y$ 軸為軸反射 至 $D'$。求影像坐標。",
+        "en": "Point D$(3,1)$ is reflected with respect to the y-axis to D'. Find the coordinates of D'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key13",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E13",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "圖中，點 $A(8,10)$ 在水平鏡軸 $L$ 上方 $3$ 單位。求反射影像的坐標。",
+        "en": "In the figure, A$(8,10)$ is 3 units above the horizontal mirror line L. Find the coordinates of its reflection image A'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key14",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E14",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $B(3,2)$ 以直線 $y=6$為軸反射 至 $B'$。求影像坐標。",
+        "en": "Point B$(3,2)$ is reflected with respect to the line $y=6$ to B'. Find the coordinates of B'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key15",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E15",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "圖中，點 $C(13,7)$ 在垂直鏡軸 $L$ 右方 $4$ 單位。求反射影像的坐標。",
+        "en": "In the figure, C$(13,7)$ is 4 units to the right of the vertical mirror line L. Find the coordinates of its reflection image C'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key16",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E16",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $D(-11,8)$ 以直線 $x=-6$為軸反射 至 $D'$。求影像坐標。",
+        "en": "Point D$(-11,8)$ is reflected with respect to the line $x=-6$ to D'. Find the coordinates of D'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key17",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E17",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $A(4,6)$ 繞原點逆時針旋轉 $90^\\circ$ 至 $A'$。求影像坐標。",
+        "en": "Point A$(4,6)$ is rotated anticlockwise about the origin through $90^\\circ$ to A'. Find the coordinates of A'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key18",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E18",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $B(-6,4)$ 繞原點逆時針旋轉 $180^\\circ$ 至 $B'$。求影像坐標。",
+        "en": "Point B$(-6,4)$ is rotated anticlockwise about the origin through $180^\\circ$ to B'. Find the coordinates of B'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key19",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E19",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $C(-4,-6)$ 繞原點逆時針旋轉 $270^\\circ$ 至 $C'$。求影像坐標。",
+        "en": "Point C$(-4,-6)$ is rotated anticlockwise about the origin through $270^\\circ$ to C'. Find the coordinates of C'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key20",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E20",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $D(-6,-3)$ 繞原點逆時針旋轉 $90^\\circ$ 至 $D'$。求影像坐標。",
+        "en": "Point D$(-6,-3)$ is rotated anticlockwise about the origin through $90^\\circ$ to D'. Find the coordinates of D'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key21",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E21",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $E(-3,-4)$ 繞原點逆時針旋轉 $180^\\circ$ 至 $E'$。求影像坐標。",
+        "en": "Point E$(-3,-4)$ is rotated anticlockwise about the origin through $180^\\circ$ to E'. Find the coordinates of E'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key22",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E22",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $F(-3,4)$ 繞原點逆時針旋轉 $270^\\circ$ 至 $F'$。求影像坐標。",
+        "en": "Point F$(-3,4)$ is rotated anticlockwise about the origin through $270^\\circ$ to F'. Find the coordinates of F'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key23",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E23",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $A(-3,-5)$ 繞原點順時針旋轉 $90^\\circ$ 至 $A'$。求影像坐標。",
+        "en": "Point A$(-3,-5)$ is rotated clockwise about the origin through $90^\\circ$ to A'. Find the coordinates of A'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key24",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E24",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $B(-5,3)$ 繞原點順時針旋轉 $180^\\circ$ 至 $B'$。求影像坐標。",
+        "en": "Point B$(-5,3)$ is rotated clockwise about the origin through $180^\\circ$ to B'. Find the coordinates of B'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key25",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E25",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $C(3,5)$ 繞原點順時針旋轉 $270^\\circ$ 至 $C'$。求影像坐標。",
+        "en": "Point C$(3,5)$ is rotated clockwise about the origin through $270^\\circ$ to C'. Find the coordinates of C'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key26",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E26",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $D(3,6)$ 繞原點順時針旋轉 $90^\\circ$ 至 $D'$。求影像坐標。",
+        "en": "Point D$(3,6)$ is rotated clockwise about the origin through $90^\\circ$ to D'. Find the coordinates of D'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key27",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E27",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $E(3,-6)$ 繞原點順時針旋轉 $180^\\circ$ 至 $E'$。求影像坐標。",
+        "en": "Point E$(3,-6)$ is rotated clockwise about the origin through $180^\\circ$ to E'. Find the coordinates of E'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-key28",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E28",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "點 $F(6,-3)$ 繞原點順時針旋轉 $270^\\circ$ 至 $F'$。求影像坐標。",
+        "en": "Point F$(6,-3)$ is rotated clockwise about the origin through $270^\\circ$ to F'. Find the coordinates of F'."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-a01",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E29",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "已知點 $A(3,1)$。按下列小題各自從原來的點作變換，求影像坐標。",
+        "en": "It is given that the coordinates of point A are $(3,1)$. Find the coordinates of the image in each of the following."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "A is translated rightwards by 2 units.",
+          "zh": "點 $A$ 向右平移 $2$ 單位。",
+          "marks": 0,
+          "text": "A is translated rightwards by 2 units."
+        },
+        {
+          "label": "(b)",
+          "en": "A is translated leftwards by 4 units.",
+          "zh": "點 $A$ 向左平移 $4$ 單位。",
+          "marks": 0,
+          "text": "A is translated leftwards by 4 units."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-a02",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E30",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "已知點 $B(-3,5)$。按下列小題各自從原來的點作變換，求影像坐標。",
+        "en": "The coordinates of point B are $(-3,5)$. Find the coordinates of the image in each of the following."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "B is translated upwards by 1 unit.",
+          "zh": "點 $B$ 向上平移 $1$ 單位。",
+          "marks": 0,
+          "text": "B is translated upwards by 1 unit."
+        },
+        {
+          "label": "(b)",
+          "en": "B is translated downwards by 5 units.",
+          "zh": "點 $B$ 向下平移 $5$ 單位。",
+          "marks": 0,
+          "text": "B is translated downwards by 5 units."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-a03",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E31",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "已知點 $C(2,4)$。$C$ 向右平移 $3$ 單位 至 $D$。$D$ 向下平移 $7$ 單位 至 $E$。",
+        "en": "Point C$(2,4)$ is translated rightwards by 3 units to point D, and then D is translated downwards by 7 units to point E."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Find the coordinates of D.",
+          "zh": "求 $D$ 的坐標。",
+          "marks": 0,
+          "text": "Find the coordinates of D."
+        },
+        {
+          "label": "(b)",
+          "en": "Find the coordinates of E.",
+          "zh": "求 $E$ 的坐標。",
+          "marks": 0,
+          "text": "Find the coordinates of E."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-a04",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E32",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "已知點 $F(6,-4)$。$F$ 向上平移 $9$ 單位 至 $G$。$G$ 向左平移 $5$ 單位 至 $H$。求最後影像的坐標。",
+        "en": "Point F$(6,-4)$ is translated upwards by 9 units to point G. G is then translated leftwards by 5 units to point H. Find the coordinates of H."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-a05",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E33",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "已知點 $A(4,3)$。按下列小題各自從原來的點作變換，求影像坐標。",
+        "en": "It is given that the coordinates of point A are $(4,3)$. Find the coordinates of the image in each of the following."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "A is reflected with respect to the x-axis.",
+          "zh": "點 $A$ 以$x$ 軸為軸反射。",
+          "marks": 0,
+          "text": "A is reflected with respect to the x-axis."
+        },
+        {
+          "label": "(b)",
+          "en": "A is reflected with respect to the y-axis.",
+          "zh": "點 $A$ 以$y$ 軸為軸反射。",
+          "marks": 0,
+          "text": "A is reflected with respect to the y-axis."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-a06",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E34",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "已知點 $B(-1,-5)$。$B$ 分別以$x$ 軸為軸反射 及以$y$ 軸為軸反射，求兩個影像的坐標。",
+        "en": "The coordinates of point B are $(-1,-5)$. B' is the reflection image of B with respect to the x-axis while B'' is the reflection image of B with respect to the y-axis. Find the coordinates of B' and B''."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws04-a07",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E35",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "已知點 $C(-3,2)$。按下列小題各自從原來的點作變換，求影像坐標。",
+        "en": "The coordinates of point C are $(-3,2)$. Find the coordinates of the image in each of the following."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "C is reflected with respect to a line parallel to the y-axis and passing through $(1,0)$.",
+          "zh": "點 $C$ 以直線 $x=1$為軸反射。",
+          "marks": 0,
+          "text": "C is reflected with respect to a line parallel to the y-axis and passing through $(1,0)$."
+        },
+        {
+          "label": "(b)",
+          "en": "C is reflected with respect to a vertical line passing through $(-5,0)$.",
+          "zh": "點 $C$ 以直線 $x=-5$為軸反射。",
+          "marks": 0,
+          "text": "C is reflected with respect to a vertical line passing through $(-5,0)$."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-a08",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E36",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "已知點 $D(7,4)$。按下列小題各自從原來的點作變換，求影像坐標。",
+        "en": "The coordinates of point D are $(7,4)$. Find the coordinates of the image in each of the following."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "D is reflected with respect to a line parallel to the x-axis and passing through $(0,1)$.",
+          "zh": "點 $D$ 以直線 $y=1$為軸反射。",
+          "marks": 0,
+          "text": "D is reflected with respect to a line parallel to the x-axis and passing through $(0,1)$."
+        },
+        {
+          "label": "(b)",
+          "en": "D is reflected with respect to a horizontal line passing through $(0,9)$.",
+          "zh": "點 $D$ 以直線 $y=9$為軸反射。",
+          "marks": 0,
+          "text": "D is reflected with respect to a horizontal line passing through $(0,9)$."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-a09",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E37",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "已知點 $A(2,-4)$。按下列小題各自從原來的點作變換，求影像坐標。",
+        "en": "The coordinates of point A are $(2,-4)$. Find the coordinates of the image in each of the following."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "A is rotated anticlockwise about the origin through $90^\\circ$.",
+          "zh": "點 $A$ 繞原點逆時針旋轉 $90^\\circ$。",
+          "marks": 0,
+          "text": "A is rotated anticlockwise about the origin through $90^\\circ$."
+        },
+        {
+          "label": "(b)",
+          "en": "A is rotated anticlockwise about the origin through $180^\\circ$.",
+          "zh": "點 $A$ 繞原點逆時針旋轉 $180^\\circ$。",
+          "marks": 0,
+          "text": "A is rotated anticlockwise about the origin through $180^\\circ$."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-a10",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E38",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "已知點 $B(-1,-3)$。按下列小題各自從原來的點作變換，求影像坐標。",
+        "en": "It is given that the coordinates of point B are $(-1,-3)$. Find the coordinates of the image in each of the following."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "B is rotated clockwise about the origin through $90^\\circ$.",
+          "zh": "點 $B$ 繞原點順時針旋轉 $90^\\circ$。",
+          "marks": 0,
+          "text": "B is rotated clockwise about the origin through $90^\\circ$."
+        },
+        {
+          "label": "(b)",
+          "en": "B is rotated clockwise about the origin through $270^\\circ$.",
+          "zh": "點 $B$ 繞原點順時針旋轉 $270^\\circ$。",
+          "marks": 0,
+          "text": "B is rotated clockwise about the origin through $270^\\circ$."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-a11",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E39",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "已知點 $P(5,9)$。$P$ 繞原點順時針旋轉 $90^\\circ$ 至 $Q$。",
+        "en": "The coordinates of point P are $(5,9)$. P is rotated clockwise about the origin through $90^\\circ$ to point Q."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Find the coordinates of Q.",
+          "zh": "求 $Q$ 的坐標。",
+          "marks": 0,
+          "text": "Find the coordinates of Q."
+        },
+        {
+          "label": "(b)",
+          "en": "Find the length of PQ. (Leave the answer in surd form.)",
+          "zh": "求 $PQ$ 的長度，以根式表示。",
+          "marks": 0,
+          "text": "Find the length of PQ. (Leave the answer in surd form.)"
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-a12",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-E40",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "已知點 $G(-7,11)$。$G$ 繞原點逆時針旋轉 $270^\\circ$ 至 $H$。",
+        "en": "The coordinates of point G are $(-7,11)$. G is rotated anticlockwise about the origin through $270^\\circ$ to point H."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Find the coordinates of H.",
+          "zh": "求 $H$ 的坐標。",
+          "marks": 0,
+          "text": "Find the coordinates of H."
+        },
+        {
+          "label": "(b)",
+          "en": "Find the slope of GH.",
+          "zh": "求 $GH$ 的斜率。",
+          "marks": 0,
+          "text": "Find the slope of GH."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-bex01",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-E01",
+      "source": "典型例題 [HKDSE 2022 Paper 1 Q7]",
+      "stem": {
+        "zh": "點 $A(9,-13)$ 繞原點逆時針旋轉 $90^\\circ$ 至 $A'$；點 $B(-7,5)$ 以$y$ 軸為軸反射 至 $B'$。$O$ 為原點。",
+        "en": "The coordinates of the points A and B are $(9,-13)$ and $(-7,5)$ respectively. A is rotated anticlockwise about O through $90^\\circ$ to A', where O is the origin. B' is the reflection image of B with respect to the y-axis."
+      },
+      "review": null,
+      "marks": 4,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of A' and B'.",
+          "zh": "寫出 $A'$ 及 $B'$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of A' and B'."
+        },
+        {
+          "label": "(b)",
+          "en": "Find the slope of A'B'.",
+          "zh": "求 $A'B'$ 的斜率。",
+          "marks": 2,
+          "text": "Find the slope of A'B'."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-bpr01",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-E02",
+      "source": "配套練習",
+      "stem": {
+        "zh": "點 $C(-6,10)$ 以$y$ 軸為軸反射 至 $C'$；點 $D(8,-4)$ 繞原點順時針旋轉 $90^\\circ$ 至 $D'$。$O$ 為原點。",
+        "en": "The coordinates of the points C and D are $(-6,10)$ and $(8,-4)$ respectively. C' is the reflection image of C with respect to the y-axis. D is rotated clockwise about O through $90^\\circ$ to D', where O is the origin."
+      },
+      "review": null,
+      "marks": 4,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of C' and D'.",
+          "zh": "寫出 $C'$ 及 $D'$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of C' and D'."
+        },
+        {
+          "label": "(b)",
+          "en": "Find the slope of C'D'.",
+          "zh": "求 $C'D'$ 的斜率。",
+          "marks": 2,
+          "text": "Find the slope of C'D'."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-bex02",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E01",
+      "source": "典型例題 [HKDSE 2014 Paper 1 Q8]",
+      "stem": {
+        "zh": "點 $R(-5,-3)$ 繞原點順時針旋轉 $270^\\circ$ 至 $R'$；點 $S(0,5)$ 向左平移 $13$ 單位 至 $S'$。$O$ 為原點。",
+        "en": "The coordinates of the points R and S are $(-5,-3)$ and $(0,5)$ respectively. R is rotated clockwise about the origin O through $270^\\circ$ to R'. S is translated leftwards by 13 units to S'."
+      },
+      "review": null,
+      "marks": 5,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of R' and S'.",
+          "zh": "寫出 $R'$ 及 $S'$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of R' and S'."
+        },
+        {
+          "label": "(b)",
+          "en": "Prove that RS is perpendicular to R'S'.",
+          "zh": "證明 $RS$ 與 $R'S'$ 垂直。",
+          "marks": 3,
+          "text": "Prove that RS is perpendicular to R'S'."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-bpr02",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E02",
+      "source": "配套練習",
+      "stem": {
+        "zh": "點 $P(4,2)$ 向左平移 $3$ 單位 至 $P'$；點 $Q(6,5)$ 繞原點逆時針旋轉 $90^\\circ$ 至 $Q'$。$O$ 為原點。",
+        "en": "The coordinates of the points P and Q are $(4,2)$ and $(6,5)$ respectively. P is translated leftwards by 3 units to P'. Q is rotated anticlockwise about the origin O through $90^\\circ$ to Q'."
+      },
+      "review": null,
+      "marks": 5,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of P' and Q'.",
+          "zh": "寫出 $P'$ 及 $Q'$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of P' and Q'."
+        },
+        {
+          "label": "(b)",
+          "en": "Prove that PQ is perpendicular to P'Q'.",
+          "zh": "證明 $PQ$ 與 $P'Q'$ 垂直。",
+          "marks": 3,
+          "text": "Prove that PQ is perpendicular to P'Q'."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b01",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E03",
+      "source": "卷一練習 [HKCEE 2006 Paper 1 Q7]",
+      "stem": {
+        "zh": "點 $A(9,-4)$ 繞原點順時針旋轉 $90^\\circ$ 至 $A'$；點 $B(3,3)$ 以$x$ 軸為軸反射 至 $B'$。$O$ 為原點。",
+        "en": "In the figure, the coordinates of the points A and B are $(9,-4)$ and $(3,3)$ respectively. A is rotated clockwise about the origin O through $90^\\circ$ to A'. B' is the reflection image of B with respect to the x-axis."
+      },
+      "review": null,
+      "marks": 4,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of A' and B'.",
+          "zh": "寫出 $A'$ 及 $B'$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of A' and B'."
+        },
+        {
+          "label": "(b)",
+          "en": "Show that the lengths of AB and A'B' are equal.",
+          "zh": "證明 $AB$ 與 $A'B'$ 的長度相等。",
+          "marks": 2,
+          "text": "Show that the lengths of AB and A'B' are equal."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b02",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E04",
+      "source": "卷一練習 [HKCEE 2006 Paper 1 Q7]",
+      "stem": {
+        "zh": "點 $C(-6,5)$ 繞原點逆時針旋轉 $90^\\circ$ 至 $C'$；點 $D(-2,2)$ 以$y$ 軸為軸反射 至 $D'$。$O$ 為原點。",
+        "en": "In the figure, the coordinates of the points C and D are $(-6,5)$ and $(-2,2)$ respectively. C is rotated anticlockwise about the origin O through $90^\\circ$ to C'. D' is the reflection image of D with respect to the y-axis."
+      },
+      "review": null,
+      "marks": 4,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of C' and D'.",
+          "zh": "寫出 $C'$ 及 $D'$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of C' and D'."
+        },
+        {
+          "label": "(b)",
+          "en": "Are the lengths of CD and C'D' equal ? Explain your answer.",
+          "zh": "判斷 $CD$ 與 $C'D'$ 的長度是否相等，並解釋。",
+          "marks": 2,
+          "text": "Are the lengths of CD and C'D' equal ? Explain your answer."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b03",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E05",
+      "source": "卷一練習 [HKCEE 2006 Paper 1 Q7]",
+      "stem": {
+        "zh": "點 $E(3,1)$ 以$y$ 軸為軸反射 至 $E'$；點 $F(4,4)$ 繞原點順時針旋轉 $270^\\circ$ 至 $F'$。$O$ 為原點。",
+        "en": "In the figure, the coordinates of the points E and F are $(3,1)$ and $(4,4)$ respectively. E' is the reflection image of E with respect to the y-axis. F is rotated clockwise about the origin O through $270^\\circ$ to F'."
+      },
+      "review": null,
+      "marks": 4,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of E' and F'.",
+          "zh": "寫出 $E'$ 及 $F'$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of E' and F'."
+        },
+        {
+          "label": "(b)",
+          "en": "Are the lengths of EF and E'F' equal ? Explain your answer.",
+          "zh": "判斷 $EF$ 與 $E'F'$ 的長度是否相等，並解釋。",
+          "marks": 2,
+          "text": "Are the lengths of EF and E'F' equal ? Explain your answer."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b04",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E06",
+      "source": "卷一練習 [HKCEE 2008 Paper 1 Q12(a), (b)]",
+      "stem": {
+        "zh": "點 $P(3,7)$ 繞原點逆時針旋轉 $270^\\circ$ 至 $Q$；點 $P(3,7)$ 以$y$ 軸為軸反射 至 $R$。$O$ 為原點。",
+        "en": "In the figure, the coordinates of the point P are $(3,7)$. P is rotated anticlockwise about the origin O through $270^\\circ$ to Q. R is the reflection image of P with respect to the y-axis."
+      },
+      "review": null,
+      "marks": 5,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of Q and R.",
+          "zh": "寫出 $Q$ 及 $R$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of Q and R."
+        },
+        {
+          "label": "(b)",
+          "en": "Are O, Q and R collinear? Explain your answer.",
+          "zh": "判斷 $O$、$Q$ 及 $R$ 是否共線，並解釋。",
+          "marks": 3,
+          "text": "Are O, Q and R collinear? Explain your answer."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b05",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E07",
+      "source": "卷一練習 [HKCEE 2008 Paper 1 Q12(a), (b)]",
+      "stem": {
+        "zh": "點 $A(-4,2)$ 繞原點順時針旋轉 $270^\\circ$ 至 $B$；點 $A(-4,2)$ 向下平移 $10$ 單位 至 $C$。$O$ 為原點。",
+        "en": "In the figure, the coordinates of the point A are $(-4,2)$. A is rotated clockwise about the origin O through $270^\\circ$ to B. A is also translated downwards by 10 units to C."
+      },
+      "review": null,
+      "marks": 5,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of B and C.",
+          "zh": "寫出 $B$ 及 $C$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of B and C."
+        },
+        {
+          "label": "(b)",
+          "en": "Are O, B and C collinear? Explain your answer.",
+          "zh": "判斷 $O$、$B$ 及 $C$ 是否共線，並解釋。",
+          "marks": 3,
+          "text": "Are O, B and C collinear? Explain your answer."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b06",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E08",
+      "source": "卷一練習 [HKCEE 2009 Paper 1 Q9]",
+      "stem": {
+        "zh": "點 $A(-12,5)$ 向上平移 $2$ 單位 至 $A'$；點 $B(-6,-1)$ 以$x$ 軸為軸反射 至 $B'$。$O$ 為原點。",
+        "en": "In the figure, the coordinates of the points A and B are $(-12,5)$ and $(-6,-1)$ respectively. A is translated upwards by 2 units to A'. B' is the reflection image of B with respect to the x-axis."
+      },
+      "review": null,
+      "marks": 5,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of A' and B'.",
+          "zh": "寫出 $A'$ 及 $B'$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of A' and B'."
+        },
+        {
+          "label": "(b)",
+          "en": "Prove that AB is parallel to A'B'.",
+          "zh": "證明 $AB$ 與 $A'B'$ 平行。",
+          "marks": 3,
+          "text": "Prove that AB is parallel to A'B'."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b07",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E09",
+      "source": "卷一練習 [HKCEE 2009 Paper 1 Q9]",
+      "stem": {
+        "zh": "點 $C(-7,-5)$ 向右平移 $10$ 單位 至 $C'$；點 $D(-5,2)$ 以$y$ 軸為軸反射 至 $D'$。$O$ 為原點。",
+        "en": "In the figure, the coordinates of the points C and D are $(-7,-5)$ and $(-5,2)$ respectively. C is translated rightwards by 10 units to C'. D' is the reflection image of D with respect to the y-axis."
+      },
+      "review": null,
+      "marks": 5,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of C' and D'.",
+          "zh": "寫出 $C'$ 及 $D'$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of C' and D'."
+        },
+        {
+          "label": "(b)",
+          "en": "Is CD parallel to C'D'? Explain your answer.",
+          "zh": "判斷 $CD$ 與 $C'D'$ 平行與否，並解釋。",
+          "marks": 3,
+          "text": "Is CD parallel to C'D'? Explain your answer."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b08",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E10",
+      "source": "卷一練習 [HKCEE 2009 Paper 1 Q9]",
+      "stem": {
+        "zh": "點 $E(8,3)$ 以$y$ 軸為軸反射 至 $E'$；點 $F(-1,6)$ 向左平移 $13$ 單位 至 $F'$。$O$ 為原點。",
+        "en": "In the figure, the coordinates of the points E and F are $(8,3)$ and $(-1,6)$ respectively. E' is the reflection image of E with respect to the y-axis. F is translated leftwards by 13 units to F'."
+      },
+      "review": null,
+      "marks": 5,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of E' and F'.",
+          "zh": "寫出 $E'$ 及 $F'$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of E' and F'."
+        },
+        {
+          "label": "(b)",
+          "en": "Is EF parallel to E'F'? Explain your answer.",
+          "zh": "判斷 $EF$ 與 $E'F'$ 平行與否，並解釋。",
+          "marks": 3,
+          "text": "Is EF parallel to E'F'? Explain your answer."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b09",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E11",
+      "source": "卷一練習 [HKDSE Sample Paper 1 Q8]",
+      "stem": {
+        "zh": "點 $A(-3,4)$ 以$y$ 軸為軸反射 至 $A'$，再把 $A'$ 向上平移 $4$ 單位 至 $A''$。$O$ 為原點。",
+        "en": "In the figure, the coordinates of the point A are $(-3,4)$. A' is the reflection image of A with respect to the y-axis. A' is translated upwards by 4 units to A''. Denote the origin by O."
+      },
+      "review": null,
+      "marks": 5,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of A' and A''.",
+          "zh": "寫出 $A'$ 及 $A''$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of A' and A''."
+        },
+        {
+          "label": "(b)",
+          "en": "Is OA' perpendicular to AA''? Explain your answer.",
+          "zh": "判斷 $OA'$ 與 $AA''$ 垂直與否，並解釋。",
+          "marks": 3,
+          "text": "Is OA' perpendicular to AA''? Explain your answer."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b10",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E12",
+      "source": "卷一練習 [HKDSE Sample Paper 1 Q8]",
+      "stem": {
+        "zh": "點 $B(2,-4)$ 向右平移 $10$ 單位 至 $B'$，再把 $B'$ 繞原點順時針旋轉 $90^\\circ$ 至 $B''$。$O$ 為原點。",
+        "en": "In the figure, the coordinates of the point B are $(2,-4)$. B is translated rightwards by 10 units to B'. B' is rotated clockwise about the origin O through $90^\\circ$ to B''."
+      },
+      "review": null,
+      "marks": 5,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of B' and B''.",
+          "zh": "寫出 $B'$ 及 $B''$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of B' and B''."
+        },
+        {
+          "label": "(b)",
+          "en": "Is OB perpendicular to B'B''? Explain your answer.",
+          "zh": "判斷 $OB$ 與 $B'B''$ 垂直與否，並解釋。",
+          "marks": 3,
+          "text": "Is OB perpendicular to B'B''? Explain your answer."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b11",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E13",
+      "source": "卷一練習 [HKDSE Sample Paper 1 Q8]",
+      "stem": {
+        "zh": "點 $C(6,10)$ 繞原點順時針旋轉 $270^\\circ$ 至 $C'$，再把 $C'$ 以$x$ 軸為軸反射 至 $C''$。$O$ 為原點。",
+        "en": "In the figure, the coordinates of the point C are $(6,10)$. C is rotated clockwise about the origin O through $270^\\circ$ to C'. C'' is the reflection image of C' with respect to the x-axis."
+      },
+      "review": null,
+      "marks": 5,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of C' and C''.",
+          "zh": "寫出 $C'$ 及 $C''$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of C' and C''."
+        },
+        {
+          "label": "(b)",
+          "en": "Is OC' perpendicular to CC''? Explain your answer.",
+          "zh": "判斷 $OC'$ 與 $CC''$ 垂直與否，並解釋。",
+          "marks": 3,
+          "text": "Is OC' perpendicular to CC''? Explain your answer."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b12",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-E03",
+      "source": "卷一練習 [HKDSE 2022 Paper 1 Q7]",
+      "stem": {
+        "zh": "點 $P(-4,-2)$ 繞原點逆時針旋轉 $90^\\circ$ 至 $P'$；點 $Q(5,3)$ 以$x$ 軸為軸反射 至 $Q'$。$O$ 為原點。",
+        "en": "The coordinates of the points P and Q are $(-4,-2)$ and $(5,3)$ respectively. P is rotated anticlockwise about O through $90^\\circ$ to P', where O is the origin. Q' is the reflection image of Q with respect to the x-axis."
+      },
+      "review": null,
+      "marks": 4,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of P' and Q'.",
+          "zh": "寫出 $P'$ 及 $Q'$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of P' and Q'."
+        },
+        {
+          "label": "(b)",
+          "en": "Find the slope of P'Q'.",
+          "zh": "求 $P'Q'$ 的斜率。",
+          "marks": 2,
+          "text": "Find the slope of P'Q'."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b13",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-E04",
+      "source": "卷一練習 [HKDSE 2022 Paper 1 Q7]",
+      "stem": {
+        "zh": "點 $C(3,6)$ 繞原點逆時針旋轉 $180^\\circ$ 至 $C'$；點 $D(-1,-4)$ 以$y$ 軸為軸反射 至 $D'$。$O$ 為原點。",
+        "en": "The coordinates of the points C and D are $(3,6)$ and $(-1,-4)$ respectively. C is rotated anticlockwise about O through $180^\\circ$ to C', where O is the origin. D' is the reflection image of D with respect to the y-axis."
+      },
+      "review": null,
+      "marks": 4,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of C' and D'.",
+          "zh": "寫出 $C'$ 及 $D'$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of C' and D'."
+        },
+        {
+          "label": "(b)",
+          "en": "Find the slope of C'D'.",
+          "zh": "求 $C'D'$ 的斜率。",
+          "marks": 2,
+          "text": "Find the slope of C'D'."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b14",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-E05",
+      "source": "卷一練習 [HKDSE 2022 Paper 1 Q7]",
+      "stem": {
+        "zh": "點 $E(4,-11)$ 以$x$ 軸為軸反射 至 $E'$；點 $F(-5,9)$ 繞原點逆時針旋轉 $270^\\circ$ 至 $F'$。$O$ 為原點。",
+        "en": "The coordinates of the points E and F are $(4,-11)$ and $(-5,9)$ respectively. E' is the reflection image of E with respect to the x-axis. F is rotated anticlockwise about O through $270^\\circ$ to F', where O is the origin."
+      },
+      "review": null,
+      "marks": 4,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of E' and F'.",
+          "zh": "寫出 $E'$ 及 $F'$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of E' and F'."
+        },
+        {
+          "label": "(b)",
+          "en": "Find the slope of E'F'.",
+          "zh": "求 $E'F'$ 的斜率。",
+          "marks": 2,
+          "text": "Find the slope of E'F'."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b15",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E14",
+      "source": "卷一練習 [HKDSE 2017 Paper 1 Q6]",
+      "stem": {
+        "zh": "點 $P(-1,5)$ 以$y$ 軸為軸反射 至 $P'$；點 $Q(-5,3)$ 繞原點順時針旋轉 $180^\\circ$ 至 $Q'$。$O$ 為原點。",
+        "en": "The coordinates of the points P and Q are $(-1,5)$ and $(-5,3)$ respectively. P' is the reflection image of P with respect to the y-axis. Q is rotated clockwise about the origin through $180^\\circ$ to Q'."
+      },
+      "review": null,
+      "marks": 4,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of P' and Q'.",
+          "zh": "寫出 $P'$ 及 $Q'$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of P' and Q'."
+        },
+        {
+          "label": "(b)",
+          "en": "Prove that PQ is perpendicular to P'Q'.",
+          "zh": "證明 $PQ$ 與 $P'Q'$ 垂直。",
+          "marks": 2,
+          "text": "Prove that PQ is perpendicular to P'Q'."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b16",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E15",
+      "source": "卷一練習 [HKDSE 2017 Paper 1 Q6]",
+      "stem": {
+        "zh": "點 $C(6,9)$ 繞原點逆時針旋轉 $90^\\circ$ 至 $C'$；點 $D(-2,8)$ 以$x$ 軸為軸反射 至 $D'$。$O$ 為原點。",
+        "en": "The coordinates of the points C and D are $(6,9)$ and $(-2,8)$ respectively. C is rotated anticlockwise about the origin through $90^\\circ$ to C'. D' is the reflection image of D with respect to the x-axis."
+      },
+      "review": null,
+      "marks": 4,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of C' and D'.",
+          "zh": "寫出 $C'$ 及 $D'$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of C' and D'."
+        },
+        {
+          "label": "(b)",
+          "en": "Is CD perpendicular to C'D'? Explain your answer.",
+          "zh": "判斷 $CD$ 與 $C'D'$ 垂直與否，並解釋。",
+          "marks": 2,
+          "text": "Is CD perpendicular to C'D'? Explain your answer."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b17",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E16",
+      "source": "卷一練習 [HKDSE 2017 Paper 1 Q6]",
+      "stem": {
+        "zh": "點 $A(11,7)$ 繞原點順時針旋轉 $270^\\circ$ 至 $A'$；點 $B(6,-6)$ 以$x$ 軸為軸反射 至 $B'$。$O$ 為原點。",
+        "en": "The coordinates of the points A and B are $(11,7)$ and $(6,-6)$ respectively. A is rotated clockwise about the origin through $270^\\circ$ to A'. B' is the reflection image of B with respect to the x-axis."
+      },
+      "review": null,
+      "marks": 4,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of A' and B'.",
+          "zh": "寫出 $A'$ 及 $B'$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of A' and B'."
+        },
+        {
+          "label": "(b)",
+          "en": "Is AB perpendicular to A'B'? Explain your answer.",
+          "zh": "判斷 $AB$ 與 $A'B'$ 垂直與否，並解釋。",
+          "marks": 2,
+          "text": "Is AB perpendicular to A'B'? Explain your answer."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b18",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E17",
+      "source": "卷一練習 [HKDSE 2014 Paper 1 Q8]",
+      "stem": {
+        "zh": "點 $A(4,-7)$ 繞原點順時針旋轉 $90^\\circ$ 至 $A'$；點 $B(7,2)$ 向左平移 $32$ 單位 至 $B'$。$O$ 為原點。",
+        "en": "The coordinates of the points A and B are $(4,-7)$ and $(7,2)$ respectively. A is rotated clockwise about the origin O through $90^\\circ$ to A'. B is translated leftwards by 32 units to B'."
+      },
+      "review": null,
+      "marks": 5,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of A' and B'.",
+          "zh": "寫出 $A'$ 及 $B'$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of A' and B'."
+        },
+        {
+          "label": "(b)",
+          "en": "Prove that AB is perpendicular to A'B'.",
+          "zh": "證明 $AB$ 與 $A'B'$ 垂直。",
+          "marks": 3,
+          "text": "Prove that AB is perpendicular to A'B'."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b19",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E18",
+      "source": "卷一練習 [HKDSE 2014 Paper 1 Q8]",
+      "stem": {
+        "zh": "點 $R(11,-8)$ 繞原點順時針旋轉 $270^\\circ$ 至 $R'$；點 $S(-1,10)$ 向下平移 $5$ 單位 至 $S'$。$O$ 為原點。",
+        "en": "The coordinates of the points R and S are $(11,-8)$ and $(-1,10)$ respectively. R is rotated clockwise about the origin O through $270^\\circ$ to R'. S is translated downwards by 5 units to S'."
+      },
+      "review": null,
+      "marks": 5,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of R' and S'.",
+          "zh": "寫出 $R'$ 及 $S'$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of R' and S'."
+        },
+        {
+          "label": "(b)",
+          "en": "Is RS perpendicular to R'S'? Explain your answer.",
+          "zh": "判斷 $RS$ 與 $R'S'$ 垂直與否，並解釋。",
+          "marks": 3,
+          "text": "Is RS perpendicular to R'S'? Explain your answer."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b20",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E19",
+      "source": "卷一練習 [HKDSE 2014 Paper 1 Q8]",
+      "stem": {
+        "zh": "點 $P(-10,-24)$ 繞原點順時針旋轉 $90^\\circ$ 至 $P'$；點 $Q(-28,3)$ 向上平移 $13$ 單位 至 $Q'$。$O$ 為原點。",
+        "en": "The coordinates of the points P and Q are $(-10,-24)$ and $(-28,3)$ respectively. P is rotated clockwise about the origin O through $90^\\circ$ to P'. Q is translated upwards by 13 units to Q'."
+      },
+      "review": null,
+      "marks": 5,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Write down the coordinates of P' and Q'.",
+          "zh": "寫出 $P'$ 及 $Q'$ 的坐標。",
+          "marks": 2,
+          "text": "Write down the coordinates of P' and Q'."
+        },
+        {
+          "label": "(b)",
+          "en": "Is PQ perpendicular to P'Q'? Explain your answer.",
+          "zh": "判斷 $PQ$ 與 $P'Q'$ 垂直與否，並解釋。",
+          "marks": 3,
+          "text": "Is PQ perpendicular to P'Q'? Explain your answer."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b21",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E20",
+      "source": "卷一練習 [HKCEE 2011 Paper 1 Q8]",
+      "stem": {
+        "zh": "點 $A(6,12)$ 繞原點順時針旋轉 $90^\\circ$ 至 $B$。$M$ 是 $AB$ 的中點；$O$ 為原點。",
+        "en": "The coordinates of the point A are $(6,12)$. A is rotated clockwise about the origin O through $90^\\circ$ to B. M is the mid-point of AB."
+      },
+      "review": null,
+      "marks": 5,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Find the coordinates of M.",
+          "zh": "求 $M$ 的坐標。",
+          "marks": 3,
+          "text": "Find the coordinates of M."
+        },
+        {
+          "label": "(b)",
+          "en": "Prove that OM is perpendicular to AB.",
+          "zh": "證明 $OM$ 與 $AB$ 垂直。",
+          "marks": 2,
+          "text": "Prove that OM is perpendicular to AB."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b22",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E21",
+      "source": "卷一練習 [Modified from HKCEE 2011 Paper 1 Q8]",
+      "stem": {
+        "zh": "點 $D(-15,8)$ 向左平移 $2$ 單位，再向下平移 $8$ 單位 至 $E$。$M$ 是 $DE$ 的中點；$O$ 為原點。",
+        "en": "The coordinates of the point D are $(-15,8)$. D is translated leftwards by 2 units and then translated downwards by 8 units to E. M is the mid-point of DE."
+      },
+      "review": null,
+      "marks": 5,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Find the coordinates of M.",
+          "zh": "求 $M$ 的坐標。",
+          "marks": 3,
+          "text": "Find the coordinates of M."
+        },
+        {
+          "label": "(b)",
+          "en": "Is OM perpendicular to DE? Explain your answer.",
+          "zh": "判斷 $OM$ 與 $DE$ 垂直與否，並解釋。",
+          "marks": 2,
+          "text": "Is OM perpendicular to DE? Explain your answer."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-b23",
+      "type": "long",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 3,
+      "code": "LV3-E22",
+      "source": "卷一練習 [Modified from HKCEE 2011 Paper 1 Q8]",
+      "stem": {
+        "zh": "點 $R(5,-3)$ 向上平移 $4$ 單位 至 $S$，再繞原點順時針旋轉 $270^\\circ$ 至 $T$。$M$ 是 $RT$ 的中點；$O$ 為原點。",
+        "en": "The coordinates of the point R are $(5,-3)$. R is translated upwards by 4 units to S. S is rotated clockwise about the origin O through $270^\\circ$ to T. M is the mid-point of RT."
+      },
+      "review": null,
+      "marks": 5,
+      "kind": "long",
+      "parts": [
+        {
+          "label": "(a)",
+          "en": "Find the coordinates of M.",
+          "zh": "求 $M$ 的坐標。",
+          "marks": 3,
+          "text": "Find the coordinates of M."
+        },
+        {
+          "label": "(b)",
+          "en": "Is OM perpendicular to RT? Explain your answer.",
+          "zh": "判斷 $OM$ 與 $RT$ 垂直與否，並解釋。",
+          "marks": 2,
+          "text": "Is OM perpendicular to RT? Explain your answer."
+        }
+      ]
+    },
+    {
+      "id": "eph-ws04-cex01",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-01",
+      "source": "典型例題 · 選擇題 [HKDSE 2021 Paper 2 Q23]",
+      "stem": {
+        "zh": "點 $A(3,1)$ 以$x$ 軸為軸反射 至 $B$。$B$ 繞原點順時針旋轉 $90^\\circ$ 至 $C$。求最後影像的 $x$ 坐標。",
+        "en": "The coordinates of the point A are $(3,1)$. A is reflected with respect to the x-axis to the point B. B is rotated clockwise about the origin through $90^\\circ$ to the point C. Find the x-coordinate of C."
+      },
+      "review": null,
+      "options": {
+        "A": "$-3$",
+        "B": "$-1$",
+        "C": "$1$",
+        "D": "$3$"
+      }
+    },
+    {
+      "id": "eph-ws04-cpr01",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-02",
+      "source": "配套練習 · 選擇題",
+      "stem": {
+        "zh": "點 $P(-7,4)$ 以$y$ 軸為軸反射 至 $Q$。$Q$ 繞原點逆時針旋轉 $90^\\circ$ 至 $R$。求最後影像的 $x$ 坐標。",
+        "en": "The coordinates of the point P are $(-7,4)$. P is reflected with respect to the y-axis to the point Q. Q is rotated anticlockwise about the origin through $90^\\circ$ to the point R. Find the x-coordinate of R."
+      },
+      "review": null,
+      "options": {
+        "A": "$-7$",
+        "B": "$-4$",
+        "C": "$4$",
+        "D": "$7$"
+      }
+    },
+    {
+      "id": "eph-ws04-cex02",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-03",
+      "source": "典型例題 · 選擇題 [Modified from HKDSE 2020 Paper 2 Q24]",
+      "stem": {
+        "zh": "點 $P$ 向右平移 $6$ 單位至 $Q$。$Q$ 以 $x$ 軸反射後為 $(-3,5)$，求 $P$ 的坐標。",
+        "en": "The point P is translated rightwards by 6 units to the point Q. If the coordinates of the reflection image of Q with respect to the x-axis are $(-3,5)$, then the coordinates of P are"
+      },
+      "review": null,
+      "options": {
+        "A": "$(-9,-5)$",
+        "B": "$(3,-5)$",
+        "C": "$(3,5)$",
+        "D": "$(9,5)$"
+      }
+    },
+    {
+      "id": "eph-ws04-cpr02",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-04",
+      "source": "配套練習 · 選擇題",
+      "stem": {
+        "zh": "點 $B$ 是 $A$ 以 $y$ 軸反射的影像。$B$ 向下平移 $7$ 單位後為 $(1,-2)$，求 $A$ 的坐標。",
+        "en": "The point B is the reflection image of the point A with respect to the y-axis. If the point B is translated downwards by 7 units to $(1,-2)$, then the coordinates of A are"
+      },
+      "review": null,
+      "options": {
+        "A": "$(-1,-9)$",
+        "B": "$(-1,5)$",
+        "C": "$(1,-5)$",
+        "D": "$(1,5)$"
+      }
+    },
+    {
+      "id": "eph-ws04-m01",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-01",
+      "source": "卷二選擇題 [HKDSE Sample Paper 2 Q26, HKCEE 2007 P2 Q29]",
+      "stem": {
+        "zh": "點 $P(-1,4)$ 繞原點順時針旋轉 $90^\\circ$ 至 $P'$。求最後影像的坐標。",
+        "en": "If the point $(-1,4)$ is rotated clockwise about the origin through $90^\\circ$, then the coordinates of its image are"
+      },
+      "review": null,
+      "options": {
+        "A": "$(4,1)$",
+        "B": "$(1,4)$",
+        "C": "$(-4,-1)$",
+        "D": "$(-1,-4)$"
+      }
+    },
+    {
+      "id": "eph-ws04-m02",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-02",
+      "source": "卷二選擇題 [HKDSE Sample Paper 2 Q26, HKCEE 2007 P2 Q29]",
+      "stem": {
+        "zh": "點 $P(3,-5)$ 繞原點順時針旋轉 $180^\\circ$ 至 $P'$。求最後影像的坐標。",
+        "en": "If the point $(3,-5)$ is rotated clockwise about the origin through $180^\\circ$, then the coordinates of its image are"
+      },
+      "review": null,
+      "options": {
+        "A": "$(5,3)$",
+        "B": "$(-5,-3)$",
+        "C": "$(-3,-5)$",
+        "D": "$(-3,5)$"
+      }
+    },
+    {
+      "id": "eph-ws04-m03",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-03",
+      "source": "卷二選擇題 [HKDSE Sample Paper 2 Q26, HKCEE 2007 P2 Q29]",
+      "stem": {
+        "zh": "點 $P(-7,-2)$ 繞原點逆時針旋轉 $270^\\circ$ 至 $P'$。求最後影像的坐標。",
+        "en": "If the point $(-7,-2)$ is rotated anticlockwise about the origin through $270^\\circ$, then the coordinates of its image are"
+      },
+      "review": null,
+      "options": {
+        "A": "$(-2,7)$",
+        "B": "$(7,-2)$",
+        "C": "$(2,-7)$",
+        "D": "$(-7,2)$"
+      }
+    },
+    {
+      "id": "eph-ws04-m04",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-04",
+      "source": "卷二選擇題 [Modified from HKCEE 2009 Paper 2 Q30]",
+      "stem": {
+        "zh": "點 $A(4,-4)$ 以直線 $x=2$為軸反射 至 $B$。求原來點與影像的距離。",
+        "en": "The coordinates of the point A are $(4,-4)$. L is a vertical line passing through $(2,0)$. If A is reflected with respect to the straight line L to the point B, then the distance between A and B is"
+      },
+      "review": null,
+      "options": {
+        "A": "$1$",
+        "B": "$2$",
+        "C": "$3$",
+        "D": "$4$"
+      }
+    },
+    {
+      "id": "eph-ws04-m05",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-05",
+      "source": "卷二選擇題 [Modified from HKCEE 2009 Paper 2 Q30]",
+      "stem": {
+        "zh": "點 $P(-1,-6)$ 以直線 $x=8$為軸反射 至 $Q$。求原來點與影像的距離。",
+        "en": "The coordinates of the point P are $(-1,-6)$. L is a straight line parallel to the y-axis and passing through $(8,0)$. If P is reflected with respect to the straight line L to the point Q, then the distance between P and Q is"
+      },
+      "review": null,
+      "options": {
+        "A": "$7$",
+        "B": "$9$",
+        "C": "$14$",
+        "D": "$18$"
+      }
+    },
+    {
+      "id": "eph-ws04-m06",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-06",
+      "source": "卷二選擇題 [Modified from HKCEE 2009 Paper 2 Q30]",
+      "stem": {
+        "zh": "點 $C(7,-8)$ 以直線 $y=-5$為軸反射 至 $D$。求原來點與影像的距離。",
+        "en": "The coordinates of the point C are $(7,-8)$. L is a straight line parallel to the x-axis and passing through $(0,-5)$. If C is reflected with respect to the straight line L to the point D, then the distance between C and D is"
+      },
+      "review": null,
+      "options": {
+        "A": "$3$",
+        "B": "$4$",
+        "C": "$6$",
+        "D": "$8$"
+      }
+    },
+    {
+      "id": "eph-ws04-m07",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-07",
+      "source": "卷二選擇題 [Modified from HKDSE Practice Paper 2 Q25]",
+      "stem": {
+        "zh": "點 $P(3,5)$ 以直線 $x=-2$為軸反射 至 $P'$。求最後影像的 $x$ 坐標。",
+        "en": "If the point $(3,5)$ is reflected with respect to a straight line parallel to the y-axis and passing through $(-2,0)$, then the x-coordinate of its image is"
+      },
+      "review": null,
+      "options": {
+        "A": "$-7$",
+        "B": "$-1$",
+        "C": "$1$",
+        "D": "$3$"
+      }
+    },
+    {
+      "id": "eph-ws04-m08",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-08",
+      "source": "卷二選擇題 [Modified from HKDSE Practice Paper 2 Q25]",
+      "stem": {
+        "zh": "點 $P(8,9)$ 以直線 $y=5$為軸反射 至 $P'$。求最後影像的坐標。",
+        "en": "If the point $(8,9)$ is reflected with respect to a straight line parallel to the x-axis and passing through $(0,5)$, then the coordinates of its image are"
+      },
+      "review": null,
+      "options": {
+        "A": "$(-18,9)$",
+        "B": "$(8,4)$",
+        "C": "$(8,1)$",
+        "D": "$(13,9)$"
+      }
+    },
+    {
+      "id": "eph-ws04-m09",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-09",
+      "source": "卷二選擇題 [Modified from HKDSE Practice Paper 2 Q25]",
+      "stem": {
+        "zh": "點 $P(-4,-6)$ 以直線 $y=-1$為軸反射 至 $P'$。求最後影像的坐標。",
+        "en": "If the point $(-4,-6)$ is reflected with respect to a straight line parallel to the x-axis and passing through $(0,-1)$, then the coordinates of its image are"
+      },
+      "review": null,
+      "options": {
+        "A": "$(-3,-6)$",
+        "B": "$(2,-6)$",
+        "C": "$(-4,-5)$",
+        "D": "$(-4,4)$"
+      }
+    },
+    {
+      "id": "eph-ws04-m10",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-05",
+      "source": "卷二選擇題 [HKDSE 2019 Paper 2 Q25]",
+      "stem": {
+        "zh": "點 $A(-4,3)$ 向下平移 $2$ 單位 至 $B$。$B$ 繞原點順時針旋轉 $90^\\circ$ 至 $C$。求最後影像的 $y$ 坐標。",
+        "en": "The coordinates of the point A are $(-4,3)$. A is translated downwards by 2 units to the point B. B is then rotated clockwise about the origin through $90^\\circ$ to the point C. Find the y-coordinate of C."
+      },
+      "review": null,
+      "options": {
+        "A": "$-4$",
+        "B": "$-1$",
+        "C": "$1$",
+        "D": "$4$"
+      }
+    },
+    {
+      "id": "eph-ws04-m11",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-06",
+      "source": "卷二選擇題 [HKDSE 2019 Paper 2 Q25]",
+      "stem": {
+        "zh": "點 $P(-2,-5)$ 繞原點順時針旋轉 $270^\\circ$ 至 $Q$。$Q$ 向左平移 $4$ 單位 至 $R$。求最後影像的 $x$ 坐標。",
+        "en": "The coordinates of the point P are $(-2,-5)$. P is rotated clockwise about the origin through $270^\\circ$ to the point Q. Q is then translated leftwards by 4 units to the point R. Find the x-coordinate of R."
+      },
+      "review": null,
+      "options": {
+        "A": "$-2$",
+        "B": "$-1$",
+        "C": "$1$",
+        "D": "$2$"
+      }
+    },
+    {
+      "id": "eph-ws04-m12",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-07",
+      "source": "卷二選擇題 [Modified from HKDSE 2019 Paper 2 Q25]",
+      "stem": {
+        "zh": "點 $D(8,-8)$ 向右平移 $1$ 單位 至 $E$。$E$ 繞原點逆時針旋轉 $180^\\circ$ 至 $F$。求最後影像的坐標。",
+        "en": "The coordinates of the point D are $(8,-8)$. D is translated rightwards by 1 unit to the point E. E is then rotated anticlockwise about the origin through $180^\\circ$ to the point F. Find the coordinates of F."
+      },
+      "review": null,
+      "options": {
+        "A": "$(-9,8)$",
+        "B": "$(9,-8)$",
+        "C": "$(-7,8)$",
+        "D": "$(7,-8)$"
+      }
+    },
+    {
+      "id": "eph-ws04-m13",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-08",
+      "source": "卷二選擇題 [HKDSE 2021 Paper 2 Q23]",
+      "stem": {
+        "zh": "點 $A(-2,-1)$ 以$x$ 軸為軸反射 至 $B$。$B$ 繞原點逆時針旋轉 $90^\\circ$ 至 $C$。求最後影像的 $x$ 坐標。",
+        "en": "The coordinates of the point A are $(-2,-1)$. A is reflected with respect to the x-axis to the point B. B is then rotated anticlockwise about the origin through $90^\\circ$ to the point C. Find the x-coordinate of C."
+      },
+      "review": null,
+      "options": {
+        "A": "$-2$",
+        "B": "$-1$",
+        "C": "$1$",
+        "D": "$2$"
+      }
+    },
+    {
+      "id": "eph-ws04-m14",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-09",
+      "source": "卷二選擇題 [HKDSE 2021 Paper 2 Q23]",
+      "stem": {
+        "zh": "點 $R(1,4)$ 繞原點順時針旋轉 $270^\\circ$ 至 $S$。$S$ 以$y$ 軸為軸反射 至 $T$。求最後影像的 $y$ 坐標。",
+        "en": "The coordinates of the point R are $(1,4)$. R is rotated clockwise about the origin through $270^\\circ$ to the point S. S is then reflected with respect to the y-axis to the point T. Find the y-coordinate of T."
+      },
+      "review": null,
+      "options": {
+        "A": "$-4$",
+        "B": "$-1$",
+        "C": "$1$",
+        "D": "$4$"
+      }
+    },
+    {
+      "id": "eph-ws04-m15",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-10",
+      "source": "卷二選擇題 [Modified from HKDSE 2021 Paper 2 Q23]",
+      "stem": {
+        "zh": "點 $G(-5,7)$ 繞原點順時針旋轉 $90^\\circ$ 至 $H$。$H$ 以$y$ 軸為軸反射 至 $I$。求最後影像的坐標。",
+        "en": "The coordinates of the point G are $(-5,7)$. G is rotated clockwise about the origin through $90^\\circ$ to the point H. H is then reflected with respect to the y-axis to the point I. Find the coordinates of I."
+      },
+      "review": null,
+      "options": {
+        "A": "$(-7,5)$",
+        "B": "$(-5,-7)$",
+        "C": "$(5,7)$",
+        "D": "$(7,-5)$"
+      }
+    },
+    {
+      "id": "eph-ws04-m16",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-11",
+      "source": "卷二選擇題 [Modified from HKCEE 2011 Paper 2 Q29]",
+      "stem": {
+        "zh": "點 $A(-6,-1)$ 向上平移 $3$ 單位 至 $B$。$B$ 以直線 $x=-4$為軸反射 至 $B'$。求最後影像的坐標。",
+        "en": "The coordinates of the point A are $(-6,-1)$. L is a straight line parallel to the y-axis and passing through $(-4,0)$. If A is translated upwards by 3 units to the point B, then the coordinates of the reflection image of B with respect to the straight line L are"
+      },
+      "review": null,
+      "options": {
+        "A": "$(2,2)$",
+        "B": "$(2,-2)$",
+        "C": "$(-2,2)$",
+        "D": "$(-2,-2)$"
+      }
+    },
+    {
+      "id": "eph-ws04-m17",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-12",
+      "source": "卷二選擇題 [Modified from HKCEE 2011 Paper 2 Q29]",
+      "stem": {
+        "zh": "點 $D(3,-4)$ 以直線 $y=-1$為軸反射 至 $E$。$E$ 向左平移 $2$ 單位 至 $F$。求最後影像的坐標。",
+        "en": "The coordinates of the point D are $(3,-4)$. L is a straight line parallel to the x-axis and passing through $(0,-1)$. If D is reflected with respect to the straight line L to the point E, and then E is translated leftwards by 2 units to the point F, then the coordinates of F are"
+      },
+      "review": null,
+      "options": {
+        "A": "$(1,2)$",
+        "B": "$(1,-2)$",
+        "C": "$(-1,2)$",
+        "D": "$(-1,-2)$"
+      }
+    },
+    {
+      "id": "eph-ws04-m18",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-13",
+      "source": "卷二選擇題 [Modified from HKCEE 2011 Paper 2 Q29]",
+      "stem": {
+        "zh": "點 $P(4,3)$ 向右平移 $5$ 單位 至 $Q$。$Q$ 以直線 $x=2$為軸反射 至 $Q'$。求最後影像的坐標。",
+        "en": "The coordinates of the point P are $(4,3)$. L is a straight line parallel to the y-axis and passing through $(2,0)$. If P is translated rightwards by 5 units to the point Q, then the coordinates of the reflection image of Q with respect to the straight line L are"
+      },
+      "review": null,
+      "options": {
+        "A": "$(-9,1)$",
+        "B": "$(-5,3)$",
+        "C": "$(5,3)$",
+        "D": "$(9,1)$"
+      }
+    },
+    {
+      "id": "eph-ws04-m19",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-14",
+      "source": "卷二選擇題 [Modified from HKDSE 2020 Paper 2 Q24]",
+      "stem": {
+        "zh": "點 $P$ 向左平移 $10$ 單位至 $Q$。$Q$ 以 $y$ 軸反射後為 $(-4,-6)$，求 $P$ 的坐標。",
+        "en": "The point P is translated leftwards by 10 units to the point Q. If the coordinates of the reflection image of Q with respect to the y-axis are $(-4,-6)$, then the coordinates of P are"
+      },
+      "review": null,
+      "options": {
+        "A": "$(-14,6)$",
+        "B": "$(-6,-6)$",
+        "C": "$(6,6)$",
+        "D": "$(14,-6)$"
+      }
+    },
+    {
+      "id": "eph-ws04-m20",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 2,
+      "code": "LV2-15",
+      "source": "卷二選擇題 [Modified from HKDSE 2020 Paper 2 Q24]",
+      "stem": {
+        "zh": "點 $A$ 繞原點逆時針旋轉 $90^\\circ$ 至 $B$。$B$ 向上平移 $6$ 單位後為 $(5,-8)$，求 $A$ 的坐標。",
+        "en": "The point A is rotated anticlockwise about the origin through $90^\\circ$ to the point B. If B is translated upwards by 6 units to $(5,-8)$, then the coordinates of A are"
+      },
+      "review": null,
+      "options": {
+        "A": "$(-14,-5)$",
+        "B": "$(-2,-5)$",
+        "C": "$(2,5)$",
+        "D": "$(14,5)$"
+      }
+    },
+    {
+      "id": "eph-ws04-w01",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-10",
+      "source": "熱身練習（自編）",
+      "stem": {
+        "zh": "點 $P(3,-5)$ 向左平移 $4$ 單位 至 $Q$。求影像坐標。",
+        "en": "Point P$(3,-5)$ is translated leftwards by 4 units to Q. Find the coordinates of Q."
+      },
+      "review": null,
+      "options": {
+        "A": "$(-1,-5)$",
+        "B": "$(7,-5)$",
+        "C": "$(3,-9)$",
+        "D": "$(-7,-5)$"
+      }
+    },
+    {
+      "id": "eph-ws04-w02",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-11",
+      "source": "熱身練習（自編）",
+      "stem": {
+        "zh": "點 $P(-4,7)$ 以$x$ 軸為軸反射 至 $Q$。求影像坐標。",
+        "en": "Point P$(-4,7)$ is reflected with respect to the x-axis to Q. Find the coordinates of Q."
+      },
+      "review": null,
+      "options": {
+        "A": "$(4,7)$",
+        "B": "$(-4,-7)$",
+        "C": "$(4,-7)$",
+        "D": "$(-4,7)$"
+      }
+    },
+    {
+      "id": "eph-ws04-w03",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-12",
+      "source": "熱身練習（自編）",
+      "stem": {
+        "zh": "點 $P(3,2)$ 以直線 $y=6$為軸反射 至 $Q$。求影像坐標。",
+        "en": "Point P$(3,2)$ is reflected with respect to the line $y=6$ to Q. Find the coordinates of Q."
+      },
+      "review": null,
+      "options": {
+        "A": "$(3,4)$",
+        "B": "$(3,8)$",
+        "C": "$(3,10)$",
+        "D": "$(-3,10)$"
+      }
+    },
+    {
+      "id": "eph-ws04-w04",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-13",
+      "source": "熱身練習（自編）",
+      "stem": {
+        "zh": "點 $P(2,5)$ 以直線 $x=-1$為軸反射 至 $Q$。求影像坐標。",
+        "en": "Point P$(2,5)$ is reflected with respect to the line $x=-1$ to Q. Find the coordinates of Q."
+      },
+      "review": null,
+      "options": {
+        "A": "$(4,5)$",
+        "B": "$(-4,5)$",
+        "C": "$(2,-7)$",
+        "D": "$(-2,5)$"
+      }
+    },
+    {
+      "id": "eph-ws04-w05",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-14",
+      "source": "熱身練習（自編）",
+      "stem": {
+        "zh": "點 $P(2,5)$ 繞原點逆時針旋轉 $90^\\circ$ 至 $Q$。求影像坐標。",
+        "en": "Point P$(2,5)$ is rotated anticlockwise about the origin through $90^\\circ$ to Q. Find the coordinates of Q."
+      },
+      "review": null,
+      "options": {
+        "A": "$(5,-2)$",
+        "B": "$(-2,-5)$",
+        "C": "$(-5,2)$",
+        "D": "$(5,2)$"
+      }
+    },
+    {
+      "id": "eph-ws04-w06",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-15",
+      "source": "熱身練習（自編）",
+      "stem": {
+        "zh": "點 $P(-6,1)$ 繞原點逆時針旋轉 $180^\\circ$ 至 $Q$。求影像坐標。",
+        "en": "Point P$(-6,1)$ is rotated anticlockwise about the origin through $180^\\circ$ to Q. Find the coordinates of Q."
+      },
+      "review": null,
+      "options": {
+        "A": "$(6,1)$",
+        "B": "$(1,-6)$",
+        "C": "$(-1,6)$",
+        "D": "$(6,-1)$"
+      }
+    },
+    {
+      "id": "eph-ws04-w07",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-16",
+      "source": "熱身練習（自編）",
+      "stem": {
+        "zh": "點 $P(1,2)$ 繞原點順時針旋轉 $90^\\circ$ 至 $Q$。求影像坐標。",
+        "en": "Point P$(1,2)$ is rotated clockwise about the origin through $90^\\circ$ to Q. Find the coordinates of Q."
+      },
+      "review": null,
+      "options": {
+        "A": "$(-2,1)$",
+        "B": "$(2,-1)$",
+        "C": "$(-1,-2)$",
+        "D": "$(1,-2)$"
+      }
+    },
+    {
+      "id": "eph-ws04-w08",
+      "type": "mc",
+      "topic": "ws04",
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "difficulty": 1,
+      "code": "LV1-17",
+      "source": "熱身練習（自編）",
+      "stem": {
+        "zh": "點 $P(3,4)$ 向左平移 $3$ 單位，再向下平移 $4$ 單位 至 $Q$。求 $PQ$ 的長度。",
+        "en": "Point P$(3,4)$ is translated leftwards by 3 units and then translated downwards by 4 units to Q. Find the length of PQ."
+      },
+      "review": null,
+      "options": {
+        "A": "$5$",
+        "B": "$7$",
+        "C": "$1$",
+        "D": "$25$"
+      }
     }
   ]
 }

@@ -25,6 +25,8 @@
   data/learn/figures.json   { "<id>": [ {"svg": …, "caption": …, "step": ?}, … ] }（自動產生，勿手改）
   概念卡／MC 題唔會有 step → 前端一次過顯示全部圖；
   長題示範會有 step（1 起算）→ 圖跟住題解第 step 步出場（逐步揭示，唔會一次過爆出來）。
+  before: true 表示題幹已知圖，進入題目即顯示；step 仍保留供資料契約檢查，
+  解答步驟不會再重複顯示這幅圖。caption 可用字串或 {zh, en} 雙語物件。
 改完圖要跑：
   python tools/make_learn_figures.py
   python tools/learn_figure_check.py        （自動驗標籤出界／互疊／壓點）
@@ -894,9 +896,7 @@ def fig_as02_m06() -> str:
     return _as02_line(-0.5, -1, "a2m06", (-6, 4), (-3, 3), "bl")
 
 
-# 註：本 repo 的課題只有 ws01／ws01b／ws01c／as01–as04。原檔抄自姊妹專案的
-#     ws04（坐標變換）與 ws06（函數圖像）圖形條目已移除（那些課題不在這裡）；
-#     對應的繪圖函數仍保留在上方，日後畫變換圖或拋物線時可以參考。
+# WS04 uses its source manifest to keep every plotted coordinate tied to its question.
 FIGURES = {
     "eph-as03-m09": [(fig_as03_m09_touch,
                       "實線 $k=4$：$y=(x+2)^2$，頂點 $(-2,0)$ 啱啱好掂住 $x$ 軸 —— "
@@ -930,6 +930,8 @@ def main() -> int:
                 fig["step"] = int(it[2])
             figs.append(fig)
         out[cid] = figs
+    from ws04_figures import build as build_ws04_figures
+    out.update(build_ws04_figures(Frame, frame_for))
     with io.open(OUT, "w", encoding="utf-8") as f:
         json.dump({"_note": "自動產生（python tools/make_learn_figures.py），請勿手改。"
                             "一張卡可以有多幅圖（例如變換多於一次）；"

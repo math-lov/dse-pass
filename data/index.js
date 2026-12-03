@@ -5,11 +5,12 @@ window.LEARN_INDEX = {
   {
    "id": 1,
    "name": {
-    "zh": "第一階段 · 代數基礎",
-    "en": "Stage 1 · Algebra Basics"
+    "zh": "第一階段 · 數學基礎",
+    "en": "Stage 1 · Mathematics foundations"
    },
    "note": {
-    "zh": "以「及格」為目標：先補最常考、最容易拿分的代數基本功，由因式分解開始。"
+    "zh": "以及格為目標：逐步補回代數與坐標幾何的基本功。",
+    "en": "Build the algebra and coordinate geometry foundations needed for a pass, one step at a time."
    }
   },
   {
@@ -255,6 +256,30 @@ window.LEARN_INDEX = {
    "lessonIds": [
     "as04-1"
    ]
+  },
+  {
+   "id": "ws04",
+   "stage": 1,
+   "unit": 2,
+   "name": {
+    "zh": "坐標平面上的點的變換",
+    "en": "Transformation of points on a rectangular coordinate plane"
+   },
+   "intro": {
+    "zh": "由平移、鏡軸等距及四分之一圈旋轉開始，逐步處理複合變換與逆向還原，再用距離、中點和斜率回答幾何問題。",
+    "en": "Start with translations, equal mirror distances and quarter-turns, then compose and reverse transformations and use distances, midpoints and slopes to justify geometric conclusions."
+   },
+   "source": "EPH DSE Pass · Worksheet 4",
+   "stats": {
+    "mc": 32,
+    "long": 67,
+    "cards": 8,
+    "pages": 12
+   },
+   "lessonIds": [
+    "ws04-1",
+    "ws04-2"
+   ]
   }
  ],
  "assessments": [],
@@ -304,6 +329,21 @@ window.LEARN_INDEX = {
     },
     "topicIds": [
      "ws03"
+    ],
+    "learningMode": "guided"
+   },
+   {
+    "id": "coordinate-transformations",
+    "name": {
+     "zh": "坐標變換",
+     "en": "Coordinate transformations"
+    },
+    "description": {
+     "zh": "由平移、鏡軸等距及四分之一圈旋轉開始，逐步處理複合變換與逆向還原，再用距離、中點和斜率回答幾何問題。",
+     "en": "Start with translations, equal mirror distances and quarter-turns, then compose and reverse transformations and use distances, midpoints and slopes to justify geometric conclusions."
+    },
+    "topicIds": [
+     "ws04"
     ],
     "learningMode": "guided"
    }
@@ -422,13 +462,13 @@ window.LEARN_INDEX = {
    }
   }
  },
- "generatedAt": "2026-12-02T14:17:08Z",
+ "generatedAt": "2026-12-03T00:10:45Z",
  "counts": {
-  "topics": 9,
+  "topics": 10,
   "held": 0,
-  "mc": 180,
-  "long": 152,
-  "cards": 45,
+  "mc": 212,
+  "long": 219,
+  "cards": 53,
   "blocked": 0
  }
 };

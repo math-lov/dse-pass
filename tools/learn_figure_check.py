@@ -77,6 +77,8 @@ def main() -> int:
             if issues:
                 bad += 1
             cap = (item or {}).get("caption") or "（無說明）"
+            if isinstance(cap, dict):
+                cap = cap.get("en") or cap.get("zh") or ""
             print("%-12s 標籤 %2d 個 · 點 %d 個 · %s"
                   % (tag, len(texts), len(pts), "；".join(issues) if issues else "OK ✓　" + cap))
 

@@ -1,0 +1,3784 @@
+{
+  "worksheet": "WS04",
+  "sourceFiles": [
+    {
+      "name": "EPH_DSEPass_WS04_e.docx",
+      "sha256": "721c700d276c85c0b46a821cf7ba4bb9a024740587930518203c904c8873c034"
+    },
+    {
+      "name": "EPH_DSEPass_WS04_e_sol.docx",
+      "sha256": "22ab7ff10e29db2bed39f629e6d1f00b4579935d0806da2a310b651122b7e694"
+    }
+  ],
+  "cards": 8,
+  "longQuestions": 67,
+  "mcQuestions": 32,
+  "warmups": 8,
+  "originalInventory": {
+    "keyPointExamples": 28,
+    "sectionA": 12,
+    "paper1Examples": 2,
+    "paper1Practices": 2,
+    "sectionB": 23,
+    "paper2Examples": 2,
+    "paper2Practices": 2,
+    "sectionC": 20
+  },
+  "unmarkedExamples": "Key-point examples and Section A carry no printed marks and remain unscored.",
+  "normalizations": [
+    "Unicode minus and prime signs normalized for LaTeX.",
+    "Section A Q10(a): original 90. normalized to 90 degrees, consistent with the solution.",
+    "Key-point diagrams transcribed as standalone transformation questions with given coordinates."
+  ],
+  "models": {
+    "eph-ws04-key01": {
+      "paths": [
+        {
+          "start": [
+            3,
+            6
+          ],
+          "ops": [
+            [
+              "t",
+              5,
+              0
+            ]
+          ],
+          "names": [
+            "A",
+            "A'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key01"
+    },
+    "eph-ws04-key02": {
+      "paths": [
+        {
+          "start": [
+            8,
+            4
+          ],
+          "ops": [
+            [
+              "t",
+              -5,
+              0
+            ]
+          ],
+          "names": [
+            "B",
+            "B'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key02"
+    },
+    "eph-ws04-key03": {
+      "paths": [
+        {
+          "start": [
+            -4,
+            1
+          ],
+          "ops": [
+            [
+              "t",
+              6,
+              0
+            ]
+          ],
+          "names": [
+            "C",
+            "C'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key03"
+    },
+    "eph-ws04-key04": {
+      "paths": [
+        {
+          "start": [
+            -7,
+            -3
+          ],
+          "ops": [
+            [
+              "t",
+              -6,
+              0
+            ]
+          ],
+          "names": [
+            "D",
+            "D'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key04"
+    },
+    "eph-ws04-key05": {
+      "paths": [
+        {
+          "start": [
+            3,
+            1
+          ],
+          "ops": [
+            [
+              "t",
+              0,
+              6
+            ]
+          ],
+          "names": [
+            "P",
+            "P'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key05"
+    },
+    "eph-ws04-key06": {
+      "paths": [
+        {
+          "start": [
+            -8,
+            2
+          ],
+          "ops": [
+            [
+              "t",
+              0,
+              -3
+            ]
+          ],
+          "names": [
+            "Q",
+            "Q'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key06"
+    },
+    "eph-ws04-key07": {
+      "paths": [
+        {
+          "start": [
+            -2,
+            -6
+          ],
+          "ops": [
+            [
+              "t",
+              0,
+              3
+            ]
+          ],
+          "names": [
+            "R",
+            "R'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key07"
+    },
+    "eph-ws04-key08": {
+      "paths": [
+        {
+          "start": [
+            0,
+            -2
+          ],
+          "ops": [
+            [
+              "t",
+              0,
+              -6
+            ]
+          ],
+          "names": [
+            "S",
+            "S'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key08"
+    },
+    "eph-ws04-key09": {
+      "paths": [
+        {
+          "start": [
+            2,
+            3
+          ],
+          "ops": [
+            [
+              "h",
+              0
+            ]
+          ],
+          "names": [
+            "A",
+            "A'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key09"
+    },
+    "eph-ws04-key10": {
+      "paths": [
+        {
+          "start": [
+            -4,
+            2
+          ],
+          "ops": [
+            [
+              "v",
+              0
+            ]
+          ],
+          "names": [
+            "B",
+            "B'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key10"
+    },
+    "eph-ws04-key11": {
+      "paths": [
+        {
+          "start": [
+            -4,
+            -6
+          ],
+          "ops": [
+            [
+              "h",
+              0
+            ]
+          ],
+          "names": [
+            "C",
+            "C'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key11"
+    },
+    "eph-ws04-key12": {
+      "paths": [
+        {
+          "start": [
+            3,
+            1
+          ],
+          "ops": [
+            [
+              "v",
+              0
+            ]
+          ],
+          "names": [
+            "D",
+            "D'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key12"
+    },
+    "eph-ws04-key13": {
+      "paths": [
+        {
+          "start": [
+            8,
+            10
+          ],
+          "ops": [
+            [
+              "h",
+              7
+            ]
+          ],
+          "names": [
+            "A",
+            "A'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key13"
+    },
+    "eph-ws04-key14": {
+      "paths": [
+        {
+          "start": [
+            3,
+            2
+          ],
+          "ops": [
+            [
+              "h",
+              6
+            ]
+          ],
+          "names": [
+            "B",
+            "B'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key14"
+    },
+    "eph-ws04-key15": {
+      "paths": [
+        {
+          "start": [
+            13,
+            7
+          ],
+          "ops": [
+            [
+              "v",
+              9
+            ]
+          ],
+          "names": [
+            "C",
+            "C'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key15"
+    },
+    "eph-ws04-key16": {
+      "paths": [
+        {
+          "start": [
+            -11,
+            8
+          ],
+          "ops": [
+            [
+              "v",
+              -6
+            ]
+          ],
+          "names": [
+            "D",
+            "D'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key16"
+    },
+    "eph-ws04-key17": {
+      "paths": [
+        {
+          "start": [
+            4,
+            6
+          ],
+          "ops": [
+            [
+              "r",
+              1
+            ]
+          ],
+          "names": [
+            "A",
+            "A'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key17"
+    },
+    "eph-ws04-key18": {
+      "paths": [
+        {
+          "start": [
+            -6,
+            4
+          ],
+          "ops": [
+            [
+              "r",
+              2
+            ]
+          ],
+          "names": [
+            "B",
+            "B'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key18"
+    },
+    "eph-ws04-key19": {
+      "paths": [
+        {
+          "start": [
+            -4,
+            -6
+          ],
+          "ops": [
+            [
+              "r",
+              3
+            ]
+          ],
+          "names": [
+            "C",
+            "C'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key19"
+    },
+    "eph-ws04-key20": {
+      "paths": [
+        {
+          "start": [
+            -6,
+            -3
+          ],
+          "ops": [
+            [
+              "r",
+              1
+            ]
+          ],
+          "names": [
+            "D",
+            "D'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key20"
+    },
+    "eph-ws04-key21": {
+      "paths": [
+        {
+          "start": [
+            -3,
+            -4
+          ],
+          "ops": [
+            [
+              "r",
+              2
+            ]
+          ],
+          "names": [
+            "E",
+            "E'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key21"
+    },
+    "eph-ws04-key22": {
+      "paths": [
+        {
+          "start": [
+            -3,
+            4
+          ],
+          "ops": [
+            [
+              "r",
+              3
+            ]
+          ],
+          "names": [
+            "F",
+            "F'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key22"
+    },
+    "eph-ws04-key23": {
+      "paths": [
+        {
+          "start": [
+            -3,
+            -5
+          ],
+          "ops": [
+            [
+              "r",
+              -1
+            ]
+          ],
+          "names": [
+            "A",
+            "A'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key23"
+    },
+    "eph-ws04-key24": {
+      "paths": [
+        {
+          "start": [
+            -5,
+            3
+          ],
+          "ops": [
+            [
+              "r",
+              -2
+            ]
+          ],
+          "names": [
+            "B",
+            "B'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key24"
+    },
+    "eph-ws04-key25": {
+      "paths": [
+        {
+          "start": [
+            3,
+            5
+          ],
+          "ops": [
+            [
+              "r",
+              -3
+            ]
+          ],
+          "names": [
+            "C",
+            "C'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key25"
+    },
+    "eph-ws04-key26": {
+      "paths": [
+        {
+          "start": [
+            3,
+            6
+          ],
+          "ops": [
+            [
+              "r",
+              -1
+            ]
+          ],
+          "names": [
+            "D",
+            "D'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key26"
+    },
+    "eph-ws04-key27": {
+      "paths": [
+        {
+          "start": [
+            3,
+            -6
+          ],
+          "ops": [
+            [
+              "r",
+              -2
+            ]
+          ],
+          "names": [
+            "E",
+            "E'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key27"
+    },
+    "eph-ws04-key28": {
+      "paths": [
+        {
+          "start": [
+            6,
+            -3
+          ],
+          "ops": [
+            [
+              "r",
+              -3
+            ]
+          ],
+          "names": [
+            "F",
+            "F'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "key28"
+    },
+    "eph-ws04-a01": {
+      "paths": [
+        {
+          "start": [
+            3,
+            1
+          ],
+          "ops": [
+            [
+              "t",
+              2,
+              0
+            ]
+          ],
+          "names": [
+            "A",
+            "A'"
+          ]
+        },
+        {
+          "start": [
+            3,
+            1
+          ],
+          "ops": [
+            [
+              "t",
+              -4,
+              0
+            ]
+          ],
+          "names": [
+            "A",
+            "A'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "a01"
+    },
+    "eph-ws04-a02": {
+      "paths": [
+        {
+          "start": [
+            -3,
+            5
+          ],
+          "ops": [
+            [
+              "t",
+              0,
+              1
+            ]
+          ],
+          "names": [
+            "B",
+            "B'"
+          ]
+        },
+        {
+          "start": [
+            -3,
+            5
+          ],
+          "ops": [
+            [
+              "t",
+              0,
+              -5
+            ]
+          ],
+          "names": [
+            "B",
+            "B'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "a02"
+    },
+    "eph-ws04-a03": {
+      "paths": [
+        {
+          "start": [
+            2,
+            4
+          ],
+          "ops": [
+            [
+              "t",
+              3,
+              0
+            ],
+            [
+              "t",
+              0,
+              -7
+            ]
+          ],
+          "names": [
+            "C",
+            "D",
+            "E"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "a03"
+    },
+    "eph-ws04-a04": {
+      "paths": [
+        {
+          "start": [
+            6,
+            -4
+          ],
+          "ops": [
+            [
+              "t",
+              0,
+              9
+            ],
+            [
+              "t",
+              -5,
+              0
+            ]
+          ],
+          "names": [
+            "F",
+            "G",
+            "H"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "a04"
+    },
+    "eph-ws04-a05": {
+      "paths": [
+        {
+          "start": [
+            4,
+            3
+          ],
+          "ops": [
+            [
+              "h",
+              0
+            ]
+          ],
+          "names": [
+            "A",
+            "A'"
+          ]
+        },
+        {
+          "start": [
+            4,
+            3
+          ],
+          "ops": [
+            [
+              "v",
+              0
+            ]
+          ],
+          "names": [
+            "A",
+            "A'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "a05"
+    },
+    "eph-ws04-a06": {
+      "paths": [
+        {
+          "start": [
+            -1,
+            -5
+          ],
+          "ops": [
+            [
+              "h",
+              0
+            ]
+          ],
+          "names": [
+            "B",
+            "B'"
+          ]
+        },
+        {
+          "start": [
+            -1,
+            -5
+          ],
+          "ops": [
+            [
+              "v",
+              0
+            ]
+          ],
+          "names": [
+            "B",
+            "B''"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "a06"
+    },
+    "eph-ws04-a07": {
+      "paths": [
+        {
+          "start": [
+            -3,
+            2
+          ],
+          "ops": [
+            [
+              "v",
+              1
+            ]
+          ],
+          "names": [
+            "C",
+            "C'"
+          ]
+        },
+        {
+          "start": [
+            -3,
+            2
+          ],
+          "ops": [
+            [
+              "v",
+              -5
+            ]
+          ],
+          "names": [
+            "C",
+            "C'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "a07"
+    },
+    "eph-ws04-a08": {
+      "paths": [
+        {
+          "start": [
+            7,
+            4
+          ],
+          "ops": [
+            [
+              "h",
+              1
+            ]
+          ],
+          "names": [
+            "D",
+            "D'"
+          ]
+        },
+        {
+          "start": [
+            7,
+            4
+          ],
+          "ops": [
+            [
+              "h",
+              9
+            ]
+          ],
+          "names": [
+            "D",
+            "D'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "a08"
+    },
+    "eph-ws04-a09": {
+      "paths": [
+        {
+          "start": [
+            2,
+            -4
+          ],
+          "ops": [
+            [
+              "r",
+              1
+            ]
+          ],
+          "names": [
+            "A",
+            "A'"
+          ]
+        },
+        {
+          "start": [
+            2,
+            -4
+          ],
+          "ops": [
+            [
+              "r",
+              2
+            ]
+          ],
+          "names": [
+            "A",
+            "A'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "a09"
+    },
+    "eph-ws04-a10": {
+      "paths": [
+        {
+          "start": [
+            -1,
+            -3
+          ],
+          "ops": [
+            [
+              "r",
+              -1
+            ]
+          ],
+          "names": [
+            "B",
+            "B'"
+          ]
+        },
+        {
+          "start": [
+            -1,
+            -3
+          ],
+          "ops": [
+            [
+              "r",
+              -3
+            ]
+          ],
+          "names": [
+            "B",
+            "B'"
+          ]
+        }
+      ],
+      "task": null,
+      "source": "a10"
+    },
+    "eph-ws04-a11": {
+      "paths": [
+        {
+          "start": [
+            5,
+            9
+          ],
+          "ops": [
+            [
+              "r",
+              -1
+            ]
+          ],
+          "names": [
+            "P",
+            "Q"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "distance",
+        "points": [
+          [
+            5,
+            9
+          ],
+          [
+            9,
+            -5
+          ]
+        ],
+        "tex": "2\\sqrt{53}"
+      },
+      "source": "a11"
+    },
+    "eph-ws04-a12": {
+      "paths": [
+        {
+          "start": [
+            -7,
+            11
+          ],
+          "ops": [
+            [
+              "r",
+              3
+            ]
+          ],
+          "names": [
+            "G",
+            "H"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "slope",
+        "points": [
+          [
+            -7,
+            11
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "tex": "-\\frac{2}{9}"
+      },
+      "source": "a12"
+    },
+    "eph-ws04-bex01": {
+      "paths": [
+        {
+          "start": [
+            9,
+            -13
+          ],
+          "ops": [
+            [
+              "r",
+              1
+            ]
+          ],
+          "names": [
+            "A",
+            "A'"
+          ]
+        },
+        {
+          "start": [
+            -7,
+            5
+          ],
+          "ops": [
+            [
+              "v",
+              0
+            ]
+          ],
+          "names": [
+            "B",
+            "B'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "slope",
+        "lines": [
+          [
+            [
+              "9",
+              "-13"
+            ],
+            [
+              "-7",
+              "5"
+            ]
+          ],
+          [
+            [
+              "13",
+              "9"
+            ],
+            [
+              "7",
+              "5"
+            ]
+          ]
+        ],
+        "tex": "\\frac{2}{3}"
+      },
+      "source": "bex01"
+    },
+    "eph-ws04-bpr01": {
+      "paths": [
+        {
+          "start": [
+            -6,
+            10
+          ],
+          "ops": [
+            [
+              "v",
+              0
+            ]
+          ],
+          "names": [
+            "C",
+            "C'"
+          ]
+        },
+        {
+          "start": [
+            8,
+            -4
+          ],
+          "ops": [
+            [
+              "r",
+              -1
+            ]
+          ],
+          "names": [
+            "D",
+            "D'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "slope",
+        "lines": [
+          [
+            [
+              "-6",
+              "10"
+            ],
+            [
+              "8",
+              "-4"
+            ]
+          ],
+          [
+            [
+              "6",
+              "10"
+            ],
+            [
+              "-4",
+              "-8"
+            ]
+          ]
+        ],
+        "tex": "\\frac{9}{5}"
+      },
+      "source": "bpr01"
+    },
+    "eph-ws04-bex02": {
+      "paths": [
+        {
+          "start": [
+            -5,
+            -3
+          ],
+          "ops": [
+            [
+              "r",
+              -3
+            ]
+          ],
+          "names": [
+            "R",
+            "R'"
+          ]
+        },
+        {
+          "start": [
+            0,
+            5
+          ],
+          "ops": [
+            [
+              "t",
+              -13,
+              0
+            ]
+          ],
+          "names": [
+            "S",
+            "S'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "perp",
+        "lines": [
+          [
+            [
+              "-5",
+              "-3"
+            ],
+            [
+              "0",
+              "5"
+            ]
+          ],
+          [
+            [
+              "3",
+              "-5"
+            ],
+            [
+              "-13",
+              "5"
+            ]
+          ]
+        ],
+        "slopes": [
+          "\\frac{8}{5}",
+          "-\\frac{5}{8}"
+        ],
+        "result": true
+      },
+      "source": "bex02"
+    },
+    "eph-ws04-bpr02": {
+      "paths": [
+        {
+          "start": [
+            4,
+            2
+          ],
+          "ops": [
+            [
+              "t",
+              -3,
+              0
+            ]
+          ],
+          "names": [
+            "P",
+            "P'"
+          ]
+        },
+        {
+          "start": [
+            6,
+            5
+          ],
+          "ops": [
+            [
+              "r",
+              1
+            ]
+          ],
+          "names": [
+            "Q",
+            "Q'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "perp",
+        "lines": [
+          [
+            [
+              "4",
+              "2"
+            ],
+            [
+              "6",
+              "5"
+            ]
+          ],
+          [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "-5",
+              "6"
+            ]
+          ]
+        ],
+        "slopes": [
+          "\\frac{3}{2}",
+          "-\\frac{2}{3}"
+        ],
+        "result": true
+      },
+      "source": "bpr02"
+    },
+    "eph-ws04-b01": {
+      "paths": [
+        {
+          "start": [
+            9,
+            -4
+          ],
+          "ops": [
+            [
+              "r",
+              -1
+            ]
+          ],
+          "names": [
+            "A",
+            "A'"
+          ]
+        },
+        {
+          "start": [
+            3,
+            3
+          ],
+          "ops": [
+            [
+              "h",
+              0
+            ]
+          ],
+          "names": [
+            "B",
+            "B'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "equal",
+        "lines": [
+          [
+            [
+              "9",
+              "-4"
+            ],
+            [
+              "3",
+              "3"
+            ]
+          ],
+          [
+            [
+              "-4",
+              "-9"
+            ],
+            [
+              "3",
+              "-3"
+            ]
+          ]
+        ],
+        "squares": [
+          85,
+          85
+        ],
+        "result": true
+      },
+      "source": "b01"
+    },
+    "eph-ws04-b02": {
+      "paths": [
+        {
+          "start": [
+            -6,
+            5
+          ],
+          "ops": [
+            [
+              "r",
+              1
+            ]
+          ],
+          "names": [
+            "C",
+            "C'"
+          ]
+        },
+        {
+          "start": [
+            -2,
+            2
+          ],
+          "ops": [
+            [
+              "v",
+              0
+            ]
+          ],
+          "names": [
+            "D",
+            "D'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "equal",
+        "lines": [
+          [
+            [
+              "-6",
+              "5"
+            ],
+            [
+              "-2",
+              "2"
+            ]
+          ],
+          [
+            [
+              "-5",
+              "-6"
+            ],
+            [
+              "2",
+              "2"
+            ]
+          ]
+        ],
+        "squares": [
+          25,
+          113
+        ],
+        "result": false
+      },
+      "source": "b02"
+    },
+    "eph-ws04-b03": {
+      "paths": [
+        {
+          "start": [
+            3,
+            1
+          ],
+          "ops": [
+            [
+              "v",
+              0
+            ]
+          ],
+          "names": [
+            "E",
+            "E'"
+          ]
+        },
+        {
+          "start": [
+            4,
+            4
+          ],
+          "ops": [
+            [
+              "r",
+              -3
+            ]
+          ],
+          "names": [
+            "F",
+            "F'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "equal",
+        "lines": [
+          [
+            [
+              "3",
+              "1"
+            ],
+            [
+              "4",
+              "4"
+            ]
+          ],
+          [
+            [
+              "-3",
+              "1"
+            ],
+            [
+              "-4",
+              "4"
+            ]
+          ]
+        ],
+        "squares": [
+          10,
+          10
+        ],
+        "result": true
+      },
+      "source": "b03"
+    },
+    "eph-ws04-b04": {
+      "paths": [
+        {
+          "start": [
+            3,
+            7
+          ],
+          "ops": [
+            [
+              "r",
+              3
+            ]
+          ],
+          "names": [
+            "P",
+            "Q"
+          ]
+        },
+        {
+          "start": [
+            3,
+            7
+          ],
+          "ops": [
+            [
+              "v",
+              0
+            ]
+          ],
+          "names": [
+            "P",
+            "R"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "collinear",
+        "lines": [
+          [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "7",
+              "-3"
+            ]
+          ],
+          [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "-3",
+              "7"
+            ]
+          ]
+        ],
+        "slopes": [
+          "-\\frac{3}{7}",
+          "-\\frac{7}{3}"
+        ],
+        "result": false
+      },
+      "source": "b04"
+    },
+    "eph-ws04-b05": {
+      "paths": [
+        {
+          "start": [
+            -4,
+            2
+          ],
+          "ops": [
+            [
+              "r",
+              -3
+            ]
+          ],
+          "names": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "start": [
+            -4,
+            2
+          ],
+          "ops": [
+            [
+              "t",
+              0,
+              -10
+            ]
+          ],
+          "names": [
+            "A",
+            "C"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "collinear",
+        "lines": [
+          [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "-2",
+              "-4"
+            ]
+          ],
+          [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "-4",
+              "-8"
+            ]
+          ]
+        ],
+        "slopes": [
+          "2",
+          "2"
+        ],
+        "result": true
+      },
+      "source": "b05"
+    },
+    "eph-ws04-b06": {
+      "paths": [
+        {
+          "start": [
+            -12,
+            5
+          ],
+          "ops": [
+            [
+              "t",
+              0,
+              2
+            ]
+          ],
+          "names": [
+            "A",
+            "A'"
+          ]
+        },
+        {
+          "start": [
+            -6,
+            -1
+          ],
+          "ops": [
+            [
+              "h",
+              0
+            ]
+          ],
+          "names": [
+            "B",
+            "B'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "parallel",
+        "lines": [
+          [
+            [
+              "-12",
+              "5"
+            ],
+            [
+              "-6",
+              "-1"
+            ]
+          ],
+          [
+            [
+              "-12",
+              "7"
+            ],
+            [
+              "-6",
+              "1"
+            ]
+          ]
+        ],
+        "slopes": [
+          "-1",
+          "-1"
+        ],
+        "result": true
+      },
+      "source": "b06"
+    },
+    "eph-ws04-b07": {
+      "paths": [
+        {
+          "start": [
+            -7,
+            -5
+          ],
+          "ops": [
+            [
+              "t",
+              10,
+              0
+            ]
+          ],
+          "names": [
+            "C",
+            "C'"
+          ]
+        },
+        {
+          "start": [
+            -5,
+            2
+          ],
+          "ops": [
+            [
+              "v",
+              0
+            ]
+          ],
+          "names": [
+            "D",
+            "D'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "parallel",
+        "lines": [
+          [
+            [
+              "-7",
+              "-5"
+            ],
+            [
+              "-5",
+              "2"
+            ]
+          ],
+          [
+            [
+              "3",
+              "-5"
+            ],
+            [
+              "5",
+              "2"
+            ]
+          ]
+        ],
+        "slopes": [
+          "\\frac{7}{2}",
+          "\\frac{7}{2}"
+        ],
+        "result": true
+      },
+      "source": "b07"
+    },
+    "eph-ws04-b08": {
+      "paths": [
+        {
+          "start": [
+            8,
+            3
+          ],
+          "ops": [
+            [
+              "v",
+              0
+            ]
+          ],
+          "names": [
+            "E",
+            "E'"
+          ]
+        },
+        {
+          "start": [
+            -1,
+            6
+          ],
+          "ops": [
+            [
+              "t",
+              -13,
+              0
+            ]
+          ],
+          "names": [
+            "F",
+            "F'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "parallel",
+        "lines": [
+          [
+            [
+              "8",
+              "3"
+            ],
+            [
+              "-1",
+              "6"
+            ]
+          ],
+          [
+            [
+              "-8",
+              "3"
+            ],
+            [
+              "-14",
+              "6"
+            ]
+          ]
+        ],
+        "slopes": [
+          "-\\frac{1}{3}",
+          "-\\frac{1}{2}"
+        ],
+        "result": false
+      },
+      "source": "b08"
+    },
+    "eph-ws04-b09": {
+      "paths": [
+        {
+          "start": [
+            -3,
+            4
+          ],
+          "ops": [
+            [
+              "v",
+              0
+            ],
+            [
+              "t",
+              0,
+              4
+            ]
+          ],
+          "names": [
+            "A",
+            "A'",
+            "A''"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "chain-perp",
+        "lines": [
+          [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "3",
+              "4"
+            ]
+          ],
+          [
+            [
+              "-3",
+              "4"
+            ],
+            [
+              "3",
+              "8"
+            ]
+          ]
+        ],
+        "slopes": [
+          "\\frac{4}{3}",
+          "\\frac{2}{3}"
+        ],
+        "result": false
+      },
+      "source": "b09"
+    },
+    "eph-ws04-b10": {
+      "paths": [
+        {
+          "start": [
+            2,
+            -4
+          ],
+          "ops": [
+            [
+              "t",
+              10,
+              0
+            ],
+            [
+              "r",
+              -1
+            ]
+          ],
+          "names": [
+            "B",
+            "B'",
+            "B''"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "chain-perp",
+        "lines": [
+          [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "2",
+              "-4"
+            ]
+          ],
+          [
+            [
+              "12",
+              "-4"
+            ],
+            [
+              "-4",
+              "-12"
+            ]
+          ]
+        ],
+        "slopes": [
+          "-2",
+          "\\frac{1}{2}"
+        ],
+        "result": true
+      },
+      "source": "b10"
+    },
+    "eph-ws04-b11": {
+      "paths": [
+        {
+          "start": [
+            6,
+            10
+          ],
+          "ops": [
+            [
+              "r",
+              -3
+            ],
+            [
+              "h",
+              0
+            ]
+          ],
+          "names": [
+            "C",
+            "C'",
+            "C''"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "chain-perp",
+        "lines": [
+          [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "-10",
+              "6"
+            ]
+          ],
+          [
+            [
+              "6",
+              "10"
+            ],
+            [
+              "-10",
+              "-6"
+            ]
+          ]
+        ],
+        "slopes": [
+          "-\\frac{3}{5}",
+          "1"
+        ],
+        "result": false
+      },
+      "source": "b11"
+    },
+    "eph-ws04-b12": {
+      "paths": [
+        {
+          "start": [
+            -4,
+            -2
+          ],
+          "ops": [
+            [
+              "r",
+              1
+            ]
+          ],
+          "names": [
+            "P",
+            "P'"
+          ]
+        },
+        {
+          "start": [
+            5,
+            3
+          ],
+          "ops": [
+            [
+              "h",
+              0
+            ]
+          ],
+          "names": [
+            "Q",
+            "Q'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "slope",
+        "lines": [
+          [
+            [
+              "-4",
+              "-2"
+            ],
+            [
+              "5",
+              "3"
+            ]
+          ],
+          [
+            [
+              "2",
+              "-4"
+            ],
+            [
+              "5",
+              "-3"
+            ]
+          ]
+        ],
+        "tex": "\\frac{1}{3}"
+      },
+      "source": "b12"
+    },
+    "eph-ws04-b13": {
+      "paths": [
+        {
+          "start": [
+            3,
+            6
+          ],
+          "ops": [
+            [
+              "r",
+              2
+            ]
+          ],
+          "names": [
+            "C",
+            "C'"
+          ]
+        },
+        {
+          "start": [
+            -1,
+            -4
+          ],
+          "ops": [
+            [
+              "v",
+              0
+            ]
+          ],
+          "names": [
+            "D",
+            "D'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "slope",
+        "lines": [
+          [
+            [
+              "3",
+              "6"
+            ],
+            [
+              "-1",
+              "-4"
+            ]
+          ],
+          [
+            [
+              "-3",
+              "-6"
+            ],
+            [
+              "1",
+              "-4"
+            ]
+          ]
+        ],
+        "tex": "\\frac{1}{2}"
+      },
+      "source": "b13"
+    },
+    "eph-ws04-b14": {
+      "paths": [
+        {
+          "start": [
+            4,
+            -11
+          ],
+          "ops": [
+            [
+              "h",
+              0
+            ]
+          ],
+          "names": [
+            "E",
+            "E'"
+          ]
+        },
+        {
+          "start": [
+            -5,
+            9
+          ],
+          "ops": [
+            [
+              "r",
+              3
+            ]
+          ],
+          "names": [
+            "F",
+            "F'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "slope",
+        "lines": [
+          [
+            [
+              "4",
+              "-11"
+            ],
+            [
+              "-5",
+              "9"
+            ]
+          ],
+          [
+            [
+              "4",
+              "11"
+            ],
+            [
+              "9",
+              "5"
+            ]
+          ]
+        ],
+        "tex": "-\\frac{6}{5}"
+      },
+      "source": "b14"
+    },
+    "eph-ws04-b15": {
+      "paths": [
+        {
+          "start": [
+            -1,
+            5
+          ],
+          "ops": [
+            [
+              "v",
+              0
+            ]
+          ],
+          "names": [
+            "P",
+            "P'"
+          ]
+        },
+        {
+          "start": [
+            -5,
+            3
+          ],
+          "ops": [
+            [
+              "r",
+              -2
+            ]
+          ],
+          "names": [
+            "Q",
+            "Q'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "perp",
+        "lines": [
+          [
+            [
+              "-1",
+              "5"
+            ],
+            [
+              "-5",
+              "3"
+            ]
+          ],
+          [
+            [
+              "1",
+              "5"
+            ],
+            [
+              "5",
+              "-3"
+            ]
+          ]
+        ],
+        "slopes": [
+          "\\frac{1}{2}",
+          "-2"
+        ],
+        "result": true
+      },
+      "source": "b15"
+    },
+    "eph-ws04-b16": {
+      "paths": [
+        {
+          "start": [
+            6,
+            9
+          ],
+          "ops": [
+            [
+              "r",
+              1
+            ]
+          ],
+          "names": [
+            "C",
+            "C'"
+          ]
+        },
+        {
+          "start": [
+            -2,
+            8
+          ],
+          "ops": [
+            [
+              "h",
+              0
+            ]
+          ],
+          "names": [
+            "D",
+            "D'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "perp",
+        "lines": [
+          [
+            [
+              "6",
+              "9"
+            ],
+            [
+              "-2",
+              "8"
+            ]
+          ],
+          [
+            [
+              "-9",
+              "6"
+            ],
+            [
+              "-2",
+              "-8"
+            ]
+          ]
+        ],
+        "slopes": [
+          "\\frac{1}{8}",
+          "-2"
+        ],
+        "result": false
+      },
+      "source": "b16"
+    },
+    "eph-ws04-b17": {
+      "paths": [
+        {
+          "start": [
+            11,
+            7
+          ],
+          "ops": [
+            [
+              "r",
+              -3
+            ]
+          ],
+          "names": [
+            "A",
+            "A'"
+          ]
+        },
+        {
+          "start": [
+            6,
+            -6
+          ],
+          "ops": [
+            [
+              "h",
+              0
+            ]
+          ],
+          "names": [
+            "B",
+            "B'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "perp",
+        "lines": [
+          [
+            [
+              "11",
+              "7"
+            ],
+            [
+              "6",
+              "-6"
+            ]
+          ],
+          [
+            [
+              "-7",
+              "11"
+            ],
+            [
+              "6",
+              "6"
+            ]
+          ]
+        ],
+        "slopes": [
+          "\\frac{13}{5}",
+          "-\\frac{5}{13}"
+        ],
+        "result": true
+      },
+      "source": "b17"
+    },
+    "eph-ws04-b18": {
+      "paths": [
+        {
+          "start": [
+            4,
+            -7
+          ],
+          "ops": [
+            [
+              "r",
+              -1
+            ]
+          ],
+          "names": [
+            "A",
+            "A'"
+          ]
+        },
+        {
+          "start": [
+            7,
+            2
+          ],
+          "ops": [
+            [
+              "t",
+              -32,
+              0
+            ]
+          ],
+          "names": [
+            "B",
+            "B'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "perp",
+        "lines": [
+          [
+            [
+              "4",
+              "-7"
+            ],
+            [
+              "7",
+              "2"
+            ]
+          ],
+          [
+            [
+              "-7",
+              "-4"
+            ],
+            [
+              "-25",
+              "2"
+            ]
+          ]
+        ],
+        "slopes": [
+          "3",
+          "-\\frac{1}{3}"
+        ],
+        "result": true
+      },
+      "source": "b18"
+    },
+    "eph-ws04-b19": {
+      "paths": [
+        {
+          "start": [
+            11,
+            -8
+          ],
+          "ops": [
+            [
+              "r",
+              -3
+            ]
+          ],
+          "names": [
+            "R",
+            "R'"
+          ]
+        },
+        {
+          "start": [
+            -1,
+            10
+          ],
+          "ops": [
+            [
+              "t",
+              0,
+              -5
+            ]
+          ],
+          "names": [
+            "S",
+            "S'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "perp",
+        "lines": [
+          [
+            [
+              "11",
+              "-8"
+            ],
+            [
+              "-1",
+              "10"
+            ]
+          ],
+          [
+            [
+              "8",
+              "11"
+            ],
+            [
+              "-1",
+              "5"
+            ]
+          ]
+        ],
+        "slopes": [
+          "-\\frac{3}{2}",
+          "\\frac{2}{3}"
+        ],
+        "result": true
+      },
+      "source": "b19"
+    },
+    "eph-ws04-b20": {
+      "paths": [
+        {
+          "start": [
+            -10,
+            -24
+          ],
+          "ops": [
+            [
+              "r",
+              -1
+            ]
+          ],
+          "names": [
+            "P",
+            "P'"
+          ]
+        },
+        {
+          "start": [
+            -28,
+            3
+          ],
+          "ops": [
+            [
+              "t",
+              0,
+              13
+            ]
+          ],
+          "names": [
+            "Q",
+            "Q'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "perp",
+        "lines": [
+          [
+            [
+              "-10",
+              "-24"
+            ],
+            [
+              "-28",
+              "3"
+            ]
+          ],
+          [
+            [
+              "-24",
+              "10"
+            ],
+            [
+              "-28",
+              "16"
+            ]
+          ]
+        ],
+        "slopes": [
+          "-\\frac{3}{2}",
+          "-\\frac{3}{2}"
+        ],
+        "result": false
+      },
+      "source": "b20"
+    },
+    "eph-ws04-b21": {
+      "paths": [
+        {
+          "start": [
+            6,
+            12
+          ],
+          "ops": [
+            [
+              "r",
+              -1
+            ]
+          ],
+          "names": [
+            "A",
+            "B"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mid-perp",
+        "lines": [
+          [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "9",
+              "3"
+            ]
+          ],
+          [
+            [
+              "6",
+              "12"
+            ],
+            [
+              "12",
+              "-6"
+            ]
+          ]
+        ],
+        "midpointOf": [
+          [
+            6,
+            12
+          ],
+          [
+            12,
+            -6
+          ]
+        ],
+        "midpoint": [
+          "9",
+          "3"
+        ],
+        "slopes": [
+          "\\frac{1}{3}",
+          "-3"
+        ],
+        "result": true
+      },
+      "source": "b21"
+    },
+    "eph-ws04-b22": {
+      "paths": [
+        {
+          "start": [
+            -15,
+            8
+          ],
+          "ops": [
+            [
+              "t",
+              -2,
+              -8
+            ]
+          ],
+          "names": [
+            "D",
+            "E"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mid-perp",
+        "lines": [
+          [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "-16",
+              "4"
+            ]
+          ],
+          [
+            [
+              "-15",
+              "8"
+            ],
+            [
+              "-17",
+              "0"
+            ]
+          ]
+        ],
+        "midpointOf": [
+          [
+            -15,
+            8
+          ],
+          [
+            -17,
+            0
+          ]
+        ],
+        "midpoint": [
+          "-16",
+          "4"
+        ],
+        "slopes": [
+          "-\\frac{1}{4}",
+          "4"
+        ],
+        "result": true
+      },
+      "source": "b22"
+    },
+    "eph-ws04-b23": {
+      "paths": [
+        {
+          "start": [
+            5,
+            -3
+          ],
+          "ops": [
+            [
+              "t",
+              0,
+              4
+            ],
+            [
+              "r",
+              -3
+            ]
+          ],
+          "names": [
+            "R",
+            "S",
+            "T"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mid-perp",
+        "lines": [
+          [
+            [
+              "0",
+              "0"
+            ],
+            [
+              "2",
+              "1"
+            ]
+          ],
+          [
+            [
+              "5",
+              "-3"
+            ],
+            [
+              "-1",
+              "5"
+            ]
+          ]
+        ],
+        "midpointOf": [
+          [
+            5,
+            -3
+          ],
+          [
+            -1,
+            5
+          ]
+        ],
+        "midpoint": [
+          "2",
+          "1"
+        ],
+        "slopes": [
+          "\\frac{1}{2}",
+          "-\\frac{4}{3}"
+        ],
+        "result": false
+      },
+      "source": "b23"
+    },
+    "eph-ws04-cex01": {
+      "paths": [
+        {
+          "start": [
+            3,
+            1
+          ],
+          "ops": [
+            [
+              "h",
+              0
+            ],
+            [
+              "r",
+              -1
+            ]
+          ],
+          "names": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-x",
+        "tex": "-1",
+        "reverse": false
+      },
+      "source": "cex01"
+    },
+    "eph-ws04-cpr01": {
+      "paths": [
+        {
+          "start": [
+            -7,
+            4
+          ],
+          "ops": [
+            [
+              "v",
+              0
+            ],
+            [
+              "r",
+              1
+            ]
+          ],
+          "names": [
+            "P",
+            "Q",
+            "R"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-x",
+        "tex": "-4",
+        "reverse": false
+      },
+      "source": "cpr01"
+    },
+    "eph-ws04-cex02": {
+      "paths": [
+        {
+          "start": [
+            -3,
+            5
+          ],
+          "ops": [
+            [
+              "h",
+              0
+            ],
+            [
+              "t",
+              -6,
+              0
+            ]
+          ],
+          "names": [
+            "Q'",
+            "Q",
+            "P"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(-9,-5)",
+        "reverse": true
+      },
+      "source": "cex02"
+    },
+    "eph-ws04-cpr02": {
+      "paths": [
+        {
+          "start": [
+            1,
+            -2
+          ],
+          "ops": [
+            [
+              "t",
+              0,
+              7
+            ],
+            [
+              "v",
+              0
+            ]
+          ],
+          "names": [
+            "B'",
+            "B",
+            "A"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(-1,5)",
+        "reverse": true
+      },
+      "source": "cpr02"
+    },
+    "eph-ws04-m01": {
+      "paths": [
+        {
+          "start": [
+            -1,
+            4
+          ],
+          "ops": [
+            [
+              "r",
+              -1
+            ]
+          ],
+          "names": [
+            "P",
+            "P'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(4,1)",
+        "reverse": false
+      },
+      "source": "m01"
+    },
+    "eph-ws04-m02": {
+      "paths": [
+        {
+          "start": [
+            3,
+            -5
+          ],
+          "ops": [
+            [
+              "r",
+              -2
+            ]
+          ],
+          "names": [
+            "P",
+            "P'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(-3,5)",
+        "reverse": false
+      },
+      "source": "m02"
+    },
+    "eph-ws04-m03": {
+      "paths": [
+        {
+          "start": [
+            -7,
+            -2
+          ],
+          "ops": [
+            [
+              "r",
+              3
+            ]
+          ],
+          "names": [
+            "P",
+            "P'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(-2,7)",
+        "reverse": false
+      },
+      "source": "m03"
+    },
+    "eph-ws04-m04": {
+      "paths": [
+        {
+          "start": [
+            4,
+            -4
+          ],
+          "ops": [
+            [
+              "v",
+              2
+            ]
+          ],
+          "names": [
+            "A",
+            "B"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-distance",
+        "tex": "4",
+        "reverse": false
+      },
+      "source": "m04"
+    },
+    "eph-ws04-m05": {
+      "paths": [
+        {
+          "start": [
+            -1,
+            -6
+          ],
+          "ops": [
+            [
+              "v",
+              8
+            ]
+          ],
+          "names": [
+            "P",
+            "Q"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-distance",
+        "tex": "18",
+        "reverse": false
+      },
+      "source": "m05"
+    },
+    "eph-ws04-m06": {
+      "paths": [
+        {
+          "start": [
+            7,
+            -8
+          ],
+          "ops": [
+            [
+              "h",
+              -5
+            ]
+          ],
+          "names": [
+            "C",
+            "D"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-distance",
+        "tex": "6",
+        "reverse": false
+      },
+      "source": "m06"
+    },
+    "eph-ws04-m07": {
+      "paths": [
+        {
+          "start": [
+            3,
+            5
+          ],
+          "ops": [
+            [
+              "v",
+              -2
+            ]
+          ],
+          "names": [
+            "P",
+            "P'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-x",
+        "tex": "-7",
+        "reverse": false
+      },
+      "source": "m07"
+    },
+    "eph-ws04-m08": {
+      "paths": [
+        {
+          "start": [
+            8,
+            9
+          ],
+          "ops": [
+            [
+              "h",
+              5
+            ]
+          ],
+          "names": [
+            "P",
+            "P'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(8,1)",
+        "reverse": false
+      },
+      "source": "m08"
+    },
+    "eph-ws04-m09": {
+      "paths": [
+        {
+          "start": [
+            -4,
+            -6
+          ],
+          "ops": [
+            [
+              "h",
+              -1
+            ]
+          ],
+          "names": [
+            "P",
+            "P'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(-4,4)",
+        "reverse": false
+      },
+      "source": "m09"
+    },
+    "eph-ws04-m10": {
+      "paths": [
+        {
+          "start": [
+            -4,
+            3
+          ],
+          "ops": [
+            [
+              "t",
+              0,
+              -2
+            ],
+            [
+              "r",
+              -1
+            ]
+          ],
+          "names": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-y",
+        "tex": "4",
+        "reverse": false
+      },
+      "source": "m10"
+    },
+    "eph-ws04-m11": {
+      "paths": [
+        {
+          "start": [
+            -2,
+            -5
+          ],
+          "ops": [
+            [
+              "r",
+              -3
+            ],
+            [
+              "t",
+              -4,
+              0
+            ]
+          ],
+          "names": [
+            "P",
+            "Q",
+            "R"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-x",
+        "tex": "1",
+        "reverse": false
+      },
+      "source": "m11"
+    },
+    "eph-ws04-m12": {
+      "paths": [
+        {
+          "start": [
+            8,
+            -8
+          ],
+          "ops": [
+            [
+              "t",
+              1,
+              0
+            ],
+            [
+              "r",
+              2
+            ]
+          ],
+          "names": [
+            "D",
+            "E",
+            "F"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(-9,8)",
+        "reverse": false
+      },
+      "source": "m12"
+    },
+    "eph-ws04-m13": {
+      "paths": [
+        {
+          "start": [
+            -2,
+            -1
+          ],
+          "ops": [
+            [
+              "h",
+              0
+            ],
+            [
+              "r",
+              1
+            ]
+          ],
+          "names": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-x",
+        "tex": "-1",
+        "reverse": false
+      },
+      "source": "m13"
+    },
+    "eph-ws04-m14": {
+      "paths": [
+        {
+          "start": [
+            1,
+            4
+          ],
+          "ops": [
+            [
+              "r",
+              -3
+            ],
+            [
+              "v",
+              0
+            ]
+          ],
+          "names": [
+            "R",
+            "S",
+            "T"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-y",
+        "tex": "1",
+        "reverse": false
+      },
+      "source": "m14"
+    },
+    "eph-ws04-m15": {
+      "paths": [
+        {
+          "start": [
+            -5,
+            7
+          ],
+          "ops": [
+            [
+              "r",
+              -1
+            ],
+            [
+              "v",
+              0
+            ]
+          ],
+          "names": [
+            "G",
+            "H",
+            "I"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(-7,5)",
+        "reverse": false
+      },
+      "source": "m15"
+    },
+    "eph-ws04-m16": {
+      "paths": [
+        {
+          "start": [
+            -6,
+            -1
+          ],
+          "ops": [
+            [
+              "t",
+              0,
+              3
+            ],
+            [
+              "v",
+              -4
+            ]
+          ],
+          "names": [
+            "A",
+            "B",
+            "B'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(-2,2)",
+        "reverse": false
+      },
+      "source": "m16"
+    },
+    "eph-ws04-m17": {
+      "paths": [
+        {
+          "start": [
+            3,
+            -4
+          ],
+          "ops": [
+            [
+              "h",
+              -1
+            ],
+            [
+              "t",
+              -2,
+              0
+            ]
+          ],
+          "names": [
+            "D",
+            "E",
+            "F"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(1,2)",
+        "reverse": false
+      },
+      "source": "m17"
+    },
+    "eph-ws04-m18": {
+      "paths": [
+        {
+          "start": [
+            4,
+            3
+          ],
+          "ops": [
+            [
+              "t",
+              5,
+              0
+            ],
+            [
+              "v",
+              2
+            ]
+          ],
+          "names": [
+            "P",
+            "Q",
+            "Q'"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(-5,3)",
+        "reverse": false
+      },
+      "source": "m18"
+    },
+    "eph-ws04-m19": {
+      "paths": [
+        {
+          "start": [
+            -4,
+            -6
+          ],
+          "ops": [
+            [
+              "v",
+              0
+            ],
+            [
+              "t",
+              10,
+              0
+            ]
+          ],
+          "names": [
+            "Q'",
+            "Q",
+            "P"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(14,-6)",
+        "reverse": true
+      },
+      "source": "m19"
+    },
+    "eph-ws04-m20": {
+      "paths": [
+        {
+          "start": [
+            5,
+            -8
+          ],
+          "ops": [
+            [
+              "t",
+              0,
+              -6
+            ],
+            [
+              "r",
+              -1
+            ]
+          ],
+          "names": [
+            "B'",
+            "B",
+            "A"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(-14,-5)",
+        "reverse": true
+      },
+      "source": "m20"
+    },
+    "eph-ws04-w01": {
+      "paths": [
+        {
+          "start": [
+            3,
+            -5
+          ],
+          "ops": [
+            [
+              "t",
+              -4,
+              0
+            ]
+          ],
+          "names": [
+            "P",
+            "Q"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(-1,-5)"
+      },
+      "source": "w01"
+    },
+    "eph-ws04-w02": {
+      "paths": [
+        {
+          "start": [
+            -4,
+            7
+          ],
+          "ops": [
+            [
+              "h",
+              0
+            ]
+          ],
+          "names": [
+            "P",
+            "Q"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(-4,-7)"
+      },
+      "source": "w02"
+    },
+    "eph-ws04-w03": {
+      "paths": [
+        {
+          "start": [
+            3,
+            2
+          ],
+          "ops": [
+            [
+              "h",
+              6
+            ]
+          ],
+          "names": [
+            "P",
+            "Q"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(3,10)"
+      },
+      "source": "w03"
+    },
+    "eph-ws04-w04": {
+      "paths": [
+        {
+          "start": [
+            2,
+            5
+          ],
+          "ops": [
+            [
+              "v",
+              -1
+            ]
+          ],
+          "names": [
+            "P",
+            "Q"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(-4,5)"
+      },
+      "source": "w04"
+    },
+    "eph-ws04-w05": {
+      "paths": [
+        {
+          "start": [
+            2,
+            5
+          ],
+          "ops": [
+            [
+              "r",
+              1
+            ]
+          ],
+          "names": [
+            "P",
+            "Q"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(-5,2)"
+      },
+      "source": "w05"
+    },
+    "eph-ws04-w06": {
+      "paths": [
+        {
+          "start": [
+            -6,
+            1
+          ],
+          "ops": [
+            [
+              "r",
+              2
+            ]
+          ],
+          "names": [
+            "P",
+            "Q"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(6,-1)"
+      },
+      "source": "w06"
+    },
+    "eph-ws04-w07": {
+      "paths": [
+        {
+          "start": [
+            1,
+            2
+          ],
+          "ops": [
+            [
+              "r",
+              -1
+            ]
+          ],
+          "names": [
+            "P",
+            "Q"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-point",
+        "tex": "(2,-1)"
+      },
+      "source": "w07"
+    },
+    "eph-ws04-w08": {
+      "paths": [
+        {
+          "start": [
+            3,
+            4
+          ],
+          "ops": [
+            [
+              "t",
+              -3,
+              -4
+            ]
+          ],
+          "names": [
+            "P",
+            "Q"
+          ]
+        }
+      ],
+      "task": {
+        "kind": "mc-distance",
+        "tex": "5"
+      },
+      "source": "w08"
+    }
+  },
+  "lesson1": {
+    "long": 24,
+    "mc": 10,
+    "mcPages": 4
+  },
+  "lesson2": {
+    "long": 43,
+    "mc": 22,
+    "mcPages": 8
+  }
+}

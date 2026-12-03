@@ -932,6 +932,7 @@
       if (c.crossExample) renderCrossExample(card, c.crossExample);
       if (c.align) appendAlign(card, c.align);
       if (c.translate) appendTranslate(card, c.translate);
+      appendFigures(card, c);
       if (c.warn) { var warn = el("aside", "callout"); warn.appendChild(biNode({ zh: "留意這一點", en: "Watch this detail" }, "b")); warn.appendChild(biNode(c.warn, "div")); card.appendChild(warn); }
       var onCardPass = function () {
         paintCourseSections(pages);
@@ -1255,7 +1256,8 @@
     if (fg.caption && !o.skipCaption) {
       /* 圖說可以夾數學（$m\ge 0$）：用行內 KaTeX 渲染，唔會顯示一堆 $ 同反斜線 */
       var cap = el("div", "fig-cap");
-      richInto(cap, fg.caption);
+      if (typeof fg.caption === "object") cap.appendChild(biNode(fg.caption));
+      else richInto(cap, fg.caption);
       autoRender(cap);
       host.appendChild(cap);
     }
@@ -1707,6 +1709,12 @@
       card.appendChild(d);
     });
 
+    // Given diagrams contain only the points and mirror supplied in the question.
+    // Images remain attached to the worked step that derives them.
+    (q.figures || []).forEach(function (fg) {
+      if (fg.before === true) appendFigure(card, fg);
+    });
+
     var tryRow = el("div", "demo-try");
     var tt = el("span");
     tt.appendChild(biSpan({
@@ -1976,7 +1984,7 @@
       stepsHost.appendChild(box);
       // 逐步出圖：標了 step 的圖跟住那一步出場（圖跟步驟逐幅出，唔會一次過爆出來）
       (q.figures || []).forEach(function (fg) {
-        if (fg && fg.svg && (Number(fg.step) || 1) === i + 1) appendFigure(box, fg);
+        if (fg && fg.svg && fg.before !== true && (Number(fg.step) || 1) === i + 1) appendFigure(box, fg);
       });
       // scrollIntoView 在部分環境（jsdom／舊瀏覽器）不存在 → 保護，不讓它中斷揭示流程
       if (typeof box.scrollIntoView === "function") {

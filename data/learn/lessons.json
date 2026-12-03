@@ -5,11 +5,12 @@
     {
       "id": 1,
       "name": {
-        "zh": "第一階段 · 代數基礎",
-        "en": "Stage 1 · Algebra Basics"
+        "zh": "第一階段 · 數學基礎",
+        "en": "Stage 1 · Mathematics foundations"
       },
       "note": {
-        "zh": "以「及格」為目標：先補最常考、最容易拿分的代數基本功，由因式分解開始。"
+        "zh": "以及格為目標：逐步補回代數與坐標幾何的基本功。",
+        "en": "Build the algebra and coordinate geometry foundations needed for a pass, one step at a time."
       }
     },
     {
@@ -1097,6 +1098,206 @@
               "eph-as04-m04",
               "eph-as04-m05",
               "eph-as04-m06"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ws04",
+      "stage": 1,
+      "unit": 2,
+      "subtopic": "coordinate-transformations",
+      "source": "EPH DSE Pass · Worksheet 4",
+      "name": {
+        "zh": "坐標平面上的點的變換",
+        "en": "Transformation of points on a rectangular coordinate plane"
+      },
+      "intro": {
+        "zh": "由平移、鏡軸等距及四分之一圈旋轉開始，逐步處理複合變換與逆向還原，再用距離、中點和斜率回答幾何問題。",
+        "en": "Start with translations, equal mirror distances and quarter-turns, then compose and reverse transformations and use distances, midpoints and slopes to justify geometric conclusions."
+      },
+      "cmdHints": [
+        {
+          "zh": "平移：向右加橫坐標，向上加縱坐標；左、下則減。",
+          "en": "translated rightwards / upwards"
+        },
+        {
+          "zh": "反射：先確定鏡軸，原來點與影像到鏡軸等距。",
+          "en": "reflected with respect to"
+        },
+        {
+          "zh": "繞原點旋轉：先看方向，再看角度，兩個坐標同時代入規則。",
+          "en": "rotated clockwise / anticlockwise about the origin"
+        },
+        {
+          "zh": "只求橫或縱坐標：從完整影像坐標抽取第一或第二個數。",
+          "en": "find the x-coordinate / y-coordinate"
+        },
+        {
+          "zh": "共線：指定的點必須在同一條直線上，用共點與斜率驗證。",
+          "en": "collinear"
+        },
+        {
+          "zh": "證明垂直：兩條有限非零斜率的乘積須等於負一。",
+          "en": "prove that ... is perpendicular to ..."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "ws04-1",
+          "title": {
+            "zh": "平移與反射",
+            "en": "Translation and reflection"
+          },
+          "conceptCards": [
+            "ws04-c1",
+            "ws04-c2",
+            "ws04-c3",
+            "ws04-c4"
+          ],
+          "longQuestionIds": [
+            "eph-ws04-key01",
+            "eph-ws04-key02",
+            "eph-ws04-key03",
+            "eph-ws04-key04",
+            "eph-ws04-key05",
+            "eph-ws04-key06",
+            "eph-ws04-key07",
+            "eph-ws04-key08",
+            "eph-ws04-key09",
+            "eph-ws04-key10",
+            "eph-ws04-key11",
+            "eph-ws04-key12",
+            "eph-ws04-key13",
+            "eph-ws04-key14",
+            "eph-ws04-key15",
+            "eph-ws04-key16",
+            "eph-ws04-a01",
+            "eph-ws04-a02",
+            "eph-ws04-a03",
+            "eph-ws04-a04",
+            "eph-ws04-a05",
+            "eph-ws04-a06",
+            "eph-ws04-a07",
+            "eph-ws04-a08"
+          ],
+          "mcPages": [
+            [
+              "eph-ws04-m04",
+              "eph-ws04-m05",
+              "eph-ws04-m06"
+            ],
+            [
+              "eph-ws04-m07",
+              "eph-ws04-m08",
+              "eph-ws04-m09"
+            ],
+            [
+              "eph-ws04-w01",
+              "eph-ws04-w02"
+            ],
+            [
+              "eph-ws04-w03",
+              "eph-ws04-w04"
+            ]
+          ]
+        },
+        {
+          "id": "ws04-2",
+          "title": {
+            "zh": "旋轉、複合變換與幾何判斷",
+            "en": "Rotation, composition and coordinate geometry"
+          },
+          "conceptCards": [
+            "ws04-c5",
+            "ws04-c6",
+            "ws04-c7",
+            "ws04-c8"
+          ],
+          "longQuestionIds": [
+            "eph-ws04-key17",
+            "eph-ws04-key18",
+            "eph-ws04-key19",
+            "eph-ws04-key20",
+            "eph-ws04-key21",
+            "eph-ws04-key22",
+            "eph-ws04-key23",
+            "eph-ws04-key24",
+            "eph-ws04-key25",
+            "eph-ws04-key26",
+            "eph-ws04-key27",
+            "eph-ws04-key28",
+            "eph-ws04-a09",
+            "eph-ws04-a10",
+            "eph-ws04-a11",
+            "eph-ws04-a12",
+            "eph-ws04-bex01",
+            "eph-ws04-bpr01",
+            "eph-ws04-bex02",
+            "eph-ws04-bpr02",
+            "eph-ws04-b01",
+            "eph-ws04-b02",
+            "eph-ws04-b03",
+            "eph-ws04-b04",
+            "eph-ws04-b05",
+            "eph-ws04-b06",
+            "eph-ws04-b07",
+            "eph-ws04-b08",
+            "eph-ws04-b09",
+            "eph-ws04-b10",
+            "eph-ws04-b11",
+            "eph-ws04-b12",
+            "eph-ws04-b13",
+            "eph-ws04-b14",
+            "eph-ws04-b15",
+            "eph-ws04-b16",
+            "eph-ws04-b17",
+            "eph-ws04-b18",
+            "eph-ws04-b19",
+            "eph-ws04-b20",
+            "eph-ws04-b21",
+            "eph-ws04-b22",
+            "eph-ws04-b23"
+          ],
+          "mcPages": [
+            [
+              "eph-ws04-cex01",
+              "eph-ws04-cpr01",
+              "eph-ws04-cex02"
+            ],
+            [
+              "eph-ws04-cpr02",
+              "eph-ws04-m01",
+              "eph-ws04-m02"
+            ],
+            [
+              "eph-ws04-m03",
+              "eph-ws04-m10",
+              "eph-ws04-m11"
+            ],
+            [
+              "eph-ws04-m12",
+              "eph-ws04-m13",
+              "eph-ws04-m14"
+            ],
+            [
+              "eph-ws04-m15",
+              "eph-ws04-m16",
+              "eph-ws04-m17"
+            ],
+            [
+              "eph-ws04-m18",
+              "eph-ws04-m19",
+              "eph-ws04-m20"
+            ],
+            [
+              "eph-ws04-w05",
+              "eph-ws04-w06"
+            ],
+            [
+              "eph-ws04-w07",
+              "eph-ws04-w08"
             ]
           ]
         }

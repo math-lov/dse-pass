@@ -2429,6 +2429,414 @@
           "zh": "非零常數"
         }
       ]
+    },
+    {
+      "id": "ws04-c1",
+      "topic": "ws04",
+      "title": {
+        "zh": "先讀坐標，再看移動方向",
+        "en": "Read coordinates, then the direction"
+      },
+      "goal": {
+        "zh": "橫坐標在前，縱坐標在後。",
+        "en": "Read x before y."
+      },
+      "body": {
+        "zh": "橫坐標在前，縱坐標在後。右方與上方是正方向，左方與下方是負方向。沿一個方向移動時，另一個坐標保持不變。{{math:0}}",
+        "en": "Read x before y. Right and up are positive; left and down are negative. A move along one axis leaves the other coordinate unchanged.{{math:0}}"
+      },
+      "math": [
+        "(x,y)\\mapsto(x+a,y)\\quad\\text{or}\\quad(x,y+b)"
+      ],
+      "warn": {
+        "zh": "不要把向右的位移加到第二個數；負坐標加正數仍然是普通的加法。",
+        "en": "Do not add a rightward displacement to y. Signed coordinates follow ordinary addition."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "點 $(3,-5)$ 向左移 $4$ 單位，影像在哪？",
+          "en": "Where does $(3,-5)$ go after moving 4 units left?"
+        },
+        "options": [
+          {
+            "math": "(-1,-5)"
+          },
+          {
+            "math": "(7,-5)"
+          },
+          {
+            "math": "(3,-9)"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "zh": "按本卡規則逐項代入，再檢查方向與正負號；正確結果是 $(-1,-5)$。",
+          "en": "Substitute into the rule on this card and check signs and direction. The result is $(-1,-5)$."
+        }
+      },
+      "vocab": [
+        {
+          "zh": "平移",
+          "en": "translated"
+        }
+      ]
+    },
+    {
+      "id": "ws04-c2",
+      "topic": "ws04",
+      "title": {
+        "zh": "連續平移與逆向還原",
+        "en": "Compose and reverse translations"
+      },
+      "goal": {
+        "zh": "每次把上一步的影像當作下一步的起點。",
+        "en": "Use the previous image as the next starting point."
+      },
+      "body": {
+        "zh": "每次把上一步的影像當作下一步的起點。還原時要由最後一步開始，依次做反方向的移動。{{math:0}}",
+        "en": "Use the previous image as the next starting point. To recover the original point, start at the last step and undo each move in reverse order.{{math:0}}"
+      },
+      "math": [
+        "(x,y)\\mapsto(x+3,y-7)\\quad\\Longleftrightarrow\\quad(x,y)=(x^{\\prime}-3,y^{\\prime}+7)"
+      ],
+      "warn": {
+        "zh": "不要混淆原來的點與坐標原點，它們不一定是同一個點。",
+        "en": "Distinguish the original point from the origin O; they need not coincide."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "$(2,4)$ 先右移 $3$，再下移 $7$，結果是？",
+          "en": "Move $(2,4)$ right 3 and down 7. What is the result?"
+        },
+        "options": [
+          {
+            "math": "(5,11)"
+          },
+          {
+            "math": "(-1,-3)"
+          },
+          {
+            "math": "(5,-3)"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "zh": "按本卡規則逐項代入，再檢查方向與正負號；正確結果是 $(5,-3)$。",
+          "en": "Substitute into the rule on this card and check signs and direction. The result is $(5,-3)$."
+        }
+      },
+      "vocab": [
+        {
+          "zh": "影像",
+          "en": "image"
+        }
+      ]
+    },
+    {
+      "id": "ws04-c3",
+      "topic": "ws04",
+      "title": {
+        "zh": "以坐標軸反射",
+        "en": "Reflect in the coordinate axes"
+      },
+      "goal": {
+        "zh": "鏡軸上的坐標不變，垂直鏡軸的坐標變號。",
+        "en": "A reflection keeps the coordinate along the mirror and negates the perpendicular coordinate."
+      },
+      "body": {
+        "zh": "鏡軸上的坐標不變，垂直鏡軸的坐標變號。以橫軸反射改縱坐標，以縱軸反射改橫坐標。{{math:0}}",
+        "en": "A reflection keeps the coordinate along the mirror and negates the perpendicular coordinate. Reflection in the x-axis changes y; reflection in the y-axis changes x.{{math:0}}"
+      },
+      "math": [
+        "R_x(x,y)=(x,-y)\\qquad R_y(x,y)=(-x,y)"
+      ],
+      "warn": {
+        "zh": "反射不交換兩個數；以同一個鏡軸反射兩次會回到原來的點。",
+        "en": "Reflection does not swap coordinates. Reflecting twice in the same mirror returns the original point."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "把 $(-4,7)$ 以 $x$ 軸反射，結果是？",
+          "en": "Reflect $(-4,7)$ in the x-axis. What is the image?"
+        },
+        "options": [
+          {
+            "math": "(4,7)"
+          },
+          {
+            "math": "(-4,-7)"
+          },
+          {
+            "math": "(4,-7)"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "zh": "按本卡規則逐項代入，再檢查方向與正負號；正確結果是 $(-4,-7)$。",
+          "en": "Substitute into the rule on this card and check signs and direction. The result is $(-4,-7)$."
+        }
+      },
+      "vocab": [
+        {
+          "zh": "反射",
+          "en": "reflection"
+        }
+      ]
+    },
+    {
+      "id": "ws04-c4",
+      "topic": "ws04",
+      "title": {
+        "zh": "鏡軸不經原點：先看等距",
+        "en": "Mirrors away from the origin"
+      },
+      "goal": {
+        "zh": "垂直鏡軸只改橫坐標；水平鏡軸只改縱坐標。",
+        "en": "A vertical mirror changes only x; a horizontal mirror changes only y."
+      },
+      "body": {
+        "zh": "垂直鏡軸只改橫坐標；水平鏡軸只改縱坐標。鏡軸是原來點與影像連線的垂直平分線，所以兩點到鏡軸等距。{{math:0}}",
+        "en": "A vertical mirror changes only x; a horizontal mirror changes only y. The mirror bisects the point-to-image segment at right angles, so both points are equally far from it.{{math:0}}"
+      },
+      "math": [
+        "(x,y)\\xrightarrow{x=a}(2a-x,y)\\qquad(x,y)\\xrightarrow{y=b}(x,2b-y)"
+      ],
+      "warn": {
+        "zh": "點到鏡軸的距離只是一半；點到影像的距離是它的兩倍。",
+        "en": "The point-to-mirror distance is only half the point-to-image distance."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "把 $(3,2)$ 以 $y=6$ 反射，影像是？",
+          "en": "Reflect $(3,2)$ in y=6. What is the image?"
+        },
+        "options": [
+          {
+            "math": "(3,4)"
+          },
+          {
+            "math": "(3,8)"
+          },
+          {
+            "math": "(3,10)"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "zh": "按本卡規則逐項代入，再檢查方向與正負號；正確結果是 $(3,10)$。",
+          "en": "Substitute into the rule on this card and check signs and direction. The result is $(3,10)$."
+        }
+      },
+      "vocab": [
+        {
+          "zh": "鏡軸",
+          "en": "mirror line"
+        }
+      ]
+    },
+    {
+      "id": "ws04-c5",
+      "topic": "ws04",
+      "title": {
+        "zh": "逆時針旋轉：坐標與符號一起看",
+        "en": "Anticlockwise turns: position and sign"
+      },
+      "goal": {
+        "zh": "繞原點逆時針轉四分之一圈，先交換坐標，再把新的橫坐標變號。",
+        "en": "For a quarter-turn anticlockwise about O, swap the coordinates and negate the new x-coordinate."
+      },
+      "body": {
+        "zh": "繞原點逆時針轉四分之一圈，先交換坐標，再把新的橫坐標變號。半圈兩者變號，四分之三圈則相反。{{math:0}}",
+        "en": "For a quarter-turn anticlockwise about O, swap the coordinates and negate the new x-coordinate. A half-turn negates both; three quarter-turns use the opposite swap rule.{{math:0}}"
+      },
+      "math": [
+        "90^\\circ:(-y,x)\\qquad180^\\circ:(-x,-y)\\qquad270^\\circ:(y,-x)"
+      ],
+      "warn": {
+        "zh": "本卡規則只適用於繞原點旋轉；旋轉前後到原點的距離相同。",
+        "en": "These rules assume the centre is O. A rotation preserves the distance to O."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "$(2,5)$ 逆時針轉 $90^\\circ$，影像是？",
+          "en": "Turn $(2,5)$ anticlockwise by $90^\\circ$. What is the image?"
+        },
+        "options": [
+          {
+            "math": "(5,-2)"
+          },
+          {
+            "math": "(-5,2)"
+          },
+          {
+            "math": "(-2,-5)"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "zh": "按本卡規則逐項代入，再檢查方向與正負號；正確結果是 $(-5,2)$。",
+          "en": "Substitute into the rule on this card and check signs and direction. The result is $(-5,2)$."
+        }
+      },
+      "vocab": [
+        {
+          "zh": "逆時針",
+          "en": "anticlockwise"
+        }
+      ]
+    },
+    {
+      "id": "ws04-c6",
+      "topic": "ws04",
+      "title": {
+        "zh": "順時針、複合變換與逆運算",
+        "en": "Clockwise, composed and inverse operations"
+      },
+      "goal": {
+        "zh": "順時針四分之一圈等於逆時針四分之三圈。",
+        "en": "A clockwise quarter-turn equals three anticlockwise quarter-turns."
+      },
+      "body": {
+        "zh": "順時針四分之一圈等於逆時針四分之三圈。混合平移、反射和旋轉時，必須跟題目的次序；逆向題則倒轉次序做逆運算。{{math:0}}",
+        "en": "A clockwise quarter-turn equals three anticlockwise quarter-turns. Mixed translations, reflections and rotations follow the stated order; inverse problems undo them in reverse order.{{math:0}}"
+      },
+      "math": [
+        "\\mathrm{CW}\\ 90^\\circ:(y,-x)\\qquad\\mathrm{CW}\\ 270^\\circ:(-y,x)"
+      ],
+      "warn": {
+        "zh": "先反射再旋轉，通常不等於先旋轉再反射；每一步都寫一個完整的中間坐標。",
+        "en": "Reflection then rotation usually differs from rotation then reflection. Keep a complete intermediate ordered pair."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "$(1,2)$ 順時針轉 $90^\\circ$ 後是？",
+          "en": "Turn $(1,2)$ clockwise by $90^\\circ$. What is the image?"
+        },
+        "options": [
+          {
+            "math": "(-2,1)"
+          },
+          {
+            "math": "(-1,-2)"
+          },
+          {
+            "math": "(2,-1)"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "zh": "按本卡規則逐項代入，再檢查方向與正負號；正確結果是 $(2,-1)$。",
+          "en": "Substitute into the rule on this card and check signs and direction. The result is $(2,-1)$."
+        }
+      },
+      "vocab": [
+        {
+          "zh": "順時針",
+          "en": "clockwise"
+        }
+      ]
+    },
+    {
+      "id": "ws04-c7",
+      "topic": "ws04",
+      "title": {
+        "zh": "距離與中點：先選對端點",
+        "en": "Distance and midpoint: select endpoints"
+      },
+      "goal": {
+        "zh": "長度用橫差與縱差的平方和開方；中點用兩端點各坐標的平均。",
+        "en": "Distance is the square root of the sum of squared coordinate differences."
+      },
+      "body": {
+        "zh": "長度用橫差與縱差的平方和開方；中點用兩端點各坐標的平均。連續變換後，先確認題目所指的線段是哪一條。{{math:0}}",
+        "en": "Distance is the square root of the sum of squared coordinate differences. A midpoint averages corresponding coordinates. After a composition, identify the exact segment asked for.{{math:0}}"
+      },
+      "math": [
+        "AB=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\nM=\\left(\\frac{x_1+x_2}{2},\\frac{y_1+y_2}{2}\\right)"
+      ],
+      "warn": {
+        "zh": "中點要相加除二，不能用坐標差；長度不能把根號拆開分別開方再相加。",
+        "en": "A midpoint uses sums, not differences. Do not split the square root of a sum."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "$(6,12)$ 和 $(12,-6)$ 的中點是？",
+          "en": "What is the midpoint of $(6,12)$ and $(12,-6)$?"
+        },
+        "options": [
+          {
+            "math": "(3,-9)"
+          },
+          {
+            "math": "(9,3)"
+          },
+          {
+            "math": "(18,6)"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "zh": "按本卡規則逐項代入，再檢查方向與正負號；正確結果是 $(9,3)$。",
+          "en": "Substitute into the rule on this card and check signs and direction. The result is $(9,3)$."
+        }
+      },
+      "vocab": [
+        {
+          "zh": "中點",
+          "en": "mid-point"
+        }
+      ]
+    },
+    {
+      "id": "ws04-c8",
+      "topic": "ws04",
+      "title": {
+        "zh": "斜率：用數值完成幾何判斷",
+        "en": "Slopes: justify a geometric conclusion"
+      },
+      "goal": {
+        "zh": "斜率的縱差與橫差用相同次序。",
+        "en": "Use the same endpoint order for both differences."
+      },
+      "body": {
+        "zh": "斜率的縱差與橫差用相同次序。兩條非垂直直線斜率相等才平行；有限非零斜率乘積等於負一才垂直。共線還要確認它們通過同一點。{{math:0}}",
+        "en": "Use the same endpoint order for both differences. Equal finite slopes establish parallelism; finite nonzero slopes with product -1 establish perpendicularity. Collinearity also requires a common point.{{math:0}}"
+      },
+      "math": [
+        "m=\\frac{y_2-y_1}{x_2-x_1}\n m_1=m_2\\Rightarrow\\parallel\n m_1m_2=-1\\Rightarrow\\perp"
+      ],
+      "warn": {
+        "zh": "垂直線的斜率未定義，不能硬代分母為零；水平線與垂直線互相垂直，要另行判斷。",
+        "en": "A vertical line has undefined slope: never divide by zero. Handle a horizontal and vertical pair directly."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "兩線斜率為 $3/2$ 及 $-2/3$，它們是？",
+          "en": "Two lines have slopes $3/2$ and $-2/3$. How are they related?"
+        },
+        "options": [
+          {
+            "math": "\\text{parallel}"
+          },
+          {
+            "math": "\\text{perpendicular}"
+          },
+          {
+            "math": "\\text{neither}"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "zh": "按本卡規則逐項代入，再檢查方向與正負號；正確結果是 $\\text{perpendicular}$。",
+          "en": "Substitute into the rule on this card and check signs and direction. The result is $\\text{perpendicular}$."
+        }
+      },
+      "vocab": [
+        {
+          "zh": "垂直",
+          "en": "perpendicular"
+        }
+      ]
     }
   ]
 }

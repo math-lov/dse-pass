@@ -10,8 +10,8 @@
 | 線上 | `https://math-lov.github.io/dse-pass/`（網站就在 repo 根目錄） |
 | Repo | `https://github.com/math-lov/dse-pass` |
 | 本機 | `C:\Code Buddy\DSEPass` |
-| 來源課題 | **第一階段 · 代數基礎**：`ws01`（18 MC ＋ 7 條示範）、`ws01b`（27 題 MC）、`ws01c`（卷一 32 題，四節）、`ws02` 二元一次方程、`ws03` 公式與恆等式<br>**第二階段 · 統測前哨戰**：`as01` 二次方程與複數（兩節）、`as02` 直線方程（讀圖題）、`as03` 不等式、`as04` 排列與組合 |
-| 規模 | 9 個來源課題 · 332 題（MC 180 ＋ 長題 152）· 45 張概念卡 · 332 份題解 |
+| 來源課題 | **第一階段 · 數學基礎**：`ws01`（18 MC ＋ 7 條示範）、`ws01b`（27 題 MC）、`ws01c`（卷一 32 題，四節）、`ws02` 二元一次方程、`ws03` 公式與恆等式、`ws04` 坐標變換<br>**第二階段 · 統測前哨戰**：`as01` 二次方程與複數（兩節）、`as02` 直線方程（讀圖題）、`as03` 不等式、`as04` 排列與組合 |
+| 規模 | 10 個來源課題 · 431 題（MC 212 ＋ 長題 219）· 53 張概念卡 · 431 份題解 |
 | 進度 | 只存學生瀏覽器，不收集任何資料 |
 
 ## 頁面與檔案
@@ -19,7 +19,7 @@
 | 檔案 | 用途 |
 |---|---|
 | `index.html` | 首頁（兩張入口卡、使用指南、工具與設定） |
-| `foundations.html` | 數學拆解：直接列出 3 個課程，因式分解三份原有內容合為一個入口 |
+| `foundations.html` | 數學拆解：直接列出 4 個課程，因式分解三份原有內容合為一個入口 |
 | `revision.html` | 測考溫習：年級清單；`?grade=s5` 列溫習包；`?pack=uniform-test` 開啟溫習包 |
 | `topic.html?course=<course>&p=N` | 合併課程頁，按概念卡／示範／練習編排；仍使用原有題目與進度 key |
 | `data/learn/navigation.json` | 手改：課程與來源課題的對應、年級、溫習包與相關基礎課程 |
@@ -34,6 +34,7 @@
 | `tools/learn_material.py` | 生成器、結構檢查器及面板共用的教材規則：引用診斷、題解合併、公開過濾、編輯視角及統計；不讀寫檔案或修改來源 |
 | `tools/learn_material_test.py` | 教材投影與命令列契約測試；以暫存目錄驗證錯誤時保留舊檔、預覽、版本戳及面板讀取 |
 | `tools/learn_check.py` | 結構／契約／雙語／數式／排版規則（S1–S10、I1–I12、R1–R2）→ **必須 0 錯 0 警** |
+| `tools/ws04_figures.py` | 由 WS04 來源模型生成坐標圖：題幹只顯示已知點，影像與幾何比較隨解題步驟揭示 |
 | `tools/learn_figure_check.py` | 示意圖 SVG 檢查（只准來源可控的標籤；禁 `script`／事件屬性） |
 | `tools/learn_katex_check.js` | 用真 KaTeX 逐條解析所有數學式 |
 | `tools/learn_smoke_test.js` | 學生全流程測試（jsdom ＋ 真 KaTeX） |
@@ -47,7 +48,7 @@
 
 ## 工作紙移植進度
 
-WS01 因式分解已完成；WS02 二元一次方程新增 70 道原題與示例（A 12 題＋3 個示例、B 31、C 24）、6 道熱身及 8 張概念卡。WS03 公式與恆等式已加入 128 題（59 條示範、69 題 MC）及 8 張概念卡；`python tools/ws03_check.py` 獨立核對通過。WS04–WS19 已抽取來源草稿，按工作紙次序逐課整理與驗證；不會先建立空白課程入口。WS09 原檔只有 A、C，沒有 B 部分。
+WS01 因式分解已完成；WS02 二元一次方程新增 70 道原題與示例（A 12 題＋3 個示例、B 31、C 24）、6 道熱身及 8 張概念卡。WS03 公式與恆等式已加入 128 題（59 條示範、69 題 MC）及 8 張概念卡；`python tools/ws03_check.py` 獨立核對通過。WS04 坐標變換已加入 99 題（67 條示範、32 題 MC，包含 8 題自編熱身）及 8 張概念卡；`python3 tools/ws04_check.py` 以矩陣、精確分數及向量內／外積獨立覆核答案，並核對原題與原選項。WS05–WS19 已抽取來源草稿，按工作紙次序逐課整理與驗證；不會先建立空白課程入口。WS09 原檔只有 A、C，沒有 B 部分。
 
 進度記錄在 `data/learn/migration.json`。WS02 原題對應及數學模型在 `data/learn/source-manifests/ws02.json`；`python tools/ws02_check.py` 以精確分數獨立覆核所有原題、答案及覆蓋數量。新增的 `learningMode: "guided"` 沿用因式分解的概念選單、可選核對與綠色成功按鈕；不同課程的回想紀錄分開儲存。
 
@@ -69,6 +70,7 @@ cd "C:\Code Buddy\DSEPass"
 python -X utf8 tools/make_learn_data.py      # 生成（同時更新網站 HTML 的版本戳）
 python -X utf8 tools/learn_material_test.py  # 教材規則與生成契約（只寫暫存目錄）
 python -X utf8 tools/learn_check.py          # 0 錯 0 警
+python -X utf8 tools/ws04_check.py           # 坐標變換與原題覆蓋獨立核對
 python -X utf8 tools/learn_lang_check.py --site
 python -X utf8 tools/learn_figure_check.py   # 只有加／改過示意圖才需要（例：as02 讀圖題）
 

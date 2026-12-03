@@ -46,6 +46,21 @@
         "ws03"
       ],
       "learningMode": "guided"
+    },
+    {
+      "id": "coordinate-transformations",
+      "name": {
+        "zh": "坐標變換",
+        "en": "Coordinate transformations"
+      },
+      "description": {
+        "zh": "由平移、鏡軸等距及四分之一圈旋轉開始，逐步處理複合變換與逆向還原，再用距離、中點和斜率回答幾何問題。",
+        "en": "Start with translations, equal mirror distances and quarter-turns, then compose and reverse transformations and use distances, midpoints and slopes to justify geometric conclusions."
+      },
+      "topicIds": [
+        "ws04"
+      ],
+      "learningMode": "guided"
     }
   ],
   "grades": [

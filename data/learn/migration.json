@@ -13,11 +13,19 @@
     },
     {
       "worksheet": "WS03",
-      "status": "source-extracted"
+      "status": "published",
+      "course": "formulas-and-identities",
+      "questions": 128,
+      "conceptCards": 8
     },
     {
       "worksheet": "WS04",
-      "status": "source-extracted"
+      "status": "published",
+      "course": "coordinate-transformations",
+      "questions": 99,
+      "originalQuestions": 91,
+      "warmups": 8,
+      "conceptCards": 8
     },
     {
       "worksheet": "WS05",

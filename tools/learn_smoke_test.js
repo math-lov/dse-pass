@@ -233,6 +233,51 @@ answerCard(cex03Card, "D");
 ok(!/展開你選/.test(cex03Card.querySelector('[role="status"]').textContent) && /最後四個字/.test(cex03Card.querySelector('[role="status"]').textContent),
    "WS03 MC first miss gives formulas-and-identities diagnostic nudge instead of factorisation copy");
 const practice = boot("topic.html", "?" + practiceLink.split("?")[1]);
+const coordinateCourse = boot("topic.html", "?course=coordinate-transformations", formulaSeed);
+ok(coordinateCourse.$("body").dataset.learning === "guided" && coordinateCourse.$$("#factor-jump option").length === 8,
+   "WS04 opens as a guided course with all eight concepts");
+ok(coordinateCourse.$$(".factor-concept-body .factor-formula").length > 0 && coordinateCourse.$$(".fig svg").length > 0,
+   "coordinate concepts render both the rule and its diagram");
+coordinateCourse.$$(".recall-option")[CARDS.find(c => c.id === "ws04-c1").recall.answer].click();
+coordinateCourse.$(".recall-actions button").click();
+ok(coordinateCourse.store().study["coordinate-transformations"].recall["ws04-c1"] &&
+   coordinateCourse.store().study["simultaneous-equations"].recall["ws02-c1"],
+   "coordinate recall preserves earlier course progress");
+const coordinateDemo = boot("topic.html", "?course=coordinate-transformations&q=eph-ws04-b01");
+const givenSvg = coordinateDemo.$(".fig svg");
+ok(coordinateDemo.$$(".fig svg").length === 1 && !coordinateDemo.$(".steps .step") &&
+   givenSvg.querySelectorAll('circle[fill="#fff"]').length === 0,
+   "source figure shows given points before attempting, with no derived images");
+coordinateDemo.$$(".demo-try button").find(b => /開始看題解/.test(b.textContent)).click();
+ok(coordinateDemo.$$(".steps .step").length === 1 && coordinateDemo.$$(".steps .fig svg").length === 1,
+   "first transformation diagram appears only with its worked step");
+coordinateDemo.$$("button").find(b => /全部顯示/.test(b.textContent)).click();
+ok(coordinateDemo.$$(".fig svg").length === 4 && coordinateDemo.$(".fig svg") === givenSvg,
+   "complete example reveals two image diagrams and the comparison without duplicating the given figure");
+ok(coordinateDemo.$(".steps").textContent.includes("original length") &&
+   coordinateDemo.$(".steps").textContent.includes("image length"),
+   "length comparison works through both actual segments");
+coordinateDemo.$(".factor-reflection button").click();
+ok(coordinateDemo.$$(".fig svg").length === 1 && !coordinateDemo.$(".steps .step"),
+   "hiding the solution retains only the given figure");
+const coordinateMirror = boot("topic.html", "?course=coordinate-transformations&q=eph-ws04-key13");
+ok(coordinateMirror.$$(".fig svg").length === 1 && /y=7/.test(coordinateMirror.$(".fig-cap").textContent) &&
+   !coordinateMirror.$('.fig circle[fill="#fff"]'),
+   "mirror example supplies the mirror location without giving away the image");
+const coordinateMc = boot("topic.html", "?course=coordinate-transformations&q=eph-ws04-m19");
+const coordinateMcCard = coordinateMc.$('.card[data-qid="eph-ws04-m19"]');
+ok(!coordinateMcCard.querySelector(".fig"), "MC image diagrams stay hidden before answering");
+answerCard(coordinateMcCard, "A");
+ok(/撤銷最後一步/.test(coordinateMcCard.querySelector('[role="status"]').textContent),
+   "inverse MC gives an actionable reverse-order hint after the first miss");
+answerCard(coordinateMcCard, "D");
+ok(coordinateMc.store().mc["eph-ws04-m19"].correct && coordinateMcCard.querySelectorAll(".fig svg").length === 2,
+   "correcting an inverse MC saves success and reveals its two diagrams");
+const coordinateChecks = boot("topic.html", "?course=coordinate-transformations&q=eph-ws04-b23");
+coordinateChecks.$$(".lcheck").forEach((box, i) => pickLc(box, CHECKS["eph-ws04-b23"][i].answer));
+ok(coordinateChecks.store().lc["eph-ws04-b23|(a)"].correct &&
+   coordinateChecks.store().lc["eph-ws04-b23|(b)"].correct,
+   "both midpoint and perpendicularity checks save independently");
 ok(practice.$$("#topic-body .card[data-qid]").length === 3, "practice is freely accessible without completing concepts");
 const firstCourseMc = practice.$("#topic-body .card[data-qid]");
 const firstCourseQid = firstCourseMc.getAttribute("data-qid");
