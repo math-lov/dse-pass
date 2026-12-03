@@ -110,8 +110,8 @@ window.LEARN_TOPIC_WS06 = {
       "en": "Read a standard long-division layout: quotient above, divisor on the left, and remainder below."
      },
      "body": {
-      "zh": "以下把 $x^3-1$ 除以 $x-1$。先補上缺少的 $x^2$ 及 $x$ 項，再逐輪「相除、乘回、相減」。每輪求得的商項寫在上方，同次方各項上下對齊。",
-      "en": "Divide $x^3-1$ by $x-1$ below. Insert the missing $x^2$ and $x$ terms, then divide, multiply back and subtract at each round. Write each new quotient term above and align equal powers vertically."
+      "zh": "以下把 $x^3-1$ 除以 $x-1$。先補上缺少的 $x^2$ 及 $x$ 項，再逐輪「相除、乘回、相減」。商項寫在該輪被除最高次項的上方；被除式、乘回行與餘式的同次方項則上下對齊。",
+      "en": "Divide $x^3-1$ by $x-1$ below. Insert the missing $x^2$ and $x$ terms, then divide, multiply back and subtract. Place each quotient term above the leading dividend term used in that round. Align equal powers in the dividend, products and remainders."
      },
      "math": [],
      "warn": {
@@ -161,10 +161,10 @@ window.LEARN_TOPIC_WS06 = {
        "-1"
       ],
       "quotient": [
-       "",
        "x^{2}",
        "+x",
-       "+1"
+       "+1",
+       ""
       ],
       "rounds": [
        {
@@ -678,8 +678,8 @@ window.LEARN_TOPIC_WS06 = {
           "-2"
          ],
          "quotient": [
-          "",
           "2x^{2}",
+          "",
           "",
           ""
          ],
@@ -729,9 +729,9 @@ window.LEARN_TOPIC_WS06 = {
           "-2"
          ],
          "quotient": [
-          "",
           "2x^{2}",
           "-3x",
+          "",
           ""
          ],
          "rounds": [
@@ -795,10 +795,10 @@ window.LEARN_TOPIC_WS06 = {
           "-2"
          ],
          "quotient": [
-          "",
           "2x^{2}",
           "-3x",
-          "-1"
+          "-1",
+          ""
          ],
          "rounds": [
           {
@@ -957,8 +957,8 @@ window.LEARN_TOPIC_WS06 = {
           "-8"
          ],
          "quotient": [
-          "",
           "x^{2}",
+          "",
           "",
           ""
          ],
@@ -1008,9 +1008,9 @@ window.LEARN_TOPIC_WS06 = {
           "-8"
          ],
          "quotient": [
-          "",
           "x^{2}",
           "+7x",
+          "",
           ""
          ],
          "rounds": [
@@ -1074,10 +1074,10 @@ window.LEARN_TOPIC_WS06 = {
           "-8"
          ],
          "quotient": [
-          "",
           "x^{2}",
           "+7x",
-          "-7"
+          "-7",
+          ""
          ],
          "rounds": [
           {
@@ -2136,8 +2136,8 @@ window.LEARN_TOPIC_WS06 = {
           "-6"
          ],
          "quotient": [
-          "",
           "7x^{2}",
+          "",
           "",
           ""
          ],
@@ -2187,9 +2187,9 @@ window.LEARN_TOPIC_WS06 = {
           "-6"
          ],
          "quotient": [
-          "",
           "7x^{2}",
           "-x",
+          "",
           ""
          ],
          "rounds": [
@@ -2253,10 +2253,10 @@ window.LEARN_TOPIC_WS06 = {
           "-6"
          ],
          "quotient": [
-          "",
           "7x^{2}",
           "-x",
-          "+6"
+          "+6",
+          ""
          ],
          "rounds": [
           {
@@ -2415,8 +2415,8 @@ window.LEARN_TOPIC_WS06 = {
           "+7"
          ],
          "quotient": [
-          "",
           "x^{2}",
+          "",
           "",
           ""
          ],
@@ -2466,10 +2466,10 @@ window.LEARN_TOPIC_WS06 = {
           "+7"
          ],
          "quotient": [
-          "",
           "x^{2}",
           "",
-          "-2"
+          "-2",
+          ""
          ],
          "rounds": [
           {
@@ -2613,9 +2613,9 @@ window.LEARN_TOPIC_WS06 = {
           "-1"
          ],
          "quotient": [
-          "",
-          "",
           "4x",
+          "",
+          "",
           ""
          ],
          "rounds": [
@@ -2664,10 +2664,10 @@ window.LEARN_TOPIC_WS06 = {
           "-1"
          ],
          "quotient": [
-          "",
-          "",
           "4x",
-          "+8"
+          "+8",
+          "",
+          ""
          ],
          "rounds": [
           {
@@ -2813,9 +2813,9 @@ window.LEARN_TOPIC_WS06 = {
           "-20"
          ],
          "quotient": [
-          "",
-          "",
           "3x^{2}",
+          "",
+          "",
           "",
           ""
          ],
@@ -2869,10 +2869,10 @@ window.LEARN_TOPIC_WS06 = {
           "-20"
          ],
          "quotient": [
-          "",
-          "",
           "3x^{2}",
           "+x",
+          "",
+          "",
           ""
          ],
          "rounds": [
@@ -2942,11 +2942,11 @@ window.LEARN_TOPIC_WS06 = {
           "-20"
          ],
          "quotient": [
-          "",
-          "",
           "3x^{2}",
           "+x",
-          "-3"
+          "-3",
+          "",
+          ""
          ],
          "rounds": [
           {
@@ -7668,8 +7668,8 @@ window.LEARN_TOPIC_WS06 = {
           "-15"
          ],
          "quotient": [
-          "",
           "2x^{2}",
+          "",
           "",
           ""
          ],
@@ -7719,9 +7719,9 @@ window.LEARN_TOPIC_WS06 = {
           "-15"
          ],
          "quotient": [
-          "",
           "2x^{2}",
           "+7x",
+          "",
           ""
          ],
          "rounds": [
@@ -7785,10 +7785,10 @@ window.LEARN_TOPIC_WS06 = {
           "-15"
          ],
          "quotient": [
-          "",
           "2x^{2}",
           "+7x",
-          "+3"
+          "+3",
+          ""
          ],
          "rounds": [
           {
@@ -8041,9 +8041,9 @@ window.LEARN_TOPIC_WS06 = {
           "+5"
          ],
          "quotient": [
-          "",
-          "",
           "4x",
+          "",
+          "",
           ""
          ],
          "rounds": [
@@ -8092,10 +8092,10 @@ window.LEARN_TOPIC_WS06 = {
           "+5"
          ],
          "quotient": [
-          "",
-          "",
           "4x",
-          "-1"
+          "-1",
+          "",
+          ""
          ],
          "rounds": [
           {

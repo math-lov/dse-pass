@@ -316,12 +316,17 @@ def choices_correct(t,displayed):
 def check_division_tableau(division, dividend, divisor, require, label):
     powers=division['powers']
     require(powers==list(range(dividend.degree(),-1,-1)),label+': long-division power columns')
-    def columns(cells):
+    def columns(cells, quotient_offset=0):
         require(len(cells)==len(powers),label+': long-division column count')
         result=Poly()
-        for power,value in zip(powers,cells):
+        for column_power,value in zip(powers,cells):
             term=tex_value(value).polynomial if value else Poly()
-            require(term==Poly(term.coeff(power).constant)*Poly.variable('x')**power,label+': displayed term in its power column')
+            power=column_power-quotient_offset
+            if power<0:
+                require(not value,label+': no quotient term beyond the last division column')
+            else:
+                message=': quotient aligned with leading dividend terms' if quotient_offset else ': displayed term in its power column'
+                require(term==Poly(term.coeff(power).constant)*Poly.variable('x')**power,label+message)
             result=result+term
         return result
     require(tex_value(division['divisor'])==divisor,label+': displayed long-division divisor')
@@ -332,7 +337,7 @@ def check_division_tableau(division, dividend, divisor, require, label):
         product=columns(row['product']);result=columns(row['remainder'])
         require(tex_value(row['term'])==term and product==term*divisor and result==current-product,label+': displayed long-division subtraction')
         quotient=quotient+term;current=result
-    require(columns(division['quotient'])==quotient,label+': quotient above the division bracket')
+    require(columns(division['quotient'],divisor.degree())==quotient,label+': quotient above the division bracket')
     return quotient,current
 
 

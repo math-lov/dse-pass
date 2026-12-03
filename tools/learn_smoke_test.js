@@ -1051,6 +1051,10 @@ const conceptDivision = divisionConcept.$(".polynomial-division");
 ok(!!conceptDivision && !!conceptDivision.querySelector(".division-divisor .katex") &&
    !!conceptDivision.querySelector(".division-quotient .katex"),
    "long-division concept shows the actual bracket, divisor and quotient");
+const quotientPositions = conceptDivision ? Array.from(conceptDivision.querySelectorAll(".division-quotient .division-cell")) : [];
+ok(quotientPositions.length === 4 && quotientPositions.slice(0,3).every(cell => cell.querySelector(".katex")) &&
+   !quotientPositions[3].querySelector(".katex"),
+   "quotient x squared, plus x and plus one sit above x cubed, zero x squared and zero x");
 ok(!!conceptDivision && conceptDivision.querySelectorAll(".division-product").length === 3 &&
    conceptDivision.querySelectorAll(".division-remainder").length === 3,
    "long-division concept shows every multiply-back and subtraction round");
@@ -1074,6 +1078,10 @@ ok(polynomialDivision.$$(".division-table").length === 3 && polynomialDivision.$
   const table = demo.$(".division-table");
   ok(!!table && !!table.querySelector(".division-bracket") && !demo.$(".katex-error"),
      "actual long-division layout handles the non-monic or quadratic divisor in " + suffix);
+  const lastTable = demo.$$(".division-table").slice(-1)[0];
+  const occupied = Array.from(lastTable.querySelectorAll(".division-quotient .division-cell")).map(cell => !!cell.querySelector(".katex"));
+  const expected = {a09:[true,false,true,false],a10:[true,true,false,false],a11:[true,true,true,false,false]}[suffix];
+  ok(JSON.stringify(occupied) === JSON.stringify(expected), "quotient positions retain the divisor-degree shift and any missing term in " + suffix);
 });
 const polynomialDomain = boot("topic.html", "?course=polynomials&q=eph-ws06-key20");
 polynomialDomain.$(".demo-try button").click();

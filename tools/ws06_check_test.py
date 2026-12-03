@@ -27,10 +27,10 @@ class PolynomialAudit(unittest.TestCase):
         def edit(d):next(c for c in d['cards'] if c['id']=='ws06-c2').pop('division')
         self.assertTrue(any('ws06-c2: long-division concept' in e for e in self.change('concepts.json',edit)))
 
-    def test_rejects_quotient_in_wrong_power_column(self):
+    def test_rejects_quotient_aligned_by_its_own_power(self):
         def edit(d):
-            c=next(c for c in d['cards'] if c['id']=='ws06-c2');c['division']['quotient']=['x^2','','+x','+1']
-        self.assertTrue(any('ws06-c2: displayed term in its power column' in e for e in self.change('concepts.json',edit)))
+            c=next(c for c in d['cards'] if c['id']=='ws06-c2');c['division']['quotient']=['','x^2','+x','+1']
+        self.assertTrue(any('ws06-c2: quotient aligned with leading dividend terms' in e for e in self.change('concepts.json',edit)))
 
     def test_rejects_lost_original_domain_after_cancellation(self):
         def edit(d):d['models']['eph-ws06-key20']['tasks'][0]['excluded'].remove('4')

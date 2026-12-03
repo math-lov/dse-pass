@@ -1342,7 +1342,7 @@
     wrap.setAttribute("role", "region");
     wrap.setAttribute("aria-label", T({ zh: "多項式長除法直式，可橫向捲動", en: "Polynomial long division, horizontally scrollable" }));
     var table = el("table", "division-table");
-    table.appendChild(biNode({ zh: "商在上方，除式在左方；同次方各項上下對齊。", en: "Quotient above, divisor on the left; terms of equal powers align vertically." }, "caption", "sr-only"));
+    table.appendChild(biNode({ zh: "商項寫在該輪被除最高次項上方，除式在左方；被除式、乘回行與餘式按次方對齊。", en: "Quotient terms sit above the leading dividend terms used in each round; dividend, product and remainder terms align by power." }, "caption", "sr-only"));
     var body = el("tbody");
     function row(kind, cells, label, divisor, subtract) {
       var tr = el("tr", "division-" + kind);
