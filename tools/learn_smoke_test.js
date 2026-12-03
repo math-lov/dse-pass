@@ -278,6 +278,64 @@ coordinateChecks.$$(".lcheck").forEach((box, i) => pickLc(box, CHECKS["eph-ws04-
 ok(coordinateChecks.store().lc["eph-ws04-b23|(a)"].correct &&
    coordinateChecks.store().lc["eph-ws04-b23|(b)"].correct,
    "both midpoint and perpendicularity checks save independently");
+const quadraticSeed = JSON.stringify({ mc: {}, long: {}, cards: {}, study: {
+  "coordinate-transformations": { cards: {}, recall: { "ws04-c1": true } }
+} });
+const quadraticCourse = boot("topic.html", "?course=quadratic-equations", quadraticSeed);
+ok(quadraticCourse.$$("#factor-jump option").length === 8 && /一元二次方程/.test(quadraticCourse.$("#topic-name").textContent),
+   "WS05 opens as a guided course with eight quadratic concepts");
+quadraticCourse.$$(".recall-option")[1].click(); quadraticCourse.$(".recall-actions button").click();
+ok(quadraticCourse.store().study["quadratic-equations"].recall["ws05-c1"] &&
+   quadraticCourse.store().study["coordinate-transformations"].recall["ws04-c1"],
+   "quadratic recall is separate from coordinate progress");
+const quadraticNature = bootConcept("quadratic-equations", "ws05-c5");
+ok(quadraticNature.$$(".fig svg").length === 3 && !quadraticNature.$(".katex-error"),
+   "discriminant concept shows three root configurations with clean maths");
+const quadraticFormula = boot("topic.html", "?course=quadratic-equations&q=eph-ws05-a07");
+quadraticFormula.$(".demo-try button").click();
+quadraticFormula.$$("button").find(b => /全部顯示/.test(b.textContent)).click();
+ok(/65/.test(quadraticFormula.$(".steps").textContent) && !quadraticFormula.$(".katex-error"),
+   "formula example retains both exact radical branches");
+ok(!/0 marks|0 分/.test(quadraticFormula.$(".q-head").textContent),
+   "unmarked source examples stay unscored");
+const quadraticCancel = boot("topic.html", "?course=quadratic-equations&q=eph-ws05-a04");
+quadraticCancel.$(".demo-try button").click();
+quadraticCancel.$$("button").find(b => /下一步/.test(b.textContent)).click();
+ok(!!quadraticCancel.$(".step-think.pending"), "cancellation example pauses for an optional lost-root decision");
+quadraticCancel.$$(".think-opt")[1].click();
+ok(!!quadraticCancel.$(".think-hint"), "incorrect cancellation decision explains the omitted zero case");
+quadraticCancel.$(".think-skip").click();
+ok(quadraticCancel.$$(".steps .step").length === 2, "the optional decision can be skipped without blocking the worked example");
+const quadraticRectangle = boot("topic.html", "?course=quadratic-equations&q=eph-ws05-bpr01");
+ok(quadraticRectangle.$$(".fig svg").length === 1 && !/r=-3/.test(quadraticRectangle.$(".fig svg").outerHTML),
+   "rectangle diagram supplies original lengths without revealing the feasible root");
+const rectangleCheck = CHECKS["eph-ws05-bpr01"][0];
+const invalidLengthLetter = "ABCD"[rectangleCheck.options.indexOf("r=10")];
+pickLc(quadraticRectangle.$(".lcheck"), invalidLengthLetter);
+ok(!!quadraticRectangle.$(".lcheck .feedback.bad"), "negative-length candidate receives a retry");
+pickLc(quadraticRectangle.$(".lcheck"), rectangleCheck.answer);
+ok(quadraticRectangle.store().lc["eph-ws05-bpr01|"].correct, "correct feasible root saves after the retry");
+const quadraticLostRoot = boot("topic.html", "?course=quadratic-equations&q=eph-ws05-m07");
+const lostRootCard = quadraticLostRoot.$('.card[data-qid="eph-ws05-m07"]');
+answerCard(lostRootCard, "A");
+ok(/約去/.test(lostRootCard.querySelector('[role="status"]').textContent), "partial solution gets a lost-root hint");
+answerCard(lostRootCard, "C");
+ok(quadraticLostRoot.store().mc["eph-ws05-m07"].correct, "complete two-root MC answer is accepted");
+const quadraticArea = boot("topic.html", "?course=quadratic-equations&q=eph-ws05-m04");
+const areaCard = quadraticArea.$('.card[data-qid="eph-ws05-m04"]');
+ok(areaCard.querySelectorAll(".fig svg").length === 1 && !areaCard.querySelector(".fig-cap"),
+   "source polygon is visible before answering while its explanation stays hidden");
+answerCard(areaCard, "A");
+ok(areaCard.querySelectorAll(".fig svg").length === 1 && !!areaCard.querySelector(".fig-cap"),
+   "area answer reveals the decomposition caption without duplicating the diagram");
+const quadraticGreek = bootLang("topic.html", "?course=quadratic-equations&q=eph-ws05-m28", null, "both");
+["zh", "en", "both"].forEach(lang => quadraticGreek.ctx.window.LEARN_I18N.set(lang));
+const greekCard = quadraticGreek.$('.card[data-qid="eph-ws05-m28"]');
+ok(quadraticGreek.doc.body.dataset.lang === "both" && greekCard.querySelectorAll(".opt .katex").length === 4 &&
+   !greekCard.querySelector(".katex-error"), "language switching retains all four transcribed fraction options");
+greekCard.querySelector(".btn-ai").click();
+ok(/\\alpha/.test(quadraticGreek.$(".pm-preview").value) && /\\beta/.test(quadraticGreek.$(".pm-preview").value),
+   "WS05 AI prompt retains both Greek root conditions");
 ok(practice.$$("#topic-body .card[data-qid]").length === 3, "practice is freely accessible without completing concepts");
 const firstCourseMc = practice.$("#topic-body .card[data-qid]");
 const firstCourseQid = firstCourseMc.getAttribute("data-qid");

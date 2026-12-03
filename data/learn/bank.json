@@ -9610,6 +9610,1795 @@
         "C": "$1$",
         "D": "$25$"
       }
+    },
+    {
+      "id": "eph-ws05-key01",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E01",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "解方程 $7x^{2}-5x-2=0$。",
+        "en": "Solve $7x^{2}-5x-2=0$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-key02",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E02",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "解方程 $(x-1)^{2}=6$。",
+        "en": "Solve $(x-1)^{2}=6$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-key03",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E03",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "解方程 $x^{2}+3x-1=0$。",
+        "en": "Solve $x^{2}+3x-1=0$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-key04",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E04",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "解方程 $9x^{2}-6x+1=0$。",
+        "en": "Solve $9x^{2}-6x+1=0$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-key05",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E05",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "解方程 $x(2x+1)=x(x-2)$。",
+        "en": "Solve $x(2x+1)=x(x-2)$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-a01",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E06",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "解方程 $x^{2}-4x-5=0$。",
+        "en": "Solve $x^{2}-4x-5=0$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-a02",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E07",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "解方程 $(x-2)^{2}=7$。",
+        "en": "Solve $(x-2)^{2}=7$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-a03",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E08",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "解方程 $x^{2}+5x+3=0$。",
+        "en": "Solve $x^{2}+5x+3=0$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-a04",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E09",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "解方程 $x(x-8)=x$。",
+        "en": "Solve $x(x-8)=x$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-a05",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E10",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "解方程 $x^{2}+10x+25=0$。",
+        "en": "Solve $x^{2}+10x+25=0$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-a06",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E11",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "解方程 $6x^{2}-x-12=0$。",
+        "en": "Solve $6x^{2}-x-12=0$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-a07",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E12",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "解方程 $2x^{2}-x-7=1$。",
+        "en": "Solve $2x^{2}-x-7=1$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-a08",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E13",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "解方程 $4x^{2}+2=7x$。",
+        "en": "Solve $4x^{2}+2=7x$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-a09",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E14",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "解方程 $x(14-3x)=8$。",
+        "en": "Solve $x(14-3x)=8$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-a10",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E15",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "解方程 $4(x+3)^{2}=9$。",
+        "en": "Solve $4(x+3)^{2}=9$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-a11",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E16",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "解方程 $x(2x+3)=x(x-5)$。",
+        "en": "Solve $x(2x+3)=x(x-5)$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-a12",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E17",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "解方程 $(x+1)(x-2)=(x+1)(4-x)$。",
+        "en": "Solve $(x+1)(x-2)=(x+1)(4-x)$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-a13",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E18",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "若 $\\alpha$ 是方程 $3x^{2}-2x-4=0$ 的根，求下列各式的值。",
+        "en": "If $\\alpha$ is a root of the quadratic equation $3x^{2}-2x-4=0$, find the values of"
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "$6\\alpha^2-4\\alpha$",
+          "en": "$6\\alpha^2-4\\alpha$",
+          "text": "$6\\alpha^2-4\\alpha$",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "zh": "$-9\\alpha^2+6\\alpha$",
+          "en": "$-9\\alpha^2+6\\alpha$",
+          "text": "$-9\\alpha^2+6\\alpha$",
+          "marks": 0
+        }
+      ]
+    },
+    {
+      "id": "eph-ws05-a14",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E19",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "若 $\\beta$ 是方程 $-5x^{2}-4x+6=0$ 的根，求下列各式的值。",
+        "en": "If $\\beta$ is a root of the quadratic equation $-5x^{2}-4x+6=0$, find the values of"
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "$-15\\beta^2-12\\beta$",
+          "en": "$-15\\beta^2-12\\beta$",
+          "text": "$-15\\beta^2-12\\beta$",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "zh": "$20\\beta^2+16\\beta$",
+          "en": "$20\\beta^2+16\\beta$",
+          "text": "$20\\beta^2+16\\beta$",
+          "marks": 0
+        }
+      ]
+    },
+    {
+      "id": "eph-ws05-a15",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E20",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "求判別式，從而判斷方程 $4x^{2}-12x+9=0$ 的根的性質。",
+        "en": "Find the discriminant and hence determine the nature of the roots of $4x^{2}-12x+9=0$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-a16",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E21",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "求判別式，從而判斷方程 $3x^{2}-5x-7=0$ 的根的性質。",
+        "en": "Find the discriminant and hence determine the nature of the roots of $3x^{2}-5x-7=0$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-a17",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E22",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "求判別式，從而判斷方程 $-2x^{2}+6x=5$ 的根的性質。",
+        "en": "Find the discriminant and hence determine the nature of the roots of $-2x^{2}+6x=5$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-a18",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E23",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "求判別式，從而判斷方程 $(2x-3)(x+4)=1$ 的根的性質。",
+        "en": "Find the discriminant and hence determine the nature of the roots of $(2x-3)(x+4)=1$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short"
+    },
+    {
+      "id": "eph-ws05-a19",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E24",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "按每小題給定的根的條件，求 $k$ 的值。",
+        "en": "If each of the following quadratic equations has two equal real roots, find k."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "$x^{2}+4x+k=0$ 有兩相等實根。",
+          "en": "$x^{2}+4x+k=0$ has two equal real roots.",
+          "text": "$x^{2}+4x+k=0$ has two equal real roots.",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "zh": "$kx^{2}-30x+9=0$ 有兩相等實根。",
+          "en": "$kx^{2}-30x+9=0$ has two equal real roots.",
+          "text": "$kx^{2}-30x+9=0$ has two equal real roots.",
+          "marks": 0
+        }
+      ]
+    },
+    {
+      "id": "eph-ws05-a20",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E25",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "按每小題給定的根的條件，求 $k$ 的取值範圍。",
+        "en": "For each of the following quadratic equations, find the range of values of k."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "$x^{2}-6x+k=0$ 沒有實根。",
+          "en": "$x^{2}-6x+k=0$ has no real roots.",
+          "text": "$x^{2}-6x+k=0$ has no real roots.",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "zh": "$9x^{2}+3x-k=0$ 有兩不相等實根。",
+          "en": "$9x^{2}+3x-k=0$ has two unequal real roots.",
+          "text": "$9x^{2}+3x-k=0$ has two unequal real roots.",
+          "marks": 0
+        }
+      ]
+    },
+    {
+      "id": "eph-ws05-a21",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E26",
+      "source": "基礎練習",
+      "stem": {
+        "zh": "按每小題給定的根的條件，求 $k$ 的取值範圍。",
+        "en": "If each of the following quadratic equations has real roots, find the range of values of k."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "$x^{2}+8x-k=0$ 有實根。",
+          "en": "$x^{2}+8x-k=0$ has real roots.",
+          "text": "$x^{2}+8x-k=0$ has real roots.",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "zh": "$2x^{2}-4x+k=1$ 有實根。",
+          "en": "$2x^{2}-4x+k=1$ has real roots.",
+          "text": "$2x^{2}-4x+k=1$ has real roots.",
+          "marks": 0
+        }
+      ]
+    },
+    {
+      "id": "eph-ws05-key06",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E27",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "考慮方程 $4x^2-3x-5=0$。",
+        "en": "Consider the quadratic equation $4x^2-3x-5=0$."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(a)",
+          "zh": "證明方程有兩不相等實根。",
+          "en": "Show that the equation has two unequal real roots.",
+          "text": "Show that the equation has two unequal real roots.",
+          "marks": 0
+        },
+        {
+          "label": "(b)",
+          "zh": "若 $\\beta$ 是方程的根，求 $-8\\beta^2+6\\beta$。",
+          "en": "If $\\beta$ is a root, find $-8\\beta^2+6\\beta$.",
+          "text": "If $\\beta$ is a root, find $-8\\beta^2+6\\beta$.",
+          "marks": 0
+        }
+      ]
+    },
+    {
+      "id": "eph-ws05-key07",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E28",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "考慮方程 $3x^2-6x+k=0$，其中 $k$ 為常數。按各小題條件求 $k$ 的範圍。",
+        "en": "Consider the quadratic equation $3x^2-6x+k=0$, where k is a constant. Find the range of values of k in each case."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(i)",
+          "zh": "方程沒有實根。",
+          "en": "The equation has no real roots.",
+          "text": "The equation has no real roots.",
+          "marks": 0
+        },
+        {
+          "label": "(ii)",
+          "zh": "方程有實根。",
+          "en": "The equation has real roots.",
+          "text": "The equation has real roots.",
+          "marks": 0
+        }
+      ]
+    },
+    {
+      "id": "eph-ws05-key08",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-E29",
+      "source": "概念重點 · 基礎示範",
+      "stem": {
+        "zh": "設 $\\alpha,\\beta$ 是方程 $2x^2-6x+3=0$ 的兩根，求下列各式。",
+        "en": "Let $\\alpha,\\beta$ be the roots of $2x^2-6x+3=0$. Find the following."
+      },
+      "review": null,
+      "marks": 0,
+      "kind": "short",
+      "parts": [
+        {
+          "label": "(i)",
+          "zh": "$(\\alpha-1)(\\beta-1)$",
+          "en": "$(\\alpha-1)(\\beta-1)$",
+          "text": "$(\\alpha-1)(\\beta-1)$",
+          "marks": 0
+        },
+        {
+          "label": "(ii)",
+          "zh": "$\\alpha^2+\\beta^2$",
+          "en": "$\\alpha^2+\\beta^2$",
+          "text": "$\\alpha^2+\\beta^2$",
+          "marks": 0
+        }
+      ]
+    },
+    {
+      "id": "eph-ws05-bex01",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-E01",
+      "source": "典型例題 [HKDSE 2019 Paper 1 Q3]",
+      "stem": {
+        "zh": "長方形的兩邊及對角線長度依次為 $12$、$13 + r$、$7 - 2r$ 厘米。求 $r$。",
+        "en": "The length and the breadth of a rectangle are 12 cm and $(13 + r)$ cm respectively. If the length of a diagonal of the rectangle is $(7 - 2r)$ cm, find r."
+      },
+      "review": null,
+      "marks": 3,
+      "kind": "long"
+    },
+    {
+      "id": "eph-ws05-bpr01",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-E02",
+      "source": "配套練習",
+      "stem": {
+        "zh": "長方形的兩邊及對角線長度依次為 $10 + r$、$15 - 3r$、$25$ 厘米。求 $r$。",
+        "en": "The breadth and the length of a rectangle are $(10 + r)$ cm and $(15 - 3r)$ cm respectively. If the length of a diagonal of the rectangle is 25 cm, find r."
+      },
+      "review": null,
+      "marks": 3,
+      "kind": "long"
+    },
+    {
+      "id": "eph-ws05-b01",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-E03",
+      "source": "卷一練習 [HKDSE 2019 Paper 1 Q3]",
+      "stem": {
+        "zh": "長方形的兩邊及對角線長度依次為 $24$、$14 + k$、$18 - 2k$ 厘米。求 $k$。",
+        "en": "The length and the breadth of a rectangle are 24 cm and $(14 + k)$ cm respectively. If the length of a diagonal of the rectangle is $(18 - 2k)$ cm, find k."
+      },
+      "review": null,
+      "marks": 3,
+      "kind": "long"
+    },
+    {
+      "id": "eph-ws05-b02",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-E04",
+      "source": "卷一練習 [HKDSE 2019 Paper 1 Q3]",
+      "stem": {
+        "zh": "長方形的兩邊及對角線長度依次為 $26 + 2r$、$10 - 4r$、$34$ 厘米。求 $r$。",
+        "en": "The breadth and the length of a rectangle are $(26 + 2r)$ cm and $(10 - 4r)$ cm respectively. If the length of a diagonal of the rectangle is 34 cm, find r."
+      },
+      "review": null,
+      "marks": 3,
+      "kind": "long"
+    },
+    {
+      "id": "eph-ws05-b03",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-E05",
+      "source": "卷一練習 [HKCEE 2007 Paper 1 Q5]",
+      "stem": {
+        "zh": "方程 $x^{2} - 12x + k = 0$ 沒有實根，求 $k$ 的取值範圍。",
+        "en": "Let k be a constant. If the quadratic equation $x^{2} - 12x + k = 0$ has no real roots, find the range of values of k."
+      },
+      "review": null,
+      "marks": 4,
+      "kind": "long"
+    },
+    {
+      "id": "eph-ws05-b04",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-E06",
+      "source": "卷一練習 [HKCEE 2007 Paper 1 Q5]",
+      "stem": {
+        "zh": "方程 $15x^{2} + 6x - k = 0$ 沒有實根，求 $k$ 的取值範圍。",
+        "en": "Let k be a constant. If the quadratic equation $15x^{2} + 6x - k = 0$ has no real roots, find the range of values of k."
+      },
+      "review": null,
+      "marks": 4,
+      "kind": "long"
+    },
+    {
+      "id": "eph-ws05-b05",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-E07",
+      "source": "卷一練習 [HKDSE Practice Paper 1 Q17(b)(ii)]",
+      "stem": {
+        "zh": "方程 $x^{2} - 4x + 9 = r$ 有實根，求 $r$ 的取值範圍。",
+        "en": "Find the range of values of r such that the quadratic equation $x^{2} - 4x + 9 = r$ has real roots."
+      },
+      "review": null,
+      "marks": 2,
+      "kind": "long"
+    },
+    {
+      "id": "eph-ws05-b06",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-E08",
+      "source": "卷一練習 [HKDSE Practice Paper 1 Q17(b)(ii)]",
+      "stem": {
+        "zh": "方程 $-5x^{2} + 10x - 2 = a$ 有實根，求 $a$ 的取值範圍。",
+        "en": "Find the range of values of a such that the quadratic equation $-5x^{2} + 10x - 2 = a$ has real roots."
+      },
+      "review": null,
+      "marks": 2,
+      "kind": "long"
+    },
+    {
+      "id": "eph-ws05-bex02",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-E09",
+      "source": "典型例題 [HKDSE 2022 Paper 1 Q17(a)]",
+      "stem": {
+        "zh": "設 $\\alpha,\\beta$ 是 $x^{2} + cx - 10 = 0$ 的兩根，以 $c$ 表示 $\\alpha^2+\\beta^2$。",
+        "en": "Let c be a real constant. The roots of the equation $x^{2} + cx - 10 = 0$ are α and β. Express $\\alpha ^{2} + \\beta ^{2}$ in terms of c."
+      },
+      "review": null,
+      "marks": 3,
+      "kind": "long"
+    },
+    {
+      "id": "eph-ws05-bpr02",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-E10",
+      "source": "配套練習",
+      "stem": {
+        "zh": "設 $\\alpha,\\beta$ 是 $x^{2} - cx + 11 = 0$ 的兩根，以 $c$ 表示 $\\alpha^2+\\beta^2$。",
+        "en": "Let c be a real constant. The roots of the equation $x^{2} - cx + 11 = 0$ are α and β. Express $\\alpha ^{2} + \\beta ^{2}$ in terms of c."
+      },
+      "review": null,
+      "marks": 3,
+      "kind": "long"
+    },
+    {
+      "id": "eph-ws05-b07",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-E11",
+      "source": "卷一練習 [HKDSE 2022 Paper 1 Q17(a)]",
+      "stem": {
+        "zh": "設 $\\alpha,\\beta$ 是 $x^{2} + kx - 15 = 0$ 的兩根，以 $k$ 表示 $\\alpha^2+\\beta^2$。",
+        "en": "Let k be a real constant. The roots of the equation $x^{2} + kx - 15 = 0$ are α and β. Express $\\alpha ^{2} + \\beta ^{2}$ in terms of k."
+      },
+      "review": null,
+      "marks": 3,
+      "kind": "long"
+    },
+    {
+      "id": "eph-ws05-b08",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-E12",
+      "source": "卷一練習 [HKDSE 2022 Paper 1 Q17(a)]",
+      "stem": {
+        "zh": "設 $\\alpha,\\beta$ 是 $2x^{2} - bx + 8 = 0$ 的兩根，以 $b$ 表示 $\\alpha^2+\\beta^2$。",
+        "en": "Let b be a real constant. The roots of the equation $2x^{2} - bx + 8 = 0$ are α and β. Express $\\alpha ^{2} + \\beta ^{2}$ in terms of b."
+      },
+      "review": null,
+      "marks": 3,
+      "kind": "long"
+    },
+    {
+      "id": "eph-ws05-challenge01",
+      "type": "long",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 3,
+      "code": "LV3-E01",
+      "source": "挑戰題 [HKDSE 2023 Paper 1 Q16(a)]",
+      "stem": {
+        "zh": "方程 $x^2+rx+s=0$ 的兩根是 $2p$ 及 $3p$，其中 $r,s$ 是實常數。證明 $6r^2=25s$。",
+        "en": "Let r and s be real constants. If the roots of the equation $x^{2} + rx + s = 0$ are 2p and 3p, prove that $6r^{2} = 25s$."
+      },
+      "review": null,
+      "marks": 2,
+      "kind": "long"
+    },
+    {
+      "id": "eph-ws05-cex01",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-01",
+      "source": "典型例題 · 選擇題 [HKDSE Sample Paper 2 Q6]",
+      "stem": {
+        "zh": "設 $a$ 為常數。解方程 $(x+a)(x-a-2)=(x+a)$。",
+        "en": "Let a be a constant. Solve the equation $(x + a)(x - a - 2) = (x + a)$."
+      },
+      "review": null,
+      "options": {
+        "A": "$x = a + 2$",
+        "B": "$x = a + 3$",
+        "C": "$x = -a\\ \\text{or}\\ x = a + 2$",
+        "D": "$x = -a\\ \\text{or}\\ x = a + 3$"
+      }
+    },
+    {
+      "id": "eph-ws05-cpr01",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-02",
+      "source": "配套練習 · 選擇題",
+      "stem": {
+        "zh": "設 $k$ 為常數。解方程 $(x-k)(x-2k+1)=(x-k)$。",
+        "en": "Let k be a constant. Solve the equation $(x - k)(x - 2k + 1) = (x - k)$."
+      },
+      "review": null,
+      "options": {
+        "A": "$x = 2k$",
+        "B": "$x = 2k - 1$",
+        "C": "$x = k\\ \\text{or}\\ x = 2k$",
+        "D": "$x = k\\ \\text{or}\\ x = 2k - 1$"
+      }
+    },
+    {
+      "id": "eph-ws05-m05",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-01",
+      "source": "卷二選擇題 [HKCEE 2006 Paper 2 Q8]",
+      "stem": {
+        "zh": "解方程 $4x^2=24x$。",
+        "en": "Solve $4x^{2} = 24x$."
+      },
+      "review": null,
+      "options": {
+        "A": "$x = 4$",
+        "B": "$x = 6$",
+        "C": "$x = 0\\ \\text{or}\\ x = 4$",
+        "D": "$x = 0\\ \\text{or}\\ x = 6$"
+      }
+    },
+    {
+      "id": "eph-ws05-m06",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-02",
+      "source": "卷二選擇題 [HKCEE 2006 Paper 2 Q8]",
+      "stem": {
+        "zh": "解方程 $7x^2=14x$。",
+        "en": "Solve $7x^{2} = 14x$."
+      },
+      "review": null,
+      "options": {
+        "A": "$x = 2$",
+        "B": "$x = 7$",
+        "C": "$x = 0\\ \\text{or}\\ x = 2$",
+        "D": "$x = 0\\ \\text{or}\\ x = 7$"
+      }
+    },
+    {
+      "id": "eph-ws05-m07",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-03",
+      "source": "卷二選擇題 [HKCEE 2004 Paper 2 Q7]",
+      "stem": {
+        "zh": "解方程 $x(x+5)=x$。",
+        "en": "Solve $x(x + 5) = x$."
+      },
+      "review": null,
+      "options": {
+        "A": "$x = -4$",
+        "B": "$x = -6$",
+        "C": "$x = 0\\ \\text{or}\\ x = -4$",
+        "D": "$x = 0\\ \\text{or}\\ x = -6$"
+      }
+    },
+    {
+      "id": "eph-ws05-m08",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-04",
+      "source": "卷二選擇題 [HKCEE 2004 Paper 2 Q7]",
+      "stem": {
+        "zh": "解方程 $x(x-2)=6x$。",
+        "en": "Solve $x(x - 2) = 6x$."
+      },
+      "review": null,
+      "options": {
+        "A": "$x = 4$",
+        "B": "$x = 8$",
+        "C": "$x = 0\\ \\text{or}\\ x = 4$",
+        "D": "$x = 0\\ \\text{or}\\ x = 8$"
+      }
+    },
+    {
+      "id": "eph-ws05-m09",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-03",
+      "source": "卷二選擇題 [HKDSE 2013 Paper 2 Q6]",
+      "stem": {
+        "zh": "設 $k$ 為常數。解方程 $(x+k)^2=9k^2$。",
+        "en": "Let k be a constant. Solve the equation $(x + k)^{2} = 9k^{2}$."
+      },
+      "review": null,
+      "options": {
+        "A": "$x = 2k$",
+        "B": "$x = 8k$",
+        "C": "$x = -4k\\ \\text{or}\\ x = 2k$",
+        "D": "$x = -10k\\ \\text{or}\\ x = 8k$"
+      }
+    },
+    {
+      "id": "eph-ws05-m10",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-04",
+      "source": "卷二選擇題 [HKDSE 2013 Paper 2 Q6]",
+      "stem": {
+        "zh": "設 $a$ 為常數。解方程 $(x-5a)^2=4a^2$。",
+        "en": "Let a be a constant. Solve the equation $(x - 5a)^{2} = 4a^{2}$."
+      },
+      "review": null,
+      "options": {
+        "A": "$x = 9a$",
+        "B": "$x = 7a$",
+        "C": "$x = a\\ \\text{or}\\ x = 9a$",
+        "D": "$x = 3a\\ \\text{or}\\ x = 7a$"
+      }
+    },
+    {
+      "id": "eph-ws05-m11",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-05",
+      "source": "卷二選擇題 [HKDSE Sample Paper 2 Q6]",
+      "stem": {
+        "zh": "設 $b$ 為常數。解方程 $(x-b)(x-b-8)=(x-b)$。",
+        "en": "Let b be a constant. Solve the equation $(x - b)(x - b - 8) = (x - b)$."
+      },
+      "review": null,
+      "options": {
+        "A": "$x = b + 8$",
+        "B": "$x = b + 9$",
+        "C": "$x = b\\ \\text{or}\\ x = b + 8$",
+        "D": "$x = b\\ \\text{or}\\ x = b + 9$"
+      }
+    },
+    {
+      "id": "eph-ws05-m12",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-06",
+      "source": "卷二選擇題 [HKDSE Sample Paper 2 Q6]",
+      "stem": {
+        "zh": "設 $c$ 為常數。解方程 $(x+3c)(x-c+1)=(x+3c)$。",
+        "en": "Let c be a constant. Solve the equation $(x + 3c)(x - c + 1) = (x + 3c)$."
+      },
+      "review": null,
+      "options": {
+        "A": "$x = c$",
+        "B": "$x = c - 1$",
+        "C": "$x = -3c\\ \\text{or}\\ x = c$",
+        "D": "$x = -3c\\ \\text{or}\\ x = c - 1$"
+      }
+    },
+    {
+      "id": "eph-ws05-m13",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-07",
+      "source": "卷二選擇題 [HKDSE 2022 Paper 2 Q4]",
+      "stem": {
+        "zh": "設 $t$ 為常數。解方程 $(x-2t)(x-3t)=(6t-x)(x-3t)$。",
+        "en": "Let t be a constant. Solve the equation $(x - 2t)(x - 3t) = (6t - x)(x - 3t)$."
+      },
+      "review": null,
+      "options": {
+        "A": "$x = 3t$",
+        "B": "$x = 6t$",
+        "C": "$x = 2t\\ \\text{or}\\ x = 6t$",
+        "D": "$x = 3t\\ \\text{or}\\ x = 4t$"
+      }
+    },
+    {
+      "id": "eph-ws05-m14",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-08",
+      "source": "卷二選擇題 [HKDSE 2022 Paper 2 Q4]",
+      "stem": {
+        "zh": "設 $h$ 為常數。解方程 $(x+6h)(x+4h)=(8h-x)(x+4h)$。",
+        "en": "Let h be a constant. Solve the equation $(x + 6h)(x + 4h) = (8h - x)(x + 4h)$."
+      },
+      "review": null,
+      "options": {
+        "A": "$x = 8h$",
+        "B": "$x = -4h$",
+        "C": "$x = -4h\\ \\text{or}\\ x = h$",
+        "D": "$x = -6h\\ \\text{or}\\ x = 8h$"
+      }
+    },
+    {
+      "id": "eph-ws05-m15",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-09",
+      "source": "卷二選擇題 [HKDSE 2015 Paper 2 Q7]",
+      "stem": {
+        "zh": "若 $\\alpha$ 是 $x^{2} - 4x - 2 = 0$ 的根，求 $3 + 8\\alpha  - 2\\alpha ^{2}$ 的值。",
+        "en": "If α is a root of the equation $x^{2} - 4x - 2 = 0$, then $3 + 8\\alpha  - 2\\alpha ^{2}$ ="
+      },
+      "review": null,
+      "options": {
+        "A": "$-3$",
+        "B": "$-1$",
+        "C": "$7$",
+        "D": "$9$"
+      }
+    },
+    {
+      "id": "eph-ws05-m16",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-10",
+      "source": "卷二選擇題 [HKDSE 2015 Paper 2 Q7]",
+      "stem": {
+        "zh": "若 $\\beta$ 是 $3x^{2} - 5x - 7 = 0$ 的根，求 $4 + 10\\beta  - 6\\beta ^{2}$ 的值。",
+        "en": "If β is a root of the equation $3x^{2} - 5x - 7 = 0$, then $4 + 10\\beta  - 6\\beta ^{2}$ ="
+      },
+      "review": null,
+      "options": {
+        "A": "$-10$",
+        "B": "$-3$",
+        "C": "$11$",
+        "D": "$18$"
+      }
+    },
+    {
+      "id": "eph-ws05-m17",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-11",
+      "source": "卷二選擇題 [HKDSE Practice Paper 2 Q6, HKCEE 2009 Paper 2 Q8]",
+      "stem": {
+        "zh": "方程 $x^{2} - mx + 6m = 0$ 有兩相等實根，求 $m$ 的值。",
+        "en": "Let m be a constant. If the quadratic equation $x^{2} - mx + 6m = 0$ has equal roots, then m ="
+      },
+      "review": null,
+      "options": {
+        "A": "$6$",
+        "B": "$24$",
+        "C": "$0\\ \\text{or}\\ 6$",
+        "D": "$0\\ \\text{or}\\ 24$"
+      }
+    },
+    {
+      "id": "eph-ws05-m18",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-12",
+      "source": "卷二選擇題 [HKDSE Practice Paper 2 Q6, HKCEE 2009 Paper 2 Q8]",
+      "stem": {
+        "zh": "方程 $8x^{2} + 4kx - k = 0$ 有兩相等實根，求 $k$ 的值。",
+        "en": "Let k be a constant. If the quadratic equation $8x^{2} + 4kx - k = 0$ has equal roots, then k ="
+      },
+      "review": null,
+      "options": {
+        "A": "$-2$",
+        "B": "$2$",
+        "C": "$-2\\ \\text{or}\\ 0$",
+        "D": "$0\\ \\text{or}\\ 2$"
+      }
+    },
+    {
+      "id": "eph-ws05-m19",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-13",
+      "source": "卷二選擇題 [HKDSE 2016 Paper 2 Q8, HKCEE 2005 P2 Q8]",
+      "stem": {
+        "zh": "方程 $kx^{2} + 8x - (8 + k) = 0$ 有兩相等實根，求 $k$ 的值。",
+        "en": "If the quadratic equation $kx^{2} + 8x - (8 + k) = 0$ has equal roots, then k ="
+      },
+      "review": null,
+      "options": {
+        "A": "$-8$",
+        "B": "$-4$",
+        "C": "$4$",
+        "D": "$8$"
+      }
+    },
+    {
+      "id": "eph-ws05-m20",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-14",
+      "source": "卷二選擇題 [HKDSE 2016 Paper 2 Q8, HKCEE 2005 P2 Q8]",
+      "stem": {
+        "zh": "方程 $3x^{2} - kx + k + 9 = 0$ 有兩相等實根，求 $k$ 的值。",
+        "en": "If k is a constant such that the quadratic equation $3x^{2} - kx + k + 9 = 0$ has equal roots, then k ="
+      },
+      "review": null,
+      "options": {
+        "A": "$-3$",
+        "B": "$12$",
+        "C": "$-6\\ \\text{or}\\ 18$",
+        "D": "$-12\\ \\text{or}\\ 9$"
+      }
+    },
+    {
+      "id": "eph-ws05-m21",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-15",
+      "source": "卷二選擇題 [HKDSE Sample Paper 2 Q7, HKCEE 2010 Paper 2 Q10]",
+      "stem": {
+        "zh": "方程 $x^{2} - 2x = 9 + p$ 沒有實根，求 $p$ 的取值範圍。",
+        "en": "Find the range of values of p such that the quadratic equation $x^{2} - 2x = 9 + p$ has no real roots."
+      },
+      "review": null,
+      "options": {
+        "A": "$p > -10$",
+        "B": "$p < -10$",
+        "C": "$p > -8$",
+        "D": "$p < -8$"
+      }
+    },
+    {
+      "id": "eph-ws05-m22",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-16",
+      "source": "卷二選擇題 [HKDSE Sample Paper 2 Q7, HKCEE 2010 Paper 2 Q10]",
+      "stem": {
+        "zh": "方程 $x^{2} - 4x + k = 1$ 沒有實根，求 $k$ 的取值範圍。",
+        "en": "Find the range of values of k such that the quadratic equation $x^{2} - 4x + k = 1$ has no real roots."
+      },
+      "review": null,
+      "options": {
+        "A": "$k > 4$",
+        "B": "$k < 4$",
+        "C": "$k > 5$",
+        "D": "$k < 5$"
+      }
+    },
+    {
+      "id": "eph-ws05-m23",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-17",
+      "source": "卷二選擇題 [HKCEE 2006 Paper 2 Q9]",
+      "stem": {
+        "zh": "方程 $x^{2} + 8x - m = 7$ 有兩相異實根，求 $m$ 的取值範圍。",
+        "en": "Find the range of values of m such that the quadratic equation $x^{2} + 8x - m = 7$ has two distinct real roots."
+      },
+      "review": null,
+      "options": {
+        "A": "$m > -23$",
+        "B": "$m \\ge  -23$",
+        "C": "$m > -16$",
+        "D": "$m \\ge  -16$"
+      }
+    },
+    {
+      "id": "eph-ws05-m24",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-18",
+      "source": "卷二選擇題 [HKCEE 2006 Paper 2 Q9]",
+      "stem": {
+        "zh": "方程 $x^{2} - 6x + h = -2$ 有兩相異實根，求 $h$ 的取值範圍。",
+        "en": "Find the range of values of h such that the quadratic equation $x^{2} - 6x + h = -2$ has two distinct real roots."
+      },
+      "review": null,
+      "options": {
+        "A": "$h > 7$",
+        "B": "$h < 7$",
+        "C": "$h > 9$",
+        "D": "$h < 9$"
+      }
+    },
+    {
+      "id": "eph-ws05-m25",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-19",
+      "source": "卷二選擇題 [HKDSE 2014 Paper 2 Q4]",
+      "stem": {
+        "zh": "方程 $x^{2} + cx + c = -3$ 有兩相等實根，求 $c$ 的值。",
+        "en": "Let c be a constant. If the quadratic equation $x^{2} + cx + c = -3$ has equal roots, then c ="
+      },
+      "review": null,
+      "options": {
+        "A": "$-6\\ \\text{or}\\ 2$",
+        "B": "$-2\\ \\text{or}\\ 6$",
+        "C": "$0\\ \\text{or}\\ -4$",
+        "D": "$0\\ \\text{or}\\ 4$"
+      }
+    },
+    {
+      "id": "eph-ws05-m26",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-20",
+      "source": "卷二選擇題 [HKDSE 2014 Paper 2 Q4]",
+      "stem": {
+        "zh": "方程 $3x^{2} + kx - k = -24$ 有兩相等實根，求 $k$ 的值。",
+        "en": "Let k be a constant. If the quadratic equation $3x^{2} + kx - k = -24$ has equal roots, then k ="
+      },
+      "review": null,
+      "options": {
+        "A": "$-24\\ \\text{or}\\ 12$",
+        "B": "$-12\\ \\text{or}\\ 24$",
+        "C": "$-12\\ \\text{or}\\ 8$",
+        "D": "$-8\\ \\text{or}\\ 12$"
+      }
+    },
+    {
+      "id": "eph-ws05-cex02",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-21",
+      "source": "典型例題 · 選擇題 [HKDSE 2018 Paper 2 Q36]",
+      "stem": {
+        "zh": "已知兩個不同的數滿足 $3m^{2} - 7m = 3n^{2} - 7n = 12$，求 $(m - 3)(n - 3)$。",
+        "en": "If m ≠ n and $3m^{2} - 7m = 3n^{2} - 7n = 12$, then $(m - 3)(n - 3)$ ="
+      },
+      "review": null,
+      "options": {
+        "A": "$-2$",
+        "B": "$6$",
+        "C": "$12$",
+        "D": "$20$"
+      }
+    },
+    {
+      "id": "eph-ws05-cpr02",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-22",
+      "source": "配套練習 · 選擇題",
+      "stem": {
+        "zh": "已知兩個不同的數滿足 $5a^{2} - 8a = 5b^{2} - 8b = 10$，求 $(a + 5)(b + 5)$。",
+        "en": "If a ≠ b and $5a^{2} - 8a = 5b^{2} - 8b = 10$, then $(a + 5)(b + 5)$ ="
+      },
+      "review": null,
+      "options": {
+        "A": "$15$",
+        "B": "$19$",
+        "C": "$31$",
+        "D": "$35$"
+      }
+    },
+    {
+      "id": "eph-ws05-m27",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-23",
+      "source": "卷二選擇題 [HKDSE 2013 Paper 2 Q35]",
+      "stem": {
+        "zh": "已知兩個不同的數滿足 $9\\alpha=\\alpha^2-7,\\quad9\\beta=\\beta^2-7$，求 $\\alpha  + \\beta$。",
+        "en": "If α ≠ β and $9\\alpha=\\alpha^2-7,\\quad9\\beta=\\beta^2-7$, then $\\alpha  + \\beta$ ="
+      },
+      "review": null,
+      "options": {
+        "A": "$7$",
+        "B": "$-7$",
+        "C": "$9$",
+        "D": "$-9$"
+      }
+    },
+    {
+      "id": "eph-ws05-m28",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-24",
+      "source": "卷二選擇題 [HKDSE 2013 Paper 2 Q35]",
+      "stem": {
+        "zh": "已知兩個不同的數滿足 $6\\alpha=5-2\\alpha^2,\\quad6\\beta=5-2\\beta^2$，求 $\\alpha \\beta$。",
+        "en": "If α ≠ β and $6\\alpha=5-2\\alpha^2,\\quad6\\beta=5-2\\beta^2$, then $\\alpha \\beta$ ="
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{5}{2}$",
+        "B": "$-\\frac{5}{2}$",
+        "C": "$3$",
+        "D": "$-3$"
+      }
+    },
+    {
+      "id": "eph-ws05-m29",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-25",
+      "source": "卷二選擇題 [HKDSE 2018 Paper 2 Q36, HKCEE 2004 Paper 2 Q42]",
+      "stem": {
+        "zh": "已知兩個不同的數滿足 $a^2=12-3a,\\quad b^2=12-3b$，求 $(a - 1)(b - 1)$。",
+        "en": "If a ≠ b and $a^2=12-3a,\\quad b^2=12-3b$, then $(a - 1)(b - 1)$ ="
+      },
+      "review": null,
+      "options": {
+        "A": "$-14$",
+        "B": "$-8$",
+        "C": "$10$",
+        "D": "$16$"
+      }
+    },
+    {
+      "id": "eph-ws05-m30",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-26",
+      "source": "卷二選擇題 [HKDSE 2018 Paper 2 Q36, HKCEE 2004 Paper 2 Q42]",
+      "stem": {
+        "zh": "已知兩個不同的數滿足 $4m^{2} - 15m = 4n^{2} - 15n = 10$，求 $(m - 6)(n - 6)$。",
+        "en": "If m ≠ n and $4m^{2} - 15m = 4n^{2} - 15n = 10$, then $(m - 6)(n - 6)$ ="
+      },
+      "review": null,
+      "options": {
+        "A": "$11$",
+        "B": "$16$",
+        "C": "$56$",
+        "D": "$61$"
+      }
+    },
+    {
+      "id": "eph-ws05-m31",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-27",
+      "source": "卷二選擇題 [HKCEE 2001 Paper 2 Q39]",
+      "stem": {
+        "zh": "已知兩個不同的數滿足 $a^2+2a-9=0,\\quad b^2+2b-9=0$，求 $a^{2} + b^{2}$。",
+        "en": "If a, b are distinct real numbers and $a^2+2a-9=0,\\quad b^2+2b-9=0$, find $a^{2} + b^{2}$."
+      },
+      "review": null,
+      "options": {
+        "A": "$-14$",
+        "B": "$4$",
+        "C": "$22$",
+        "D": "$81$"
+      }
+    },
+    {
+      "id": "eph-ws05-m32",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-28",
+      "source": "卷二選擇題 [Modified from HKCEE 2001 Paper 2 Q39]",
+      "stem": {
+        "zh": "已知兩個不同的數滿足 $m^{2} - 8m = n^{2} - 8n = 5$，求 $m^{2} + n^{2}$。",
+        "en": "If m ≠ n and $m^{2} - 8m = n^{2} - 8n = 5$, then $m^{2} + n^{2}$ ="
+      },
+      "review": null,
+      "options": {
+        "A": "$25$",
+        "B": "$54$",
+        "C": "$64$",
+        "D": "$74$"
+      }
+    },
+    {
+      "id": "eph-ws05-m33",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-29",
+      "source": "卷二選擇題 [HKDSE 2015 Paper 2 Q34]",
+      "stem": {
+        "zh": "方程 $x^2+qx+6=0$ 的兩根為 $\\alpha,\\beta$，求 $\\alpha^2+\\beta^2$。",
+        "en": "Let q be a constant. If the roots of the quadratic equation $x^{2} + qx + 6 = 0$ are α and β, then $\\alpha ^{2} + \\beta ^{2}$ ="
+      },
+      "review": null,
+      "options": {
+        "A": "$q^{2}$",
+        "B": "$q^{2} - 12$",
+        "C": "$q^{2} + 12$",
+        "D": "$q^{2} + 24$"
+      }
+    },
+    {
+      "id": "eph-ws05-m01",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-30",
+      "source": "卷二選擇題 [HKCEE 2010 Paper 2 Q7, HKCEE 2007 Paper 2 Q4]",
+      "stem": {
+        "zh": "設 $x$ 為兩個連續整數中較小的一個。另一整數是 $x+1$，兩個平方的和比兩倍乘積多一。以下哪條方程符合題意？",
+        "en": "Let x be the smaller one of two consecutive integers. If the sum of the squares of the two integers is more than two times the product of the two integers by 1, then"
+      },
+      "review": null,
+      "options": {
+        "A": "$x^{2} + (x + 1)^{2} = 2x(x + 1) - 1$",
+        "B": "$x^{2} + (x + 1)^{2} = 2x(x + 1) + 1$",
+        "C": "$2(x^{2}+(x+1)^{2}) = x(x + 1) - 1$",
+        "D": "$2(x^{2}+(x+1)^{2}) = x(x + 1) + 1$"
+      }
+    },
+    {
+      "id": "eph-ws05-m02",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-31",
+      "source": "卷二選擇題 [HKCEE 2010 Paper 2 Q7, HKCEE 2007 Paper 2 Q4]",
+      "stem": {
+        "zh": "設 $x$ 為兩個連續偶數中較大的一個。另一偶數是 $x-2$，兩個平方的和比三倍乘積少四。以下哪條方程符合題意？",
+        "en": "Let x be the larger one of two consecutive even numbers. If the sum of the squares of the two even numbers is less than three times the product of the two even numbers by 4, then"
+      },
+      "review": null,
+      "options": {
+        "A": "$x^{2} + (x - 1)^{2} =3x(x - 1) + 4$",
+        "B": "$x^{2} + (x - 1)^{2} =3x(x - 1) - 4$",
+        "C": "$x^{2} + (x - 2)^{2} =3x(x - 2) + 4$",
+        "D": "$x^{2} + (x - 2)^{2} =3x(x - 2) - 4$"
+      }
+    },
+    {
+      "id": "eph-ws05-m03",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-32",
+      "source": "卷二選擇題 [HKCEE 2005 Paper 2 Q5]",
+      "stem": {
+        "zh": "梯形平行邊長為 $x$ 及 $6$ 厘米，高為 $x$ 厘米，面積為 $80$ 平方厘米。以下哪條方程符合題意？",
+        "en": "In the figure, the area of the trapezium is 80 $\\text{cm}^{2}$. Which of the following equations can be used to find x?"
+      },
+      "review": null,
+      "options": {
+        "A": "$x(x + 6) = 80$",
+        "B": "$x(x + 6) = 160$",
+        "C": "$x^{2} - x(x - 6) = 80$",
+        "D": "$x^{2} - x(x - 6) = 160$"
+      },
+      "figBefore": true
+    },
+    {
+      "id": "eph-ws05-m04",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "LV2-33",
+      "source": "卷二選擇題 [HKCEE 2005 Paper 2 Q5]",
+      "stem": {
+        "zh": "圖中多邊形可看作 $4x$ 乘 $2x$ 的長方形，右上角切去三角形；頂邊為 $8$ 厘米，右邊為 $x$ 厘米。面積為 $900$ 平方厘米。以下哪條方程符合題意？",
+        "en": "In the figure, the area of the polygon is 900 $\\text{cm}^{2}$. Which of the following equations can be used to find x?"
+      },
+      "review": null,
+      "options": {
+        "A": "$8x^{2} - x(2x - 4) = 900$",
+        "B": "$8x^{2} - x(4x - 8) = 900$",
+        "C": "$4x^{2} + x(4x + 8) = 900$",
+        "D": "$4x^{2} + x(4x + 8) = 1800$"
+      },
+      "figBefore": true
+    },
+    {
+      "id": "eph-ws05-w01",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-05",
+      "source": "熱身練習（自編）",
+      "stem": {
+        "zh": "解方程 $x(x-3)=0$。",
+        "en": "Solve $x(x-3)=0$."
+      },
+      "review": null,
+      "options": {
+        "A": "$x=3$",
+        "B": "$x=0\\ \\text{or}\\ x=3$",
+        "C": "$x=0$",
+        "D": "$x=-3$"
+      }
+    },
+    {
+      "id": "eph-ws05-w02",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-06",
+      "source": "熱身練習（自編）",
+      "stem": {
+        "zh": "解方程 $(x+2)^2=9$。",
+        "en": "Solve $(x+2)^2=9$."
+      },
+      "review": null,
+      "options": {
+        "A": "$x=1$",
+        "B": "$x=-5$",
+        "C": "$x=1\\ \\text{or}\\ x=-5$",
+        "D": "$x=5\\ \\text{or}\\ x=-1$"
+      }
+    },
+    {
+      "id": "eph-ws05-w03",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-07",
+      "source": "熱身練習（自編）",
+      "stem": {
+        "zh": "解方程 $2x^2-8=0$。",
+        "en": "Solve $2x^2-8=0$."
+      },
+      "review": null,
+      "options": {
+        "A": "$x=2$",
+        "B": "$x=-2$",
+        "C": "$x=4\\ \\text{or}\\ x=-4$",
+        "D": "$x=2\\ \\text{or}\\ x=-2$"
+      }
+    },
+    {
+      "id": "eph-ws05-w04",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-08",
+      "source": "熱身練習（自編）",
+      "stem": {
+        "zh": "解方程 $(x-1)^2=0$。",
+        "en": "Solve $(x-1)^2=0$."
+      },
+      "review": null,
+      "options": {
+        "A": "$x=1$",
+        "B": "$x=-1$",
+        "C": "$x=0$",
+        "D": "$x=2$"
+      }
+    },
+    {
+      "id": "eph-ws05-w05",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-09",
+      "source": "熱身練習（自編）",
+      "stem": {
+        "zh": "方程 $x^2-2x+1=0$ 的判別式是多少？",
+        "en": "Find the discriminant of $x^2-2x+1=0$."
+      },
+      "review": null,
+      "options": {
+        "A": "$-4$",
+        "B": "$0$",
+        "C": "$4$",
+        "D": "$8$"
+      }
+    },
+    {
+      "id": "eph-ws05-w06",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-10",
+      "source": "熱身練習（自編）",
+      "stem": {
+        "zh": "若 $\\alpha$ 是 $x^2-3x-4=0$ 的根，求 $\\alpha^2-3\\alpha$。",
+        "en": "If $\\alpha$ is a root of $x^2-3x-4=0$, find $\\alpha^2-3\\alpha$."
+      },
+      "review": null,
+      "options": {
+        "A": "$-4$",
+        "B": "$0$",
+        "C": "$3$",
+        "D": "$4$"
+      }
+    },
+    {
+      "id": "eph-ws05-w07",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-11",
+      "source": "熱身練習（自編）",
+      "stem": {
+        "zh": "方程 $x^2-5x+6=0$ 的兩根為 $\\alpha,\\beta$，求根之和。",
+        "en": "The roots of $x^2-5x+6=0$ are $\\alpha,\\beta$. Find their sum."
+      },
+      "review": null,
+      "options": {
+        "A": "$-5$",
+        "B": "$5$",
+        "C": "$6$",
+        "D": "$-6$"
+      }
+    },
+    {
+      "id": "eph-ws05-w08",
+      "type": "mc",
+      "topic": "ws05",
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "LV1-12",
+      "source": "熱身練習（自編）",
+      "stem": {
+        "zh": "方程 $2x^2-7x+3=0$ 的兩根為 $\\alpha,\\beta$，求根之積。",
+        "en": "The roots of $2x^2-7x+3=0$ are $\\alpha,\\beta$. Find their product."
+      },
+      "review": null,
+      "options": {
+        "A": "$\\frac{7}{2}$",
+        "B": "$-\\frac{3}{2}$",
+        "C": "$\\frac{3}{2}$",
+        "D": "$3$"
+      }
     }
   ]
 }

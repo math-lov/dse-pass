@@ -108,12 +108,19 @@ SYM_MAP = {
 }
 
 
-def _sym_char(code: int) -> str:
+def _sym_char(code: int, font: str = "") -> str:
     """w:sym 字元碼 → Unicode。
 
-    注意：這類字元碼是「字型內碼」，低 byte 常等於 ASCII（例如 0xF062 = 斜體 b、
-    0xF061 = 斜體 a），所以先查對照表，再用 ASCII 區間兜底。
+    字型內碼必須連字型解讀：Symbol 的 a/b 是 α/β，Wingdings 的 t 是箭頭。
+    不可把根 α/β 抽成拉丁係數 a/b，或把 Symbol 的 τ 誤當箭頭。
     """
+    if font.lower() == "symbol":
+        letters = "abgdezhqiklmnxoprstufcywABGDEZHQIKLMNXOPRSTUFCYW"
+        greek = "αβγδεζηθικλμνξοπρστυφχψωΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ"
+        symbol_code = code - 0xF000 if 0xF000 <= code <= 0xF0FF else code
+        ch = chr(symbol_code)
+        if ch in letters:
+            return greek[letters.index(ch)]
     if code in SYM_MAP:
         return SYM_MAP[code]
     if 0xF020 <= code <= 0xF07E:
@@ -149,7 +156,7 @@ def _run_text(run: ET.Element, rels: dict[str, str], media: list[str]) -> str:
             ch = child.get(W + "char")
             if ch:
                 try:
-                    out.append(_sym_char(int(ch, 16)))
+                    out.append(_sym_char(int(ch, 16), child.get(W + "font", "")))
                 except ValueError:
                     pass
         elif tag in (W + "drawing", W + "pict", W + "object"):
@@ -475,9 +482,14 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--out", default=RAW_DIR, help="輸出目錄（預設 data/learn/raw）")
     ap.add_argument("--no-media", action="store_true",
                     help="不要複製 word/media/*（預設會複製到 <out>/media/<CODE>/）")
+    ap.add_argument("--series", choices=("DSEPass", "DSEL5"),
+                    help="同一工作紙有不同系列時，明確選擇來源，避免互相覆寫")
     args = ap.parse_args(argv)
 
     files = discover()
+    if args.series:
+        files = [entry for entry in files
+                 if os.path.basename(entry[1]).lower().startswith("eph_" + args.series.lower() + "_")]
     if args.list:
         for code, path, is_sol in files:
             print("%-6s %-8s %s" % (code, "sol" if is_sol else "q", os.path.basename(path)))
@@ -493,6 +505,15 @@ def main(argv: list[str] | None = None) -> int:
         want = {c.strip().upper() for c in args.files.split(",") if c.strip()}
     elif args.stage:
         want = {c.upper() for c in STAGES[args.stage]}
+
+    selected = [entry for entry in files if want is None or entry[0].upper() in want]
+    seen = {}
+    for code, path, is_sol in selected:
+        key = (code, is_sol)
+        if key in seen:
+            ap.error("%s 的同一版本有多個來源（%s、%s）；請用 --series 指定系列"
+                     % (code, os.path.basename(seen[key]), os.path.basename(path)))
+        seen[key] = path
 
     os.makedirs(args.out, exist_ok=True)
     index: list[dict] = []

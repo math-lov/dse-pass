@@ -1302,6 +1302,202 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ws05",
+      "stage": 1,
+      "unit": 1,
+      "subtopic": "quadratic-equations",
+      "source": "EPH DSE Pass · Worksheet 5",
+      "name": {
+        "zh": "一元二次方程",
+        "en": "Quadratic equations in one unknown"
+      },
+      "intro": {
+        "zh": "由零因式法、平方開根及求根公式開始，學會以判別式判斷根的性質，再用根之和與積處理參數及文字應用。",
+        "en": "Start with zero products, square roots and the quadratic formula, then use discriminants, root sums and products to handle parameters and word problems."
+      },
+      "cmdHints": [
+        {
+          "zh": "解二次方程：整理成零，求全部可能的根，再代回原式。",
+          "en": "Solve the quadratic equation"
+        },
+        {
+          "zh": "兩相等實根：用判別式等於零；二次項係數仍須不等於零。",
+          "en": "two equal real roots"
+        },
+        {
+          "zh": "兩相異實根：用判別式嚴格大於零，不包括重根。",
+          "en": "two distinct real roots"
+        },
+        {
+          "zh": "沒有實根：判別式小於零，最後檢查不等號方向。",
+          "en": "has no real roots"
+        },
+        {
+          "zh": "某數是根：把該數代入原方程便成立，可整塊代入。",
+          "en": "is a root of"
+        },
+        {
+          "zh": "以指定字母表示：消去中間的根，只留下題目要求的字母。",
+          "en": "express ... in terms of ..."
+        }
+      ],
+      "lessons": [
+        {
+          "id": "ws05-1",
+          "title": {
+            "zh": "解方程與幾何列式",
+            "en": "Solving equations and geometry models"
+          },
+          "conceptCards": [
+            "ws05-c1",
+            "ws05-c2",
+            "ws05-c3",
+            "ws05-c4",
+            "ws05-c8"
+          ],
+          "longQuestionIds": [
+            "eph-ws05-key01",
+            "eph-ws05-key02",
+            "eph-ws05-key03",
+            "eph-ws05-key04",
+            "eph-ws05-key05",
+            "eph-ws05-a01",
+            "eph-ws05-a02",
+            "eph-ws05-a03",
+            "eph-ws05-a04",
+            "eph-ws05-a05",
+            "eph-ws05-a06",
+            "eph-ws05-a07",
+            "eph-ws05-a08",
+            "eph-ws05-a09",
+            "eph-ws05-a10",
+            "eph-ws05-a11",
+            "eph-ws05-a12",
+            "eph-ws05-bex01",
+            "eph-ws05-bpr01",
+            "eph-ws05-b01",
+            "eph-ws05-b02"
+          ],
+          "mcPages": [
+            [
+              "eph-ws05-cex01",
+              "eph-ws05-cpr01",
+              "eph-ws05-m01"
+            ],
+            [
+              "eph-ws05-w01",
+              "eph-ws05-m02",
+              "eph-ws05-w02"
+            ],
+            [
+              "eph-ws05-m03",
+              "eph-ws05-w03",
+              "eph-ws05-m04"
+            ],
+            [
+              "eph-ws05-w04",
+              "eph-ws05-m05",
+              "eph-ws05-m06"
+            ],
+            [
+              "eph-ws05-m07",
+              "eph-ws05-m08",
+              "eph-ws05-m09"
+            ],
+            [
+              "eph-ws05-m10",
+              "eph-ws05-m11",
+              "eph-ws05-m12"
+            ],
+            [
+              "eph-ws05-m13",
+              "eph-ws05-m14"
+            ]
+          ]
+        },
+        {
+          "id": "ws05-2",
+          "title": {
+            "zh": "判別式、代入與根的關係",
+            "en": "Discriminants, substitution and root relationships"
+          },
+          "conceptCards": [
+            "ws05-c5",
+            "ws05-c6",
+            "ws05-c7"
+          ],
+          "longQuestionIds": [
+            "eph-ws05-key06",
+            "eph-ws05-key07",
+            "eph-ws05-key08",
+            "eph-ws05-a13",
+            "eph-ws05-a14",
+            "eph-ws05-a15",
+            "eph-ws05-a16",
+            "eph-ws05-a17",
+            "eph-ws05-a18",
+            "eph-ws05-a19",
+            "eph-ws05-a20",
+            "eph-ws05-a21",
+            "eph-ws05-bex02",
+            "eph-ws05-bpr02",
+            "eph-ws05-b03",
+            "eph-ws05-b04",
+            "eph-ws05-b05",
+            "eph-ws05-b06",
+            "eph-ws05-b07",
+            "eph-ws05-b08",
+            "eph-ws05-challenge01"
+          ],
+          "mcPages": [
+            [
+              "eph-ws05-cex02",
+              "eph-ws05-cpr02",
+              "eph-ws05-w05"
+            ],
+            [
+              "eph-ws05-w06",
+              "eph-ws05-w07",
+              "eph-ws05-w08"
+            ],
+            [
+              "eph-ws05-m15",
+              "eph-ws05-m16",
+              "eph-ws05-m17"
+            ],
+            [
+              "eph-ws05-m18",
+              "eph-ws05-m19",
+              "eph-ws05-m20"
+            ],
+            [
+              "eph-ws05-m21",
+              "eph-ws05-m22",
+              "eph-ws05-m23"
+            ],
+            [
+              "eph-ws05-m24",
+              "eph-ws05-m25",
+              "eph-ws05-m26"
+            ],
+            [
+              "eph-ws05-m27",
+              "eph-ws05-m28",
+              "eph-ws05-m29"
+            ],
+            [
+              "eph-ws05-m30",
+              "eph-ws05-m31"
+            ],
+            [
+              "eph-ws05-m32",
+              "eph-ws05-m33"
+            ]
+          ]
+        }
+      ]
     }
   ],
   "assessments": []

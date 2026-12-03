@@ -61,6 +61,21 @@
         "ws04"
       ],
       "learningMode": "guided"
+    },
+    {
+      "id": "quadratic-equations",
+      "name": {
+        "zh": "一元二次方程",
+        "en": "Quadratic equations"
+      },
+      "description": {
+        "zh": "由零因式法、平方開根及求根公式開始，學會以判別式判斷根的性質，再用根之和與積處理參數及文字應用。",
+        "en": "Start with zero products, square roots and the quadratic formula, then use discriminants, root sums and products to handle parameters and word problems."
+      },
+      "topicIds": [
+        "ws05"
+      ],
+      "learningMode": "guided"
     }
   ],
   "grades": [

@@ -280,6 +280,30 @@ window.LEARN_INDEX = {
     "ws04-1",
     "ws04-2"
    ]
+  },
+  {
+   "id": "ws05",
+   "stage": 1,
+   "unit": 1,
+   "name": {
+    "zh": "一元二次方程",
+    "en": "Quadratic equations in one unknown"
+   },
+   "intro": {
+    "zh": "由零因式法、平方開根及求根公式開始，學會以判別式判斷根的性質，再用根之和與積處理參數及文字應用。",
+    "en": "Start with zero products, square roots and the quadratic formula, then use discriminants, root sums and products to handle parameters and word problems."
+   },
+   "source": "EPH DSE Pass · Worksheet 5",
+   "stats": {
+    "mc": 45,
+    "long": 42,
+    "cards": 8,
+    "pages": 16
+   },
+   "lessonIds": [
+    "ws05-1",
+    "ws05-2"
+   ]
   }
  ],
  "assessments": [],
@@ -344,6 +368,21 @@ window.LEARN_INDEX = {
     },
     "topicIds": [
      "ws04"
+    ],
+    "learningMode": "guided"
+   },
+   {
+    "id": "quadratic-equations",
+    "name": {
+     "zh": "一元二次方程",
+     "en": "Quadratic equations"
+    },
+    "description": {
+     "zh": "由零因式法、平方開根及求根公式開始，學會以判別式判斷根的性質，再用根之和與積處理參數及文字應用。",
+     "en": "Start with zero products, square roots and the quadratic formula, then use discriminants, root sums and products to handle parameters and word problems."
+    },
+    "topicIds": [
+     "ws05"
     ],
     "learningMode": "guided"
    }
@@ -462,13 +501,13 @@ window.LEARN_INDEX = {
    }
   }
  },
- "generatedAt": "2026-12-03T00:10:45Z",
+ "generatedAt": "2026-12-03T03:40:28Z",
  "counts": {
-  "topics": 10,
+  "topics": 11,
   "held": 0,
-  "mc": 212,
-  "long": 219,
-  "cards": 53,
+  "mc": 257,
+  "long": 261,
+  "cards": 61,
   "blocked": 0
  }
 };

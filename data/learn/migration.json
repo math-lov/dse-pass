@@ -29,7 +29,13 @@
     },
     {
       "worksheet": "WS05",
-      "status": "source-extracted"
+      "status": "published",
+      "course": "quadratic-equations",
+      "questions": 87,
+      "originalQuestions": 79,
+      "warmups": 8,
+      "conceptCards": 8,
+      "series": "DSEPass"
     },
     {
       "worksheet": "WS06",

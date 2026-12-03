@@ -1,0 +1,1760 @@
+{
+  "worksheet": "WS05",
+  "series": "DSEPass",
+  "sourceFiles": [
+    {
+      "name": "EPH_DSEPass_WS05_e.docx",
+      "sha256": "463ac55b1313e1f4681b154f57dbbac06d18d0978bd314dbae03cd429fb0a525"
+    },
+    {
+      "name": "EPH_DSEPass_WS05_e_sol.docx",
+      "sha256": "1df8e88043ace4dabbfcf74e4a2672f71a6cf3971f19b6d51f967a114d55e2d6"
+    }
+  ],
+  "originalInventory": {
+    "keyPointExamples": 8,
+    "sectionA": 21,
+    "paper1Examples": 2,
+    "paper1Practices": 2,
+    "sectionB": 8,
+    "challenge": 1,
+    "paper2Examples": 2,
+    "paper2Practices": 2,
+    "sectionC": 33
+  },
+  "longQuestions": 42,
+  "mcQuestions": 45,
+  "warmups": 8,
+  "cards": 8,
+  "normalizations": [
+    "DSEPass source explicitly selected; DSEL5 is a separate worksheet and is excluded.",
+    "Symbol-font Greek letters preserved as alpha/beta; they are not Latin coefficient names.",
+    "Embedded formula images transcribed to LaTeX; punctuation and superscript whitespace normalized.",
+    "Shared instructions on grouped basic questions expanded into standalone stems.",
+    "Unmarked key-point and Section A questions remain unscored."
+  ],
+  "imageTranscriptions": {
+    "image39.wmf": "2(x^{2}+(x+1)^{2})",
+    "image40.wmf": "9\\alpha=\\alpha^2-7,\\quad9\\beta=\\beta^2-7",
+    "image41.wmf": "6\\alpha=5-2\\alpha^2,\\quad6\\beta=5-2\\beta^2",
+    "image42.wmf": "\\frac{5}{2}",
+    "image43.wmf": "-\\frac{5}{2}",
+    "image44.wmf": "a^2=12-3a,\\quad b^2=12-3b",
+    "image45.wmf": "a^2+2a-9=0,\\quad b^2+2b-9=0"
+  },
+  "models": {
+    "eph-ws05-key01": {
+      "kind": "solve",
+      "coefficients": [
+        7,
+        -5,
+        -2
+      ],
+      "roots": [
+        [
+          "-2/7",
+          "0",
+          0
+        ],
+        [
+          "1",
+          "0",
+          0
+        ]
+      ],
+      "result": "x=-\\frac{2}{7}\\ \\text{or}\\ x=1",
+      "originalEquation": "7x^{2}-5x-2=0",
+      "source": "key01",
+      "answerTex": null
+    },
+    "eph-ws05-key02": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        -2,
+        -5
+      ],
+      "roots": [
+        [
+          "1",
+          "1",
+          6
+        ],
+        [
+          "1",
+          "-1",
+          6
+        ]
+      ],
+      "result": "x=1\\pm\\sqrt{6}",
+      "originalEquation": "(x-1)^{2}=6",
+      "source": "key02",
+      "answerTex": null
+    },
+    "eph-ws05-key03": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        3,
+        -1
+      ],
+      "roots": [
+        [
+          "-3/2",
+          "1/2",
+          13
+        ],
+        [
+          "-3/2",
+          "-1/2",
+          13
+        ]
+      ],
+      "result": "x=\\frac{-3\\pm\\sqrt{13}}{2}",
+      "originalEquation": "x^{2}+3x-1=0",
+      "source": "key03",
+      "answerTex": null
+    },
+    "eph-ws05-key04": {
+      "kind": "solve",
+      "coefficients": [
+        9,
+        -6,
+        1
+      ],
+      "roots": [
+        [
+          "1/3",
+          "0",
+          0
+        ],
+        [
+          "1/3",
+          "0",
+          0
+        ]
+      ],
+      "result": "x=\\frac{1}{3}",
+      "originalEquation": "9x^{2}-6x+1=0",
+      "source": "key04",
+      "answerTex": null
+    },
+    "eph-ws05-key05": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        3,
+        0
+      ],
+      "roots": [
+        [
+          "0",
+          "0",
+          0
+        ],
+        [
+          "-3",
+          "0",
+          0
+        ]
+      ],
+      "result": "x=0\\ \\text{or}\\ x=-3",
+      "originalEquation": "x(2x+1)=x(x-2)",
+      "source": "key05",
+      "answerTex": null
+    },
+    "eph-ws05-a01": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        -4,
+        -5
+      ],
+      "roots": [
+        [
+          "-1",
+          "0",
+          0
+        ],
+        [
+          "5",
+          "0",
+          0
+        ]
+      ],
+      "result": "x=-1\\ \\text{or}\\ x=5",
+      "originalEquation": "x^{2}-4x-5=0",
+      "source": "a01",
+      "answerTex": null
+    },
+    "eph-ws05-a02": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        -4,
+        -3
+      ],
+      "roots": [
+        [
+          "2",
+          "1",
+          7
+        ],
+        [
+          "2",
+          "-1",
+          7
+        ]
+      ],
+      "result": "x=2\\pm\\sqrt{7}",
+      "originalEquation": "(x-2)^{2}=7",
+      "source": "a02",
+      "answerTex": null
+    },
+    "eph-ws05-a03": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        5,
+        3
+      ],
+      "roots": [
+        [
+          "-5/2",
+          "1/2",
+          13
+        ],
+        [
+          "-5/2",
+          "-1/2",
+          13
+        ]
+      ],
+      "result": "x=\\frac{-5\\pm\\sqrt{13}}{2}",
+      "originalEquation": "x^{2}+5x+3=0",
+      "source": "a03",
+      "answerTex": null
+    },
+    "eph-ws05-a04": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        -9,
+        0
+      ],
+      "roots": [
+        [
+          "0",
+          "0",
+          0
+        ],
+        [
+          "9",
+          "0",
+          0
+        ]
+      ],
+      "result": "x=0\\ \\text{or}\\ x=9",
+      "originalEquation": "x(x-8)=x",
+      "source": "a04",
+      "answerTex": null
+    },
+    "eph-ws05-a05": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        10,
+        25
+      ],
+      "roots": [
+        [
+          "-5",
+          "0",
+          0
+        ],
+        [
+          "-5",
+          "0",
+          0
+        ]
+      ],
+      "result": "x=-5",
+      "originalEquation": "x^{2}+10x+25=0",
+      "source": "a05",
+      "answerTex": null
+    },
+    "eph-ws05-a06": {
+      "kind": "solve",
+      "coefficients": [
+        6,
+        -1,
+        -12
+      ],
+      "roots": [
+        [
+          "-4/3",
+          "0",
+          0
+        ],
+        [
+          "3/2",
+          "0",
+          0
+        ]
+      ],
+      "result": "x=-\\frac{4}{3}\\ \\text{or}\\ x=\\frac{3}{2}",
+      "originalEquation": "6x^{2}-x-12=0",
+      "source": "a06",
+      "answerTex": null
+    },
+    "eph-ws05-a07": {
+      "kind": "solve",
+      "coefficients": [
+        2,
+        -1,
+        -8
+      ],
+      "roots": [
+        [
+          "1/4",
+          "1/4",
+          65
+        ],
+        [
+          "1/4",
+          "-1/4",
+          65
+        ]
+      ],
+      "result": "x=\\frac{1\\pm\\sqrt{65}}{4}",
+      "originalEquation": "2x^{2}-x-7=1",
+      "source": "a07",
+      "answerTex": null
+    },
+    "eph-ws05-a08": {
+      "kind": "solve",
+      "coefficients": [
+        4,
+        -7,
+        2
+      ],
+      "roots": [
+        [
+          "7/8",
+          "1/8",
+          17
+        ],
+        [
+          "7/8",
+          "-1/8",
+          17
+        ]
+      ],
+      "result": "x=\\frac{7\\pm\\sqrt{17}}{8}",
+      "originalEquation": "4x^{2}+2=7x",
+      "source": "a08",
+      "answerTex": null
+    },
+    "eph-ws05-a09": {
+      "kind": "solve",
+      "coefficients": [
+        3,
+        -14,
+        8
+      ],
+      "roots": [
+        [
+          "2/3",
+          "0",
+          0
+        ],
+        [
+          "4",
+          "0",
+          0
+        ]
+      ],
+      "result": "x=\\frac{2}{3}\\ \\text{or}\\ x=4",
+      "originalEquation": "x(14-3x)=8",
+      "source": "a09",
+      "answerTex": null
+    },
+    "eph-ws05-a10": {
+      "kind": "solve",
+      "coefficients": [
+        4,
+        24,
+        27
+      ],
+      "roots": [
+        [
+          "-9/2",
+          "0",
+          0
+        ],
+        [
+          "-3/2",
+          "0",
+          0
+        ]
+      ],
+      "result": "x=-\\frac{9}{2}\\ \\text{or}\\ x=-\\frac{3}{2}",
+      "originalEquation": "4(x+3)^{2}=9",
+      "source": "a10",
+      "answerTex": null
+    },
+    "eph-ws05-a11": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        8,
+        0
+      ],
+      "roots": [
+        [
+          "0",
+          "0",
+          0
+        ],
+        [
+          "-8",
+          "0",
+          0
+        ]
+      ],
+      "result": "x=0\\ \\text{or}\\ x=-8",
+      "originalEquation": "x(2x+3)=x(x-5)",
+      "source": "a11",
+      "answerTex": null
+    },
+    "eph-ws05-a12": {
+      "kind": "solve",
+      "coefficients": [
+        2,
+        -4,
+        -6
+      ],
+      "roots": [
+        [
+          "-1",
+          "0",
+          0
+        ],
+        [
+          "3",
+          "0",
+          0
+        ]
+      ],
+      "result": "x=-1\\ \\text{or}\\ x=3",
+      "originalEquation": "(x+1)(x-2)=(x+1)(4-x)",
+      "source": "a12",
+      "answerTex": null
+    },
+    "eph-ws05-a13": {
+      "kind": "multi",
+      "parts": [
+        {
+          "kind": "rootValue",
+          "coefficients": [
+            3,
+            -2,
+            -4
+          ],
+          "target": [
+            6,
+            -4,
+            0
+          ],
+          "value": 8,
+          "root": "α",
+          "result": "8"
+        },
+        {
+          "kind": "rootValue",
+          "coefficients": [
+            3,
+            -2,
+            -4
+          ],
+          "target": [
+            -9,
+            6,
+            0
+          ],
+          "value": -12,
+          "root": "α",
+          "result": "-12"
+        }
+      ],
+      "source": "a13",
+      "answerTex": null
+    },
+    "eph-ws05-a14": {
+      "kind": "multi",
+      "parts": [
+        {
+          "kind": "rootValue",
+          "coefficients": [
+            -5,
+            -4,
+            6
+          ],
+          "target": [
+            -15,
+            -12,
+            0
+          ],
+          "value": -18,
+          "root": "β",
+          "result": "-18"
+        },
+        {
+          "kind": "rootValue",
+          "coefficients": [
+            -5,
+            -4,
+            6
+          ],
+          "target": [
+            20,
+            16,
+            0
+          ],
+          "value": 24,
+          "root": "β",
+          "result": "24"
+        }
+      ],
+      "source": "a14",
+      "answerTex": null
+    },
+    "eph-ws05-a15": {
+      "kind": "nature",
+      "coefficients": [
+        4,
+        -12,
+        9
+      ],
+      "discriminant": 0,
+      "result": "\\Delta=0,\\ \\text{two equal real roots}",
+      "source": "a15",
+      "answerTex": null
+    },
+    "eph-ws05-a16": {
+      "kind": "nature",
+      "coefficients": [
+        3,
+        -5,
+        -7
+      ],
+      "discriminant": 109,
+      "result": "\\Delta=109,\\ \\text{two distinct real roots}",
+      "source": "a16",
+      "answerTex": null
+    },
+    "eph-ws05-a17": {
+      "kind": "nature",
+      "coefficients": [
+        -2,
+        6,
+        -5
+      ],
+      "discriminant": -4,
+      "result": "\\Delta=-4,\\ \\text{no real roots}",
+      "source": "a17",
+      "answerTex": null
+    },
+    "eph-ws05-a18": {
+      "kind": "nature",
+      "coefficients": [
+        2,
+        5,
+        -13
+      ],
+      "discriminant": 129,
+      "result": "\\Delta=129,\\ \\text{two distinct real roots}",
+      "source": "a18",
+      "answerTex": null
+    },
+    "eph-ws05-a19": {
+      "kind": "multi",
+      "parts": [
+        {
+          "kind": "condition",
+          "coefficients": [
+            1,
+            4,
+            "k"
+          ],
+          "variable": "k",
+          "op": "eq",
+          "result": "k=4",
+          "domain": {
+            "set": [
+              4
+            ]
+          }
+        },
+        {
+          "kind": "condition",
+          "coefficients": [
+            "k",
+            -30,
+            9
+          ],
+          "variable": "k",
+          "op": "eq",
+          "result": "k=25",
+          "domain": {
+            "set": [
+              25
+            ]
+          }
+        }
+      ],
+      "source": "a19",
+      "answerTex": null
+    },
+    "eph-ws05-a20": {
+      "kind": "multi",
+      "parts": [
+        {
+          "kind": "condition",
+          "coefficients": [
+            1,
+            -6,
+            "k"
+          ],
+          "variable": "k",
+          "op": "lt",
+          "result": "k>9",
+          "domain": {
+            "side": "gt",
+            "bound": "9"
+          }
+        },
+        {
+          "kind": "condition",
+          "coefficients": [
+            9,
+            3,
+            "-k"
+          ],
+          "variable": "k",
+          "op": "gt",
+          "result": "k>-\\frac{1}{4}",
+          "domain": {
+            "side": "gt",
+            "bound": "-1/4"
+          }
+        }
+      ],
+      "source": "a20",
+      "answerTex": null
+    },
+    "eph-ws05-a21": {
+      "kind": "multi",
+      "parts": [
+        {
+          "kind": "condition",
+          "coefficients": [
+            1,
+            8,
+            "-k"
+          ],
+          "variable": "k",
+          "op": "ge",
+          "result": "k\\ge-16",
+          "domain": {
+            "side": "ge",
+            "bound": "-16"
+          }
+        },
+        {
+          "kind": "condition",
+          "coefficients": [
+            2,
+            -4,
+            "k-1"
+          ],
+          "variable": "k",
+          "op": "ge",
+          "result": "k\\le3",
+          "domain": {
+            "side": "le",
+            "bound": "3"
+          }
+        }
+      ],
+      "source": "a21",
+      "answerTex": null
+    },
+    "eph-ws05-key06": {
+      "kind": "multi",
+      "parts": [
+        {
+          "kind": "nature",
+          "coefficients": [
+            4,
+            -3,
+            -5
+          ],
+          "discriminant": 89,
+          "result": "\\Delta=89,\\ \\text{two distinct real roots}"
+        },
+        {
+          "kind": "rootValue",
+          "coefficients": [
+            4,
+            -3,
+            -5
+          ],
+          "target": [
+            -8,
+            6,
+            0
+          ],
+          "value": -10,
+          "root": "β",
+          "result": "-10"
+        }
+      ],
+      "source": "key06",
+      "answerTex": null
+    },
+    "eph-ws05-key07": {
+      "kind": "multi",
+      "parts": [
+        {
+          "kind": "condition",
+          "coefficients": [
+            3,
+            -6,
+            "k"
+          ],
+          "variable": "k",
+          "op": "lt",
+          "result": "k>3",
+          "domain": {
+            "side": "gt",
+            "bound": "3"
+          }
+        },
+        {
+          "kind": "condition",
+          "coefficients": [
+            3,
+            -6,
+            "k"
+          ],
+          "variable": "k",
+          "op": "ge",
+          "result": "k\\le3",
+          "domain": {
+            "side": "le",
+            "bound": "3"
+          }
+        }
+      ],
+      "source": "key07",
+      "answerTex": null
+    },
+    "eph-ws05-key08": {
+      "kind": "multi",
+      "parts": [
+        {
+          "kind": "vieta",
+          "coefficients": [
+            2,
+            -6,
+            3
+          ],
+          "target": "P-S+1",
+          "value": "-1/2",
+          "result": "-\\frac{1}{2}"
+        },
+        {
+          "kind": "vieta",
+          "coefficients": [
+            2,
+            -6,
+            3
+          ],
+          "target": "S*S-2*P",
+          "value": "6",
+          "result": "6"
+        }
+      ],
+      "source": "key08",
+      "answerTex": null
+    },
+    "eph-ws05-bex01": {
+      "kind": "geometry",
+      "variable": "r",
+      "dimensions": [
+        [
+          12,
+          0
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          7,
+          -2
+        ]
+      ],
+      "coefficients": [
+        3,
+        -54,
+        -264
+      ],
+      "roots": [
+        "-4",
+        "22"
+      ],
+      "valid": [
+        "-4"
+      ],
+      "result": "r=-4",
+      "originalEquation": "12^2+(13+r)^2=(7-2r)^2",
+      "source": "bex01",
+      "answerTex": null
+    },
+    "eph-ws05-bpr01": {
+      "kind": "geometry",
+      "variable": "r",
+      "dimensions": [
+        [
+          10,
+          1
+        ],
+        [
+          15,
+          -3
+        ],
+        [
+          25,
+          0
+        ]
+      ],
+      "coefficients": [
+        10,
+        -70,
+        -300
+      ],
+      "roots": [
+        "-3",
+        "10"
+      ],
+      "valid": [
+        "-3"
+      ],
+      "result": "r=-3",
+      "originalEquation": "(10+r)^2+(15-3r)^2=25^2",
+      "source": "bpr01",
+      "answerTex": null
+    },
+    "eph-ws05-b01": {
+      "kind": "geometry",
+      "variable": "k",
+      "dimensions": [
+        [
+          24,
+          0
+        ],
+        [
+          14,
+          1
+        ],
+        [
+          18,
+          -2
+        ]
+      ],
+      "coefficients": [
+        3,
+        -100,
+        -448
+      ],
+      "roots": [
+        "-4",
+        "112/3"
+      ],
+      "valid": [
+        "-4"
+      ],
+      "result": "k=-4",
+      "originalEquation": "24^2+(14+k)^2=(18-2k)^2",
+      "source": "b01",
+      "answerTex": null
+    },
+    "eph-ws05-b02": {
+      "kind": "geometry",
+      "variable": "r",
+      "dimensions": [
+        [
+          26,
+          2
+        ],
+        [
+          10,
+          -4
+        ],
+        [
+          34,
+          0
+        ]
+      ],
+      "coefficients": [
+        20,
+        24,
+        -380
+      ],
+      "roots": [
+        "-5",
+        "19/5"
+      ],
+      "valid": [
+        "-5"
+      ],
+      "result": "r=-5",
+      "originalEquation": "(26+2r)^2+(10-4r)^2=34^2",
+      "source": "b02",
+      "answerTex": null
+    },
+    "eph-ws05-b03": {
+      "kind": "condition",
+      "coefficients": [
+        1,
+        -12,
+        "k"
+      ],
+      "variable": "k",
+      "op": "lt",
+      "result": "k>36",
+      "domain": {
+        "side": "gt",
+        "bound": "36"
+      },
+      "source": "b03",
+      "answerTex": null
+    },
+    "eph-ws05-b04": {
+      "kind": "condition",
+      "coefficients": [
+        15,
+        6,
+        "-k"
+      ],
+      "variable": "k",
+      "op": "lt",
+      "result": "k<-\\frac{3}{5}",
+      "domain": {
+        "side": "lt",
+        "bound": "-3/5"
+      },
+      "source": "b04",
+      "answerTex": null
+    },
+    "eph-ws05-b05": {
+      "kind": "condition",
+      "coefficients": [
+        1,
+        -4,
+        "9-r"
+      ],
+      "variable": "r",
+      "op": "ge",
+      "result": "r\\ge5",
+      "domain": {
+        "side": "ge",
+        "bound": "5"
+      },
+      "source": "b05",
+      "answerTex": null
+    },
+    "eph-ws05-b06": {
+      "kind": "condition",
+      "coefficients": [
+        5,
+        -10,
+        "a+2"
+      ],
+      "variable": "a",
+      "op": "ge",
+      "result": "a\\le3",
+      "domain": {
+        "side": "le",
+        "bound": "3"
+      },
+      "source": "b06",
+      "answerTex": null
+    },
+    "eph-ws05-bex02": {
+      "kind": "vieta",
+      "coefficients": [
+        1,
+        "c",
+        -10
+      ],
+      "target": "S*S-2*P",
+      "value": "c*c+20",
+      "result": "c^2+20",
+      "source": "bex02",
+      "answerTex": null
+    },
+    "eph-ws05-bpr02": {
+      "kind": "vieta",
+      "coefficients": [
+        1,
+        "-c",
+        11
+      ],
+      "target": "S*S-2*P",
+      "value": "c*c-22",
+      "result": "c^2-22",
+      "source": "bpr02",
+      "answerTex": null
+    },
+    "eph-ws05-b07": {
+      "kind": "vieta",
+      "coefficients": [
+        1,
+        "k",
+        -15
+      ],
+      "target": "S*S-2*P",
+      "value": "k*k+30",
+      "result": "k^2+30",
+      "source": "b07",
+      "answerTex": null
+    },
+    "eph-ws05-b08": {
+      "kind": "vieta",
+      "coefficients": [
+        2,
+        "-b",
+        8
+      ],
+      "target": "S*S-2*P",
+      "value": "b*b/4-8",
+      "result": "\\frac{b^2}{4}-8",
+      "source": "b08",
+      "answerTex": null
+    },
+    "eph-ws05-challenge01": {
+      "kind": "ratio",
+      "rootMultiples": [
+        2,
+        3
+      ],
+      "result": "6r^2=25s",
+      "source": "challenge01",
+      "answerTex": null
+    },
+    "eph-ws05-cex01": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        -3,
+        "-a*a-3*a"
+      ],
+      "rootExpressions": [
+        "-a",
+        "a+3"
+      ],
+      "parameter": "a",
+      "result": "x=-a\\ \\text{or}\\ x=a+3",
+      "originalEquation": "(x+a)(x-a-2)=(x+a)",
+      "source": "cex01",
+      "answerTex": "x=-a\\ \\text{or}\\ x=a+3"
+    },
+    "eph-ws05-cpr01": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        "-3*k",
+        "2*k*k"
+      ],
+      "rootExpressions": [
+        "k",
+        "2*k"
+      ],
+      "parameter": "k",
+      "result": "x=k\\ \\text{or}\\ x=2k",
+      "originalEquation": "(x-k)(x-2k+1)=(x-k)",
+      "source": "cpr01",
+      "answerTex": "x=k\\ \\text{or}\\ x=2k"
+    },
+    "eph-ws05-m05": {
+      "kind": "solve",
+      "coefficients": [
+        4,
+        -24,
+        0
+      ],
+      "rootExpressions": [
+        "0",
+        "6"
+      ],
+      "parameter": null,
+      "result": "x=0\\ \\text{or}\\ x=6",
+      "originalEquation": "4x^2=24x",
+      "source": "m05",
+      "answerTex": "x=0\\ \\text{or}\\ x=6"
+    },
+    "eph-ws05-m06": {
+      "kind": "solve",
+      "coefficients": [
+        7,
+        -14,
+        0
+      ],
+      "rootExpressions": [
+        "0",
+        "2"
+      ],
+      "parameter": null,
+      "result": "x=0\\ \\text{or}\\ x=2",
+      "originalEquation": "7x^2=14x",
+      "source": "m06",
+      "answerTex": "x=0\\ \\text{or}\\ x=2"
+    },
+    "eph-ws05-m07": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        4,
+        0
+      ],
+      "rootExpressions": [
+        "0",
+        "-4"
+      ],
+      "parameter": null,
+      "result": "x=0\\ \\text{or}\\ x=-4",
+      "originalEquation": "x(x+5)=x",
+      "source": "m07",
+      "answerTex": "x=0\\ \\text{or}\\ x=-4"
+    },
+    "eph-ws05-m08": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        -8,
+        0
+      ],
+      "rootExpressions": [
+        "0",
+        "8"
+      ],
+      "parameter": null,
+      "result": "x=0\\ \\text{or}\\ x=8",
+      "originalEquation": "x(x-2)=6x",
+      "source": "m08",
+      "answerTex": "x=0\\ \\text{or}\\ x=8"
+    },
+    "eph-ws05-m09": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        "2*k",
+        "-8*k*k"
+      ],
+      "rootExpressions": [
+        "-4*k",
+        "2*k"
+      ],
+      "parameter": "k",
+      "result": "x=-4k\\ \\text{or}\\ x=2k",
+      "originalEquation": "(x+k)^2=9k^2",
+      "source": "m09",
+      "answerTex": "x=-4k\\ \\text{or}\\ x=2k"
+    },
+    "eph-ws05-m10": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        "-10*a",
+        "21*a*a"
+      ],
+      "rootExpressions": [
+        "3*a",
+        "7*a"
+      ],
+      "parameter": "a",
+      "result": "x=3a\\ \\text{or}\\ x=7a",
+      "originalEquation": "(x-5a)^2=4a^2",
+      "source": "m10",
+      "answerTex": "x=3a\\ \\text{or}\\ x=7a"
+    },
+    "eph-ws05-m11": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        "-2*b-9",
+        "b*b+9*b"
+      ],
+      "rootExpressions": [
+        "b",
+        "b+9"
+      ],
+      "parameter": "b",
+      "result": "x=b\\ \\text{or}\\ x=b+9",
+      "originalEquation": "(x-b)(x-b-8)=(x-b)",
+      "source": "m11",
+      "answerTex": "x=b\\ \\text{or}\\ x=b+9"
+    },
+    "eph-ws05-m12": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        "2*c",
+        "-3*c*c"
+      ],
+      "rootExpressions": [
+        "-3*c",
+        "c"
+      ],
+      "parameter": "c",
+      "result": "x=-3c\\ \\text{or}\\ x=c",
+      "originalEquation": "(x+3c)(x-c+1)=(x+3c)",
+      "source": "m12",
+      "answerTex": "x=-3c\\ \\text{or}\\ x=c"
+    },
+    "eph-ws05-m13": {
+      "kind": "solve",
+      "coefficients": [
+        2,
+        "-14*t",
+        "24*t*t"
+      ],
+      "rootExpressions": [
+        "3*t",
+        "4*t"
+      ],
+      "parameter": "t",
+      "result": "x=3t\\ \\text{or}\\ x=4t",
+      "originalEquation": "(x-2t)(x-3t)=(6t-x)(x-3t)",
+      "source": "m13",
+      "answerTex": "x=3t\\ \\text{or}\\ x=4t"
+    },
+    "eph-ws05-m14": {
+      "kind": "solve",
+      "coefficients": [
+        2,
+        "6*h",
+        "-8*h*h"
+      ],
+      "rootExpressions": [
+        "-4*h",
+        "h"
+      ],
+      "parameter": "h",
+      "result": "x=-4h\\ \\text{or}\\ x=h",
+      "originalEquation": "(x+6h)(x+4h)=(8h-x)(x+4h)",
+      "source": "m14",
+      "answerTex": "x=-4h\\ \\text{or}\\ x=h"
+    },
+    "eph-ws05-m15": {
+      "kind": "rootValue",
+      "coefficients": [
+        1,
+        -4,
+        -2
+      ],
+      "target": [
+        -2,
+        8,
+        3
+      ],
+      "value": -1,
+      "root": "α",
+      "result": "-1",
+      "source": "m15",
+      "answerTex": "-1"
+    },
+    "eph-ws05-m16": {
+      "kind": "rootValue",
+      "coefficients": [
+        3,
+        -5,
+        -7
+      ],
+      "target": [
+        -6,
+        10,
+        4
+      ],
+      "value": -10,
+      "root": "β",
+      "result": "-10",
+      "source": "m16",
+      "answerTex": "-10"
+    },
+    "eph-ws05-m17": {
+      "kind": "condition",
+      "coefficients": [
+        1,
+        "-m",
+        "6*m"
+      ],
+      "variable": "m",
+      "op": "eq",
+      "result": "m=0\\ \\text{or}\\ m=24",
+      "domain": {
+        "set": [
+          0,
+          24
+        ]
+      },
+      "source": "m17",
+      "answerTex": "m=0\\ \\text{or}\\ m=24"
+    },
+    "eph-ws05-m18": {
+      "kind": "condition",
+      "coefficients": [
+        8,
+        "4*k",
+        "-k"
+      ],
+      "variable": "k",
+      "op": "eq",
+      "result": "k=-2\\ \\text{or}\\ k=0",
+      "domain": {
+        "set": [
+          -2,
+          0
+        ]
+      },
+      "source": "m18",
+      "answerTex": "k=-2\\ \\text{or}\\ k=0"
+    },
+    "eph-ws05-m19": {
+      "kind": "condition",
+      "coefficients": [
+        "k",
+        8,
+        "-8-k"
+      ],
+      "variable": "k",
+      "op": "eq",
+      "result": "k=-4",
+      "domain": {
+        "set": [
+          -4
+        ]
+      },
+      "source": "m19",
+      "answerTex": "k=-4"
+    },
+    "eph-ws05-m20": {
+      "kind": "condition",
+      "coefficients": [
+        3,
+        "-k",
+        "k+9"
+      ],
+      "variable": "k",
+      "op": "eq",
+      "result": "k=-6\\ \\text{or}\\ k=18",
+      "domain": {
+        "set": [
+          -6,
+          18
+        ]
+      },
+      "source": "m20",
+      "answerTex": "k=-6\\ \\text{or}\\ k=18"
+    },
+    "eph-ws05-m21": {
+      "kind": "condition",
+      "coefficients": [
+        1,
+        -2,
+        "-9-p"
+      ],
+      "variable": "p",
+      "op": "lt",
+      "result": "p<-10",
+      "domain": {
+        "side": "lt",
+        "bound": "-10"
+      },
+      "source": "m21",
+      "answerTex": "p<-10"
+    },
+    "eph-ws05-m22": {
+      "kind": "condition",
+      "coefficients": [
+        1,
+        -4,
+        "k-1"
+      ],
+      "variable": "k",
+      "op": "lt",
+      "result": "k>5",
+      "domain": {
+        "side": "gt",
+        "bound": "5"
+      },
+      "source": "m22",
+      "answerTex": "k>5"
+    },
+    "eph-ws05-m23": {
+      "kind": "condition",
+      "coefficients": [
+        1,
+        8,
+        "-m-7"
+      ],
+      "variable": "m",
+      "op": "gt",
+      "result": "m>-23",
+      "domain": {
+        "side": "gt",
+        "bound": "-23"
+      },
+      "source": "m23",
+      "answerTex": "m>-23"
+    },
+    "eph-ws05-m24": {
+      "kind": "condition",
+      "coefficients": [
+        1,
+        -6,
+        "h+2"
+      ],
+      "variable": "h",
+      "op": "gt",
+      "result": "h<7",
+      "domain": {
+        "side": "lt",
+        "bound": "7"
+      },
+      "source": "m24",
+      "answerTex": "h<7"
+    },
+    "eph-ws05-m25": {
+      "kind": "condition",
+      "coefficients": [
+        1,
+        "c",
+        "c+3"
+      ],
+      "variable": "c",
+      "op": "eq",
+      "result": "c=-2\\ \\text{or}\\ c=6",
+      "domain": {
+        "set": [
+          -2,
+          6
+        ]
+      },
+      "source": "m25",
+      "answerTex": "c=-2\\ \\text{or}\\ c=6"
+    },
+    "eph-ws05-m26": {
+      "kind": "condition",
+      "coefficients": [
+        3,
+        "k",
+        "24-k"
+      ],
+      "variable": "k",
+      "op": "eq",
+      "result": "k=-24\\ \\text{or}\\ k=12",
+      "domain": {
+        "set": [
+          -24,
+          12
+        ]
+      },
+      "source": "m26",
+      "answerTex": "k=-24\\ \\text{or}\\ k=12"
+    },
+    "eph-ws05-cex02": {
+      "kind": "vieta",
+      "coefficients": [
+        3,
+        -7,
+        -12
+      ],
+      "target": "P-3*S+9",
+      "value": "-2",
+      "result": "-2",
+      "source": "cex02",
+      "answerTex": "-2"
+    },
+    "eph-ws05-cpr02": {
+      "kind": "vieta",
+      "coefficients": [
+        5,
+        -8,
+        -10
+      ],
+      "target": "P+5*S+25",
+      "value": "31",
+      "result": "31",
+      "source": "cpr02",
+      "answerTex": "31"
+    },
+    "eph-ws05-m27": {
+      "kind": "vieta",
+      "coefficients": [
+        1,
+        -9,
+        -7
+      ],
+      "target": "S",
+      "value": "9",
+      "result": "9",
+      "source": "m27",
+      "answerTex": "9"
+    },
+    "eph-ws05-m28": {
+      "kind": "vieta",
+      "coefficients": [
+        2,
+        6,
+        -5
+      ],
+      "target": "P",
+      "value": "-5/2",
+      "result": "-\\frac{5}{2}",
+      "source": "m28",
+      "answerTex": "-\\frac{5}{2}"
+    },
+    "eph-ws05-m29": {
+      "kind": "vieta",
+      "coefficients": [
+        1,
+        3,
+        -12
+      ],
+      "target": "P-S+1",
+      "value": "-8",
+      "result": "-8",
+      "source": "m29",
+      "answerTex": "-8"
+    },
+    "eph-ws05-m30": {
+      "kind": "vieta",
+      "coefficients": [
+        4,
+        -15,
+        -10
+      ],
+      "target": "P-6*S+36",
+      "value": "11",
+      "result": "11",
+      "source": "m30",
+      "answerTex": "11"
+    },
+    "eph-ws05-m31": {
+      "kind": "vieta",
+      "coefficients": [
+        1,
+        2,
+        -9
+      ],
+      "target": "S*S-2*P",
+      "value": "22",
+      "result": "22",
+      "source": "m31",
+      "answerTex": "22"
+    },
+    "eph-ws05-m32": {
+      "kind": "vieta",
+      "coefficients": [
+        1,
+        -8,
+        -5
+      ],
+      "target": "S*S-2*P",
+      "value": "74",
+      "result": "74",
+      "source": "m32",
+      "answerTex": "74"
+    },
+    "eph-ws05-m33": {
+      "kind": "vieta",
+      "coefficients": [
+        1,
+        "q",
+        6
+      ],
+      "target": "S*S-2*P",
+      "value": "q*q-12",
+      "result": "q^2-12",
+      "source": "m33",
+      "answerTex": "q^2-12"
+    },
+    "eph-ws05-m01": {
+      "kind": "word",
+      "gap": 1,
+      "direction": 1,
+      "multiplier": 2,
+      "offset": 1,
+      "result": "x^2+(x+1)^2=2x(x+1)+1",
+      "source": "m01",
+      "answerTex": "x^2+(x+1)^2=2x(x+1)+1"
+    },
+    "eph-ws05-m02": {
+      "kind": "word",
+      "gap": 2,
+      "direction": -1,
+      "multiplier": 3,
+      "offset": -4,
+      "result": "x^2+(x-2)^2=3x(x-2)-4",
+      "source": "m02",
+      "answerTex": "x^2+(x-2)^2=3x(x-2)-4"
+    },
+    "eph-ws05-m03": {
+      "kind": "area",
+      "shape": "trapezium",
+      "result": "x(x+6)=160",
+      "source": "m03",
+      "answerTex": "x(x+6)=160"
+    },
+    "eph-ws05-m04": {
+      "kind": "area",
+      "shape": "polygon",
+      "result": "8x^2-x(2x-4)=900",
+      "source": "m04",
+      "answerTex": "8x^2-x(2x-4)=900"
+    },
+    "eph-ws05-w01": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        -3,
+        0
+      ],
+      "rootExpressions": [
+        "0",
+        "3"
+      ],
+      "result": "x=0\\ \\text{or}\\ x=3",
+      "originalEquation": "x(x-3)=0",
+      "source": "w01",
+      "answerTex": "x=0\\ \\text{or}\\ x=3"
+    },
+    "eph-ws05-w02": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        4,
+        -5
+      ],
+      "rootExpressions": [
+        "1",
+        "-5"
+      ],
+      "result": "x=1\\ \\text{or}\\ x=-5",
+      "originalEquation": "(x+2)^2=9",
+      "source": "w02",
+      "answerTex": "x=1\\ \\text{or}\\ x=-5"
+    },
+    "eph-ws05-w03": {
+      "kind": "solve",
+      "coefficients": [
+        2,
+        0,
+        -8
+      ],
+      "rootExpressions": [
+        "2",
+        "-2"
+      ],
+      "result": "x=2\\ \\text{or}\\ x=-2",
+      "originalEquation": "2x^2-8=0",
+      "source": "w03",
+      "answerTex": "x=2\\ \\text{or}\\ x=-2"
+    },
+    "eph-ws05-w04": {
+      "kind": "solve",
+      "coefficients": [
+        1,
+        -2,
+        1
+      ],
+      "rootExpressions": [
+        "1",
+        "1"
+      ],
+      "result": "x=1",
+      "originalEquation": "(x-1)^2=0",
+      "source": "w04",
+      "answerTex": "x=1"
+    },
+    "eph-ws05-w05": {
+      "kind": "discriminant",
+      "coefficients": [
+        1,
+        -2,
+        1
+      ],
+      "result": "0",
+      "source": "w05",
+      "answerTex": "0"
+    },
+    "eph-ws05-w06": {
+      "kind": "rootValue",
+      "coefficients": [
+        1,
+        -3,
+        -4
+      ],
+      "target": [
+        1,
+        -3,
+        0
+      ],
+      "value": 4,
+      "root": "α",
+      "result": "4",
+      "source": "w06",
+      "answerTex": "4"
+    },
+    "eph-ws05-w07": {
+      "kind": "vieta",
+      "coefficients": [
+        1,
+        -5,
+        6
+      ],
+      "target": "S",
+      "value": "5",
+      "result": "5",
+      "source": "w07",
+      "answerTex": "5"
+    },
+    "eph-ws05-w08": {
+      "kind": "vieta",
+      "coefficients": [
+        2,
+        -7,
+        3
+      ],
+      "target": "P",
+      "value": "3/2",
+      "result": "\\frac{3}{2}",
+      "source": "w08",
+      "answerTex": "\\frac{3}{2}"
+    }
+  },
+  "lesson1": {
+    "long": 21,
+    "mc": 20,
+    "mcPages": 7
+  },
+  "lesson2": {
+    "long": 21,
+    "mc": 25,
+    "mcPages": 9
+  }
+}

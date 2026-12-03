@@ -2837,6 +2837,472 @@
           "en": "perpendicular"
         }
       ]
+    },
+    {
+      "id": "ws05-c1",
+      "topic": "ws05",
+      "title": {
+        "zh": "先整理成零，再用零因式法",
+        "en": "Set the equation to zero before factoring"
+      },
+      "goal": {
+        "zh": "二次方程的平方項係數不能為零。",
+        "en": "A quadratic has a nonzero squared-term coefficient."
+      },
+      "body": {
+        "zh": "二次方程的平方項係數不能為零。先把所有項移到同一邊、合併同類項，再把乘積等於零轉成各因式等於零。{{math:0}}",
+        "en": "A quadratic has a nonzero squared-term coefficient. Move all terms to one side and combine like terms before setting each factor of a zero product equal to zero.{{math:0}}"
+      },
+      "math": [
+        "ax^2+bx+c=0\\quad(a\\ne0)\n(x-2)(x+3)=0\nx=2\\ \\text{or}\\ x=-3"
+      ],
+      "warn": {
+        "zh": "只有乘積等於零，才可令各因式等於零；右邊仍是非零數時，不能直接拆開。",
+        "en": "The zero-product rule requires zero on the other side. Do not split a product equal to a nonzero number."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "解方程 $(x-2)(x+3)=0$。",
+          "en": "Solve $(x-2)(x+3)=0$."
+        },
+        "options": [
+          {
+            "math": "x=2"
+          },
+          {
+            "math": "x=2\\ \\text{or}\\ x=-3"
+          },
+          {
+            "math": "x=-3"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "zh": "依本卡方法處理並核對原條件，得到 $x=2\\ \\text{or}\\ x=-3$。注意保留全部可能解及正確端點。",
+          "en": "Apply this card method and check the original conditions to get $x=2\\ \\text{or}\\ x=-3$. Retain all possible solutions and the correct endpoints."
+        }
+      },
+      "vocab": [
+        {
+          "zh": "零乘積性質",
+          "en": "zero-product property"
+        }
+      ],
+      "translate": {
+        "caption": {
+          "zh": "把標準式與因式對應",
+          "en": "Match standard form to factors"
+        },
+        "rows": [
+          {
+            "clue": {
+              "zh": "先移成右邊等於零",
+              "en": "Move to a zero right-hand side"
+            },
+            "math": "x(x-8)-x=0"
+          },
+          {
+            "clue": {
+              "zh": "抽出共同因式",
+              "en": "Factor out the common factor"
+            },
+            "math": "x(x-9)=0"
+          },
+          {
+            "clue": {
+              "zh": "每個因式各自等於零",
+              "en": "Set each factor equal to zero"
+            },
+            "math": "x=0\\ \\text{or}\\ x=9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ws05-c2",
+      "topic": "ws05",
+      "title": {
+        "zh": "保留可能為零的因式",
+        "en": "Keep factors that may be zero"
+      },
+      "goal": {
+        "zh": "方程兩邊都有同一個含未知數因式時，直接約去會漏掉令該因式為零的解。",
+        "en": "Cancelling a shared factor containing the unknown can lose the value that makes it zero."
+      },
+      "body": {
+        "zh": "方程兩邊都有同一個含未知數因式時，直接約去會漏掉令該因式為零的解。改為全部移到左邊，再抽出共同因式。{{math:0}}",
+        "en": "Cancelling a shared factor containing the unknown can lose the value that makes it zero. Move everything to the left and factor out the common factor instead.{{math:0}}"
+      },
+      "math": [
+        "x(x-8)=x\nx(x-9)=0\nx=0\\ \\text{or}\\ x=9"
+      ],
+      "warn": {
+        "zh": "兩邊除以未知數只適用於它不等於零的情況；若要這樣做，必須另外處理等於零的情況。",
+        "en": "Division by the unknown assumes it is nonzero. If you divide, the zero case must be handled separately."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "解方程 $x(x-8)=x$，完整解集是？",
+          "en": "What is the complete solution set of $x(x-8)=x$?"
+        },
+        "options": [
+          {
+            "math": "x=9"
+          },
+          {
+            "math": "x=0\\ \\text{or}\\ x=8"
+          },
+          {
+            "math": "x=0\\ \\text{or}\\ x=9"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "zh": "依本卡方法處理並核對原條件，得到 $x=0\\ \\text{or}\\ x=9$。注意保留全部可能解及正確端點。",
+          "en": "Apply this card method and check the original conditions to get $x=0\\ \\text{or}\\ x=9$. Retain all possible solutions and the correct endpoints."
+        }
+      },
+      "vocab": [
+        {
+          "zh": "約去因式",
+          "en": "cancel a factor"
+        }
+      ]
+    },
+    {
+      "id": "ws05-c3",
+      "topic": "ws05",
+      "title": {
+        "zh": "平方開根：保留正負兩支",
+        "en": "Taking square roots: retain both signs"
+      },
+      "goal": {
+        "zh": "先把平方項隔離，再取正、負兩個可能值，最後移走括號內的常數。",
+        "en": "Isolate the square, take both possible signs, then undo the constant inside the bracket."
+      },
+      "body": {
+        "zh": "先把平方項隔離，再取正、負兩個可能值，最後移走括號內的常數。平方等於零只有一個重根；平方等於負數則沒有實數解。{{math:0}}",
+        "en": "Isolate the square, take both possible signs, then undo the constant inside the bracket. A square equal to zero gives a repeated root; a negative square value gives no real solution.{{math:0}}"
+      },
+      "math": [
+        "(x-2)^2=7\nx-2=\\pm\\sqrt{7}\nx=2\\pm\\sqrt{7}"
+      ],
+      "warn": {
+        "zh": "平方根符號本身指非負平方根；解平方方程時的正負號是兩個可能解，不能省去。",
+        "en": "The radical denotes the nonnegative square root. The plus-minus sign is needed to represent both solutions of a squared equation."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "解方程 $(x+2)^2=9$。",
+          "en": "Solve $(x+2)^2=9$."
+        },
+        "options": [
+          {
+            "math": "x=1"
+          },
+          {
+            "math": "x=1\\ \\text{or}\\ x=-5"
+          },
+          {
+            "math": "x=-5"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "zh": "依本卡方法處理並核對原條件，得到 $x=1\\ \\text{or}\\ x=-5$。注意保留全部可能解及正確端點。",
+          "en": "Apply this card method and check the original conditions to get $x=1\\ \\text{or}\\ x=-5$. Retain all possible solutions and the correct endpoints."
+        }
+      },
+      "vocab": [
+        {
+          "zh": "重根",
+          "en": "repeated root"
+        }
+      ]
+    },
+    {
+      "id": "ws05-c4",
+      "topic": "ws05",
+      "title": {
+        "zh": "求根公式：先看標準式的係數",
+        "en": "The quadratic formula: read standard-form coefficients"
+      },
+      "goal": {
+        "zh": "不易因式分解時，可使用求根公式。",
+        "en": "When factorisation is awkward, use the quadratic formula."
+      },
+      "body": {
+        "zh": "不易因式分解時，可使用求根公式。先把右邊移成零，再連符號抄下三個係數，整個分子都要除以二倍二次項係數。{{math:0}}",
+        "en": "When factorisation is awkward, use the quadratic formula. Set the right side to zero, copy all three signed coefficients, and divide the entire numerator by twice the quadratic coefficient.{{math:0}}"
+      },
+      "math": [
+        "x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}"
+      ],
+      "warn": {
+        "zh": "負係數要加括號後平方；分母不是只除最後一項，亦不能漏掉正負號的一支。",
+        "en": "Bracket a negative coefficient before squaring. The denominator divides the whole numerator, and both signs must be retained."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "方程 $x^2+5x+3=0$ 的判別式是？",
+          "en": "What is the discriminant of $x^2+5x+3=0$?"
+        },
+        "options": [
+          {
+            "math": "13"
+          },
+          {
+            "math": "37"
+          },
+          {
+            "math": "-13"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "zh": "依本卡方法處理並核對原條件，得到 $13$。注意保留全部可能解及正確端點。",
+          "en": "Apply this card method and check the original conditions to get $13$. Retain all possible solutions and the correct endpoints."
+        }
+      },
+      "vocab": [
+        {
+          "zh": "求根公式",
+          "en": "quadratic formula"
+        }
+      ]
+    },
+    {
+      "id": "ws05-c5",
+      "topic": "ws05",
+      "title": {
+        "zh": "判別式與參數範圍",
+        "en": "Discriminant and parameter ranges"
+      },
+      "goal": {
+        "zh": "判別式決定實根的數目。",
+        "en": "The discriminant determines the number of real roots."
+      },
+      "body": {
+        "zh": "判別式決定實根的數目。「有實根」包含重根；「相異實根」不包含重根。解參數不等式時，除以負數要反轉方向，並保留二次項係數不為零的限制。{{math:0}}",
+        "en": "The discriminant determines the number of real roots. Real roots include a repeated root; distinct roots exclude it. Reverse inequalities when dividing by a negative number and retain the nonzero quadratic coefficient restriction.{{math:0}}"
+      },
+      "math": [
+        "\\Delta=b^2-4ac\n\\Delta>0:\\text{distinct real roots}\n\\Delta=0:\\text{repeated real root}\n\\Delta<0:\\text{no real roots}"
+      ],
+      "warn": {
+        "zh": "不能只見到「實根」便用嚴格大於零；先看題目有沒有說相異或不相等。",
+        "en": "Do not use a strictly positive discriminant whenever you see real roots. Check whether the question specifies distinct or unequal roots."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "方程 $x^2-6x+k=0$ 沒有實根，條件是？",
+          "en": "For $x^2-6x+k=0$ to have no real roots, which condition holds?"
+        },
+        "options": [
+          {
+            "math": "k<9"
+          },
+          {
+            "math": "k=9"
+          },
+          {
+            "math": "k>9"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "zh": "依本卡方法處理並核對原條件，得到 $k>9$。注意保留全部可能解及正確端點。",
+          "en": "Apply this card method and check the original conditions to get $k>9$. Retain all possible solutions and the correct endpoints."
+        }
+      },
+      "vocab": [
+        {
+          "zh": "判別式",
+          "en": "discriminant"
+        }
+      ]
+    },
+    {
+      "id": "ws05-c6",
+      "topic": "ws05",
+      "title": {
+        "zh": "已知一個根：整塊代入",
+        "en": "A given root: substitute a whole block"
+      },
+      "goal": {
+        "zh": "一個數是根，表示代入後方程成立。",
+        "en": "A root satisfies its equation."
+      },
+      "body": {
+        "zh": "一個數是根，表示代入後方程成立。目標式往往是平方項與一次項的某個倍數，先移走常數，再整塊代入，比先求根簡單。{{math:0}}",
+        "en": "A root satisfies its equation. The target is often a multiple of the quadratic and linear terms. Move the constant, then substitute the whole block instead of solving for the root.{{math:0}}"
+      },
+      "math": [
+        "3\\alpha^2-2\\alpha-4=0\n3\\alpha^2-2\\alpha=4\n6\\alpha^2-4\\alpha=2(4)=8"
+      ],
+      "warn": {
+        "zh": "目標的兩個係數都要有同一個倍數；不能只比較平方項便忽略一次項的符號。",
+        "en": "Both target coefficients must share the same multiplier. Do not compare only the squared term while ignoring the linear sign."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "若 $3\\alpha^2-2\\alpha=4$，求 $-9\\alpha^2+6\\alpha$。",
+          "en": "If $3\\alpha^2-2\\alpha=4$, find $-9\\alpha^2+6\\alpha$."
+        },
+        "options": [
+          {
+            "math": "12"
+          },
+          {
+            "math": "-12"
+          },
+          {
+            "math": "-4"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "zh": "依本卡方法處理並核對原條件，得到 $-12$。注意保留全部可能解及正確端點。",
+          "en": "Apply this card method and check the original conditions to get $-12$. Retain all possible solutions and the correct endpoints."
+        }
+      },
+      "vocab": [
+        {
+          "zh": "方程的一個根",
+          "en": "a root of an equation"
+        }
+      ]
+    },
+    {
+      "id": "ws05-c7",
+      "topic": "ws05",
+      "title": {
+        "zh": "根之和與積：不用先解兩個根",
+        "en": "Sum and product: avoid solving individual roots"
+      },
+      "goal": {
+        "zh": "兩根的和與積可由方程係數直接讀取。",
+        "en": "Read the root sum and product directly from the coefficients."
+      },
+      "body": {
+        "zh": "兩根的和與積可由方程係數直接讀取。把平方和或移位乘積展開成根之和與積，就能代入計算；根名與係數名要清楚分開。{{math:0}}",
+        "en": "Read the root sum and product directly from the coefficients. Rewrite a sum of squares or shifted product using them, then substitute. Keep the root names separate from coefficient names.{{math:0}}"
+      },
+      "math": [
+        "S=\\alpha+\\beta=-\\frac{b}{a}\nP=\\alpha\\beta=\\frac{c}{a}\n\\alpha^2+\\beta^2=S^2-2P\n(\\alpha-t)(\\beta-t)=P-tS+t^2"
+      ],
+      "warn": {
+        "zh": "根之和有負號，根之積沒有額外負號；平方和不是根之和直接平方，還要減去兩倍根之積。",
+        "en": "The sum carries a minus sign; the product does not add one. A sum of squares subtracts twice the product from the squared sum."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "若兩根的和是 $3$、積是 $3/2$，平方和是？",
+          "en": "If the roots have sum $3$ and product $3/2$, what is their sum of squares?"
+        },
+        "options": [
+          {
+            "math": "9"
+          },
+          {
+            "math": "12"
+          },
+          {
+            "math": "6"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "zh": "依本卡方法處理並核對原條件，得到 $6$。注意保留全部可能解及正確端點。",
+          "en": "Apply this card method and check the original conditions to get $6$. Retain all possible solutions and the correct endpoints."
+        }
+      },
+      "vocab": [
+        {
+          "zh": "根之和與積",
+          "en": "sum and product of roots"
+        }
+      ],
+      "translate": {
+        "caption": {
+          "zh": "由英文目標辨認恆等式",
+          "en": "Read the target identity"
+        },
+        "rows": [
+          {
+            "clue": {
+              "zh": "根之和",
+              "en": "sum of roots"
+            },
+            "math": "\\alpha+\\beta=-b/a"
+          },
+          {
+            "clue": {
+              "zh": "根之積",
+              "en": "product of roots"
+            },
+            "math": "\\alpha\\beta=c/a"
+          },
+          {
+            "clue": {
+              "zh": "平方和",
+              "en": "sum of squares"
+            },
+            "math": "\\alpha^2+\\beta^2=S^2-2P"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ws05-c8",
+      "topic": "ws05",
+      "title": {
+        "zh": "把幾何與文字變成方程，再篩選根",
+        "en": "Model the problem, then filter roots"
+      },
+      "goal": {
+        "zh": "先用面積、勾股定理或整數關係列方程，再求出候選值。",
+        "en": "Use area, Pythagoras or integer relationships to form an equation, then solve for candidates."
+      },
+      "body": {
+        "zh": "先用面積、勾股定理或整數關係列方程，再求出候選值。平方方程可能產生令原本長度為負數的根，最後必須回到題意篩選。{{math:0}}",
+        "en": "Use area, Pythagoras or integer relationships to form an equation, then solve for candidates. Squaring can admit a value giving a negative original length, so filter the roots against the problem.{{math:0}}"
+      },
+      "math": [
+        "L^2+W^2=d^2\nA_{\\rm trapezium}=\\frac{1}{2}(a+b)h"
+      ],
+      "warn": {
+        "zh": "長度必須為正，對角線亦必須大於每條直角邊；只把根代入平方後的方程，不能排除負長度。",
+        "en": "Lengths must be positive and the diagonal longer than either side. Checking only the squared equation cannot exclude negative lengths."
+      },
+      "recall": {
+        "prompt": {
+          "zh": "邊長是 $10+r$、$15-3r$，候選值為 $-3$ 及 $10$。哪個可用？",
+          "en": "The sides are $10+r$ and $15-3r$, with candidates $-3$ and $10$. Which is valid?"
+        },
+        "options": [
+          {
+            "math": "r=-3"
+          },
+          {
+            "math": "r=10"
+          },
+          {
+            "math": "r=-3\\ \\text{or}\\ r=10"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "zh": "依本卡方法處理並核對原條件，得到 $r=-3$。注意保留全部可能解及正確端點。",
+          "en": "Apply this card method and check the original conditions to get $r=-3$. Retain all possible solutions and the correct endpoints."
+        }
+      },
+      "vocab": [
+        {
+          "zh": "捨去不適用的根",
+          "en": "reject a root"
+        }
+      ]
     }
   ]
 }
