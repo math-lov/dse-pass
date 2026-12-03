@@ -66,6 +66,17 @@ function checkText(value, where) {
   if (value) ["text", "zh", "en"].forEach(key => checkField(value[key], `${where}.${key}`));
 }
 
+function checkDivision(division, where) {
+  if (!division) return;
+  check(division.divisor, where + " divisor");
+  ["zh", "en"].forEach(lang => checkField((division.caption || {})[lang], where + " caption " + lang));
+  ["dividend", "quotient"].forEach(key => division[key].forEach((cell, i) => check(cell, where + " " + key + i)));
+  division.rounds.forEach((round, i) => {
+    check(round.term, where + " term " + i);
+    ["product", "remainder"].forEach(key => round[key].forEach((cell, j) => check(cell, where + " round " + i + " " + key + j)));
+  });
+}
+
 // ── 題庫 ──
 bank.questions.forEach((q) => {
   checkText(q.stem, `${q.id} · stem`);
@@ -88,6 +99,7 @@ bank.questions.forEach((q) => {
   if (c.crossExample) {
     [...c.crossExample.factors, ...c.crossExample.products, c.crossExample.sum].forEach((m, i) => check(m, `${c.id} · cross example ${i}`));
   }
+  checkDivision(c.division, c.id + " division");
   if (c.align) {
     ["zh", "en"].forEach((lang) => checkField(c.align.caption && c.align.caption[lang], `${c.id} · align.caption.${lang}`));
     [...(c.align.rows || []), ...(c.align.result ? [c.align.result] : [])].forEach((r, ri) => {
@@ -127,6 +139,7 @@ Object.keys(solutions).forEach((qid) => {
     check(st.math, tag + " math");
     (st.highlight || []).forEach((h, j) => check(h, `${tag} highlight[${j + 1}]`));
     checkText(st.title, tag + " title");
+    checkDivision(st.division, tag + " division");
     if (st.align) {
       ["zh", "en"].forEach((lang) => checkField(st.align.caption && st.align.caption[lang], `${tag} align.caption.${lang}`));
       [...(st.align.rows || []), ...(st.align.result ? [st.align.result] : [])].forEach((r, ri) => {

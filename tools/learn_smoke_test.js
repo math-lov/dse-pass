@@ -1046,16 +1046,35 @@ polynomialCourse.$$(".recall-option")[0].click(); polynomialCourse.$(".recall-ac
 ok(polynomialCourse.store().study.polynomials.recall["ws06-c1"] &&
    polynomialCourse.store().study["quadratic-equations"].recall["ws05-c1"],
    "polynomial recall is isolated from quadratic progress");
+const divisionConcept = bootConcept("polynomials", "ws06-c2");
+const conceptDivision = divisionConcept.$(".polynomial-division");
+ok(!!conceptDivision && !!conceptDivision.querySelector(".division-divisor .katex") &&
+   !!conceptDivision.querySelector(".division-quotient .katex"),
+   "long-division concept shows the actual bracket, divisor and quotient");
+ok(!!conceptDivision && conceptDivision.querySelectorAll(".division-product").length === 3 &&
+   conceptDivision.querySelectorAll(".division-remainder").length === 3,
+   "long-division concept shows every multiply-back and subtraction round");
+ok(!!conceptDivision && conceptDivision.querySelector(".division-scroll[tabindex='0']") &&
+   !conceptDivision.querySelector(".katex-error"),
+   "long-division working supports keyboard scrolling and clean typesetting");
 const polynomialDivision = boot("topic.html", "?course=polynomials&q=eph-ws06-a08");
 polynomialDivision.$(".demo-try button").click();
 ok(!!polynomialDivision.$(".step-think.pending"), "long division offers a leading-term decision before revealing work");
 polynomialDivision.$$(".think-opt")[1].click();
 ok(!!polynomialDivision.$(".think-hint"), "wrong leading-term decision receives a concrete hint");
 polynomialDivision.$(".think-skip").click();
-ok(polynomialDivision.$$(".align-table").length === 1, "skipping the decision reveals the aligned subtraction");
+ok(polynomialDivision.$$(".division-table").length === 1, "skipping the decision reveals the first long-division round");
 polynomialDivision.$$("button").find(b => /全部顯示/.test(b.textContent)).click();
-ok(polynomialDivision.$$(".align-table").length === 3 && !polynomialDivision.$(".katex-error"),
-   "all three long-division rounds render with zero columns and clean maths");
+ok(polynomialDivision.$$(".division-table").length === 3 && polynomialDivision.$$(".division-table").slice(-1)[0].querySelectorAll(".division-product").length === 3 && !polynomialDivision.$(".katex-error"),
+   "all three cumulative long-division rounds retain the bracket, quotient and clean maths");
+["a09", "a10", "a11"].forEach(suffix => {
+  const demo = boot("topic.html", "?course=polynomials&q=eph-ws06-" + suffix);
+  demo.$(".demo-try button").click();
+  demo.$$("button").find(b => /全部顯示/.test(b.textContent)).click();
+  const table = demo.$(".division-table");
+  ok(!!table && !!table.querySelector(".division-bracket") && !demo.$(".katex-error"),
+     "actual long-division layout handles the non-monic or quadratic divisor in " + suffix);
+});
 const polynomialDomain = boot("topic.html", "?course=polynomials&q=eph-ws06-key20");
 polynomialDomain.$(".demo-try button").click();
 polynomialDomain.$$("button").find(b => /全部顯示/.test(b.textContent)).click();

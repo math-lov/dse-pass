@@ -106,16 +106,14 @@ window.LEARN_TOPIC_WS06 = {
       "en": "Polynomial long division: align powers"
      },
      "goal": {
-      "zh": "每一輪都依次做最高次項相除、乘回整個除式、整組相減。缺項要補零，餘式次數低於除式才停止。",
-      "en": "At each round, divide leading terms, multiply the entire divisor, then subtract the whole product. Insert missing zero terms and stop when the remainder degree is lower."
+      "zh": "用標準長除法直式，看清楚商、除式、被除式與餘式的位置。",
+      "en": "Read a standard long-division layout: quotient above, divisor on the left, and remainder below."
      },
      "body": {
-      "zh": "每一輪都依次做最高次項相除、乘回整個除式、整組相減。缺項要補零，餘式次數低於除式才停止。{{math:0}}",
-      "en": "At each round, divide leading terms, multiply the entire divisor, then subtract the whole product. Insert missing zero terms and stop when the remainder degree is lower.{{math:0}}"
+      "zh": "以下把 $x^3-1$ 除以 $x-1$。先補上缺少的 $x^2$ 及 $x$ 項，再逐輪「相除、乘回、相減」。每輪求得的商項寫在上方，同次方各項上下對齊。",
+      "en": "Divide $x^3-1$ by $x-1$ below. Insert the missing $x^2$ and $x$ terms, then divide, multiply back and subtract at each round. Write each new quotient term above and align equal powers vertically."
      },
-     "math": [
-      "x^3+0x^2-1=(x-1)(x^2+x+1)+0"
-     ],
+     "math": [],
      "warn": {
       "zh": "相減時要把下一整行加括號；負項也要一起變號。",
       "en": "Bracket the whole row being subtracted, including negative terms."
@@ -146,6 +144,78 @@ window.LEARN_TOPIC_WS06 = {
       "explanation": {
        "zh": "按本卡的規則逐步計算，正確結果是 $2$。相減時要把下一整行加括號；負項也要一起變號。",
        "en": "Apply the rule in this card to obtain $2$. Bracket the whole row being subtracted, including negative terms."
+      }
+     },
+     "division": {
+      "divisor": "x - 1",
+      "powers": [
+       3,
+       2,
+       1,
+       0
+      ],
+      "dividend": [
+       "x^{3}",
+       "+0x^{2}",
+       "+0x",
+       "-1"
+      ],
+      "quotient": [
+       "",
+       "x^{2}",
+       "+x",
+       "+1"
+      ],
+      "rounds": [
+       {
+        "term": "x^{2}",
+        "product": [
+         "x^{3}",
+         "-x^{2}",
+         "+0x",
+         "+0"
+        ],
+        "remainder": [
+         "",
+         "x^{2}",
+         "+0x",
+         "-1"
+        ]
+       },
+       {
+        "term": "x",
+        "product": [
+         "",
+         "x^{2}",
+         "-x",
+         "+0"
+        ],
+        "remainder": [
+         "",
+         "",
+         "x",
+         "-1"
+        ]
+       },
+       {
+        "term": "1",
+        "product": [
+         "",
+         "",
+         "x",
+         "-1"
+        ],
+        "remainder": [
+         "",
+         "",
+         "",
+         "0"
+        ]
+       }
+      ],
+      "caption": {
+       "zh": "完整直式：$x^3-1$ 除以 $x-1$",
+       "en": "Complete working: $x^3-1$ divided by $x-1$"
       }
      }
     },
@@ -593,37 +663,46 @@ window.LEARN_TOPIC_WS06 = {
         "math": "\\text{Next quotient term: }2x^{2}\n2x^{3}-7x^{2}+5x-2-(2x^{2}(x-2))=-3x^{2}+5x-2",
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "x - 2",
+         "powers": [
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "2x^{3}",
+          "-7x^{2}",
+          "+5x",
+          "-2"
+         ],
+         "quotient": [
+          "",
+          "2x^{2}",
+          "",
+          ""
+         ],
+         "rounds": [
           {
-           "cols": [
-            "2 x^{3}",
-            "- 7 x^{2}",
-            "5 x",
+           "term": "2 x^{2}",
+           "product": [
+            "2x^{3}",
+            "-4x^{2}",
+            "+0x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "-3x^{2}",
+            "+5x",
             "-2"
-           ]
-          },
-          {
-           "op": "-",
-           "cols": [
-            "2 x^{3}",
-            "- 4 x^{2}",
-            "0",
-            "0"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "- 3 x^{2}",
-           "5 x",
-           "-2"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 1 輪",
+          "en": "Long division · Round 1"
          }
         }
        },
@@ -635,34 +714,61 @@ window.LEARN_TOPIC_WS06 = {
         "math": "\\text{Next quotient term: }-3x-3x^{2}+5x-2-(-3x(x\n-2))=-x-2",
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "x - 2",
+         "powers": [
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "2x^{3}",
+          "-7x^{2}",
+          "+5x",
+          "-2"
+         ],
+         "quotient": [
+          "",
+          "2x^{2}",
+          "-3x",
+          ""
+         ],
+         "rounds": [
           {
-           "cols": [
-            "- 3 x^{2}",
-            "5 x",
+           "term": "2 x^{2}",
+           "product": [
+            "2x^{3}",
+            "-4x^{2}",
+            "+0x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "-3x^{2}",
+            "+5x",
             "-2"
            ]
           },
           {
-           "op": "-",
-           "cols": [
-            "- 3 x^{2}",
-            "6 x",
-            "0"
+           "term": "- 3 x",
+           "product": [
+            "",
+            "-3x^{2}",
+            "+6x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "",
+            "-x",
+            "-2"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "- x",
-           "-2"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 2 輪",
+          "en": "Long division · Round 2"
          }
         }
        },
@@ -674,31 +780,76 @@ window.LEARN_TOPIC_WS06 = {
         "math": "\\text{Next quotient term: }-1-x-2-(2-x)=-4",
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "x - 2",
+         "powers": [
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "2x^{3}",
+          "-7x^{2}",
+          "+5x",
+          "-2"
+         ],
+         "quotient": [
+          "",
+          "2x^{2}",
+          "-3x",
+          "-1"
+         ],
+         "rounds": [
           {
-           "cols": [
-            "- x",
+           "term": "2 x^{2}",
+           "product": [
+            "2x^{3}",
+            "-4x^{2}",
+            "+0x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "-3x^{2}",
+            "+5x",
             "-2"
            ]
           },
           {
-           "op": "-",
-           "cols": [
-            "- x",
-            "2"
+           "term": "- 3 x",
+           "product": [
+            "",
+            "-3x^{2}",
+            "+6x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "",
+            "-x",
+            "-2"
+           ]
+          },
+          {
+           "term": "-1",
+           "product": [
+            "",
+            "",
+            "-x",
+            "+2"
+           ],
+           "remainder": [
+            "",
+            "",
+            "",
+            "-4"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "-4"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 3 輪",
+          "en": "Long division · Round 3"
          }
         }
        },
@@ -791,37 +942,46 @@ window.LEARN_TOPIC_WS06 = {
         "math": "\\text{Next quotient term: }x^{2}\nx^{3}+8x^{2}-8-(x^{2}(x+1))=7x^{2}-8",
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "x + 1",
+         "powers": [
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "x^{3}",
+          "+8x^{2}",
+          "+0x",
+          "-8"
+         ],
+         "quotient": [
+          "",
+          "x^{2}",
+          "",
+          ""
+         ],
+         "rounds": [
           {
-           "cols": [
+           "term": "x^{2}",
+           "product": [
             "x^{3}",
-            "8 x^{2}",
-            "0",
+            "+x^{2}",
+            "+0x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "7x^{2}",
+            "+0x",
             "-8"
-           ]
-          },
-          {
-           "op": "-",
-           "cols": [
-            "x^{3}",
-            "x^{2}",
-            "0",
-            "0"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "7 x^{2}",
-           "0",
-           "-8"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 1 輪",
+          "en": "Long division · Round 1"
          }
         }
        },
@@ -833,34 +993,61 @@ window.LEARN_TOPIC_WS06 = {
         "math": "\\text{Next quotient term: }7x\n7x^{2}-8-(7x(x+1))=-7x-8",
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "x + 1",
+         "powers": [
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "x^{3}",
+          "+8x^{2}",
+          "+0x",
+          "-8"
+         ],
+         "quotient": [
+          "",
+          "x^{2}",
+          "+7x",
+          ""
+         ],
+         "rounds": [
           {
-           "cols": [
-            "7 x^{2}",
-            "0",
+           "term": "x^{2}",
+           "product": [
+            "x^{3}",
+            "+x^{2}",
+            "+0x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "7x^{2}",
+            "+0x",
             "-8"
            ]
           },
           {
-           "op": "-",
-           "cols": [
-            "7 x^{2}",
-            "7 x",
-            "0"
+           "term": "7 x",
+           "product": [
+            "",
+            "7x^{2}",
+            "+7x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "",
+            "-7x",
+            "-8"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "- 7 x",
-           "-8"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 2 輪",
+          "en": "Long division · Round 2"
          }
         }
        },
@@ -872,31 +1059,76 @@ window.LEARN_TOPIC_WS06 = {
         "math": "\\text{Next quotient term: }-7-7x-8-(-7x-7)=-1",
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "x + 1",
+         "powers": [
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "x^{3}",
+          "+8x^{2}",
+          "+0x",
+          "-8"
+         ],
+         "quotient": [
+          "",
+          "x^{2}",
+          "+7x",
+          "-7"
+         ],
+         "rounds": [
           {
-           "cols": [
-            "- 7 x",
+           "term": "x^{2}",
+           "product": [
+            "x^{3}",
+            "+x^{2}",
+            "+0x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "7x^{2}",
+            "+0x",
             "-8"
            ]
           },
           {
-           "op": "-",
-           "cols": [
-            "- 7 x",
+           "term": "7 x",
+           "product": [
+            "",
+            "7x^{2}",
+            "+7x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "",
+            "-7x",
+            "-8"
+           ]
+          },
+          {
+           "term": "-7",
+           "product": [
+            "",
+            "",
+            "-7x",
             "-7"
+           ],
+           "remainder": [
+            "",
+            "",
+            "",
+            "-1"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "-1"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 3 輪",
+          "en": "Long division · Round 3"
          }
         }
        },
@@ -1862,39 +2094,6 @@ window.LEARN_TOPIC_WS06 = {
         "math": "\\text{Next quotient term: }7x^{2}\n7x^{3}-29x^{2}+10x-6-(7x^{2}(x-4))=-x^{2}+10x-6",
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
-          {
-           "cols": [
-            "7 x^{3}",
-            "- 29 x^{2}",
-            "10 x",
-            "-6"
-           ]
-          },
-          {
-           "op": "-",
-           "cols": [
-            "7 x^{3}",
-            "- 28 x^{2}",
-            "0",
-            "0"
-           ]
-          }
-         ],
-         "result": {
-          "cols": [
-           "0",
-           "- x^{2}",
-           "10 x",
-           "-6"
-          ]
-         }
-        },
         "think": {
          "prompt": {
           "zh": "開始長除法時，先算哪一項？",
@@ -1921,6 +2120,48 @@ window.LEARN_TOPIC_WS06 = {
           "zh": "先除最高次項，常數項不是這一步的除數。",
           "en": "Divide leading terms first; the constant is not the divisor at this step."
          }
+        },
+        "division": {
+         "divisor": "x - 4",
+         "powers": [
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "7x^{3}",
+          "-29x^{2}",
+          "+10x",
+          "-6"
+         ],
+         "quotient": [
+          "",
+          "7x^{2}",
+          "",
+          ""
+         ],
+         "rounds": [
+          {
+           "term": "7 x^{2}",
+           "product": [
+            "7x^{3}",
+            "-28x^{2}",
+            "+0x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "-x^{2}",
+            "+10x",
+            "-6"
+           ]
+          }
+         ],
+         "caption": {
+          "zh": "長除法直式 · 第 1 輪",
+          "en": "Long division · Round 1"
+         }
         }
        },
        {
@@ -1931,34 +2172,61 @@ window.LEARN_TOPIC_WS06 = {
         "math": "\\text{Next quotient term: }-x-x^{2}+10x-6-(-x(x\n-4))=6x-6",
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "x - 4",
+         "powers": [
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "7x^{3}",
+          "-29x^{2}",
+          "+10x",
+          "-6"
+         ],
+         "quotient": [
+          "",
+          "7x^{2}",
+          "-x",
+          ""
+         ],
+         "rounds": [
           {
-           "cols": [
-            "- x^{2}",
-            "10 x",
+           "term": "7 x^{2}",
+           "product": [
+            "7x^{3}",
+            "-28x^{2}",
+            "+0x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "-x^{2}",
+            "+10x",
             "-6"
            ]
           },
           {
-           "op": "-",
-           "cols": [
-            "- x^{2}",
-            "4 x",
-            "0"
+           "term": "- x",
+           "product": [
+            "",
+            "-x^{2}",
+            "+4x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "",
+            "6x",
+            "-6"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "6 x",
-           "-6"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 2 輪",
+          "en": "Long division · Round 2"
          }
         }
        },
@@ -1970,31 +2238,76 @@ window.LEARN_TOPIC_WS06 = {
         "math": "\\text{Next quotient term: }6\n6x-6-(6x-24)=18",
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "x - 4",
+         "powers": [
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "7x^{3}",
+          "-29x^{2}",
+          "+10x",
+          "-6"
+         ],
+         "quotient": [
+          "",
+          "7x^{2}",
+          "-x",
+          "+6"
+         ],
+         "rounds": [
           {
-           "cols": [
-            "6 x",
+           "term": "7 x^{2}",
+           "product": [
+            "7x^{3}",
+            "-28x^{2}",
+            "+0x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "-x^{2}",
+            "+10x",
             "-6"
            ]
           },
           {
-           "op": "-",
-           "cols": [
-            "6 x",
+           "term": "- x",
+           "product": [
+            "",
+            "-x^{2}",
+            "+4x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "",
+            "6x",
+            "-6"
+           ]
+          },
+          {
+           "term": "6",
+           "product": [
+            "",
+            "",
+            "6x",
             "-24"
+           ],
+           "remainder": [
+            "",
+            "",
+            "",
+            "18"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "18"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 3 輪",
+          "en": "Long division · Round 3"
          }
         }
        },
@@ -2087,37 +2400,46 @@ window.LEARN_TOPIC_WS06 = {
         "math": "\\text{Next quotient term: }x^{2}\n2x^{3}-5x^{2}-4x+7-(x^{2}(2x-5))=7-4x",
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "2 x - 5",
+         "powers": [
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "2x^{3}",
+          "-5x^{2}",
+          "-4x",
+          "+7"
+         ],
+         "quotient": [
+          "",
+          "x^{2}",
+          "",
+          ""
+         ],
+         "rounds": [
           {
-           "cols": [
-            "2 x^{3}",
-            "- 5 x^{2}",
-            "- 4 x",
-            "7"
-           ]
-          },
-          {
-           "op": "-",
-           "cols": [
-            "2 x^{3}",
-            "- 5 x^{2}",
-            "0",
-            "0"
+           "term": "x^{2}",
+           "product": [
+            "2x^{3}",
+            "-5x^{2}",
+            "+0x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "",
+            "-4x",
+            "+7"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "0",
-           "- 4 x",
-           "7"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 1 輪",
+          "en": "Long division · Round 1"
          }
         }
        },
@@ -2129,31 +2451,61 @@ window.LEARN_TOPIC_WS06 = {
         "math": "\\text{Next quotient term: }-2\n7-4x-(10-4x)=-3",
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "2 x - 5",
+         "powers": [
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "2x^{3}",
+          "-5x^{2}",
+          "-4x",
+          "+7"
+         ],
+         "quotient": [
+          "",
+          "x^{2}",
+          "",
+          "-2"
+         ],
+         "rounds": [
           {
-           "cols": [
-            "- 4 x",
-            "7"
+           "term": "x^{2}",
+           "product": [
+            "2x^{3}",
+            "-5x^{2}",
+            "+0x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "",
+            "-4x",
+            "+7"
            ]
           },
           {
-           "op": "-",
-           "cols": [
-            "- 4 x",
-            "10"
+           "term": "-2",
+           "product": [
+            "",
+            "",
+            "-4x",
+            "+10"
+           ],
+           "remainder": [
+            "",
+            "",
+            "",
+            "-3"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "-3"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 2 輪",
+          "en": "Long division · Round 2"
          }
         }
        },
@@ -2246,37 +2598,46 @@ window.LEARN_TOPIC_WS06 = {
         "math": "\\text{Next quotient term: }4x\n4x^{3}-4x^{2}-9x-1-(4x(x^{2}-3x+2))=8x^{2}-17x-1",
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "x^{2} - 3 x + 2",
+         "powers": [
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "4x^{3}",
+          "-4x^{2}",
+          "-9x",
+          "-1"
+         ],
+         "quotient": [
+          "",
+          "",
+          "4x",
+          ""
+         ],
+         "rounds": [
           {
-           "cols": [
-            "4 x^{3}",
-            "- 4 x^{2}",
-            "- 9 x",
+           "term": "4 x",
+           "product": [
+            "4x^{3}",
+            "-12x^{2}",
+            "+8x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "8x^{2}",
+            "-17x",
             "-1"
-           ]
-          },
-          {
-           "op": "-",
-           "cols": [
-            "4 x^{3}",
-            "- 12 x^{2}",
-            "8 x",
-            "0"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "8 x^{2}",
-           "- 17 x",
-           "-1"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 1 輪",
+          "en": "Long division · Round 1"
          }
         }
        },
@@ -2288,34 +2649,61 @@ window.LEARN_TOPIC_WS06 = {
         "math": "\\text{Next quotient term: }8\n8x^{2}-17x-1-(8x^{2}-24x+16)=7x-17",
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "x^{2} - 3 x + 2",
+         "powers": [
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "4x^{3}",
+          "-4x^{2}",
+          "-9x",
+          "-1"
+         ],
+         "quotient": [
+          "",
+          "",
+          "4x",
+          "+8"
+         ],
+         "rounds": [
           {
-           "cols": [
-            "8 x^{2}",
-            "- 17 x",
+           "term": "4 x",
+           "product": [
+            "4x^{3}",
+            "-12x^{2}",
+            "+8x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "8x^{2}",
+            "-17x",
             "-1"
            ]
           },
           {
-           "op": "-",
-           "cols": [
-            "8 x^{2}",
-            "- 24 x",
-            "16"
+           "term": "8",
+           "product": [
+            "",
+            "8x^{2}",
+            "-24x",
+            "+16"
+           ],
+           "remainder": [
+            "",
+            "",
+            "7x",
+            "-17"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "7 x",
-           "-17"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 2 輪",
+          "en": "Long division · Round 2"
          }
         }
        },
@@ -2408,40 +2796,51 @@ window.LEARN_TOPIC_WS06 = {
         "math": "\\text{Next quotient term: }3x^{2}\n6x^{4}-4x^{3}+7x^{2}+2x-20-(3x^{2}(2x^{2}-2x+5))\n=2x^{3}-8x^{2}+2x-20",
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "2 x^{2} - 2 x + 5",
+         "powers": [
+          4,
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "6x^{4}",
+          "-4x^{3}",
+          "+7x^{2}",
+          "+2x",
+          "-20"
+         ],
+         "quotient": [
+          "",
+          "",
+          "3x^{2}",
+          "",
+          ""
+         ],
+         "rounds": [
           {
-           "cols": [
-            "6 x^{4}",
-            "- 4 x^{3}",
-            "7 x^{2}",
-            "2 x",
+           "term": "3 x^{2}",
+           "product": [
+            "6x^{4}",
+            "-6x^{3}",
+            "+15x^{2}",
+            "+0x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "2x^{3}",
+            "-8x^{2}",
+            "+2x",
             "-20"
-           ]
-          },
-          {
-           "op": "-",
-           "cols": [
-            "6 x^{4}",
-            "- 6 x^{3}",
-            "15 x^{2}",
-            "0",
-            "0"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "2 x^{3}",
-           "- 8 x^{2}",
-           "2 x",
-           "-20"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 1 輪",
+          "en": "Long division · Round 1"
          }
         }
        },
@@ -2453,37 +2852,68 @@ window.LEARN_TOPIC_WS06 = {
         "math": "\\text{Next quotient term: }x\n2x^{3}-8x^{2}+2x-20-(x(2x^{2}-2x+5))=-6x^{2}-3x-20",
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "2 x^{2} - 2 x + 5",
+         "powers": [
+          4,
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "6x^{4}",
+          "-4x^{3}",
+          "+7x^{2}",
+          "+2x",
+          "-20"
+         ],
+         "quotient": [
+          "",
+          "",
+          "3x^{2}",
+          "+x",
+          ""
+         ],
+         "rounds": [
           {
-           "cols": [
-            "2 x^{3}",
-            "- 8 x^{2}",
-            "2 x",
+           "term": "3 x^{2}",
+           "product": [
+            "6x^{4}",
+            "-6x^{3}",
+            "+15x^{2}",
+            "+0x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "2x^{3}",
+            "-8x^{2}",
+            "+2x",
             "-20"
            ]
           },
           {
-           "op": "-",
-           "cols": [
-            "2 x^{3}",
-            "- 2 x^{2}",
-            "5 x",
-            "0"
+           "term": "x",
+           "product": [
+            "",
+            "2x^{3}",
+            "-2x^{2}",
+            "+5x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "",
+            "-6x^{2}",
+            "-3x",
+            "-20"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "- 6 x^{2}",
-           "- 3 x",
-           "-20"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 2 輪",
+          "en": "Long division · Round 2"
          }
         }
        },
@@ -2495,34 +2925,85 @@ window.LEARN_TOPIC_WS06 = {
         "math": "\\text{Next quotient term: }-3-6x^{2}-3x-20-(-6x^{2}\n+6x-15)=-9x-5",
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "2 x^{2} - 2 x + 5",
+         "powers": [
+          4,
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "6x^{4}",
+          "-4x^{3}",
+          "+7x^{2}",
+          "+2x",
+          "-20"
+         ],
+         "quotient": [
+          "",
+          "",
+          "3x^{2}",
+          "+x",
+          "-3"
+         ],
+         "rounds": [
           {
-           "cols": [
-            "- 6 x^{2}",
-            "- 3 x",
+           "term": "3 x^{2}",
+           "product": [
+            "6x^{4}",
+            "-6x^{3}",
+            "+15x^{2}",
+            "+0x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "2x^{3}",
+            "-8x^{2}",
+            "+2x",
             "-20"
            ]
           },
           {
-           "op": "-",
-           "cols": [
-            "- 6 x^{2}",
-            "6 x",
+           "term": "x",
+           "product": [
+            "",
+            "2x^{3}",
+            "-2x^{2}",
+            "+5x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "",
+            "-6x^{2}",
+            "-3x",
+            "-20"
+           ]
+          },
+          {
+           "term": "-3",
+           "product": [
+            "",
+            "",
+            "-6x^{2}",
+            "+6x",
             "-15"
+           ],
+           "remainder": [
+            "",
+            "",
+            "",
+            "-9x",
+            "-5"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "- 9 x",
-           "-5"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 3 輪",
+          "en": "Long division · Round 3"
          }
         }
        },
@@ -7172,37 +7653,46 @@ window.LEARN_TOPIC_WS06 = {
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
         "marking": "(1M)",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "2 x - 5",
+         "powers": [
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "4x^{3}",
+          "+4x^{2}",
+          "-29x",
+          "-15"
+         ],
+         "quotient": [
+          "",
+          "2x^{2}",
+          "",
+          ""
+         ],
+         "rounds": [
           {
-           "cols": [
-            "4 x^{3}",
-            "4 x^{2}",
-            "- 29 x",
+           "term": "2 x^{2}",
+           "product": [
+            "4x^{3}",
+            "-10x^{2}",
+            "+0x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "14x^{2}",
+            "-29x",
             "-15"
-           ]
-          },
-          {
-           "op": "-",
-           "cols": [
-            "4 x^{3}",
-            "- 10 x^{2}",
-            "0",
-            "0"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "14 x^{2}",
-           "- 29 x",
-           "-15"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 1 輪",
+          "en": "Long division · Round 1"
          }
         }
        },
@@ -7214,34 +7704,61 @@ window.LEARN_TOPIC_WS06 = {
         "math": "\\text{Next quotient term: }7x\n14x^{2}-29x-15-(7x(2x-5))=6x-15",
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "2 x - 5",
+         "powers": [
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "4x^{3}",
+          "+4x^{2}",
+          "-29x",
+          "-15"
+         ],
+         "quotient": [
+          "",
+          "2x^{2}",
+          "+7x",
+          ""
+         ],
+         "rounds": [
           {
-           "cols": [
-            "14 x^{2}",
-            "- 29 x",
+           "term": "2 x^{2}",
+           "product": [
+            "4x^{3}",
+            "-10x^{2}",
+            "+0x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "14x^{2}",
+            "-29x",
             "-15"
            ]
           },
           {
-           "op": "-",
-           "cols": [
-            "14 x^{2}",
-            "- 35 x",
-            "0"
+           "term": "7 x",
+           "product": [
+            "",
+            "14x^{2}",
+            "-35x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "",
+            "6x",
+            "-15"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "6 x",
-           "-15"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 2 輪",
+          "en": "Long division · Round 2"
          }
         }
        },
@@ -7253,31 +7770,76 @@ window.LEARN_TOPIC_WS06 = {
         "math": "\\text{Next quotient term: }3\n6x-15-(6x-15)=0",
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "2 x - 5",
+         "powers": [
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "4x^{3}",
+          "+4x^{2}",
+          "-29x",
+          "-15"
+         ],
+         "quotient": [
+          "",
+          "2x^{2}",
+          "+7x",
+          "+3"
+         ],
+         "rounds": [
           {
-           "cols": [
-            "6 x",
+           "term": "2 x^{2}",
+           "product": [
+            "4x^{3}",
+            "-10x^{2}",
+            "+0x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "14x^{2}",
+            "-29x",
             "-15"
            ]
           },
           {
-           "op": "-",
-           "cols": [
-            "6 x",
+           "term": "7 x",
+           "product": [
+            "",
+            "14x^{2}",
+            "-35x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "",
+            "6x",
             "-15"
+           ]
+          },
+          {
+           "term": "3",
+           "product": [
+            "",
+            "",
+            "6x",
+            "-15"
+           ],
+           "remainder": [
+            "",
+            "",
+            "",
+            "0"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "0"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 3 輪",
+          "en": "Long division · Round 3"
          }
         }
        },
@@ -7464,37 +8026,46 @@ window.LEARN_TOPIC_WS06 = {
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
         "marking": "(1M)",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "x^{2} - 2 x - 3",
+         "powers": [
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "4x^{3}",
+          "-9x^{2}",
+          "-12x",
+          "+5"
+         ],
+         "quotient": [
+          "",
+          "",
+          "4x",
+          ""
+         ],
+         "rounds": [
           {
-           "cols": [
-            "4 x^{3}",
-            "- 9 x^{2}",
-            "- 12 x",
-            "5"
-           ]
-          },
-          {
-           "op": "-",
-           "cols": [
-            "4 x^{3}",
-            "- 8 x^{2}",
-            "- 12 x",
-            "0"
+           "term": "4 x",
+           "product": [
+            "4x^{3}",
+            "-8x^{2}",
+            "-12x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "-x^{2}",
+            "+0x",
+            "+5"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "- x^{2}",
-           "0",
-           "5"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 1 輪",
+          "en": "Long division · Round 1"
          }
         }
        },
@@ -7506,34 +8077,61 @@ window.LEARN_TOPIC_WS06 = {
         "math": "\\text{Next quotient term: }-1\n5-x^{2}-(-x^{2}+2x+3)=2-2x",
         "zh": "先以被除式目前的最高次項除以除式最高次項，把所得一項乘回整個除式，再逐項相減。缺少的次方用零項對齊。",
         "en": "Divide the current leading terms. Multiply that quotient term by the entire divisor, then subtract every term. Align missing powers using zero coefficients.",
-        "align": {
-         "caption": {
-          "zh": "相除、乘回、相減",
-          "en": "Divide, multiply back, subtract"
-         },
-         "rows": [
+        "division": {
+         "divisor": "x^{2} - 2 x - 3",
+         "powers": [
+          3,
+          2,
+          1,
+          0
+         ],
+         "dividend": [
+          "4x^{3}",
+          "-9x^{2}",
+          "-12x",
+          "+5"
+         ],
+         "quotient": [
+          "",
+          "",
+          "4x",
+          "-1"
+         ],
+         "rounds": [
           {
-           "cols": [
-            "- x^{2}",
-            "0",
-            "5"
+           "term": "4 x",
+           "product": [
+            "4x^{3}",
+            "-8x^{2}",
+            "-12x",
+            "+0"
+           ],
+           "remainder": [
+            "",
+            "-x^{2}",
+            "+0x",
+            "+5"
            ]
           },
           {
-           "op": "-",
-           "cols": [
-            "- x^{2}",
-            "2 x",
-            "3"
+           "term": "-1",
+           "product": [
+            "",
+            "-x^{2}",
+            "+2x",
+            "+3"
+           ],
+           "remainder": [
+            "",
+            "",
+            "-2x",
+            "+2"
            ]
           }
          ],
-         "result": {
-          "cols": [
-           "0",
-           "- 2 x",
-           "2"
-          ]
+         "caption": {
+          "zh": "長除法直式 · 第 2 輪",
+          "en": "Long division · Round 2"
          }
         }
        },

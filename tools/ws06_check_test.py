@@ -11,7 +11,7 @@ from ws06_check import DATA, audit, divmod_poly, parse, pol, rational_roots, F
 class PolynomialAudit(unittest.TestCase):
     def setUp(self):
         self.temp=tempfile.TemporaryDirectory();self.addCleanup(self.temp.cleanup);self.data=Path(self.temp.name)
-        for name in ['bank.json','solutions.json','checks.json','source-manifests/ws06.json']:
+        for name in ['bank.json','solutions.json','checks.json','concepts.json','source-manifests/ws06.json']:
             target=self.data/name;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(DATA/name,target)
 
     def change(self,name,edit):
@@ -20,8 +20,17 @@ class PolynomialAudit(unittest.TestCase):
     def test_baseline(self):self.assertEqual(audit(self.data)[0],[])
 
     def test_rejects_incorrect_subtraction_despite_correct_final_quotient(self):
-        def edit(d):d['solutions']['eph-ws06-a08']['solution']['steps'][0]['align']['result']['cols'][0]='1'
+        def edit(d):d['solutions']['eph-ws06-a08']['solution']['steps'][0]['division']['rounds'][0]['remainder'][-1]='99'
         self.assertTrue(any('a08: displayed long-division subtraction' in e for e in self.change('solutions.json',edit)))
+
+    def test_rejects_omitted_long_division_concept(self):
+        def edit(d):next(c for c in d['cards'] if c['id']=='ws06-c2').pop('division')
+        self.assertTrue(any('ws06-c2: long-division concept' in e for e in self.change('concepts.json',edit)))
+
+    def test_rejects_quotient_in_wrong_power_column(self):
+        def edit(d):
+            c=next(c for c in d['cards'] if c['id']=='ws06-c2');c['division']['quotient']=['x^2','','+x','+1']
+        self.assertTrue(any('ws06-c2: displayed term in its power column' in e for e in self.change('concepts.json',edit)))
 
     def test_rejects_lost_original_domain_after_cancellation(self):
         def edit(d):d['models']['eph-ws06-key20']['tasks'][0]['excluded'].remove('4')

@@ -373,6 +373,39 @@ def main(argv: list[str] | None = None) -> int:
         elif not allow_han_in_en and HAN.search(en_s):
             err(rule, "%s：英文欄含中文字（%r…）—— 請改寫成英文" % (label, en_s[:30]))
 
+    def check_division(division, label):
+        if not division:
+            return
+        if not isinstance(division, dict):
+            err("S12", label + " division 必須是物件")
+            return
+        powers = division.get("powers") or []
+        if not powers or any(type(p) is not int or p < 0 for p in powers) or powers != list(range(len(powers)-1, -1, -1)):
+            err("S12", label + " division.powers 必須按次方由高至零排列")
+        if not isinstance(division.get("divisor"), str) or not division.get("divisor"):
+            err("S12", label + " division 缺少除式")
+        if division.get("caption"):
+            need_pair("S12", label + " division.caption", division["caption"].get("zh"), division["caption"].get("en"), allow_han_in_en=False)
+        rows = [("dividend", division.get("dividend")), ("quotient", division.get("quotient"))]
+        rounds = division.get("rounds") or []
+        if not rounds:
+            err("S12", label + " division.rounds 不可為空")
+        for i, item in enumerate(rounds):
+            if not isinstance(item, dict):
+                err("S12", label + " division.rounds 必須是物件")
+                continue
+            if not item.get("term"):
+                err("S12", label + " division.rounds 缺少商項")
+            rows.extend([(f"rounds[{i}].product", item.get("product")), (f"rounds[{i}].remainder", item.get("remainder"))])
+        for key, row in rows:
+            if not isinstance(row, list) or len(row) != len(powers) or not all(isinstance(cell, str) for cell in row):
+                err("S12", label + " division." + key + " 必須每次方一欄")
+            elif any(HAN.search(cell) for cell in row):
+                err("I10", label + " division." + key + " 數式不可含中文")
+        maths = [division.get("divisor", "")] + [r.get("term", "") for r in rounds if isinstance(r, dict)]
+        if any(isinstance(value, str) and HAN.search(value) for value in maths):
+            err("I10", label + " division 數式不可含中文")
+
     for q in questions:
         qid = q.get("id", "?")
         st = q.get("stem") or {}
@@ -391,6 +424,7 @@ def main(argv: list[str] | None = None) -> int:
         ttl = c.get("title") or {}
         need_pair("I4", "%s 標題" % cid, ttl.get("zh"), ttl.get("en"))
         body = c.get("body") or {}
+        check_division(c.get("division"), cid)
         if c.get("recall"):
             rc = c["recall"]
             for field in ("prompt", "explanation"):
@@ -510,6 +544,7 @@ def main(argv: list[str] | None = None) -> int:
                     if opt.get("hint"):
                         need_pair("S12", "%s 第 %d 步 think.opt[%d].hint" % (qid, i, oi),
                                   opt["hint"].get("zh"), opt["hint"].get("en"), allow_han_in_en=False, min_en=8)
+            check_division(st.get("division"), "%s 第 %d 步" % (qid, i))
             if st.get("align"):
                 al = st["align"]
                 if al.get("caption"):

@@ -931,6 +931,7 @@
       var content = el("div", "concept-body factor-concept-body"); renderFactorBody(content, c); card.appendChild(content);
       if (c.crossExample) renderCrossExample(card, c.crossExample);
       if (c.align) appendAlign(card, c.align);
+      if (c.division) appendPolynomialDivision(card, c.division);
       if (c.translate) appendTranslate(card, c.translate);
       appendFigures(card, c);
       if (c.warn) { var warn = el("aside", "callout"); warn.appendChild(biNode({ zh: "留意這一點", en: "Watch this detail" }, "b")); warn.appendChild(biNode(c.warn, "div")); card.appendChild(warn); }
@@ -1332,6 +1333,68 @@
     host.appendChild(box);
   }
 
+  /* 多項式長除法：商在上，除式在左，乘回與餘式逐欄對齊。 */
+  function appendPolynomialDivision(host, division) {
+    var box = el("figure", "polynomial-division");
+    if (division.caption) box.appendChild(biNode(division.caption, "figcaption", "division-caption"));
+    var wrap = el("div", "division-scroll");
+    wrap.tabIndex = 0;
+    wrap.setAttribute("role", "region");
+    wrap.setAttribute("aria-label", T({ zh: "多項式長除法直式，可橫向捲動", en: "Polynomial long division, horizontally scrollable" }));
+    var table = el("table", "division-table");
+    table.appendChild(biNode({ zh: "商在上方，除式在左方；同次方各項上下對齊。", en: "Quotient above, divisor on the left; terms of equal powers align vertically." }, "caption", "sr-only"));
+    var body = el("tbody");
+    function row(kind, cells, label, divisor, subtract) {
+      var tr = el("tr", "division-" + kind);
+      var heading = el("th", divisor ? "division-divisor" : "division-heading");
+      heading.scope = "row";
+      heading.appendChild(biNode(label, "span", "sr-only"));
+      if (divisor) tex(heading, divisor, false, true);
+      tr.appendChild(heading);
+      var op = el("td", "division-op");
+      if (subtract) op.textContent = "−";
+      tr.appendChild(op);
+      var first = cells.findIndex(function (v) { return !!v; });
+      var last = cells.length - 1;
+      while (last > first && !cells[last]) last--;
+      cells.forEach(function (value, i) {
+        var cell = el("td", "division-cell");
+        if (kind === "dividend" && i === 0) cell.classList.add("division-bracket");
+        if (subtract && i >= first) cell.classList.add("division-rule");
+        if (value) {
+          var math = value;
+          if (subtract && i === first) math = "(" + math;
+          if (subtract && i === last) math += ")";
+          tex(cell, math, false, true);
+        }
+        tr.appendChild(cell);
+      });
+      body.appendChild(tr);
+    }
+    row("quotient", division.quotient, { zh: "商", en: "Quotient" });
+    row("dividend", division.dividend, { zh: "被除式，左方為除式", en: "Dividend; divisor on the left" }, division.divisor);
+    division.rounds.forEach(function (round, i) {
+      row("product", round.product, { zh: "第 " + (i + 1) + " 輪，減去乘回的整行", en: "Round " + (i + 1) + ": subtract the whole product" }, null, true);
+      row("remainder", round.remainder, { zh: "第 " + (i + 1) + " 輪相減後", en: "After subtraction " + (i + 1) });
+    });
+    table.appendChild(body);
+    wrap.appendChild(table);
+    box.appendChild(wrap);
+    var help = biNode({ zh: "左右捲動，可查看完整直式。", en: "Scroll sideways to see the full working." }, "p", "division-scroll-help");
+    help.hidden = true;
+    box.appendChild(help);
+    host.appendChild(box);
+    function updateScrollHelp() { help.hidden = wrap.scrollWidth <= wrap.clientWidth + 1; }
+    if (window.requestAnimationFrame) window.requestAnimationFrame(updateScrollHelp);
+    if (window.ResizeObserver) {
+      var observer = new window.ResizeObserver(function () {
+        if (!box.isConnected) { observer.disconnect(); return; }
+        updateScrollHelp();
+      });
+      observer.observe(wrap);
+    }
+  }
+
   /* 應用題「英文關鍵句 ↔ 數學式」逐句對照卡（雙重編碼，降低語言轉換負荷） */
   function appendTranslate(host, tr) {
     if (!tr || !tr.rows || !tr.rows.length) return;
@@ -1446,6 +1509,7 @@
   function appendStepExtras(box, st) {
     if (st.translate) appendTranslate(box, st.translate);
     if (st.align) appendAlign(box, st.align);
+    if (st.division) appendPolynomialDivision(box, st.division);
     if (st.link && st.link.math) {
       var lk = el("div", "step-link");
       var ltag = el("span", "lk-tag");
@@ -1549,6 +1613,7 @@
       appendFigures(card, c);
       if (c.align) appendAlign(card, c.align);
       if (c.translate) appendTranslate(card, c.translate);
+      if (c.division) appendPolynomialDivision(card, c.division);
 
       /* 正文：中英各渲染一次（{{math:N}} 兩邊一樣，所以兩份都插得對）*/
       var b = el("div", "ccard-body concept-body");

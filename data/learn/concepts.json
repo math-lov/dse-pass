@@ -3363,16 +3363,14 @@
         "en": "Polynomial long division: align powers"
       },
       "goal": {
-        "zh": "每一輪都依次做最高次項相除、乘回整個除式、整組相減。缺項要補零，餘式次數低於除式才停止。",
-        "en": "At each round, divide leading terms, multiply the entire divisor, then subtract the whole product. Insert missing zero terms and stop when the remainder degree is lower."
+        "zh": "用標準長除法直式，看清楚商、除式、被除式與餘式的位置。",
+        "en": "Read a standard long-division layout: quotient above, divisor on the left, and remainder below."
       },
       "body": {
-        "zh": "每一輪都依次做最高次項相除、乘回整個除式、整組相減。缺項要補零，餘式次數低於除式才停止。{{math:0}}",
-        "en": "At each round, divide leading terms, multiply the entire divisor, then subtract the whole product. Insert missing zero terms and stop when the remainder degree is lower.{{math:0}}"
+        "zh": "以下把 $x^3-1$ 除以 $x-1$。先補上缺少的 $x^2$ 及 $x$ 項，再逐輪「相除、乘回、相減」。每輪求得的商項寫在上方，同次方各項上下對齊。",
+        "en": "Divide $x^3-1$ by $x-1$ below. Insert the missing $x^2$ and $x$ terms, then divide, multiply back and subtract at each round. Write each new quotient term above and align equal powers vertically."
       },
-      "math": [
-        "x^3+0x^2-1=(x-1)(x^2+x+1)+0"
-      ],
+      "math": [],
       "warn": {
         "zh": "相減時要把下一整行加括號；負項也要一起變號。",
         "en": "Bracket the whole row being subtracted, including negative terms."
@@ -3403,6 +3401,78 @@
         "explanation": {
           "zh": "按本卡的規則逐步計算，正確結果是 $2$。相減時要把下一整行加括號；負項也要一起變號。",
           "en": "Apply the rule in this card to obtain $2$. Bracket the whole row being subtracted, including negative terms."
+        }
+      },
+      "division": {
+        "divisor": "x - 1",
+        "powers": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "dividend": [
+          "x^{3}",
+          "+0x^{2}",
+          "+0x",
+          "-1"
+        ],
+        "quotient": [
+          "",
+          "x^{2}",
+          "+x",
+          "+1"
+        ],
+        "rounds": [
+          {
+            "term": "x^{2}",
+            "product": [
+              "x^{3}",
+              "-x^{2}",
+              "+0x",
+              "+0"
+            ],
+            "remainder": [
+              "",
+              "x^{2}",
+              "+0x",
+              "-1"
+            ]
+          },
+          {
+            "term": "x",
+            "product": [
+              "",
+              "x^{2}",
+              "-x",
+              "+0"
+            ],
+            "remainder": [
+              "",
+              "",
+              "x",
+              "-1"
+            ]
+          },
+          {
+            "term": "1",
+            "product": [
+              "",
+              "",
+              "x",
+              "-1"
+            ],
+            "remainder": [
+              "",
+              "",
+              "",
+              "0"
+            ]
+          }
+        ],
+        "caption": {
+          "zh": "完整直式：$x^3-1$ 除以 $x-1$",
+          "en": "Complete working: $x^3-1$ divided by $x-1$"
         }
       }
     },

@@ -313,17 +313,39 @@ def choices_correct(t,displayed):
 
 
 
+def check_division_tableau(division, dividend, divisor, require, label):
+    powers=division['powers']
+    require(powers==list(range(dividend.degree(),-1,-1)),label+': long-division power columns')
+    def columns(cells):
+        require(len(cells)==len(powers),label+': long-division column count')
+        result=Poly()
+        for power,value in zip(powers,cells):
+            term=tex_value(value).polynomial if value else Poly()
+            require(term==Poly(term.coeff(power).constant)*Poly.variable('x')**power,label+': displayed term in its power column')
+            result=result+term
+        return result
+    require(tex_value(division['divisor'])==divisor,label+': displayed long-division divisor')
+    current=columns(division['dividend']);require(current==dividend,label+': displayed long-division dividend');quotient=Poly()
+    for row in division['rounds']:
+        degree=current.degree()-divisor.degree()
+        term=current.coeff(current.degree())*Poly(1/divisor.coeff(divisor.degree()).constant)*Poly.variable('x')**degree
+        product=columns(row['product']);result=columns(row['remainder'])
+        require(tex_value(row['term'])==term and product==term*divisor and result==current-product,label+': displayed long-division subtraction')
+        quotient=quotient+term;current=result
+    require(columns(division['quotient'])==quotient,label+': quotient above the division bracket')
+    return quotient,current
+
+
 def check_worked(model,steps,require,qid):
     for task in model['tasks']:
         if task['kind'] not in ['division','quotient']:continue
-        current=pol(task['dividend']);g=pol(task['divisor']);qsum=Poly()
+        f,g=pol(task['dividend']),pol(task['divisor']);count=0
         for st in steps:
             if st['title']['en']!='Divide leading terms and subtract the whole product':continue
-            align=st['align'];rows=align['rows'];a=sum((tex_value(v).polynomial for v in rows[0]['cols']),Poly());b=sum((tex_value(v).polynomial for v in rows[1]['cols']),Poly());result=sum((tex_value(v).polynomial for v in align['result']['cols']),Poly())
-            degree=current.degree()-g.degree();term=current.coeff(current.degree())*Poly(1/g.coeff(g.degree()).constant)*Poly.variable('x')**degree
-            require(rows[1]['op']=='-' and a==current and b==term*g and result==current-b,qid+': displayed long-division subtraction')
-            current=result;qsum=qsum+term
-        require(current==pol(task['remainder']) and qsum==pol(task['quotient']),qid+': complete displayed long division')
+            count+=1;division=st['division']
+            require(len(division['rounds'])==count,qid+': cumulative long-division rounds')
+            qsum,current=check_division_tableau(division,f,g,require,qid)
+        require(count>0 and current==pol(task['remainder']) and qsum==pol(task['quotient']),qid+': complete displayed long division')
 
     for task in model['tasks']:
         if task['kind']=='rational':
@@ -432,6 +454,12 @@ def audit(directory=DATA):
             marked=sum(int(n) for st in sol['steps'] for n in re.findall(r'(\d+)[MA]',st.get('marking','')))
             require(marked==q['marks'],qid+': marking total')
             if q.get('parts'):require(sum(p['marks'] for p in q['parts'])==q['marks'],qid+': part marks')
+    cards=json.loads((directory/'concepts.json').read_text())['cards']
+    concept=next(c for c in cards if c['id']=='ws06-c2')
+    try:
+        q,r=check_division_tableau(concept['division'],pol('x**3-1'),pol('x-1'),require,'ws06-c2')
+        require(q==pol('x**2+x+1') and not r,'ws06-c2: complete concept long division')
+    except Exception as e:require(False,'ws06-c2: long-division concept: '+str(e))
     source_audit(bank,manifest,require)
     return errors,total
 
