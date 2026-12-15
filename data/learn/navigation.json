@@ -127,14 +127,21 @@
       "id": "term1-exam",
       "grade": "s5",
       "name": {
-        "zh": "上學期考試練習（卷二 · 卷一稍後推出）",
-        "en": "1st Term Exam Practice (Paper 2 · Paper 1 coming soon)"
+        "zh": "上學期考試練習（卷一 ＋ 卷二全齊）",
+        "en": "1st Term Exam Practice (Paper 1 & Paper 2)"
       },
       "scope": {
-        "zh": "現已推出 3 份卷二模擬卷（各 36 題 MC，涵蓋二次方程與複數、直線、多項式、不等式、變分、圓與切線、排列組合與概率）；3 份卷一長題目練習將於稍後推出。",
-        "en": "3 Paper 2 practice sets (36 MCQs each: quadratics & complex numbers, straight lines, polynomials, inequalities, variations, circles & tangents, P&C, and probability) are ready now; 3 Paper 1 sets will be added soon."
+        "zh": "現已全面推出 3 份卷一長題模擬卷（各 15 題 · 100 分，附分部核對與 1M/1A 評分步驟）及 3 份卷二 MC 模擬卷（各 36 題），涵蓋二次方程與複數、直線、多項式、不等式、變分、圓與切線、排列組合與概率。",
+        "en": "Full set of 3 Paper 1 (15 long Qs · 100 marks each, with part checks and 1M/1A marking steps) and 3 Paper 2 (36 MCQs each) practice papers covering quadratics & complex numbers, straight lines, polynomials, inequalities, variations, circles & tangents, P&C, and probability."
+      },
+      "pdfNote": {
+        "zh": "可下載列印後計時作答（卷一 1.5 小時、卷二 1 小時），完成後回到上方對應練習核對答案、加入弱點升級庫及觀看圓形互動題解。",
+        "en": "Download and print for a timed attempt (1.5 hours for Paper 1, 1 hour for Paper 2), then return above to check answers, track weak spots, and view animated circle solutions."
       },
       "topicIds": [
+        "p1s1",
+        "p1s2",
+        "p1s3",
         "ex01",
         "ex02",
         "ex03"

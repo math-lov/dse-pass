@@ -45,12 +45,12 @@ window.LEARN_INDEX = {
   {
    "id": 3,
    "name": {
-    "zh": "第三階段 · 上學期考試練習（卷二）",
-    "en": "Stage 3 · 1st Term Exam Practice (Paper 2)"
+    "zh": "第三階段 · 上學期考試練習（卷一 ＋ 卷二）",
+    "en": "Stage 3 · 1st Term Exam Practice (Paper 1 & Paper 2)"
    },
    "note": {
-    "zh": "現已推出 3 份 36 題卷二（MC）模擬卷，附逐步題解與圓形幾何動畫；3 份卷一長題目練習將陸續推出。",
-    "en": "Three 36-question Paper 2 (MC) practice sets with worked solutions and circle animations are ready now; three Paper 1 sets will be added soon."
+    "zh": "已齊備 3 份卷一長題目（各 15 題 · 100 分）及 3 份卷二 MC（各 36 題），附學生版列印 PDF、1M/1A 評分步驟與圓形幾何互動動畫。",
+    "en": "Includes 3 Paper 1 long-question sets (15 Qs · 100 marks each) and 3 Paper 2 MCQ sets (36 Qs each), with printable student PDFs, 1M/1A marking steps, and circle animations."
    }
   }
  ],
@@ -342,6 +342,84 @@ window.LEARN_INDEX = {
    ]
   },
   {
+   "id": "p1s1",
+   "stage": 3,
+   "unit": 5,
+   "name": {
+    "zh": "卷一模擬練習 1（15 題長題 · 100 分）",
+    "en": "Paper 1 Practice 1 (15 Long Questions · 100 Marks)"
+   },
+   "intro": {
+    "zh": "上學期考試卷一模擬練習第 1 份，共 15 題結構式長題目（甲(1)部 40 分、甲(2)部 30 分、乙部 30 分），附每部答案核對、1M/1A 評分步驟及圓形互動圖解。",
+    "en": "1st Term Exam Paper 1 Practice 1: 15 structured questions (Section A(1) 40 marks, Section A(2) 30 marks, Section B 30 marks) with part checks, 1M/1A marking steps, and animated circle solutions."
+   },
+   "source": "S5 Term 1 Paper 1 Practice 1",
+   "stats": {
+    "mc": 0,
+    "long": 15,
+    "cards": 0,
+    "pages": 0
+   },
+   "pdf": "papers/s5-t1-p1-set1.pdf",
+   "lessonIds": [
+    "p1s1-1",
+    "p1s1-2",
+    "p1s1-3"
+   ]
+  },
+  {
+   "id": "p1s2",
+   "stage": 3,
+   "unit": 5,
+   "name": {
+    "zh": "卷一模擬練習 2（15 題長題 · 100 分）",
+    "en": "Paper 1 Practice 2 (15 Long Questions · 100 Marks)"
+   },
+   "intro": {
+    "zh": "上學期考試卷一模擬練習第 2 份，共 15 題結構式長題目（甲(1)部 40 分、甲(2)部 30 分、乙部 30 分），附每部答案核對、1M/1A 評分步驟及圓形互動圖解。",
+    "en": "1st Term Exam Paper 1 Practice 2: 15 structured questions (Section A(1) 40 marks, Section A(2) 30 marks, Section B 30 marks) with part checks, 1M/1A marking steps, and animated circle solutions."
+   },
+   "source": "S5 Term 1 Paper 1 Practice 2",
+   "stats": {
+    "mc": 0,
+    "long": 15,
+    "cards": 0,
+    "pages": 0
+   },
+   "pdf": "papers/s5-t1-p1-set2.pdf",
+   "lessonIds": [
+    "p1s2-1",
+    "p1s2-2",
+    "p1s2-3"
+   ]
+  },
+  {
+   "id": "p1s3",
+   "stage": 3,
+   "unit": 5,
+   "name": {
+    "zh": "卷一模擬練習 3（15 題長題 · 100 分）",
+    "en": "Paper 1 Practice 3 (15 Long Questions · 100 Marks)"
+   },
+   "intro": {
+    "zh": "上學期考試卷一模擬練習第 3 份，共 15 題結構式長題目（甲(1)部 40 分、甲(2)部 30 分、乙部 30 分），附每部答案核對、1M/1A 評分步驟及圓形互動圖解。",
+    "en": "1st Term Exam Paper 1 Practice 3: 15 structured questions (Section A(1) 40 marks, Section A(2) 30 marks, Section B 30 marks) with part checks, 1M/1A marking steps, and animated circle solutions."
+   },
+   "source": "S5 Term 1 Paper 1 Practice 3",
+   "stats": {
+    "mc": 0,
+    "long": 15,
+    "cards": 0,
+    "pages": 0
+   },
+   "pdf": "papers/s5-t1-p1-set3.pdf",
+   "lessonIds": [
+    "p1s3-1",
+    "p1s3-2",
+    "p1s3-3"
+   ]
+  },
+  {
    "id": "ex01",
    "stage": 3,
    "unit": 5,
@@ -547,14 +625,21 @@ window.LEARN_INDEX = {
     "id": "term1-exam",
     "grade": "s5",
     "name": {
-     "zh": "上學期考試練習（卷二 · 卷一稍後推出）",
-     "en": "1st Term Exam Practice (Paper 2 · Paper 1 coming soon)"
+     "zh": "上學期考試練習（卷一 ＋ 卷二全齊）",
+     "en": "1st Term Exam Practice (Paper 1 & Paper 2)"
     },
     "scope": {
-     "zh": "現已推出 3 份卷二模擬卷（各 36 題 MC，涵蓋二次方程與複數、直線、多項式、不等式、變分、圓與切線、排列組合與概率）；3 份卷一長題目練習將於稍後推出。",
-     "en": "3 Paper 2 practice sets (36 MCQs each: quadratics & complex numbers, straight lines, polynomials, inequalities, variations, circles & tangents, P&C, and probability) are ready now; 3 Paper 1 sets will be added soon."
+     "zh": "現已全面推出 3 份卷一長題模擬卷（各 15 題 · 100 分，附分部核對與 1M/1A 評分步驟）及 3 份卷二 MC 模擬卷（各 36 題），涵蓋二次方程與複數、直線、多項式、不等式、變分、圓與切線、排列組合與概率。",
+     "en": "Full set of 3 Paper 1 (15 long Qs · 100 marks each, with part checks and 1M/1A marking steps) and 3 Paper 2 (36 MCQs each) practice papers covering quadratics & complex numbers, straight lines, polynomials, inequalities, variations, circles & tangents, P&C, and probability."
+    },
+    "pdfNote": {
+     "zh": "可下載列印後計時作答（卷一 1.5 小時、卷二 1 小時），完成後回到上方對應練習核對答案、加入弱點升級庫及觀看圓形互動題解。",
+     "en": "Download and print for a timed attempt (1.5 hours for Paper 1, 1 hour for Paper 2), then return above to check answers, track weak spots, and view animated circle solutions."
     },
     "topicIds": [
+     "p1s1",
+     "p1s2",
+     "p1s3",
      "ex01",
      "ex02",
      "ex03"
@@ -649,12 +734,12 @@ window.LEARN_INDEX = {
    }
   }
  },
- "generatedAt": "2026-12-15T02:12:55Z",
+ "generatedAt": "2026-12-15T06:28:29Z",
  "counts": {
-  "topics": 15,
+  "topics": 18,
   "held": 0,
   "mc": 431,
-  "long": 358,
+  "long": 403,
   "cards": 69,
   "blocked": 0
  }

@@ -619,9 +619,9 @@
       if (pdfTopics.length) {
         var pdfSec = el("section", "pack-pdfs");
         pdfSec.appendChild(biNode({ zh: "列印紙本試卷（學生版 PDF）", en: "Printable papers (Student PDF)" }, "h2", "list-heading"));
-        pdfSec.appendChild(biNode({
-          zh: "可下載列印後計時 1 小時作答，完成後回到上方對應練習核對答案、加入弱點升級庫及觀看圓形互動題解。",
-          en: "Download and print for a 1-hour timed attempt, then return above to check answers, track weak spots, and view animated circle solutions."
+        pdfSec.appendChild(biNode(pack.pdfNote || {
+          zh: "可下載列印後計時作答，完成後回到上方對應練習核對答案、加入弱點升級庫及觀看互動題解。",
+          en: "Download and print for a timed attempt, then return above to check answers, track weak spots, and view interactive solutions."
         }, "p", "muted"));
         var pdfLinks = el("div", "related-links");
         pdfTopics.forEach(function (t) {
@@ -1729,6 +1729,21 @@
     draw();
   }
 
+  /* ── 圓形幾何互動步驟播放器 ─────────────────────────────────────────── */
+  function mountCircleAnim(host, anim) {
+    if (!anim || !window.S5A_CIRCLE || !host) return false;
+    var box = el("div", "cg-anim-box");
+    box.appendChild(biNode({
+      zh: "逐步圓形圖解（按「下一步」逐拍觀看）",
+      en: "Step-by-step Circle Animation (click Next step)"
+    }, "div", "cg-anim-head"));
+    var holder = el("div", "anim-host");
+    box.appendChild(holder);
+    host.appendChild(box);
+    window.S5A_CIRCLE.mount(holder, anim);
+    return true;
+  }
+
   /* ── 長題目示範 ─────────────────────────────────────────────────────── */
   /* opt（選填）：同一頁放多條示範時用來做「下一條／上一條」切換
      { header: "示範 2 / 5", nextLabel: "下一條示範 →", onNext: fn, prev: fn|null } */
@@ -2036,6 +2051,14 @@
     card.appendChild(tryRow);
     refreshGate();
 
+    var animHost = el("div", "cg-anim-mount");
+    card.appendChild(animHost);
+    var animMounted = false;
+    function ensureCircleAnim() {
+      if (animMounted) return;
+      animMounted = mountCircleAnim(animHost, sol.anim);
+    }
+
     var stepsHost = el("div", "steps");
     card.appendChild(stepsHost);
 
@@ -2119,6 +2142,7 @@
       moreRow.classList.remove("hidden");
       shown = 0;
       clearPendingThink();
+      ensureCircleAnim();
       advanceStep();
     };
     moreBtn.onclick = function () {
@@ -2127,6 +2151,7 @@
     };
     allBtn.onclick = function () {
       clearPendingThink();
+      ensureCircleAnim();
       while (shown < steps.length) { drawStep(shown); shown++; }
       finish();
     };
@@ -2151,7 +2176,7 @@
         if (sol.reflect) {
           var reflection = el("section", "factor-reflection"); reflection.appendChild(biNode(sol.reflect, "p"));
           var retry = btnPair("btn btn-sm", { zh: "收起步驟，再自己寫一次", en: "Hide the steps and try it myself" });
-          retry.onclick = function () { clearPendingThink(); stepsHost.innerHTML = ""; endRow.innerHTML = ""; endRow.classList.add("hidden"); tryRow.classList.remove("hidden"); shown = 0; finished = false; scrollToTopOf(card); };
+          retry.onclick = function () { clearPendingThink(); animHost.innerHTML = ""; animMounted = false; stepsHost.innerHTML = ""; endRow.innerHTML = ""; endRow.classList.add("hidden"); tryRow.classList.remove("hidden"); shown = 0; finished = false; scrollToTopOf(card); };
           reflection.appendChild(retry); endRow.appendChild(reflection);
         }
       } else appendLongTraps(endRow, sol);       // 常見錯誤（只有標了 traps 的示範才有）
@@ -2408,17 +2433,8 @@
     var state = { picked: null, locked: false };
 
     function ensureCircleAnim() {
-      if (!sol.anim || !window.S5A_CIRCLE || animMounted) return;
-      animMounted = true;
-      var box = el("div", "cg-anim-box");
-      box.appendChild(biNode({
-        zh: "逐步圓形圖解（按「下一步」逐拍觀看）",
-        en: "Step-by-step Circle Animation (click Next step)"
-      }, "div", "cg-anim-head"));
-      var holder = el("div", "anim-host");
-      box.appendChild(holder);
-      animHost.appendChild(box);
-      window.S5A_CIRCLE.mount(holder, sol.anim);
+      if (animMounted) return;
+      animMounted = mountCircleAnim(animHost, sol.anim);
     }
 
     ["A", "B", "C", "D"].forEach(function (L) {

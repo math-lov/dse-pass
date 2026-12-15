@@ -17429,6 +17429,1563 @@
         "D": "$\\frac{1}{3}$."
       },
       "review": null
+    },
+    {
+      "id": "p1s1-q01",
+      "type": "long",
+      "topic": "p1s1",
+      "unit": 5,
+      "subtopic": "sum-and-product-of-roots",
+      "difficulty": 2,
+      "code": "P1S1-Q01",
+      "source": "上學期考試模擬卷一（卷一長題）· 第 1 題",
+      "stem": {
+        "text": "Let $c$ be a real constant. The roots of the equation $x^2 - cx + 11 = 0$ are $\\alpha$ and $\\beta$.",
+        "en": "Let $c$ be a real constant. The roots of the equation $x^2 - cx + 11 = 0$ are $\\alpha$ and $\\beta$.",
+        "zh": "設 $c$ 為實常數。方程 $x^2 - cx + 11 = 0$ 的兩根為 $\\alpha$ 及 $\\beta$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2,
+          "text": "Express $\\alpha^2 + \\beta^2$ in terms of $c$.",
+          "en": "Express $\\alpha^2 + \\beta^2$ in terms of $c$.",
+          "zh": "試以 $c$ 表示 $\\alpha^2 + \\beta^2$。"
+        },
+        {
+          "label": "(b)",
+          "marks": 1,
+          "text": "Find the value of $\\alpha^2 + \\beta^2$ when $c = 8$.",
+          "en": "Find the value of $\\alpha^2 + \\beta^2$ when $c = 8$.",
+          "zh": "當 $c = 8$ 時，求 $\\alpha^2 + \\beta^2$ 的值。"
+        }
+      ],
+      "marks": 3,
+      "review": null
+    },
+    {
+      "id": "p1s1-q02",
+      "type": "long",
+      "topic": "p1s1",
+      "unit": 2,
+      "subtopic": "straight-line-equations",
+      "difficulty": 2,
+      "code": "P1S1-Q02",
+      "source": "上學期考試模擬卷一（卷一長題）· 第 2 題",
+      "stem": {
+        "text": "The straight line $L_1: x + 2y - 8 = 0$ cuts the $x$-axis at $A$ and the $y$-axis at $B$. The straight line $L_2$ passes through $B$ and is perpendicular to $L_1$.",
+        "en": "The straight line $L_1: x + 2y - 8 = 0$ cuts the $x$-axis at $A$ and the $y$-axis at $B$. The straight line $L_2$ passes through $B$ and is perpendicular to $L_1$.",
+        "zh": "直線 $L_1: x + 2y - 8 = 0$ 分別與 $x$ 軸及 $y$ 軸相交於 $A$ 及 $B$。直線 $L_2$ 通過 $B$ 且垂直於 $L_1$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3,
+          "text": "Find the equation of $L_2$.",
+          "en": "Find the equation of $L_2$.",
+          "zh": "求 $L_2$ 的方程。"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "If $L_2$ cuts the $x$-axis at $C$, find the area of $\\triangle ABC$.",
+          "en": "If $L_2$ cuts the $x$-axis at $C$, find the area of $\\triangle ABC$.",
+          "zh": "若 $L_2$ 與 $x$ 軸相交於 $C$，求 $\\triangle ABC$ 的面積。"
+        }
+      ],
+      "marks": 5,
+      "review": null
+    },
+    {
+      "id": "p1s1-q03",
+      "type": "long",
+      "topic": "p1s1",
+      "unit": 13,
+      "subtopic": "basic-properties-of-circles",
+      "difficulty": 2,
+      "code": "P1S1-Q03",
+      "source": "上學期考試模擬卷一（卷一長題）· 第 3 題",
+      "stem": {
+        "text": "In the figure, $O$ is the centre of the circle $ABCD$. $AD$ is produced to $E$ such that $\\angle CDE = 104^\\circ$.",
+        "en": "In the figure, $O$ is the centre of the circle $ABCD$. $AD$ is produced to $E$ such that $\\angle CDE = 104^\\circ$.",
+        "zh": "圖中，$O$ 是圓 $ABCD$ 的圓心。$AD$ 延長至 $E$，使得 $\\angle CDE = 104^\\circ$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2,
+          "text": "Find $\\angle ABC$.",
+          "en": "Find $\\angle ABC$.",
+          "zh": "求 $\\angle ABC$。"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "Find obtuse $\\angle AOC$.",
+          "en": "Find obtuse $\\angle AOC$.",
+          "zh": "求鈍角 $\\angle AOC$。"
+        }
+      ],
+      "marks": 4,
+      "review": null
+    },
+    {
+      "id": "p1s1-q04",
+      "type": "long",
+      "topic": "p1s1",
+      "unit": 17,
+      "subtopic": "basic-probability",
+      "difficulty": 2,
+      "code": "P1S1-Q04",
+      "source": "上學期考試模擬卷一（卷一長題）· 第 4 題",
+      "stem": {
+        "text": "Box $A$ contains four cards numbered $1, 3, 5$ and $7$ respectively, while Box $B$ contains five cards numbered $2, 4, 6, 8$ and $9$ respectively. One card is randomly drawn from each box. Find the probability that",
+        "en": "Box $A$ contains four cards numbered $1, 3, 5$ and $7$ respectively, while Box $B$ contains five cards numbered $2, 4, 6, 8$ and $9$ respectively. One card is randomly drawn from each box. Find the probability that",
+        "zh": "甲箱內有 $4$ 張分別寫上 $1, 3, 5$ 及 $7$ 的卡片，而乙箱內有 $5$ 張分別寫上 $2, 4, 6, 8$ 及 $9$ 的卡片。從每個箱中隨機各抽出一張卡片。求出現以下結果的概率："
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2,
+          "text": "the sum of the two numbers drawn is less than $8$,",
+          "en": "the sum of the two numbers drawn is less than $8$,",
+          "zh": "抽出的兩數之和少於 $8$，"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "the product of the two numbers drawn is odd,",
+          "en": "the product of the two numbers drawn is odd,",
+          "zh": "抽出的兩數之積為奇數，"
+        },
+        {
+          "label": "(c)",
+          "marks": 2,
+          "text": "the sum of the two numbers drawn is greater than $10$.",
+          "en": "the sum of the two numbers drawn is greater than $10$.",
+          "zh": "抽出的兩數之和大於 $10$。"
+        }
+      ],
+      "marks": 6,
+      "review": null
+    },
+    {
+      "id": "p1s1-q05",
+      "type": "long",
+      "topic": "p1s1",
+      "unit": 11,
+      "subtopic": "compound-linear-inequalities",
+      "difficulty": 2,
+      "code": "P1S1-Q05",
+      "source": "上學期考試模擬卷一（卷一長題）· 第 5 題",
+      "stem": {
+        "text": "Consider the inequalities $\\frac{4 - 3x}{2} < x + 7$ and $3x - 10 \\le 2$.",
+        "en": "Consider the inequalities $\\frac{4 - 3x}{2} < x + 7$ and $3x - 10 \\le 2$.",
+        "zh": "考慮不等式 $\\frac{4 - 3x}{2} < x + 7$ 及 $3x - 10 \\le 2$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3,
+          "text": "Find the range of values of $x$ which satisfy both inequalities.",
+          "en": "Find the range of values of $x$ which satisfy both inequalities.",
+          "zh": "求同時滿足該兩個不等式的 $x$ 值的範圍。"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "How many integers satisfy both inequalities in (a)?",
+          "en": "How many integers satisfy both inequalities in (a)?",
+          "zh": "有多少個整數同時滿足 (a) 中的兩個不等式？"
+        }
+      ],
+      "marks": 5,
+      "review": null
+    },
+    {
+      "id": "p1s1-q06",
+      "type": "long",
+      "topic": "p1s1",
+      "unit": 5,
+      "subtopic": "quadratic-word-problems",
+      "difficulty": 2,
+      "code": "P1S1-Q06",
+      "source": "上學期考試模擬卷一（卷一長題）· 第 6 題",
+      "stem": {
+        "text": "The breadth and the length of a rectangle are $(r + 5)\\text{ cm}$ and $(4r + 3)\\text{ cm}$ respectively. If the length of a diagonal of the rectangle is $17\\text{ cm}$, find the value of $r$.",
+        "en": "The breadth and the length of a rectangle are $(r + 5)\\text{ cm}$ and $(4r + 3)\\text{ cm}$ respectively. If the length of a diagonal of the rectangle is $17\\text{ cm}$, find the value of $r$.",
+        "zh": "一個長方形的闊度及長度分別為 $(r + 5)\\text{ cm}$ 及 $(4r + 3)\\text{ cm}$。若該長方形的一條對角線長為 $17\\text{ cm}$，求 $r$ 的值。"
+      },
+      "parts": [],
+      "marks": 3,
+      "review": null
+    },
+    {
+      "id": "p1s1-q07",
+      "type": "long",
+      "topic": "p1s1",
+      "unit": 13,
+      "subtopic": "basic-properties-of-circles",
+      "difficulty": 2,
+      "code": "P1S1-Q07",
+      "source": "上學期考試模擬卷一（卷一長題）· 第 7 題",
+      "stem": {
+        "text": "In the figure, $O$ is the centre of the circle $PQR$. $H$ and $K$ are points on $PQ$ and $PR$ respectively such that $OH \\perp PQ$ and $OK \\perp PR$. It is given that $OH = OK$, $\\angle PQR = 64^\\circ$ and $\\widehat{QR} = 13\\text{ cm}$.",
+        "en": "In the figure, $O$ is the centre of the circle $PQR$. $H$ and $K$ are points on $PQ$ and $PR$ respectively such that $OH \\perp PQ$ and $OK \\perp PR$. It is given that $OH = OK$, $\\angle PQR = 64^\\circ$ and $\\widehat{QR} = 13\\text{ cm}$.",
+        "zh": "圖中，$O$ 是圓 $PQR$ 的圓心。$H$ 及 $K$ 分別是 $PQ$ 及 $PR$ 上的點，使得 $OH \\perp PQ$ 及 $OK \\perp PR$。已知 $OH = OK$、$\\angle PQR = 64^\\circ$ 及 $\\widehat{QR} = 13\\text{ cm}$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2,
+          "text": "Find $\\angle QPR$.",
+          "en": "Find $\\angle QPR$.",
+          "zh": "求 $\\angle QPR$。"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "Find $\\widehat{PQ}$.",
+          "en": "Find $\\widehat{PQ}$.",
+          "zh": "求 $\\widehat{PQ}$。"
+        },
+        {
+          "label": "(c)",
+          "marks": 3,
+          "text": "Find the circumference of the circle $PQR$.",
+          "en": "Find the circumference of the circle $PQR$.",
+          "zh": "求圓 $PQR$ 的圓周。"
+        }
+      ],
+      "marks": 7,
+      "review": null
+    },
+    {
+      "id": "p1s1-q08",
+      "type": "long",
+      "topic": "p1s1",
+      "unit": 18,
+      "subtopic": "permutations",
+      "difficulty": 2,
+      "code": "P1S1-Q08",
+      "source": "上學期考試模擬卷一（卷一長題）· 第 8 題",
+      "stem": {
+        "text": "Nick, Mary and $5$ other friends are arranged to sit in a row for taking a photo. Find the number of ways of arrangement if",
+        "en": "Nick, Mary and $5$ other friends are arranged to sit in a row for taking a photo. Find the number of ways of arrangement if",
+        "zh": "尼克（Nick）、瑪麗（Mary）與另外 $5$ 名朋友排成一列坐下拍照。求在下列各情況下排列的方法數目："
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2,
+          "text": "there are no restrictions,",
+          "en": "there are no restrictions,",
+          "zh": "沒有任何限制，"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "Nick sits in the middle,",
+          "en": "Nick sits in the middle,",
+          "zh": "尼克坐在正中間，"
+        },
+        {
+          "label": "(c)",
+          "marks": 3,
+          "text": "Nick and Mary do not sit next to each other.",
+          "en": "Nick and Mary do not sit next to each other.",
+          "zh": "尼克與瑪麗不相鄰而坐。"
+        }
+      ],
+      "marks": 7,
+      "review": null
+    },
+    {
+      "id": "p1s1-q09",
+      "type": "long",
+      "topic": "p1s1",
+      "unit": 6,
+      "subtopic": "remainder-factor-theorem",
+      "difficulty": 3,
+      "code": "P1S1-Q09",
+      "source": "上學期考試模擬卷一（卷一長題）· 第 9 題",
+      "stem": {
+        "text": "Let $f(x) = 2x^3 + ax^2 + bx - 6$, where $a$ and $b$ are constants. It is given that $x - 1$ is a factor of $f(x)$, and when $f(x)$ is divided by $x + 1$, the remainder is $-2$.",
+        "en": "Let $f(x) = 2x^3 + ax^2 + bx - 6$, where $a$ and $b$ are constants. It is given that $x - 1$ is a factor of $f(x)$, and when $f(x)$ is divided by $x + 1$, the remainder is $-2$.",
+        "zh": "設 $f(x) = 2x^3 + ax^2 + bx - 6$，其中 $a$ 及 $b$ 為常數。已知 $x - 1$ 是 $f(x)$ 的因式，且當 $f(x)$ 除以 $x + 1$ 時，餘數為 $-2$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 4,
+          "text": "Find $a$ and $b$.",
+          "en": "Find $a$ and $b$.",
+          "zh": "求 $a$ 及 $b$。"
+        },
+        {
+          "label": "(b)",
+          "marks": 4,
+          "text": "Factorise $f(x)$ completely, and hence solve the equation $f(x) = 0$.",
+          "en": "Factorise $f(x)$ completely, and hence solve the equation $f(x) = 0$.",
+          "zh": "徹底因式分解 $f(x)$，並由此解方程 $f(x) = 0$。"
+        }
+      ],
+      "marks": 8,
+      "review": null
+    },
+    {
+      "id": "p1s1-q10",
+      "type": "long",
+      "topic": "p1s1",
+      "unit": 10,
+      "subtopic": "partial-variation",
+      "difficulty": 3,
+      "code": "P1S1-Q10",
+      "source": "上學期考試模擬卷一（卷一長題）· 第 10 題",
+      "stem": {
+        "text": "Let $C$ dollars be the cost of painting a box of surface area $A\\text{ m}^2$. It is given that $C$ is the sum of two parts, one part is a constant and the other part varies directly as $A$. When $A = 3$, $C = 150$; when $A = 5$, $C = 210$.",
+        "en": "Let $C$ dollars be the cost of painting a box of surface area $A\\text{ m}^2$. It is given that $C$ is the sum of two parts, one part is a constant and the other part varies directly as $A$. When $A = 3$, $C = 150$; when $A = 5$, $C = 210$.",
+        "zh": "設油漆一個表面面積為 $A\\text{ m}^2$ 的盒子的成本為 $C$ 元。已知 $C$ 為兩部分之和，一部分為常數，另一部分隨 $A$ 正變。當 $A = 3$ 時，$C = 150$；當 $A = 5$ 時，$C = 210$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 4,
+          "text": "Find the cost of painting a box of surface area $2\\text{ m}^2$.",
+          "en": "Find the cost of painting a box of surface area $2\\text{ m}^2$.",
+          "zh": "求油漆一個表面面積為 $2\\text{ m}^2$ 的盒子的成本。"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "There is a larger box which is similar to the box described in (a), and the volume of the larger box is $8$ times that of the box described in (a). Find the cost of painting the larger box.",
+          "en": "There is a larger box which is similar to the box described in (a), and the volume of the larger box is $8$ times that of the box described in (a). Find the cost of painting the larger box.",
+          "zh": "另有一個與 (a) 所述盒子相似的較大盒子，且該較大盒子的體積為 (a) 所述盒子的體積的 $8$ 倍。求油漆該較大盒子的成本。"
+        }
+      ],
+      "marks": 6,
+      "review": null
+    },
+    {
+      "id": "p1s1-q11",
+      "type": "long",
+      "topic": "p1s1",
+      "unit": 13,
+      "subtopic": "basic-properties-of-circles",
+      "difficulty": 3,
+      "code": "P1S1-Q11",
+      "source": "上學期考試模擬卷一（卷一長題）· 第 11 題",
+      "stem": {
+        "text": "In the figure, $ABCD$ is a cyclic quadrilateral. $AB$ and $DC$ are produced to meet at $E$, while $AD$ and $BC$ are produced to meet at $F$. It is given that $\\angle BEC = 28^\\circ$ and $\\angle AFB = 36^\\circ$.",
+        "en": "In the figure, $ABCD$ is a cyclic quadrilateral. $AB$ and $DC$ are produced to meet at $E$, while $AD$ and $BC$ are produced to meet at $F$. It is given that $\\angle BEC = 28^\\circ$ and $\\angle AFB = 36^\\circ$.",
+        "zh": "圖中，$ABCD$ 是一個圓內接四邊形。$AB$ 及 $DC$ 延長後相交於 $E$，而 $AD$ 及 $BC$ 延長後相交於 $F$。已知 $\\angle BEC = 28^\\circ$ 及 $\\angle AFB = 36^\\circ$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 4,
+          "text": "Find $\\angle BAD$.",
+          "en": "Find $\\angle BAD$.",
+          "zh": "求 $\\angle BAD$。"
+        },
+        {
+          "label": "(b)",
+          "marks": 4,
+          "text": "Find $\\angle ABC$ and $\\angle BCD$.",
+          "en": "Find $\\angle ABC$ and $\\angle BCD$.",
+          "zh": "求 $\\angle ABC$ 及 $\\angle BCD$。"
+        }
+      ],
+      "marks": 8,
+      "review": null
+    },
+    {
+      "id": "p1s1-q12",
+      "type": "long",
+      "topic": "p1s1",
+      "unit": 18,
+      "subtopic": "combinations-and-probability",
+      "difficulty": 3,
+      "code": "P1S1-Q12",
+      "source": "上學期考試模擬卷一（卷一長題）· 第 12 題",
+      "stem": {
+        "text": "A running team of $5$ members is randomly selected from $6$ boys and $8$ girls.",
+        "en": "A running team of $5$ members is randomly selected from $6$ boys and $8$ girls.",
+        "zh": "從 $6$ 名男生及 $8$ 名女生中隨機選出 $5$ 人組成一支田徑隊。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2,
+          "text": "Find the number of different teams that can be formed.",
+          "en": "Find the number of different teams that can be formed.",
+          "zh": "求可組成的不同田徑隊數目。"
+        },
+        {
+          "label": "(b)",
+          "marks": 3,
+          "text": "Find the probability that the team consists of $2$ boys and $3$ girls.",
+          "en": "Find the probability that the team consists of $2$ boys and $3$ girls.",
+          "zh": "求該隊由 $2$ 名男生及 $3$ 名女生組成的概率。"
+        },
+        {
+          "label": "(c)",
+          "marks": 3,
+          "text": "Find the probability that the team consists of at least $4$ girls.",
+          "en": "Find the probability that the team consists of at least $4$ girls.",
+          "zh": "求該隊至少包括 $4$ 名女生的概率。"
+        }
+      ],
+      "marks": 8,
+      "review": null
+    },
+    {
+      "id": "p1s1-q13",
+      "type": "long",
+      "topic": "p1s1",
+      "unit": 11,
+      "subtopic": "quadratic-inequalities",
+      "difficulty": 3,
+      "code": "P1S1-Q13",
+      "source": "上學期考試模擬卷一（卷一長題）· 第 13 題",
+      "stem": {
+        "text": "Consider the parabola $y = x^2 - 2x + 10$ and the straight line $y = kx + 1$, where $k$ is a constant.",
+        "en": "Consider the parabola $y = x^2 - 2x + 10$ and the straight line $y = kx + 1$, where $k$ is a constant.",
+        "zh": "考慮拋物線 $y = x^2 - 2x + 10$ 及直線 $y = kx + 1$，其中 $k$ 為常數。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2,
+          "text": "Express the discriminant of the quadratic equation obtained by eliminating $y$ in terms of $k$.",
+          "en": "Express the discriminant of the quadratic equation obtained by eliminating $y$ in terms of $k$.",
+          "zh": "消去 $y$ 後可得一二次方程。試以 $k$ 表示該二次方程的判別式。"
+        },
+        {
+          "label": "(b)",
+          "marks": 5,
+          "text": "Find the range of values of $k$ such that the straight line intersects the parabola at two distinct points.",
+          "en": "Find the range of values of $k$ such that the straight line intersects the parabola at two distinct points.",
+          "zh": "求 $k$ 值的範圍，使得該直線與該拋物線相交於兩個不同的點。"
+        }
+      ],
+      "marks": 7,
+      "review": null
+    },
+    {
+      "id": "p1s1-q14",
+      "type": "long",
+      "topic": "p1s1",
+      "unit": 17,
+      "subtopic": "conditional-and-compound-probability",
+      "difficulty": 4,
+      "code": "P1S1-Q14",
+      "source": "上學期考試模擬卷一（卷一長題）· 第 14 題",
+      "stem": {
+        "text": "Bag $X$ contains $4$ red balls and $6$ white balls. Bag $Y$ contains $5$ red balls and $3$ white balls.",
+        "en": "Bag $X$ contains $4$ red balls and $6$ white balls. Bag $Y$ contains $5$ red balls and $3$ white balls.",
+        "zh": "甲袋內有 $4$ 個紅球及 $6$ 個白球。乙袋內有 $5$ 個紅球及 $3$ 個白球。"
+      },
+      "parts": [
+        {
+          "label": "(a)(i)",
+          "marks": 2,
+          "text": "Two balls are randomly drawn simultaneously from Bag $X$. Find the probability that both balls drawn are red.",
+          "en": "Two balls are randomly drawn simultaneously from Bag $X$. Find the probability that both balls drawn are red.",
+          "zh": "從甲袋中隨機同時抽出 $2$ 個球。求抽出的兩個球都是紅球的概率。"
+        },
+        {
+          "label": "(a)(ii)",
+          "marks": 2,
+          "text": "Find the probability that the two balls drawn from Bag $X$ are of different colours.",
+          "en": "Find the probability that the two balls drawn from Bag $X$ are of different colours.",
+          "zh": "求從甲袋中抽出的兩個球顏色不相同的概率。"
+        },
+        {
+          "label": "(b)(i)",
+          "marks": 3,
+          "text": "Now, starting with the original bags, one ball is randomly drawn from Bag $X$ and put into Bag $Y$. Then one ball is randomly drawn from Bag $Y$. Find the probability that the ball drawn from Bag $Y$ is red.",
+          "en": "Now, starting with the original bags, one ball is randomly drawn from Bag $X$ and put into Bag $Y$. Then one ball is randomly drawn from Bag $Y$. Find the probability that the ball drawn from Bag $Y$ is red.",
+          "zh": "現恢復兩袋原來的球數，從甲袋隨機抽出 $1$ 個球並放入乙袋，然後從乙袋隨機抽出 $1$ 個球。求從乙袋抽出的球是紅球的概率。"
+        },
+        {
+          "label": "(b)(ii)",
+          "marks": 4,
+          "text": "Given that the ball drawn from Bag $Y$ in (b)(i) is red, find the probability that the ball transferred from Bag $X$ was red.",
+          "en": "Given that the ball drawn from Bag $Y$ in (b)(i) is red, find the probability that the ball transferred from Bag $X$ was red.",
+          "zh": "已知在 (b)(i) 中從乙袋抽出的球是紅球，求由甲袋轉移至乙袋的球是紅球的概率。"
+        }
+      ],
+      "marks": 11,
+      "review": null
+    },
+    {
+      "id": "p1s1-q15",
+      "type": "long",
+      "topic": "p1s1",
+      "unit": 13,
+      "subtopic": "circles-and-tangents-proof",
+      "difficulty": 5,
+      "code": "P1S1-Q15",
+      "source": "上學期考試模擬卷一（卷一長題）· 第 15 題",
+      "stem": {
+        "text": "In the figure, $O$ is the centre of the circle $ABC$. $PA$ is the tangent to the circle at $A$, and $PBC$ is a straight line. $M$ is the mid-point of $BC$.",
+        "en": "In the figure, $O$ is the centre of the circle $ABC$. $PA$ is the tangent to the circle at $A$, and $PBC$ is a straight line. $M$ is the mid-point of $BC$.",
+        "zh": "圖中，$O$ 是圓 $ABC$ 的圓心。$PA$ 是該圓於 $A$ 的切線，且 $PBC$ 是一條直線。$M$ 是 $BC$ 的中點。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3,
+          "text": "Show that $\\triangle PAB \\sim \\triangle PCA$.",
+          "en": "Show that $\\triangle PAB \\sim \\triangle PCA$.",
+          "zh": "證明 $\\triangle PAB \\sim \\triangle PCA$。"
+        },
+        {
+          "label": "(b)",
+          "marks": 3,
+          "text": "Show that $O, A, P$ and $M$ are concyclic.",
+          "en": "Show that $O, A, P$ and $M$ are concyclic.",
+          "zh": "證明 $O$、$A$、$P$ 及 $M$ 共圓。"
+        },
+        {
+          "label": "(c)",
+          "marks": 6,
+          "text": "If $PB = 8\\text{ cm}$, $BC = 24\\text{ cm}$ and $OM = 5\\text{ cm}$, find (i) $PA$, (ii) the area of the quadrilateral $OAPM$.",
+          "en": "If $PB = 8\\text{ cm}$, $BC = 24\\text{ cm}$ and $OM = 5\\text{ cm}$, find (i) $PA$, (ii) the area of the quadrilateral $OAPM$.",
+          "zh": "若 $PB = 8\\text{ cm}$、$BC = 24\\text{ cm}$ 及 $OM = 5\\text{ cm}$，求 (i) $PA$，(ii) 四邊形 $OAPM$ 的面積。"
+        }
+      ],
+      "marks": 12,
+      "review": null
+    },
+    {
+      "id": "p1s2-q01",
+      "type": "long",
+      "topic": "p1s2",
+      "unit": 5,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "P1S2-Q01",
+      "source": "上學期考試模擬卷二（卷一長題）· 第 1 題",
+      "stem": {
+        "text": "Solve $(x + 2)(3x - 5) = 2(x + 2)$.",
+        "en": "Solve $(x + 2)(3x - 5) = 2(x + 2)$.",
+        "zh": "解 $(x + 2)(3x - 5) = 2(x + 2)$。"
+      },
+      "parts": [],
+      "marks": 3,
+      "review": null
+    },
+    {
+      "id": "p1s2-q02",
+      "type": "long",
+      "topic": "p1s2",
+      "unit": 11,
+      "subtopic": "compound-linear-inequalities",
+      "difficulty": 2,
+      "code": "P1S2-Q02",
+      "source": "上學期考試模擬卷二（卷一長題）· 第 2 題",
+      "stem": {
+        "text": "Consider the compound inequality $\\frac{5x - 3}{2} \\le 3x - 4$ or $7 - 2x > 13$.",
+        "en": "Consider the compound inequality $\\frac{5x - 3}{2} \\le 3x - 4$ or $7 - 2x > 13$.",
+        "zh": "考慮複合不等式 $\\frac{5x - 3}{2} \\le 3x - 4$ 或 $7 - 2x > 13$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3,
+          "text": "Solve the compound inequality.",
+          "en": "Solve the compound inequality.",
+          "zh": "解該複合不等式。"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "Find the number of integers which do NOT satisfy the compound inequality.",
+          "en": "Find the number of integers which do NOT satisfy the compound inequality.",
+          "zh": "求不滿足該複合不等式的整數數目。"
+        }
+      ],
+      "marks": 5,
+      "review": null
+    },
+    {
+      "id": "p1s2-q03",
+      "type": "long",
+      "topic": "p1s2",
+      "unit": 5,
+      "subtopic": "discriminant",
+      "difficulty": 2,
+      "code": "P1S2-Q03",
+      "source": "上學期考試模擬卷二（卷一長題）· 第 3 題",
+      "stem": {
+        "text": "If the quadratic equation $x^2 + 2(k - 1)x + k + 5 = 0$ has equal real roots, find the possible values of $k$.",
+        "en": "If the quadratic equation $x^2 + 2(k - 1)x + k + 5 = 0$ has equal real roots, find the possible values of $k$.",
+        "zh": "若二次方程 $x^2 + 2(k - 1)x + k + 5 = 0$ 有重根（相等實根），求 $k$ 的可能值。"
+      },
+      "parts": [],
+      "marks": 3,
+      "review": null
+    },
+    {
+      "id": "p1s2-q04",
+      "type": "long",
+      "topic": "p1s2",
+      "unit": 4,
+      "subtopic": "straight-line-equations",
+      "difficulty": 2,
+      "code": "P1S2-Q04",
+      "source": "上學期考試模擬卷二（卷一長題）· 第 4 題",
+      "stem": {
+        "text": "The straight line $L_1$ passes through the point $(1, -3)$ and is perpendicular to the straight line $L_2: 3x - 4y + 10 = 0$.",
+        "en": "The straight line $L_1$ passes through the point $(1, -3)$ and is perpendicular to the straight line $L_2: 3x - 4y + 10 = 0$.",
+        "zh": "直線 $L_1$ 通過點 $(1, -3)$ 且垂直於直線 $L_2: 3x - 4y + 10 = 0$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3,
+          "text": "Find the equation of $L_1$.",
+          "en": "Find the equation of $L_1$.",
+          "zh": "求 $L_1$ 的方程。"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "Find the coordinates of the point of intersection of $L_1$ and $L_2$.",
+          "en": "Find the coordinates of the point of intersection of $L_1$ and $L_2$.",
+          "zh": "求 $L_1$ 與 $L_2$ 的交點坐標。"
+        }
+      ],
+      "marks": 5,
+      "review": null
+    },
+    {
+      "id": "p1s2-q05",
+      "type": "long",
+      "topic": "p1s2",
+      "unit": 17,
+      "subtopic": "basic-probability",
+      "difficulty": 2,
+      "code": "P1S2-Q05",
+      "source": "上學期考試模擬卷二（卷一長題）· 第 5 題",
+      "stem": {
+        "text": "Two fair $6$-sided dice are thrown simultaneously. Find the probability that",
+        "en": "Two fair $6$-sided dice are thrown simultaneously. Find the probability that",
+        "zh": "同時擲兩枚均勻的六面骰子。求出現以下結果的概率："
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2,
+          "text": "the sum of the two numbers obtained is $9$,",
+          "en": "the sum of the two numbers obtained is $9$,",
+          "zh": "所得兩數之和為 $9$，"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "the product of the two numbers obtained is at least $20$,",
+          "en": "the product of the two numbers obtained is at least $20$,",
+          "zh": "所得兩數之積不少於 $20$，"
+        },
+        {
+          "label": "(c)",
+          "marks": 2,
+          "text": "the sum is $9$ or the product is at least $20$.",
+          "en": "the sum is $9$ or the product is at least $20$.",
+          "zh": "兩數之和為 $9$ 或兩數之積不少於 $20$。"
+        }
+      ],
+      "marks": 6,
+      "review": null
+    },
+    {
+      "id": "p1s2-q06",
+      "type": "long",
+      "topic": "p1s2",
+      "unit": 18,
+      "subtopic": "combinations",
+      "difficulty": 3,
+      "code": "P1S2-Q06",
+      "source": "上學期考試模擬卷二（卷一長題）· 第 6 題",
+      "stem": {
+        "text": "A school robotics club has $9$ senior members and $7$ junior members. A delegation of $6$ members is selected to attend a competition. In how many ways can the delegation be selected if",
+        "en": "A school robotics club has $9$ senior members and $7$ junior members. A delegation of $6$ members is selected to attend a competition. In how many ways can the delegation be selected if",
+        "zh": "某校機械人學會共有 $9$ 名高年級會員及 $7$ 名低年級會員。現選出 $6$ 名會員組成代表團參賽。求在下列各情況下選出代表團的方法數目："
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2,
+          "text": "there are no restrictions?",
+          "en": "there are no restrictions?",
+          "zh": "沒有任何限制？"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "the numbers of senior and junior members are equal?",
+          "en": "the numbers of senior and junior members are equal?",
+          "zh": "高年級與低年級會員人數相等？"
+        },
+        {
+          "label": "(c)",
+          "marks": 3,
+          "text": "at most $2$ junior members are included?",
+          "en": "at most $2$ junior members are included?",
+          "zh": "至多包括 $2$ 名低年級會員？"
+        }
+      ],
+      "marks": 7,
+      "review": null
+    },
+    {
+      "id": "p1s2-q07",
+      "type": "long",
+      "topic": "p1s2",
+      "unit": 13,
+      "subtopic": "circles-and-tangents",
+      "difficulty": 2,
+      "code": "P1S2-Q07",
+      "source": "上學期考試模擬卷二（卷一長題）· 第 7 題",
+      "stem": {
+        "text": "In the figure, $PQ$ is the tangent to the circle $ABC$ at $C$ and $AC$ is a diameter of the circle. It is given that $\\angle BAC = 34^\\circ$.",
+        "en": "In the figure, $PQ$ is the tangent to the circle $ABC$ at $C$ and $AC$ is a diameter of the circle. It is given that $\\angle BAC = 34^\\circ$.",
+        "zh": "圖中，$PQ$ 是圓 $ABC$ 於 $C$ 的切線，且 $AC$ 為該圓的一條直徑。已知 $\\angle BAC = 34^\\circ$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2,
+          "text": "Find $\\angle ACB$.",
+          "en": "Find $\\angle ACB$.",
+          "zh": "求 $\\angle ACB$。"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "Find $\\angle BCP$.",
+          "en": "Find $\\angle BCP$.",
+          "zh": "求 $\\angle BCP$。"
+        }
+      ],
+      "marks": 4,
+      "review": null
+    },
+    {
+      "id": "p1s2-q08",
+      "type": "long",
+      "topic": "p1s2",
+      "unit": 13,
+      "subtopic": "basic-properties-of-circles",
+      "difficulty": 2,
+      "code": "P1S2-Q08",
+      "source": "上學期考試模擬卷二（卷一長題）· 第 8 題",
+      "stem": {
+        "text": "In the figure, $O$ is the centre of the circle $ABCD$ of radius $13\\text{ cm}$. $AB$ and $CD$ are two parallel chords on opposite sides of $O$ with $AB = 24\\text{ cm}$ and $CD = 10\\text{ cm}$. $MON$ is a straight line perpendicular to both $AB$ and $CD$, where $M$ lies on $AB$ and $N$ lies on $CD$.",
+        "en": "In the figure, $O$ is the centre of the circle $ABCD$ of radius $13\\text{ cm}$. $AB$ and $CD$ are two parallel chords on opposite sides of $O$ with $AB = 24\\text{ cm}$ and $CD = 10\\text{ cm}$. $MON$ is a straight line perpendicular to both $AB$ and $CD$, where $M$ lies on $AB$ and $N$ lies on $CD$.",
+        "zh": "圖中，$O$ 是半徑為 $13\\text{ cm}$ 的圓 $ABCD$ 的圓心。$AB$ 及 $CD$ 是位於 $O$ 兩側的兩條平行弦，其中 $AB = 24\\text{ cm}$ 及 $CD = 10\\text{ cm}$。$MON$ 是一條同時垂直於 $AB$ 及 $CD$ 的直線，其中 $M$ 在 $AB$ 上而 $N$ 在 $CD$ 上。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3,
+          "text": "Find $OM$ and $ON$.",
+          "en": "Find $OM$ and $ON$.",
+          "zh": "求 $OM$ 及 $ON$。"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "Find the area of trapezium $ABCD$.",
+          "en": "Find the area of trapezium $ABCD$.",
+          "zh": "求梯形 $ABCD$ 的面積。"
+        },
+        {
+          "label": "(c)",
+          "marks": 2,
+          "text": "Find $BC$, leaving your answer in surd form.",
+          "en": "Find $BC$, leaving your answer in surd form.",
+          "zh": "求 $BC$，答案以根式表示。"
+        }
+      ],
+      "marks": 7,
+      "review": null
+    },
+    {
+      "id": "p1s2-q09",
+      "type": "long",
+      "topic": "p1s2",
+      "unit": 10,
+      "subtopic": "partial-variation",
+      "difficulty": 3,
+      "code": "P1S2-Q09",
+      "source": "上學期考試模擬卷二（卷一長題）· 第 9 題",
+      "stem": {
+        "text": "The manufacturing cost of a circular glass tabletop of radius $r\\text{ cm}$ is $\\$C$. $C$ is partly constant and partly varies as $r^2$. When $r = 20$, $C = 620$ and when $r = 40$, $C = 1220$.",
+        "en": "The manufacturing cost of a circular glass tabletop of radius $r\\text{ cm}$ is $\\$C$. $C$ is partly constant and partly varies as $r^2$. When $r = 20$, $C = 620$ and when $r = 40$, $C = 1220$.",
+        "zh": "製作一張半徑為 $r\\text{ cm}$ 的圓形玻璃桌面的成本為 $C$ 元。$C$ 一部分為常數，另一部分隨 $r^2$ 正變。當 $r = 20$ 時，$C = 620$；當 $r = 40$ 時，$C = 1220$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 4,
+          "text": "Find the manufacturing cost of a tabletop of radius $30\\text{ cm}$.",
+          "en": "Find the manufacturing cost of a tabletop of radius $30\\text{ cm}$.",
+          "zh": "求製作一張半徑為 $30\\text{ cm}$ 的桌面的成本。"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "Someone claims that the manufacturing cost of one tabletop of radius $60\\text{ cm}$ is higher than the total manufacturing cost of two tabletops of radius $40\\text{ cm}$. Is the claim correct? Explain your answer.",
+          "en": "Someone claims that the manufacturing cost of one tabletop of radius $60\\text{ cm}$ is higher than the total manufacturing cost of two tabletops of radius $40\\text{ cm}$. Is the claim correct? Explain your answer.",
+          "zh": "有人宣稱製作一張半徑為 $60\\text{ cm}$ 的桌面的成本高於製作兩張半徑為 $40\\text{ cm}$ 的桌面的總成本。該宣稱是否正確？試解釋你的答案。"
+        }
+      ],
+      "marks": 6,
+      "review": null
+    },
+    {
+      "id": "p1s2-q10",
+      "type": "long",
+      "topic": "p1s2",
+      "unit": 6,
+      "subtopic": "remainder-factor-theorem",
+      "difficulty": 3,
+      "code": "P1S2-Q10",
+      "source": "上學期考試模擬卷二（卷一長題）· 第 10 題",
+      "stem": {
+        "text": "Let $p(x) = x^3 + ax^2 + bx - 12$, where $a$ and $b$ are constants. When $p(x)$ is divided by $x^2 - x - 2$, the remainder is $5x - 8$.",
+        "en": "Let $p(x) = x^3 + ax^2 + bx - 12$, where $a$ and $b$ are constants. When $p(x)$ is divided by $x^2 - x - 2$, the remainder is $5x - 8$.",
+        "zh": "設 $p(x) = x^3 + ax^2 + bx - 12$，其中 $a$ 及 $b$ 為常數。當 $p(x)$ 除以 $x^2 - x - 2$ 時，餘數為 $5x - 8$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 4,
+          "text": "Find $a$ and $b$.",
+          "en": "Find $a$ and $b$.",
+          "zh": "求 $a$ 及 $b$。"
+        },
+        {
+          "label": "(b)",
+          "marks": 4,
+          "text": "Find the quotient when $p(x)$ is divided by $x^2 - x - 2$, and hence solve the equation $p(x) = 5x - 8$.",
+          "en": "Find the quotient when $p(x)$ is divided by $x^2 - x - 2$, and hence solve the equation $p(x) = 5x - 8$.",
+          "zh": "求當 $p(x)$ 除以 $x^2 - x - 2$ 時所得的商式，並由此解方程 $p(x) = 5x - 8$。"
+        }
+      ],
+      "marks": 8,
+      "review": null
+    },
+    {
+      "id": "p1s2-q11",
+      "type": "long",
+      "topic": "p1s2",
+      "unit": 13,
+      "subtopic": "circles-and-tangents",
+      "difficulty": 3,
+      "code": "P1S2-Q11",
+      "source": "上學期考試模擬卷二（卷一長題）· 第 11 題",
+      "stem": {
+        "text": "In the figure, $PA$ and $PC$ are the tangents to the circle $ABCD$ at $A$ and $C$ respectively. It is given that $AB // PC$ and $\\angle APC = 44^\\circ$.",
+        "en": "In the figure, $PA$ and $PC$ are the tangents to the circle $ABCD$ at $A$ and $C$ respectively. It is given that $AB // PC$ and $\\angle APC = 44^\\circ$.",
+        "zh": "圖中，$PA$ 及 $PC$ 分別是圓 $ABCD$ 於 $A$ 及 $C$ 的切線。已知 $AB // PC$ 及 $\\angle APC = 44^\\circ$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 4,
+          "text": "Find $\\angle ABC$.",
+          "en": "Find $\\angle ABC$.",
+          "zh": "求 $\\angle ABC$。"
+        },
+        {
+          "label": "(b)",
+          "marks": 4,
+          "text": "Find $\\angle ACB$ and $\\angle ADC$.",
+          "en": "Find $\\angle ACB$ and $\\angle ADC$.",
+          "zh": "求 $\\angle ACB$ 及 $\\angle ADC$。"
+        }
+      ],
+      "marks": 8,
+      "review": null
+    },
+    {
+      "id": "p1s2-q12",
+      "type": "long",
+      "topic": "p1s2",
+      "unit": 18,
+      "subtopic": "permutations-and-probability",
+      "difficulty": 3,
+      "code": "P1S2-Q12",
+      "source": "上學期考試模擬卷二（卷一長題）· 第 12 題",
+      "stem": {
+        "text": "$4$ boys and $3$ girls are randomly arranged in a row to take a photo.",
+        "en": "$4$ boys and $3$ girls are randomly arranged in a row to take a photo.",
+        "zh": "將 $4$ 名男生及 $3$ 名女生隨機排成一列拍照。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2,
+          "text": "Find the number of ways of arranging the $7$ students.",
+          "en": "Find the number of ways of arranging the $7$ students.",
+          "zh": "求這 $7$ 名學生排隊的方法數目。"
+        },
+        {
+          "label": "(b)",
+          "marks": 3,
+          "text": "Find the probability that all $3$ girls stand next to each other.",
+          "en": "Find the probability that all $3$ girls stand next to each other.",
+          "zh": "求所有 $3$ 名女生排在一起的概率。"
+        },
+        {
+          "label": "(c)",
+          "marks": 3,
+          "text": "Find the probability that no two girls stand next to each other.",
+          "en": "Find the probability that no two girls stand next to each other.",
+          "zh": "求沒有兩名女生相鄰而排的概率。"
+        }
+      ],
+      "marks": 8,
+      "review": null
+    },
+    {
+      "id": "p1s2-q13",
+      "type": "long",
+      "topic": "p1s2",
+      "unit": 11,
+      "subtopic": "quadratic-inequalities",
+      "difficulty": 4,
+      "code": "P1S2-Q13",
+      "source": "上學期考試模擬卷二（卷一長題）· 第 13 題",
+      "stem": {
+        "text": "Consider a rectangular flowerbed built against a straight wall using $15\\text{ m}$ of fencing for the three remaining sides.",
+        "en": "Consider a rectangular flowerbed built against a straight wall using $15\\text{ m}$ of fencing for the three remaining sides.",
+        "zh": "考慮以 $15\\text{ m}$ 長的圍欄靠著一幅直牆圍出一個三面圍邊的長方形花圃。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3,
+          "text": "Solve the inequality $2x^2 - 15x + 25 \\le 0$.",
+          "en": "Solve the inequality $2x^2 - 15x + 25 \\le 0$.",
+          "zh": "解不等式 $2x^2 - 15x + 25 \\le 0$。"
+        },
+        {
+          "label": "(b)",
+          "marks": 4,
+          "text": "Each side of the flowerbed perpendicular to the wall has length $x\\text{ m}$. If the area of the flowerbed is at least $25\\text{ m}^2$ and the side parallel to the wall is at least $6\\text{ m}$ long, find the range of possible values of $x$.",
+          "en": "Each side of the flowerbed perpendicular to the wall has length $x\\text{ m}$. If the area of the flowerbed is at least $25\\text{ m}^2$ and the side parallel to the wall is at least $6\\text{ m}$ long, find the range of possible values of $x$.",
+          "zh": "已知花圃兩條垂直於牆的邊長均為 $x\\text{ m}$。若花圃的面積不少於 $25\\text{ m}^2$，且平行於牆的一邊長度不少於 $6\\text{ m}$，求 $x$ 的可能值範圍。"
+        }
+      ],
+      "marks": 7,
+      "review": null
+    },
+    {
+      "id": "p1s2-q14",
+      "type": "long",
+      "topic": "p1s2",
+      "unit": 17,
+      "subtopic": "conditional-and-compound-probability",
+      "difficulty": 4,
+      "code": "P1S2-Q14",
+      "source": "上學期考試模擬卷二（卷一長題）· 第 14 題",
+      "stem": {
+        "text": "In a basketball free-throw challenge, Alan and Ben shoot independently. For each shot, the probabilities that Alan and Ben score are $\\frac{3}{4}$ and $\\frac{2}{3}$ respectively.",
+        "en": "In a basketball free-throw challenge, Alan and Ben shoot independently. For each shot, the probabilities that Alan and Ben score are $\\frac{3}{4}$ and $\\frac{2}{3}$ respectively.",
+        "zh": "在一項籃球罰球挑戰中，阿倫與阿明獨立投籃。每次投籃中，阿倫及阿明命中的概率分別為 $\\frac{3}{4}$ 及 $\\frac{2}{3}$。"
+      },
+      "parts": [
+        {
+          "label": "(a)(i)",
+          "marks": 2,
+          "text": "Alan and Ben each take $2$ shots. Find the probability that Alan scores on both shots.",
+          "en": "Alan and Ben each take $2$ shots. Find the probability that Alan scores on both shots.",
+          "zh": "阿倫與阿明各投籃 $2$ 次。求阿倫兩次均命中的概率。"
+        },
+        {
+          "label": "(a)(ii)",
+          "marks": 3,
+          "text": "Find the probability that Alan scores strictly more times than Ben in (a)(i).",
+          "en": "Find the probability that Alan scores strictly more times than Ben in (a)(i).",
+          "zh": "求在 (a)(i) 中阿倫命中次數嚴格多於阿明的概率。"
+        },
+        {
+          "label": "(b)(i)",
+          "marks": 3,
+          "text": "They now play a $3$-shot round in the order: Alan shoots 1st, Ben shoots 2nd, and Alan shoots 3rd. The round ends immediately once a player scores and that player wins; if all $3$ shots miss, the round ends in a draw. Find the probability that Alan wins the round.",
+          "en": "They now play a $3$-shot round in the order: Alan shoots 1st, Ben shoots 2nd, and Alan shoots 3rd. The round ends immediately once a player scores and that player wins; if all $3$ shots miss, the round ends in a draw. Find the probability that Alan wins the round.",
+          "zh": "二人現改玩一回合最多 $3$ 球的賽事，順序為：阿倫投第 $1$ 球、阿明投第 $2$ 球、阿倫投第 $3$ 球。一旦有球員命中，比賽立即結束並由該球員勝出；若 $3$ 球全失則作和局。求阿倫贏得該回合的概率。"
+        },
+        {
+          "label": "(b)(ii)",
+          "marks": 3,
+          "text": "Given that the $3$-shot round in (b)(i) does not end in a draw, find the probability that Alan wins the round.",
+          "en": "Given that the $3$-shot round in (b)(i) does not end in a draw, find the probability that Alan wins the round.",
+          "zh": "已知 (b)(i) 的回合沒有以和局結束，求阿倫贏得該回合的概率。"
+        }
+      ],
+      "marks": 11,
+      "review": null
+    },
+    {
+      "id": "p1s2-q15",
+      "type": "long",
+      "topic": "p1s2",
+      "unit": 13,
+      "subtopic": "circles-and-tangents-proof",
+      "difficulty": 5,
+      "code": "P1S2-Q15",
+      "source": "上學期考試模擬卷二（卷一長題）· 第 15 題",
+      "stem": {
+        "text": "In the figure, $O$ is the centre of the circle $ABD$ and $AB$ is a diameter. $M$ is the mid-point of $AD$. $AD$ produced meets the tangent to the circle at $B$ at $E$.",
+        "en": "In the figure, $O$ is the centre of the circle $ABD$ and $AB$ is a diameter. $M$ is the mid-point of $AD$. $AD$ produced meets the tangent to the circle at $B$ at $E$.",
+        "zh": "圖中，$O$ 是圓 $ABD$ 的圓心，且 $AB$ 為一條直徑。$M$ 是 $AD$ 的中點。$AD$ 的延長線與圓於 $B$ 的切線相交於 $E$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3,
+          "text": "Show that $\\triangle ABD \\sim \\triangle AEB$.",
+          "en": "Show that $\\triangle ABD \\sim \\triangle AEB$.",
+          "zh": "證明 $\\triangle ABD \\sim \\triangle AEB$。"
+        },
+        {
+          "label": "(b)",
+          "marks": 3,
+          "text": "Show that $O, M, E$ and $B$ are concyclic.",
+          "en": "Show that $O, M, E$ and $B$ are concyclic.",
+          "zh": "證明 $O$、$M$、$E$ 及 $B$ 共圓。"
+        },
+        {
+          "label": "(c)",
+          "marks": 6,
+          "text": "If $AD = 16\\text{ cm}$ and $DE = 9\\text{ cm}$, find (i) the radius of the circle $ABD$, (ii) the area of the quadrilateral $OMEB$.",
+          "en": "If $AD = 16\\text{ cm}$ and $DE = 9\\text{ cm}$, find (i) the radius of the circle $ABD$, (ii) the area of the quadrilateral $OMEB$.",
+          "zh": "若 $AD = 16\\text{ cm}$ 及 $DE = 9\\text{ cm}$，求 (i) 圓 $ABD$ 的半徑，(ii) 四邊形 $OMEB$ 的面積。"
+        }
+      ],
+      "marks": 12,
+      "review": null
+    },
+    {
+      "id": "p1s3-q01",
+      "type": "long",
+      "topic": "p1s3",
+      "unit": 5,
+      "subtopic": "quadratic-equations",
+      "difficulty": 1,
+      "code": "P1S3-Q01",
+      "source": "上學期考試模擬卷三（卷一長題）· 第 1 題",
+      "stem": {
+        "text": "Solve $3x(x - 2) = 5x + 4$.",
+        "en": "Solve $3x(x - 2) = 5x + 4$.",
+        "zh": "解 $3x(x - 2) = 5x + 4$。"
+      },
+      "parts": [],
+      "marks": 3,
+      "review": null
+    },
+    {
+      "id": "p1s3-q02",
+      "type": "long",
+      "topic": "p1s3",
+      "unit": 11,
+      "subtopic": "compound-linear-inequalities",
+      "difficulty": 2,
+      "code": "P1S3-Q02",
+      "source": "上學期考試模擬卷三（卷一長題）· 第 2 題",
+      "stem": {
+        "text": "A charity club prepares $40$ items for sale, consisting of $x$ bookmarks and $(40 - x)$ keychains. Each bookmark is sold at $18$ dollars and each keychain is sold at $25$ dollars.",
+        "en": "A charity club prepares $40$ items for sale, consisting of $x$ bookmarks and $(40 - x)$ keychains. Each bookmark is sold at $18$ dollars and each keychain is sold at $25$ dollars.",
+        "zh": "某慈善學會準備了 $40$ 件義賣品，其中包含 $x$ 個書籤及 $(40 - x)$ 個鎖匙扣。每個書籤售價為 $18$ 元，每個鎖匙扣售價為 $25$ 元。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3,
+          "text": "If the total revenue from selling all $40$ items is at least $860$ dollars, find the range of possible values of $x$.",
+          "en": "If the total revenue from selling all $40$ items is at least $860$ dollars, find the range of possible values of $x$.",
+          "zh": "若售出全部 $40$ 件義賣品的總收入不少於 $860$ 元，求 $x$ 的可能值範圍。"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "If the number of bookmarks prepared is also at least half the number of keychains prepared, find the least possible number of bookmarks prepared.",
+          "en": "If the number of bookmarks prepared is also at least half the number of keychains prepared, find the least possible number of bookmarks prepared.",
+          "zh": "若所準備的書籤數目亦不少於鎖匙扣數目的一半，求所準備書籤的最少可能數目。"
+        }
+      ],
+      "marks": 5,
+      "review": null
+    },
+    {
+      "id": "p1s3-q03",
+      "type": "long",
+      "topic": "p1s3",
+      "unit": 5,
+      "subtopic": "discriminant",
+      "difficulty": 1,
+      "code": "P1S3-Q03",
+      "source": "上學期考試模擬卷三（卷一長題）· 第 3 題",
+      "stem": {
+        "text": "If the quadratic equation $2x^2 - 8x + 3k + 2 = 0$ has real roots, find the range of values of $k$.",
+        "en": "If the quadratic equation $2x^2 - 8x + 3k + 2 = 0$ has real roots, find the range of values of $k$.",
+        "zh": "若二次方程 $2x^2 - 8x + 3k + 2 = 0$ 有實根，求 $k$ 值的範圍。"
+      },
+      "parts": [],
+      "marks": 3,
+      "review": null
+    },
+    {
+      "id": "p1s3-q04",
+      "type": "long",
+      "topic": "p1s3",
+      "unit": 2,
+      "subtopic": "straight-line-equations",
+      "difficulty": 2,
+      "code": "P1S3-Q04",
+      "source": "上學期考試模擬卷三（卷一長題）· 第 4 題",
+      "stem": {
+        "text": "The straight line $L_1: 2x - 3y + 12 = 0$ cuts the $x$-axis at $A$ and the $y$-axis at $B$. The straight line $L_2$ passes through $(6, 2)$ and is parallel to $L_1$.",
+        "en": "The straight line $L_1: 2x - 3y + 12 = 0$ cuts the $x$-axis at $A$ and the $y$-axis at $B$. The straight line $L_2$ passes through $(6, 2)$ and is parallel to $L_1$.",
+        "zh": "直線 $L_1: 2x - 3y + 12 = 0$ 分別與 $x$ 軸及 $y$ 軸相交於 $A$ 及 $B$。直線 $L_2$ 通過點 $(6, 2)$ 且平行於 $L_1$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2,
+          "text": "Find the equation of $L_2$.",
+          "en": "Find the equation of $L_2$.",
+          "zh": "求 $L_2$ 的方程。"
+        },
+        {
+          "label": "(b)",
+          "marks": 3,
+          "text": "If $L_2$ cuts the $x$-axis at $D$ and the $y$-axis at $E$, find the area of the quadrilateral $ABDE$.",
+          "en": "If $L_2$ cuts the $x$-axis at $D$ and the $y$-axis at $E$, find the area of the quadrilateral $ABDE$.",
+          "zh": "若 $L_2$ 分別與 $x$ 軸及 $y$ 軸相交於 $D$ 及 $E$，求四邊形 $ABDE$ 的面積。"
+        }
+      ],
+      "marks": 5,
+      "review": null
+    },
+    {
+      "id": "p1s3-q05",
+      "type": "long",
+      "topic": "p1s3",
+      "unit": 17,
+      "subtopic": "basic-probability",
+      "difficulty": 2,
+      "code": "P1S3-Q05",
+      "source": "上學期考試模擬卷三（卷一長題）· 第 5 題",
+      "stem": {
+        "text": "A survey records the main modes of transport to school of $60$ S4 and S5 students (S4: $14$ MTR, $16$ bus; S5: $22$ MTR, $8$ bus). A student is randomly selected from these $60$ students.",
+        "en": "A survey records the main modes of transport to school of $60$ S4 and S5 students (S4: $14$ MTR, $16$ bus; S5: $22$ MTR, $8$ bus). A student is randomly selected from these $60$ students.",
+        "zh": "一項調查記錄了 $60$ 名中四及中五學生的主要上學交通工具（中四：$14$ 人乘港鐵、$16$ 人乘巴士；中五：$22$ 人乘港鐵、$8$ 人乘巴士）。現從該 $60$ 名學生中隨機選出一名學生。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2,
+          "text": "Find the probability that the selected student goes to school by MTR.",
+          "en": "Find the probability that the selected student goes to school by MTR.",
+          "zh": "求選出的學生乘港鐵上學的概率。"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "Find the probability that the selected student is an S5 student who goes to school by bus.",
+          "en": "Find the probability that the selected student is an S5 student who goes to school by bus.",
+          "zh": "求選出的學生是乘巴士上學的中五學生的概率。"
+        },
+        {
+          "label": "(c)",
+          "marks": 2,
+          "text": "Find the probability that the selected student is an S5 student or goes to school by MTR.",
+          "en": "Find the probability that the selected student is an S5 student or goes to school by MTR.",
+          "zh": "求選出的學生是中五學生或乘港鐵上學的概率。"
+        }
+      ],
+      "marks": 6,
+      "review": null
+    },
+    {
+      "id": "p1s3-q06",
+      "type": "long",
+      "topic": "p1s3",
+      "unit": 18,
+      "subtopic": "permutations",
+      "difficulty": 3,
+      "code": "P1S3-Q06",
+      "source": "上學期考試模擬卷三（卷一長題）· 第 6 題",
+      "stem": {
+        "text": "$5$ teachers and $4$ students are arranged to sit in a row of $9$ seats.",
+        "en": "$5$ teachers and $4$ students are arranged to sit in a row of $9$ seats.",
+        "zh": "$5$ 名教師與 $4$ 名學生排成一列坐在 $9$ 個座位上。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2,
+          "text": "In how many ways can they be seated if both end seats are occupied by teachers?",
+          "en": "In how many ways can they be seated if both end seats are occupied by teachers?",
+          "zh": "若兩端的座位均由教師入座，有多少種入座方法？"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "In how many ways can they be seated if all $4$ students sit together?",
+          "en": "In how many ways can they be seated if all $4$ students sit together?",
+          "zh": "若全部 $4$ 名學生相鄰而坐，有多少種入座方法？"
+        },
+        {
+          "label": "(c)",
+          "marks": 3,
+          "text": "In how many ways can they be seated if teachers and students sit alternately?",
+          "en": "In how many ways can they be seated if teachers and students sit alternately?",
+          "zh": "若教師與學生梅花間竹（相間）而坐，有多少種入座方法？"
+        }
+      ],
+      "marks": 7,
+      "review": null
+    },
+    {
+      "id": "p1s3-q07",
+      "type": "long",
+      "topic": "p1s3",
+      "unit": 13,
+      "subtopic": "circles-and-tangents",
+      "difficulty": 2,
+      "code": "P1S3-Q07",
+      "source": "上學期考試模擬卷三（卷一長題）· 第 7 題",
+      "stem": {
+        "text": "In the figure, $O$ is the centre of the circle $ABC$. $PA$ and $PB$ are the tangents to the circle at $A$ and $B$ respectively. It is given that $\\angle APB = 56^\\circ$.",
+        "en": "In the figure, $O$ is the centre of the circle $ABC$. $PA$ and $PB$ are the tangents to the circle at $A$ and $B$ respectively. It is given that $\\angle APB = 56^\\circ$.",
+        "zh": "圖中，$O$ 是圓 $ABC$ 的圓心。$PA$ 及 $PB$ 分別為圓於 $A$ 及 $B$ 的切線。已知 $\\angle APB = 56^\\circ$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2,
+          "text": "Find $\\angle AOB$.",
+          "en": "Find $\\angle AOB$.",
+          "zh": "求 $\\angle AOB$。"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "Find $\\angle ACB$.",
+          "en": "Find $\\angle ACB$.",
+          "zh": "求 $\\angle ACB$。"
+        }
+      ],
+      "marks": 4,
+      "review": null
+    },
+    {
+      "id": "p1s3-q08",
+      "type": "long",
+      "topic": "p1s3",
+      "unit": 13,
+      "subtopic": "basic-properties-of-circles",
+      "difficulty": 2,
+      "code": "P1S3-Q08",
+      "source": "上學期考試模擬卷三（卷一長題）· 第 8 題",
+      "stem": {
+        "text": "In the figure, $O$ is the centre of the circle $ABCD$. It is given that $AB = CD$, $\\angle AOB = 110^\\circ$, $\\angle BOC = 80^\\circ$ and $\\widehat{BC} = 16\\text{ cm}$.",
+        "en": "In the figure, $O$ is the centre of the circle $ABCD$. It is given that $AB = CD$, $\\angle AOB = 110^\\circ$, $\\angle BOC = 80^\\circ$ and $\\widehat{BC} = 16\\text{ cm}$.",
+        "zh": "圖中，$O$ 是圓 $ABCD$ 的圓心。已知 $AB = CD$、$\\angle AOB = 110^\\circ$、$\\angle BOC = 80^\\circ$ 及 $\\widehat{BC} = 16\\text{ cm}$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2,
+          "text": "Find $\\angle COD$.",
+          "en": "Find $\\angle COD$.",
+          "zh": "求 $\\angle COD$。"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "Find $\\widehat{AB}$.",
+          "en": "Find $\\widehat{AB}$.",
+          "zh": "求 $\\widehat{AB}$。"
+        },
+        {
+          "label": "(c)",
+          "marks": 3,
+          "text": "Find $\\angle ADC$.",
+          "en": "Find $\\angle ADC$.",
+          "zh": "求 $\\angle ADC$。"
+        }
+      ],
+      "marks": 7,
+      "review": null
+    },
+    {
+      "id": "p1s3-q09",
+      "type": "long",
+      "topic": "p1s3",
+      "unit": 10,
+      "subtopic": "joint-variation",
+      "difficulty": 3,
+      "code": "P1S3-Q09",
+      "source": "上學期考試模擬卷三（卷一長題）· 第 9 題",
+      "stem": {
+        "text": "It is given that $z$ varies directly as $x^2$ and inversely as $\\sqrt{y}$, where $x > 0$ and $y > 0$. When $x = 4$ and $y = 9$, $z = 32$.",
+        "en": "It is given that $z$ varies directly as $x^2$ and inversely as $\\sqrt{y}$, where $x > 0$ and $y > 0$. When $x = 4$ and $y = 9$, $z = 32$.",
+        "zh": "已知 $z$ 隨 $x^2$ 正變且隨 $\\sqrt{y}$ 反變，其中 $x > 0$ 及 $y > 0$。當 $x = 4$ 及 $y = 9$ 時，$z = 32$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3,
+          "text": "Express $z$ in terms of $x$ and $y$, and find the value of $z$ when $x = 5$ and $y = 25$.",
+          "en": "Express $z$ in terms of $x$ and $y$, and find the value of $z$ when $x = 5$ and $y = 25$.",
+          "zh": "試以 $x$ 及 $y$ 表示 $z$，並求當 $x = 5$ 及 $y = 25$ 時 $z$ 的值。"
+        },
+        {
+          "label": "(b)",
+          "marks": 3,
+          "text": "If $x$ decreases by $10\\%$ and $y$ decreases by $19\\%$, find the percentage change in $z$.",
+          "en": "If $x$ decreases by $10\\%$ and $y$ decreases by $19\\%$, find the percentage change in $z$.",
+          "zh": "若 $x$ 減少 $10\\%$ 且 $y$ 減少 $19\\%$，求 $z$ 的百分數變化。"
+        }
+      ],
+      "marks": 6,
+      "review": null
+    },
+    {
+      "id": "p1s3-q10",
+      "type": "long",
+      "topic": "p1s3",
+      "unit": 6,
+      "subtopic": "remainder-factor-theorem",
+      "difficulty": 3,
+      "code": "P1S3-Q10",
+      "source": "上學期考試模擬卷三（卷一長題）· 第 10 題",
+      "stem": {
+        "text": "Let $p(x) = 2x^3 + 3x^2 + cx - 6$, where $c$ is a constant. It is given that $p(x)$ is divisible by $x + 2$.",
+        "en": "Let $p(x) = 2x^3 + 3x^2 + cx - 6$, where $c$ is a constant. It is given that $p(x)$ is divisible by $x + 2$.",
+        "zh": "設 $p(x) = 2x^3 + 3x^2 + cx - 6$，其中 $c$ 為常數。已知 $p(x)$ 可被 $x + 2$ 整除。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 4,
+          "text": "Find $c$ and factorise $p(x)$ completely.",
+          "en": "Find $c$ and factorise $p(x)$ completely.",
+          "zh": "求 $c$ 並徹底因式分解 $p(x)$。"
+        },
+        {
+          "label": "(b)",
+          "marks": 4,
+          "text": "Let $q(x) = 2x^2 + x - 6$. Find the H.C.F. and L.C.M. of $p(x)$ and $q(x)$, and simplify $\\frac{p(x)}{q(x)} + \\frac{x^2 + 2x - 3}{x + 3}$ (for $x \\ne -3, -2, \\frac{3}{2}$).",
+          "en": "Let $q(x) = 2x^2 + x - 6$. Find the H.C.F. and L.C.M. of $p(x)$ and $q(x)$, and simplify $\\frac{p(x)}{q(x)} + \\frac{x^2 + 2x - 3}{x + 3}$ (for $x \\ne -3, -2, \\frac{3}{2}$).",
+          "zh": "設 $q(x) = 2x^2 + x - 6$。求 $p(x)$ 與 $q(x)$ 的最大公因式（H.C.F.）及最小公倍式（L.C.M.），並化簡 $\\frac{p(x)}{q(x)} + \\frac{x^2 + 2x - 3}{x + 3}$（其中 $x \\ne -3, -2, \\frac{3}{2}$）。"
+        }
+      ],
+      "marks": 8,
+      "review": null
+    },
+    {
+      "id": "p1s3-q11",
+      "type": "long",
+      "topic": "p1s3",
+      "unit": 13,
+      "subtopic": "basic-properties-of-circles",
+      "difficulty": 3,
+      "code": "P1S3-Q11",
+      "source": "上學期考試模擬卷三（卷一長題）· 第 11 題",
+      "stem": {
+        "text": "In the figure, $ABCD$ is a cyclic quadrilateral whose diagonals $AC$ and $BD$ intersect at $E$. It is given that $\\widehat{AB} : \\widehat{BC} : \\widehat{CD} : \\widehat{DA} = 2 : 3 : 4 : 6$.",
+        "en": "In the figure, $ABCD$ is a cyclic quadrilateral whose diagonals $AC$ and $BD$ intersect at $E$. It is given that $\\widehat{AB} : \\widehat{BC} : \\widehat{CD} : \\widehat{DA} = 2 : 3 : 4 : 6$.",
+        "zh": "圖中，$ABCD$ 是一個圓內接四邊形，其對角線 $AC$ 及 $BD$ 相交於 $E$。已知 $\\widehat{AB} : \\widehat{BC} : \\widehat{CD} : \\widehat{DA} = 2 : 3 : 4 : 6$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 4,
+          "text": "Find $\\angle ADC$ and $\\angle BCD$.",
+          "en": "Find $\\angle ADC$ and $\\angle BCD$.",
+          "zh": "求 $\\angle ADC$ 及 $\\angle BCD$。"
+        },
+        {
+          "label": "(b)",
+          "marks": 4,
+          "text": "Find $\\angle AEB$.",
+          "en": "Find $\\angle AEB$.",
+          "zh": "求 $\\angle AEB$。"
+        }
+      ],
+      "marks": 8,
+      "review": null
+    },
+    {
+      "id": "p1s3-q12",
+      "type": "long",
+      "topic": "p1s3",
+      "unit": 18,
+      "subtopic": "combinations-and-probability",
+      "difficulty": 3,
+      "code": "P1S3-Q12",
+      "source": "上學期考試模擬卷三（卷一長題）· 第 12 題",
+      "stem": {
+        "text": "A school choir has $5$ sopranos, $4$ altos and $3$ tenors. A quartet of $4$ singers is randomly selected from the choir.",
+        "en": "A school choir has $5$ sopranos, $4$ altos and $3$ tenors. A quartet of $4$ singers is randomly selected from the choir.",
+        "zh": "學校合唱團共有 $5$ 名女高音、$4$ 名女低音及 $3$ 名男高音。現從合唱團中隨機選出 $4$ 人組成四重唱小組。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 2,
+          "text": "Find the number of different quartets that can be formed.",
+          "en": "Find the number of different quartets that can be formed.",
+          "zh": "求可組成的不同四重唱小組數目。"
+        },
+        {
+          "label": "(b)",
+          "marks": 3,
+          "text": "Find the probability that all $4$ singers selected are from the same voice part.",
+          "en": "Find the probability that all $4$ singers selected are from the same voice part.",
+          "zh": "求選出的 $4$ 名團員均屬同一聲部的概率。"
+        },
+        {
+          "label": "(c)",
+          "marks": 3,
+          "text": "Find the probability that at least $1$ singer is selected from each of the three voice parts.",
+          "en": "Find the probability that at least $1$ singer is selected from each of the three voice parts.",
+          "zh": "求三個聲部皆至少各選出 $1$ 名團員的概率。"
+        }
+      ],
+      "marks": 8,
+      "review": null
+    },
+    {
+      "id": "p1s3-q13",
+      "type": "long",
+      "topic": "p1s3",
+      "unit": 11,
+      "subtopic": "quadratic-inequalities",
+      "difficulty": 4,
+      "code": "P1S3-Q13",
+      "source": "上學期考試模擬卷三（卷一長題）· 第 13 題",
+      "stem": {
+        "text": "Consider the two curves $C_1: y = 2x^2 - 9x - 3$ and $C_2: y = x^2 - 3x + 4$. [Hint: For a given value of $x$, a curve $y = f(x)$ lies above (or on) another curve $y = g(x)$ when $f(x) > g(x)$ (or $f(x) \\ge g(x)$), and lies below it when $f(x) < g(x)$.]",
+        "en": "Consider the two curves $C_1: y = 2x^2 - 9x - 3$ and $C_2: y = x^2 - 3x + 4$. [Hint: For a given value of $x$, a curve $y = f(x)$ lies above (or on) another curve $y = g(x)$ when $f(x) > g(x)$ (or $f(x) \\ge g(x)$), and lies below it when $f(x) < g(x)$.]",
+        "zh": "考慮兩條曲線 $C_1: y = 2x^2 - 9x - 3$ 及 $C_2: y = x^2 - 3x + 4$。［提示：對於同一個 $x$ 值，若曲線 $y = f(x)$ 位於另一曲線 $y = g(x)$ 之上（或相交），則 $f(x) > g(x)$（或 $f(x) \\ge g(x)$）；若位於其下，則 $f(x) < g(x)$。］"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3,
+          "text": "Find the range of values of $x$ such that $C_1$ lies below $C_2$.",
+          "en": "Find the range of values of $x$ such that $C_1$ lies below $C_2$.",
+          "zh": "求 $x$ 值的範圍，使得 $C_1$ 位於 $C_2$ 之下。"
+        },
+        {
+          "label": "(b)",
+          "marks": 4,
+          "text": "Hence, find the range of values of $x$ such that $C_1$ lies below $C_2$ and $C_2$ lies on or above the straight line $y = 2x - 2$.",
+          "en": "Hence, find the range of values of $x$ such that $C_1$ lies below $C_2$ and $C_2$ lies on or above the straight line $y = 2x - 2$.",
+          "zh": "由此，求 $x$ 值的範圍，使得 $C_1$ 位於 $C_2$ 之下且 $C_2$ 位於直線 $y = 2x - 2$ 之上或與該直線相交。"
+        }
+      ],
+      "marks": 7,
+      "review": null
+    },
+    {
+      "id": "p1s3-q14",
+      "type": "long",
+      "topic": "p1s3",
+      "unit": 17,
+      "subtopic": "conditional-and-compound-probability",
+      "difficulty": 4,
+      "code": "P1S3-Q14",
+      "source": "上學期考試模擬卷三（卷一長題）· 第 14 題",
+      "stem": {
+        "text": "The weights (correct to the nearest ten grams) of $16$ parcels at a courier centre are listed below: $320, 410, 480, 550, 620, 690, 740, 810, 880, 950, 1060, 1180, 1290, 1420, 1580, 1750$. Two parcels are randomly selected from the $16$ parcels.",
+        "en": "The weights (correct to the nearest ten grams) of $16$ parcels at a courier centre are listed below: $320, 410, 480, 550, 620, 690, 740, 810, 880, 950, 1060, 1180, 1290, 1420, 1580, 1750$. Two parcels are randomly selected from the $16$ parcels.",
+        "zh": "以下記錄了一個速遞中心內 $16$ 件包裹的重量（準確至十克）：$320, 410, 480, 550, 620, 690, 740, 810, 880, 950, 1060, 1180, 1290, 1420, 1580, 1750$。現從該 $16$ 件包裹中隨機選出 $2$ 件。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3,
+          "text": "Find the probability that at least one of the two lightest parcels is selected.",
+          "en": "Find the probability that at least one of the two lightest parcels is selected.",
+          "zh": "求至少選出最輕的兩件包裹中其中一件的概率。"
+        },
+        {
+          "label": "(b)",
+          "marks": 2,
+          "text": "If the weight of a parcel is heavier than $1000\\text{ g}$, the probability that the parcel has priority insurance is $\\frac{3}{5}$. Otherwise, the probability that the parcel has priority insurance is $\\frac{1}{4}$. (i) One of the selected parcels is heavier than $1000\\text{ g}$ and the other is not heavier than $1000\\text{ g}$. Find the probability that both of them have priority insurance.",
+          "en": "If the weight of a parcel is heavier than $1000\\text{ g}$, the probability that the parcel has priority insurance is $\\frac{3}{5}$. Otherwise, the probability that the parcel has priority insurance is $\\frac{1}{4}$. (i) One of the selected parcels is heavier than $1000\\text{ g}$ and the other is not heavier than $1000\\text{ g}$. Find the probability that both of them have priority insurance.",
+          "zh": "若一件包裹的重量高於 $1000\\text{ g}$，其購買優先保險的概率為 $\\frac{3}{5}$；否則其購買優先保險的概率為 $\\frac{1}{4}$。(i) 若選出的兩件包裹中一件高於 $1000\\text{ g}$ 而另一件不高於 $1000\\text{ g}$，求兩件均購買優先保險的概率。"
+        },
+        {
+          "label": "(b)(ii)",
+          "marks": 2,
+          "text": "Find the probability that neither of the selected parcels is heavier than $1000\\text{ g}$ and both of them have priority insurance.",
+          "en": "Find the probability that neither of the selected parcels is heavier than $1000\\text{ g}$ and both of them have priority insurance.",
+          "zh": "求選出的兩件包裹均不高於 $1000\\text{ g}$ 且兩件均購買優先保險的概率。"
+        },
+        {
+          "label": "(b)(iii)",
+          "marks": 4,
+          "text": "Is the probability that both selected parcels have priority insurance greater than the probability that neither of them has priority insurance? Explain your answer.",
+          "en": "Is the probability that both selected parcels have priority insurance greater than the probability that neither of them has priority insurance? Explain your answer.",
+          "zh": "選出的兩件包裹均購買優先保險的概率是否大於兩件均不購買優先保險的概率？試解釋你的答案。"
+        }
+      ],
+      "marks": 11,
+      "review": null
+    },
+    {
+      "id": "p1s3-q15",
+      "type": "long",
+      "topic": "p1s3",
+      "unit": 13,
+      "subtopic": "circles-and-tangents-proof",
+      "difficulty": 5,
+      "code": "P1S3-Q15",
+      "source": "上學期考試模擬卷三（卷一長題）· 第 15 題",
+      "stem": {
+        "text": "In the figure, $A$ and $B$ are the centres of two circles touching externally at $P$, and $QAPBU$ is a straight line. $ST$ is the common tangent to the circles at $S$ and $T$ respectively. The common tangent at $P$ meets $ST$ at $M$.",
+        "en": "In the figure, $A$ and $B$ are the centres of two circles touching externally at $P$, and $QAPBU$ is a straight line. $ST$ is the common tangent to the circles at $S$ and $T$ respectively. The common tangent at $P$ meets $ST$ at $M$.",
+        "zh": "圖中，$A$ 及 $B$ 分別為兩個外切於 $P$ 的圓的圓心，且 $QAPBU$ 是一條直線。$ST$ 分別於 $S$ 及 $T$ 切兩圓。兩圓於 $P$ 的公切線與 $ST$ 相交於 $M$。"
+      },
+      "parts": [
+        {
+          "label": "(a)",
+          "marks": 3,
+          "text": "Show that $\\triangle QSP \\sim \\triangle SPT$.",
+          "en": "Show that $\\triangle QSP \\sim \\triangle SPT$.",
+          "zh": "證明 $\\triangle QSP \\sim \\triangle SPT$。"
+        },
+        {
+          "label": "(b)",
+          "marks": 3,
+          "text": "Show that $A, S, M$ and $P$ are concyclic.",
+          "en": "Show that $A, S, M$ and $P$ are concyclic.",
+          "zh": "證明 $A$、$S$、$M$ 及 $P$ 共圓。"
+        },
+        {
+          "label": "(c)",
+          "marks": 6,
+          "text": "If $AP = 9\\text{ cm}$ and $BP = 16\\text{ cm}$, find (i) $ST$, (ii) $PS$.",
+          "en": "If $AP = 9\\text{ cm}$ and $BP = 16\\text{ cm}$, find (i) $ST$, (ii) $PS$.",
+          "zh": "若 $AP = 9\\text{ cm}$ 及 $BP = 16\\text{ cm}$，求 (i) $ST$，(ii) $PS$。"
+        }
+      ],
+      "marks": 12,
+      "review": null
     }
   ]
 }

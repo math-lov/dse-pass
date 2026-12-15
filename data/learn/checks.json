@@ -5787,6 +5787,1156 @@
         ],
         "answer": "B"
       }
+    ],
+    "p1s1-q01": [
+      {
+        "part": "(a)",
+        "options": [
+          "c^2 - 22",
+          "c^2 + 22",
+          "c^2 - 11",
+          "c^2 - 44"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "64",
+          "42",
+          "53",
+          "20"
+        ],
+        "answer": "B"
+      }
+    ],
+    "p1s1-q02": [
+      {
+        "part": "(a)",
+        "options": [
+          "2x - y + 4 = 0",
+          "2x + y - 4 = 0",
+          "x - 2y + 8 = 0",
+          "2x - y - 4 = 0"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "12",
+          "20",
+          "16",
+          "40"
+        ],
+        "answer": "B"
+      }
+    ],
+    "p1s1-q03": [
+      {
+        "part": "(a)",
+        "options": [
+          "76^\\circ",
+          "104^\\circ",
+          "52^\\circ",
+          "152^\\circ"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "208^\\circ",
+          "104^\\circ",
+          "152^\\circ",
+          "128^\\circ"
+        ],
+        "answer": "C"
+      }
+    ],
+    "p1s1-q04": [
+      {
+        "part": "(a)",
+        "options": [
+          "\\frac{3}{10}",
+          "\\frac{7}{20}",
+          "\\frac{1}{4}",
+          "\\frac{2}{5}"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "0",
+          "\\frac{1}{5}",
+          "\\frac{1}{4}",
+          "\\frac{4}{5}"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(c)",
+        "options": [
+          "\\frac{1}{2}",
+          "\\frac{2}{5}",
+          "\\frac{9}{20}",
+          "\\frac{11}{20}"
+        ],
+        "answer": "C"
+      }
+    ],
+    "p1s1-q05": [
+      {
+        "part": "(a)",
+        "options": [
+          "-2 < x \\le 4",
+          "-2 \\le x < 4",
+          "x > -2",
+          "-1 < x \\le 4"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "4"
+        ],
+        "answer": "B"
+      }
+    ],
+    "p1s1-q06": [
+      {
+        "part": "",
+        "options": [
+          "3",
+          "-5",
+          "3 \\text{ or } -5",
+          "4"
+        ],
+        "answer": "A"
+      }
+    ],
+    "p1s1-q07": [
+      {
+        "part": "(a)",
+        "options": [
+          "52^\\circ",
+          "64^\\circ",
+          "58^\\circ",
+          "104^\\circ"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "13\\text{ cm}",
+          "16\\text{ cm}",
+          "15\\text{ cm}",
+          "18\\text{ cm}"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(c)",
+        "options": [
+          "42\\text{ cm}",
+          "48\\text{ cm}",
+          "45\\text{ cm}",
+          "39\\text{ cm}"
+        ],
+        "answer": "C"
+      }
+    ],
+    "p1s1-q08": [
+      {
+        "part": "(a)",
+        "options": [
+          "5040",
+          "720",
+          "120",
+          "2520"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "1440",
+          "720",
+          "120",
+          "360"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(c)",
+        "options": [
+          "1440",
+          "4320",
+          "3600",
+          "2880"
+        ],
+        "answer": "C"
+      }
+    ],
+    "p1s1-q09": [
+      {
+        "part": "(a)",
+        "options": [
+          "a = 5,\\; b = -1",
+          "a = -5,\\; b = 1",
+          "a = 4,\\; b = 0",
+          "a = 6,\\; b = -2"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "x = -1,\\; \\frac{3}{2},\\; 2",
+          "x = 1,\\; -\\frac{3}{2},\\; -2",
+          "x = 1,\\; \\frac{3}{2},\\; -2",
+          "x = 1,\\; -\\frac{2}{3},\\; -2"
+        ],
+        "answer": "B"
+      }
+    ],
+    "p1s1-q10": [
+      {
+        "part": "(a)",
+        "options": [
+          "120",
+          "90",
+          "150",
+          "100"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "480",
+          "960",
+          "300",
+          "540"
+        ],
+        "answer": "C"
+      }
+    ],
+    "p1s1-q11": [
+      {
+        "part": "(a)",
+        "options": [
+          "58^\\circ",
+          "62^\\circ",
+          "54^\\circ",
+          "64^\\circ"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\angle ABC = 86^\\circ,\\; \\angle BCD = 122^\\circ",
+          "\\angle ABC = 94^\\circ,\\; \\angle BCD = 122^\\circ",
+          "\\angle ABC = 86^\\circ,\\; \\angle BCD = 118^\\circ",
+          "\\angle ABC = 82^\\circ,\\; \\angle BCD = 126^\\circ"
+        ],
+        "answer": "A"
+      }
+    ],
+    "p1s1-q12": [
+      {
+        "part": "(a)",
+        "options": [
+          "2002",
+          "240240",
+          "1001",
+          "3003"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\frac{34}{143}",
+          "\\frac{60}{143}",
+          "\\frac{40}{143}",
+          "\\frac{60}{1001}"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(c)",
+        "options": [
+          "\\frac{30}{143}",
+          "\\frac{60}{143}",
+          "\\frac{34}{143}",
+          "\\frac{4}{143}"
+        ],
+        "answer": "C"
+      }
+    ],
+    "p1s1-q13": [
+      {
+        "part": "(a)",
+        "options": [
+          "k^2 + 4k - 32",
+          "k^2 - 4k - 32",
+          "k^2 + 4k - 28",
+          "k^2 - 32"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "-8 < k < 4",
+          "k < -4 \\text{ or } k > 8",
+          "k < -8 \\text{ or } k > 4",
+          "k \\le -8 \\text{ or } k \\ge 4"
+        ],
+        "answer": "C"
+      }
+    ],
+    "p1s1-q14": [
+      {
+        "part": "(a)(i)",
+        "options": [
+          "\\frac{2}{15}",
+          "\\frac{4}{25}",
+          "\\frac{1}{3}",
+          "\\frac{1}{15}"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(a)(ii)",
+        "options": [
+          "\\frac{7}{15}",
+          "\\frac{8}{15}",
+          "\\frac{12}{25}",
+          "\\frac{2}{5}"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)(i)",
+        "options": [
+          "\\frac{5}{8}",
+          "\\frac{11}{18}",
+          "\\frac{3}{5}",
+          "\\frac{5}{9}"
+        ],
+        "answer": "C"
+      },
+      {
+        "part": "(b)(ii)",
+        "options": [
+          "\\frac{4}{15}",
+          "\\frac{5}{9}",
+          "\\frac{2}{5}",
+          "\\frac{4}{9}"
+        ],
+        "answer": "D"
+      }
+    ],
+    "p1s1-q15": [
+      {
+        "part": "(a)",
+        "options": [
+          "\\text{AA } (\\angle PAB = \\angle PCA,\\; \\text{common } \\angle P)",
+          "\\text{SAS } (PA/PC = PB/PA)",
+          "\\text{RHS } (PA = PC, AB = AC)",
+          "\\text{SSS } (PA:PC = AB:CA = PB:PA)"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\angle OAP + \\angle OMP = 180^\\circ \\text{ (opp. } \\angle \\text{s supp.)}",
+          "\\angle AOP = \\angle AMP \\text{ (alt. segment)}",
+          "OA = OM \\text{ and } AP = MP",
+          "\\text{ext. } \\angle = \\text{int. opp. } \\angle"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(c)",
+        "options": [
+          "PA = 16\\text{ cm},\\; \\text{Area} = 154\\text{ cm}^2",
+          "PA = 8\\sqrt{3}\\text{ cm},\\; \\text{Area} = 154\\text{ cm}^2",
+          "PA = 16\\text{ cm},\\; \\text{Area} = 104\\text{ cm}^2",
+          "PA = 12\\text{ cm},\\; \\text{Area} = 128\\text{ cm}^2"
+        ],
+        "answer": "A"
+      }
+    ],
+    "p1s2-q01": [
+      {
+        "part": "",
+        "options": [
+          "x = -2 \\text{ or } x = \\frac{7}{3}",
+          "x = \\frac{7}{3}",
+          "x = 2 \\text{ or } x = \\frac{7}{3}",
+          "x = -2 \\text{ or } x = 1"
+        ],
+        "answer": "A"
+      }
+    ],
+    "p1s2-q02": [
+      {
+        "part": "(a)",
+        "options": [
+          "x < -3 \\text{ or } x \\ge 5",
+          "x \\le -3 \\text{ or } x > 5",
+          "-3 < x \\le 5",
+          "\\text{No solution}"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "answer": "C"
+      }
+    ],
+    "p1s2-q03": [
+      {
+        "part": "",
+        "options": [
+          "k = -1 \\text{ or } k = 4",
+          "k = 1 \\text{ or } k = -4",
+          "k = 4",
+          "k = -1 \\text{ or } k = 5"
+        ],
+        "answer": "A"
+      }
+    ],
+    "p1s2-q04": [
+      {
+        "part": "(a)",
+        "options": [
+          "4x + 3y + 5 = 0",
+          "4x - 3y - 13 = 0",
+          "3x + 4y + 9 = 0",
+          "4x + 3y - 5 = 0"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "(2, 4)",
+          "(-2, 1)",
+          "(-1, 2)",
+          "(1, -3)"
+        ],
+        "answer": "B"
+      }
+    ],
+    "p1s2-q05": [
+      {
+        "part": "(a)",
+        "options": [
+          "\\frac{1}{9}",
+          "\\frac{1}{12}",
+          "\\frac{1}{6}",
+          "\\frac{5}{36}"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\frac{1}{6}",
+          "\\frac{2}{9}",
+          "\\frac{7}{36}",
+          "\\frac{1}{4}"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(c)",
+        "options": [
+          "\\frac{1}{3}",
+          "\\frac{7}{18}",
+          "\\frac{5}{18}",
+          "\\frac{11}{36}"
+        ],
+        "answer": "C"
+      }
+    ],
+    "p1s2-q06": [
+      {
+        "part": "(a)",
+        "options": [
+          "8008",
+          "5005",
+          "11440",
+          "4004"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "1470",
+          "2940",
+          "5880",
+          "2520"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(c)",
+        "options": [
+          "2646",
+          "3528",
+          "3612",
+          "4396"
+        ],
+        "answer": "C"
+      }
+    ],
+    "p1s2-q07": [
+      {
+        "part": "(a)",
+        "options": [
+          "34^\\circ",
+          "56^\\circ",
+          "68^\\circ",
+          "45^\\circ"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "56^\\circ",
+          "45^\\circ",
+          "34^\\circ",
+          "28^\\circ"
+        ],
+        "answer": "C"
+      }
+    ],
+    "p1s2-q08": [
+      {
+        "part": "(a)",
+        "options": [
+          "OM = 5\\text{ cm},\\; ON = 12\\text{ cm}",
+          "OM = 12\\text{ cm},\\; ON = 5\\text{ cm}",
+          "OM = 11\\text{ cm},\\; ON = 3\\text{ cm}",
+          "OM = 5\\text{ cm},\\; ON = 8\\text{ cm}"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "119\\text{ cm}^2",
+          "238\\text{ cm}^2",
+          "289\\text{ cm}^2",
+          "578\\text{ cm}^2"
+        ],
+        "answer": "C"
+      },
+      {
+        "part": "(c)",
+        "options": [
+          "17\\text{ cm}",
+          "13\\sqrt{2}\\text{ cm}",
+          "\\sqrt{290}\\text{ cm}",
+          "13\\sqrt{3}\\text{ cm}"
+        ],
+        "answer": "B"
+      }
+    ],
+    "p1s2-q09": [
+      {
+        "part": "(a)",
+        "options": [
+          "C = 870",
+          "C = 920",
+          "C = 840",
+          "C = 900"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\text{Yes } (2220 > 2140)",
+          "\\text{No } (2220 < 2440)",
+          "\\text{Yes } (2440 > 2220)",
+          "\\text{No } (1800 < 2440)"
+        ],
+        "answer": "B"
+      }
+    ],
+    "p1s2-q10": [
+      {
+        "part": "(a)",
+        "options": [
+          "a = 1,\\; b = 1",
+          "a = -1,\\; b = 5",
+          "a = 2,\\; b = -1",
+          "a = 1,\\; b = -1"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "Q(x) = x - 2,\\; x = \\pm 2,\\; -1",
+          "Q(x) = x + 2,\\; x = 2,\\; -1,\\; -2",
+          "Q(x) = x + 6,\\; x = 2,\\; -1,\\; -6",
+          "Q(x) = x + 2,\\; x = -2,\\; 1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "p1s2-q11": [
+      {
+        "part": "(a)",
+        "options": [
+          "44^\\circ",
+          "68^\\circ",
+          "112^\\circ",
+          "56^\\circ"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\angle ACB = 44^\\circ,\\; \\angle ADC = 112^\\circ",
+          "\\angle ACB = 68^\\circ,\\; \\angle ADC = 112^\\circ",
+          "\\angle ACB = 44^\\circ,\\; \\angle ADC = 68^\\circ",
+          "\\angle ACB = 46^\\circ,\\; \\angle ADC = 136^\\circ"
+        ],
+        "answer": "A"
+      }
+    ],
+    "p1s2-q12": [
+      {
+        "part": "(a)",
+        "options": [
+          "5040",
+          "720",
+          "1440",
+          "2520"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\frac{1}{7}",
+          "\\frac{1}{42}",
+          "\\frac{2}{7}",
+          "\\frac{5}{42}"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(c)",
+        "options": [
+          "\\frac{6}{7}",
+          "\\frac{2}{7}",
+          "\\frac{1}{7}",
+          "\\frac{3}{7}"
+        ],
+        "answer": "B"
+      }
+    ],
+    "p1s2-q13": [
+      {
+        "part": "(a)",
+        "options": [
+          "\\frac{5}{2} \\le x \\le 5",
+          "x \\le \\frac{5}{2} \\text{ or } x \\ge 5",
+          "-5 \\le x \\le -\\frac{5}{2}",
+          "\\frac{5}{2} < x < 5"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\frac{5}{2} \\le x \\le 5",
+          "3 \\le x \\le \\frac{9}{2}",
+          "\\frac{5}{2} \\le x \\le \\frac{9}{2}",
+          "x \\le \\frac{9}{2}"
+        ],
+        "answer": "C"
+      }
+    ],
+    "p1s2-q14": [
+      {
+        "part": "(a)(i)",
+        "options": [
+          "\\frac{9}{16}",
+          "\\frac{3}{8}",
+          "\\frac{3}{4}",
+          "\\frac{1}{16}"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(a)(ii)",
+        "options": [
+          "\\frac{1}{3}",
+          "\\frac{17}{48}",
+          "\\frac{5}{16}",
+          "\\frac{3}{8}"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)(i)",
+        "options": [
+          "\\frac{3}{4}",
+          "\\frac{7}{8}",
+          "\\frac{13}{16}",
+          "\\frac{5}{8}"
+        ],
+        "answer": "C"
+      },
+      {
+        "part": "(b)(ii)",
+        "options": [
+          "\\frac{13}{16}",
+          "\\frac{37}{47}",
+          "\\frac{39}{48}",
+          "\\frac{39}{47}"
+        ],
+        "answer": "D"
+      }
+    ],
+    "p1s2-q15": [
+      {
+        "part": "(a)",
+        "options": [
+          "\\text{AA } (\\angle ADB = \\angle ABE = 90^\\circ, \\text{ common } \\angle A)",
+          "\\text{SAS } (AD/AB = AB/AE)",
+          "\\text{RHS } (AB = AE, BD = BE)",
+          "\\text{SSS } (AB:AE = BD:BE = AD:AB)"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\angle OME + \\angle OBE = 180^\\circ \\text{ (opp. } \\angle \\text{s supp.)}",
+          "\\angle MOE = \\angle MBE \\text{ (alt. segment)}",
+          "OM = OB \\text{ and } ME = BE",
+          "\\text{ext. } \\angle = \\text{int. opp. } \\angle"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(c)",
+        "options": [
+          "r = 10\\text{ cm},\\; \\text{Area} = 126\\text{ cm}^2",
+          "r = 10\\text{ cm},\\; \\text{Area} = 150\\text{ cm}^2",
+          "r = 12\\text{ cm},\\; \\text{Area} = 126\\text{ cm}^2",
+          "r = 10\\text{ cm},\\; \\text{Area} = 102\\text{ cm}^2"
+        ],
+        "answer": "A"
+      }
+    ],
+    "p1s3-q01": [
+      {
+        "part": "",
+        "options": [
+          "x = -\\frac{1}{3} \\text{ or } x = 4",
+          "x = \\frac{1}{3} \\text{ or } x = -4",
+          "x = -\\frac{4}{3} \\text{ or } x = 1",
+          "x = -1 \\text{ or } x = \\frac{4}{3}"
+        ],
+        "answer": "A"
+      }
+    ],
+    "p1s3-q02": [
+      {
+        "part": "(a)",
+        "options": [
+          "0 \\le x \\le 20",
+          "x \\ge 20",
+          "x \\le 14",
+          "14 \\le x \\le 20"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "13",
+          "14",
+          "15",
+          "20"
+        ],
+        "answer": "B"
+      }
+    ],
+    "p1s3-q03": [
+      {
+        "part": "",
+        "options": [
+          "k \\le 2",
+          "k < 2",
+          "k \\ge 2",
+          "k \\le -2"
+        ],
+        "answer": "A"
+      }
+    ],
+    "p1s3-q04": [
+      {
+        "part": "(a)",
+        "options": [
+          "2x - 3y - 6 = 0",
+          "2x - 3y + 6 = 0",
+          "3x + 2y - 22 = 0",
+          "2x + 3y - 18 = 0"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "15",
+          "27",
+          "54",
+          "21"
+        ],
+        "answer": "B"
+      }
+    ],
+    "p1s3-q05": [
+      {
+        "part": "(a)",
+        "options": [
+          "\\frac{3}{5}",
+          "\\frac{2}{5}",
+          "\\frac{7}{30}",
+          "\\frac{11}{30}"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\frac{4}{15}",
+          "\\frac{2}{15}",
+          "\\frac{1}{5}",
+          "\\frac{11}{30}"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(c)",
+        "options": [
+          "\\frac{2}{3}",
+          "\\frac{4}{5}",
+          "\\frac{11}{15}",
+          "\\frac{13}{15}"
+        ],
+        "answer": "C"
+      }
+    ],
+    "p1s3-q06": [
+      {
+        "part": "(a)",
+        "options": [
+          "100800",
+          "50400",
+          "120960",
+          "40320"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "2880",
+          "17280",
+          "14400",
+          "34560"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(c)",
+        "options": [
+          "5760",
+          "1440",
+          "2880",
+          "17280"
+        ],
+        "answer": "C"
+      }
+    ],
+    "p1s3-q07": [
+      {
+        "part": "(a)",
+        "options": [
+          "112^\\circ",
+          "124^\\circ",
+          "134^\\circ",
+          "118^\\circ"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "56^\\circ",
+          "68^\\circ",
+          "62^\\circ",
+          "118^\\circ"
+        ],
+        "answer": "C"
+      }
+    ],
+    "p1s3-q08": [
+      {
+        "part": "(a)",
+        "options": [
+          "110^\\circ",
+          "80^\\circ",
+          "100^\\circ",
+          "95^\\circ"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "20\\text{ cm}",
+          "22\\text{ cm}",
+          "24\\text{ cm}",
+          "18\\text{ cm}"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(c)",
+        "options": [
+          "85^\\circ",
+          "90^\\circ",
+          "95^\\circ",
+          "105^\\circ"
+        ],
+        "answer": "C"
+      }
+    ],
+    "p1s3-q09": [
+      {
+        "part": "(a)",
+        "options": [
+          "z = \\frac{6x^2}{\\sqrt{y}},\\; z = 30",
+          "z = \\frac{2x^2}{\\sqrt{y}},\\; z = 10",
+          "z = \\frac{18x^2}{y},\\; z = 18",
+          "z = \\frac{6x^2}{\\sqrt{y}},\\; z = 15"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "+10\\%",
+          "-10\\%",
+          "-19\\%",
+          "-9\\%"
+        ],
+        "answer": "B"
+      }
+    ],
+    "p1s3-q10": [
+      {
+        "part": "(a)",
+        "options": [
+          "c = -5,\\; (x+2)(x+1)(2x-3)",
+          "c = 5,\\; (x+2)(x-1)(2x+3)",
+          "c = -5,\\; (x+2)(x-1)(2x+3)",
+          "c = -1,\\; (x+2)(2x^2-x-3)"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "x + 1",
+          "2x",
+          "2x + 2",
+          "x - 1"
+        ],
+        "answer": "B"
+      }
+    ],
+    "p1s3-q11": [
+      {
+        "part": "(a)",
+        "options": [
+          "\\angle ADC = 60^\\circ,\\; \\angle BCD = 96^\\circ",
+          "\\angle ADC = 120^\\circ,\\; \\angle BCD = 96^\\circ",
+          "\\angle ADC = 72^\\circ,\\; \\angle BCD = 84^\\circ",
+          "\\angle ADC = 60^\\circ,\\; \\angle BCD = 108^\\circ"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "48^\\circ",
+          "72^\\circ",
+          "60^\\circ",
+          "108^\\circ"
+        ],
+        "answer": "B"
+      }
+    ],
+    "p1s3-q12": [
+      {
+        "part": "(a)",
+        "options": [
+          "495",
+          "11880",
+          "330",
+          "792"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\frac{1}{99}",
+          "\\frac{2}{165}",
+          "\\frac{1}{165}",
+          "\\frac{4}{165}"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(c)",
+        "options": [
+          "\\frac{12}{11}",
+          "\\frac{5}{11}",
+          "\\frac{6}{11}",
+          "\\frac{4}{9}"
+        ],
+        "answer": "C"
+      }
+    ],
+    "p1s3-q13": [
+      {
+        "part": "(a)",
+        "options": [
+          "-1 < x < 7",
+          "-7 < x < 1",
+          "x < -1 \\text{ or } x > 7",
+          "-1 \\le x \\le 7"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "2 \\le x \\le 3",
+          "-1 < x < 2 \\text{ or } 3 < x < 7",
+          "-1 < x \\le 2 \\text{ or } 3 \\le x < 7",
+          "-1 \\le x \\le 2 \\text{ or } 3 \\le x \\le 7"
+        ],
+        "answer": "C"
+      }
+    ],
+    "p1s3-q14": [
+      {
+        "part": "(a)",
+        "options": [
+          "\\frac{29}{120}",
+          "\\frac{91}{120}",
+          "\\frac{1}{8}",
+          "\\frac{7}{30}"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\frac{3}{10}",
+          "\\frac{3}{20}",
+          "\\frac{7}{20}",
+          "\\frac{1}{5}"
+        ],
+        "answer": "B"
+      },
+      {
+        "part": "(b)(ii)",
+        "options": [
+          "\\frac{3}{64}",
+          "\\frac{9}{128}",
+          "\\frac{3}{128}",
+          "\\frac{27}{128}"
+        ],
+        "answer": "C"
+      },
+      {
+        "part": "(b)(iii)",
+        "options": [
+          "\\text{Yes } (\\frac{1219}{3200} > \\frac{459}{3200})",
+          "\\text{No } (\\frac{459}{3200} < \\frac{1219}{3200})",
+          "\\text{No } (\\frac{459}{3200} < \\frac{2741}{3200})",
+          "\\text{Yes } (\\frac{641}{3200} > \\frac{459}{3200})"
+        ],
+        "answer": "B"
+      }
+    ],
+    "p1s3-q15": [
+      {
+        "part": "(a)",
+        "options": [
+          "\\text{AA } (\\angle QSP = \\angle SPT = 90^\\circ,\\; \\angle QPS = \\angle MTP)",
+          "\\text{SAS } (QS/SP = SP/PT)",
+          "\\text{RHS } (QP = ST, PS = PT)",
+          "\\text{SSS } (QS:SP = SP:PT = QP:ST)"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(b)",
+        "options": [
+          "\\angle ASM + \\angle APM = 180^\\circ \\text{ (opp. } \\angle \\text{s supp.)}",
+          "\\angle AMS = \\angle APS \\text{ (alt. segment)}",
+          "AS = AP \\text{ and } MS = MP",
+          "\\text{ext. } \\angle = \\text{int. opp. } \\angle"
+        ],
+        "answer": "A"
+      },
+      {
+        "part": "(c)",
+        "options": [
+          "ST = 24\\text{ cm},\\; PS = 14.4\\text{ cm}",
+          "ST = 24\\text{ cm},\\; PS = 7.2\\text{ cm}",
+          "ST = 12\\text{ cm},\\; PS = 14.4\\text{ cm}",
+          "ST = 25\\text{ cm},\\; PS = 15\\text{ cm}"
+        ],
+        "answer": "A"
+      }
     ]
   }
 }

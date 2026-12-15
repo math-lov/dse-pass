@@ -45,12 +45,12 @@
     {
       "id": 3,
       "name": {
-        "zh": "第三階段 · 上學期考試練習（卷二）",
-        "en": "Stage 3 · 1st Term Exam Practice (Paper 2)"
+        "zh": "第三階段 · 上學期考試練習（卷一 ＋ 卷二）",
+        "en": "Stage 3 · 1st Term Exam Practice (Paper 1 & Paper 2)"
       },
       "note": {
-        "zh": "現已推出 3 份 36 題卷二（MC）模擬卷，附逐步題解與圓形幾何動畫；3 份卷一長題目練習將陸續推出。",
-        "en": "Three 36-question Paper 2 (MC) practice sets with worked solutions and circle animations are ready now; three Paper 1 sets will be added soon."
+        "zh": "已齊備 3 份卷一長題目（各 15 題 · 100 分）及 3 份卷二 MC（各 36 題），附學生版列印 PDF、1M/1A 評分步驟與圓形幾何互動動畫。",
+        "en": "Includes 3 Paper 1 long-question sets (15 Qs · 100 marks each) and 3 Paper 2 MCQ sets (36 Qs each), with printable student PDFs, 1M/1A marking steps, and circle animations."
       }
     }
   ],
@@ -1806,6 +1806,258 @@
               "eph-ws06-w08"
             ]
           ]
+        }
+      ]
+    },
+    {
+      "id": "p1s1",
+      "stage": 3,
+      "unit": 5,
+      "subtopic": "term1-exam-practice",
+      "source": "S5 Term 1 Paper 1 Practice 1",
+      "pdf": "papers/s5-t1-p1-set1.pdf",
+      "name": {
+        "zh": "卷一模擬練習 1（15 題長題 · 100 分）",
+        "en": "Paper 1 Practice 1 (15 Long Questions · 100 Marks)"
+      },
+      "intro": {
+        "zh": "上學期考試卷一模擬練習第 1 份，共 15 題結構式長題目（甲(1)部 40 分、甲(2)部 30 分、乙部 30 分），附每部答案核對、1M/1A 評分步驟及圓形互動圖解。",
+        "en": "1st Term Exam Paper 1 Practice 1: 15 structured questions (Section A(1) 40 marks, Section A(2) 30 marks, Section B 30 marks) with part checks, 1M/1A marking steps, and animated circle solutions."
+      },
+      "cmdHints": [
+        {
+          "en": "show that",
+          "zh": "「證明（Show that）」：須寫出完整幾何定理與步驟，不可只寫答案"
+        },
+        {
+          "en": "explain your answer",
+          "zh": "「解釋（Explain）」：算出兩邊具體數值並列比較後再寫同意／正確與否"
+        },
+        {
+          "en": "for all real values",
+          "zh": "「對所有實數恆成立」：無實根需 $\\Delta < 0$（嚴格大於／小於）或 $\\Delta \\le 0$（含等號）"
+        },
+        {
+          "en": "exact or correct to 3 sig. fig.",
+          "zh": "除另有說明外，數值答案須寫準確值（分數／根式）或準確至三位有效數字"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "p1s1-1",
+          "title": {
+            "zh": "甲(1)部 · 第 1 至 8 題（40 分）",
+            "en": "Section A(1) · Questions 1–8 (40 marks)"
+          },
+          "conceptCards": [],
+          "longQuestionIds": [
+            "p1s1-q01",
+            "p1s1-q02",
+            "p1s1-q03",
+            "p1s1-q04",
+            "p1s1-q05",
+            "p1s1-q06",
+            "p1s1-q07",
+            "p1s1-q08"
+          ],
+          "mcPages": []
+        },
+        {
+          "id": "p1s1-2",
+          "title": {
+            "zh": "甲(2)部 · 第 9 至 12 題（30 分）",
+            "en": "Section A(2) · Questions 9–12 (30 marks)"
+          },
+          "conceptCards": [],
+          "longQuestionIds": [
+            "p1s1-q09",
+            "p1s1-q10",
+            "p1s1-q11",
+            "p1s1-q12"
+          ],
+          "mcPages": []
+        },
+        {
+          "id": "p1s1-3",
+          "title": {
+            "zh": "乙部 · 第 13 至 15 題（30 分）",
+            "en": "Section B · Questions 13–15 (30 marks)"
+          },
+          "conceptCards": [],
+          "longQuestionIds": [
+            "p1s1-q13",
+            "p1s1-q14",
+            "p1s1-q15"
+          ],
+          "mcPages": []
+        }
+      ]
+    },
+    {
+      "id": "p1s2",
+      "stage": 3,
+      "unit": 5,
+      "subtopic": "term1-exam-practice",
+      "source": "S5 Term 1 Paper 1 Practice 2",
+      "pdf": "papers/s5-t1-p1-set2.pdf",
+      "name": {
+        "zh": "卷一模擬練習 2（15 題長題 · 100 分）",
+        "en": "Paper 1 Practice 2 (15 Long Questions · 100 Marks)"
+      },
+      "intro": {
+        "zh": "上學期考試卷一模擬練習第 2 份，共 15 題結構式長題目（甲(1)部 40 分、甲(2)部 30 分、乙部 30 分），附每部答案核對、1M/1A 評分步驟及圓形互動圖解。",
+        "en": "1st Term Exam Paper 1 Practice 2: 15 structured questions (Section A(1) 40 marks, Section A(2) 30 marks, Section B 30 marks) with part checks, 1M/1A marking steps, and animated circle solutions."
+      },
+      "cmdHints": [
+        {
+          "en": "show that",
+          "zh": "「證明（Show that）」：須寫出完整幾何定理與步驟，不可只寫答案"
+        },
+        {
+          "en": "explain your answer",
+          "zh": "「解釋（Explain）」：算出兩邊具體數值並列比較後再寫同意／正確與否"
+        },
+        {
+          "en": "for all real values",
+          "zh": "「對所有實數恆成立」：無實根需 $\\Delta < 0$（嚴格大於／小於）或 $\\Delta \\le 0$（含等號）"
+        },
+        {
+          "en": "exact or correct to 3 sig. fig.",
+          "zh": "除另有說明外，數值答案須寫準確值（分數／根式）或準確至三位有效數字"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "p1s2-1",
+          "title": {
+            "zh": "甲(1)部 · 第 1 至 8 題（40 分）",
+            "en": "Section A(1) · Questions 1–8 (40 marks)"
+          },
+          "conceptCards": [],
+          "longQuestionIds": [
+            "p1s2-q01",
+            "p1s2-q02",
+            "p1s2-q03",
+            "p1s2-q04",
+            "p1s2-q05",
+            "p1s2-q06",
+            "p1s2-q07",
+            "p1s2-q08"
+          ],
+          "mcPages": []
+        },
+        {
+          "id": "p1s2-2",
+          "title": {
+            "zh": "甲(2)部 · 第 9 至 12 題（30 分）",
+            "en": "Section A(2) · Questions 9–12 (30 marks)"
+          },
+          "conceptCards": [],
+          "longQuestionIds": [
+            "p1s2-q09",
+            "p1s2-q10",
+            "p1s2-q11",
+            "p1s2-q12"
+          ],
+          "mcPages": []
+        },
+        {
+          "id": "p1s2-3",
+          "title": {
+            "zh": "乙部 · 第 13 至 15 題（30 分）",
+            "en": "Section B · Questions 13–15 (30 marks)"
+          },
+          "conceptCards": [],
+          "longQuestionIds": [
+            "p1s2-q13",
+            "p1s2-q14",
+            "p1s2-q15"
+          ],
+          "mcPages": []
+        }
+      ]
+    },
+    {
+      "id": "p1s3",
+      "stage": 3,
+      "unit": 5,
+      "subtopic": "term1-exam-practice",
+      "source": "S5 Term 1 Paper 1 Practice 3",
+      "pdf": "papers/s5-t1-p1-set3.pdf",
+      "name": {
+        "zh": "卷一模擬練習 3（15 題長題 · 100 分）",
+        "en": "Paper 1 Practice 3 (15 Long Questions · 100 Marks)"
+      },
+      "intro": {
+        "zh": "上學期考試卷一模擬練習第 3 份，共 15 題結構式長題目（甲(1)部 40 分、甲(2)部 30 分、乙部 30 分），附每部答案核對、1M/1A 評分步驟及圓形互動圖解。",
+        "en": "1st Term Exam Paper 1 Practice 3: 15 structured questions (Section A(1) 40 marks, Section A(2) 30 marks, Section B 30 marks) with part checks, 1M/1A marking steps, and animated circle solutions."
+      },
+      "cmdHints": [
+        {
+          "en": "show that",
+          "zh": "「證明（Show that）」：須寫出完整幾何定理與步驟，不可只寫答案"
+        },
+        {
+          "en": "explain your answer",
+          "zh": "「解釋（Explain）」：算出兩邊具體數值並列比較後再寫同意／正確與否"
+        },
+        {
+          "en": "for all real values",
+          "zh": "「對所有實數恆成立」：無實根需 $\\Delta < 0$（嚴格大於／小於）或 $\\Delta \\le 0$（含等號）"
+        },
+        {
+          "en": "exact or correct to 3 sig. fig.",
+          "zh": "除另有說明外，數值答案須寫準確值（分數／根式）或準確至三位有效數字"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "p1s3-1",
+          "title": {
+            "zh": "甲(1)部 · 第 1 至 8 題（40 分）",
+            "en": "Section A(1) · Questions 1–8 (40 marks)"
+          },
+          "conceptCards": [],
+          "longQuestionIds": [
+            "p1s3-q01",
+            "p1s3-q02",
+            "p1s3-q03",
+            "p1s3-q04",
+            "p1s3-q05",
+            "p1s3-q06",
+            "p1s3-q07",
+            "p1s3-q08"
+          ],
+          "mcPages": []
+        },
+        {
+          "id": "p1s3-2",
+          "title": {
+            "zh": "甲(2)部 · 第 9 至 12 題（30 分）",
+            "en": "Section A(2) · Questions 9–12 (30 marks)"
+          },
+          "conceptCards": [],
+          "longQuestionIds": [
+            "p1s3-q09",
+            "p1s3-q10",
+            "p1s3-q11",
+            "p1s3-q12"
+          ],
+          "mcPages": []
+        },
+        {
+          "id": "p1s3-3",
+          "title": {
+            "zh": "乙部 · 第 13 至 15 題（30 分）",
+            "en": "Section B · Questions 13–15 (30 marks)"
+          },
+          "conceptCards": [],
+          "longQuestionIds": [
+            "p1s3-q13",
+            "p1s3-q14",
+            "p1s3-q15"
+          ],
+          "mcPages": []
         }
       ]
     },

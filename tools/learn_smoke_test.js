@@ -366,14 +366,18 @@ ok(pack.$$(".pack-topic").length === 4, "pack contains the four existing warm-up
 ok(!pack.$(".related-courses"), "pack without linked Maths Unpacked courses does not render an empty related section");
 ok(!pack.$(".pack-pdfs"), "uniform-test pack without PDFs does not render an empty PDF section");
 const examPack = boot("revision.html", "?pack=term1-exam");
-ok(examPack.$$(".pack-topic").length === 3, "1st term exam pack contains the three practice papers");
+ok(examPack.$$(".pack-topic").length === 6, "1st term exam pack contains all six Paper 1 & Paper 2 practice sets");
 ok(examPack.$$(".related-courses a").length === 2, "1st term exam pack links to its two related foundation courses");
 const examPdfLinks = examPack.$$(".pack-pdfs .pack-pdf-link");
-ok(examPdfLinks.length === 3 &&
-   examPdfLinks.every((a, i) => a.getAttribute("href") === `papers/s5-t1-p2-set${i + 1}.pdf` &&
+const expectedPdfHrefs = [
+  "papers/s5-t1-p1-set1.pdf", "papers/s5-t1-p1-set2.pdf", "papers/s5-t1-p1-set3.pdf",
+  "papers/s5-t1-p2-set1.pdf", "papers/s5-t1-p2-set2.pdf", "papers/s5-t1-p2-set3.pdf",
+];
+ok(examPdfLinks.length === 6 &&
+   examPdfLinks.every((a, i) => a.getAttribute("href") === expectedPdfHrefs[i] &&
      a.target === "_blank" && /noopener/.test(a.rel) &&
-     fs.existsSync(path.join(root, `papers/s5-t1-p2-set${i + 1}.pdf`))),
-   "1st term exam pack lists all 3 existing Student PDF downloads cleanly");
+     fs.existsSync(path.join(root, expectedPdfHrefs[i]))),
+   "1st term exam pack lists all 6 Student PDF downloads (Paper 1 & Paper 2) cleanly");
 const examTopic = boot("topic.html", "?t=ex01&pack=term1-exam");
 ok(examTopic.$('.site-nav [aria-current="page"]').getAttribute("href") === "revision.html", "exam practice topic keeps the revision area selected");
 ok(!!examTopic.$('#topic-context a[href="revision.html?pack=term1-exam"]'), "exam practice topic links back to the 1st term exam pack");
@@ -426,6 +430,58 @@ while (guard++ < 10) {
 }
 ok(!!hintCard.querySelector(".cg-anim-box .cg-svg"),
    "revealing all step-by-step hints mounts the animated circle player");
+
+// Paper 1 sets: PDF links in header, long-question circle animations, and KaTeX cleanliness across all 45 Qs
+[
+  ["p1s1", "papers/s5-t1-p1-set1.pdf"],
+  ["p1s2", "papers/s5-t1-p1-set2.pdf"],
+  ["p1s3", "papers/s5-t1-p1-set3.pdf"],
+].forEach(([tid, pdfHref]) => {
+  const p1Topic = boot("topic.html", `?t=${tid}&pack=term1-exam`);
+  const btn = p1Topic.$("#topic-context .topic-pdf-btn");
+  ok(!!btn && btn.getAttribute("href") === pdfHref && btn.target === "_blank" && /noopener/.test(btn.rel),
+     `${tid} header shows direct printable PDF link (${pdfHref})`);
+});
+[
+  ["p1s1", 2, "p1s1-q03"],
+  ["p1s2", 7, "p1s2-q08"],
+  ["p1s3", 10, "p1s3-q11"],
+].forEach(([tid, pageIdx, qid]) => {
+  const p1Anim = boot("topic.html", `?t=${tid}&p=${pageIdx}&pack=term1-exam`);
+  p1Anim.ctx.window.matchMedia = () => ({ matches: true });
+  const card = p1Anim.$(`.card[data-qid="${qid}"]`);
+  const skipBtn = card.querySelector(".lcheck-skip");
+  if (skipBtn) skipBtn.click();
+  const startBtn = card.querySelector(".demo-try .btn-primary");
+  if (startBtn) startBtn.click();
+  const svg = card.querySelector(".cg-anim-box .cg-svg");
+  ok(!!svg, `${qid} long question mounts the interactive circle animation`);
+  const nextAnim = card.querySelector(".cg-anim-box .cg-next");
+  while (nextAnim && !nextAnim.disabled) nextAnim.click();
+  ok(!!svg && !!svg.querySelector(".cg-answer") && !card.querySelector(".katex-error"),
+     `${qid} circle animation steps to final answer badge with zero KaTeX errors`);
+});
+let p1KatexErrs = 0;
+let p1Checked = 0;
+["p1s1", "p1s2", "p1s3"].forEach((tid) => {
+  for (let p = 0; p < 15; p++) {
+    const pg = boot("topic.html", `?t=${tid}&p=${p}&pack=term1-exam`);
+    const skip = pg.$(".lcheck-skip");
+    if (skip) skip.click();
+    const start = pg.$(".demo-try .btn-primary");
+    if (start) start.click();
+    const showAll = pg.$$(".row .btn").find(b => /全部顯示/.test(b.textContent));
+    if (showAll) showAll.click();
+    p1KatexErrs += pg.$$(".katex-error").length;
+    p1Checked += 1;
+  }
+});
+ok(p1Checked === 45 && p1KatexErrs === 0,
+   `all 45 Paper 1 long questions render with zero KaTeX errors (errs=${p1KatexErrs})`);
+const p1s3Q5 = boot("topic.html", "?t=p1s3&p=4&pack=term1-exam");
+const q5EnText = Array.from(p1s3Q5.$$(".stem .en")).map(el => el.textContent).join(" ");
+ok(!/table below/i.test(q5EnText) && !/[\u4e00-\u9fff]/.test(q5EnText),
+   "p1s3-q05 web stem has no phantom table reference and no Chinese characters in English");
 const fromPack = boot("topic.html", "?course=factorization&from=uniform-test");
 ok(fromPack.$('#topic-context a[href="revision.html?pack=uniform-test"]'), "foundation course retains a return link to the originating pack");
 const nextFromPack = fromPack.$$('#pagenav .pg').filter(b => !b.classList.contains("current"))[0];
@@ -498,35 +554,40 @@ for (const t of LESSONS.topics) {
          t.id + " 同時有長題與練習頁 → 練習頁標籤加 P（P1）");
     }
   } else {
-    /* 純長題課題（ws01c）：每條長題各佔一頁，導覽列用題號，可逐題點入去自己試 */
+    /* 純長題課題（例如 ws01c、p1s1–p1s3）：若有概念卡在第 0 格，第 1 格為首條長題；若無概念卡，第 0 格已直接進入首條長題 */
     const firstQ = (t.lessons[0].longQuestionIds || [])[0];
-    const pdemo = boot("topic.html", "?t=" + t.id + "&p=1");
+    const qPageIdx = hasCards ? 1 : 0;
+    const pdemo = boot("topic.html", "?t=" + t.id + "&p=" + qPageIdx);
     ok(!!pdemo.$("#topic-body .card[data-qid]") &&
        pdemo.$("#topic-body .card[data-qid]").getAttribute("data-qid") === firstQ,
-       t.id + "（純長題課題）第 2 格＝第一條長題（" + firstQ + "），單獨一頁");
+       t.id + "（純長題課題）首條長題頁＝" + firstQ + "，單獨一頁");
     ok(!!pdemo.$("#topic-body .card[data-qid] [data-weak]"),
        t.id + " 長題可以逐題加入弱點升級庫");
-    ok(/^1$/.test((((pdemo.$$("#pagenav .pg")[1] || {}).textContent) || "").trim()),
-       t.id + " 導覽列用淨數字做標籤（" + ((pdemo.$$("#pagenav .pg")[1] || {}).textContent || "") + "）");
+    const firstQCell = pdemo.$$("#pagenav .pg")[qPageIdx];
+    ok(/^1$/.test(((firstQCell || {}).textContent || "").trim()),
+       t.id + " 導覽列用淨數字做標籤（" + ((firstQCell || {}).textContent || "") + "）");
     ok(!!pdemo.$("#pagenav .pg-more"),
        t.id + " 同一節其餘題目收成「…」（只顯示現時題 ±2）");
     /* 「…」按一下要跳到第一條收起的題目（第 1 節 = Q1…Q8，收起 Q4 起） */
     const dots = pdemo.$("#pagenav .pg-more");
-    ok(!!dots && dots.dataset.page === "4" && /收起/.test(dots.title || ""),
-       "「…」指向第一條收起的題目（第 4 格＝Q4），並說明收起了幾題");
-    /* 摺疊後「現時頁」與「✓ 完成」都要認 dataset.page（不再靠 .pg 清單位置）：
-       ws01c 第 32 格 = 第 4 節第 5 題（Q29）—— 摺疊後它排在第 7 個位置 */
-    const dNav = boot("topic.html", "?t=" + t.id + "&p=32",
-      JSON.stringify({ mc: {}, long: { "eph-ws01c-q29": true }, cards: {}, weak: {} }), "zh");
+    const expDotsPage = String(qPageIdx + 3);
+    ok(!!dots && dots.dataset.page === expDotsPage && /收起/.test(dots.title || ""),
+       "「…」指向第一條收起的題目（第 " + (Number(expDotsPage) + 1) + " 格＝Q4），並說明收起了幾題");
+    /* 摺疊後「現時頁」與「✓ 完成」都要認 dataset.page（不再靠 .pg 清單位置） */
+    const lastSecQids = t.lessons[t.lessons.length - 1].longQuestionIds || [];
+    const targetQid = lastSecQids[1] || lastSecQids[0];
+    const targetPage = String(expectedPages(t) - lastSecQids.length + (lastSecQids[1] ? 1 : 0));
+    const dNav = boot("topic.html", "?t=" + t.id + "&p=" + targetPage,
+      JSON.stringify({ mc: {}, long: { [targetQid]: true }, cards: {}, weak: {} }), "zh");
     const curCell = dNav.$("#pagenav .pg.current");
-    ok(!!curCell && curCell.dataset.page === "32",
+    ok(!!curCell && curCell.dataset.page === targetPage,
        "摺疊後「現時頁」仍指對格（dataset.page=" + (curCell && curCell.dataset.page) + "）");
     const doneCells = dNav.$$("#pagenav .pg.done");
-    ok(doneCells.length === 1 && doneCells[0].dataset.page === "32",
+    ok(doneCells.length === 1 && doneCells[0].dataset.page === targetPage,
        "摺疊後「✓ 完成」標在正確的格（" +
        doneCells.map((x) => x.dataset.page).join(",") + "）");
     /* 頁底要有「← 上一題」（按「全部顯示」看完示範後才會出現；跳頁本身是 go()，jsdom 不模擬） */
-    const pPrev = boot("topic.html", "?t=" + t.id + "&p=5");     // 第 5 格 = 第 1 節的第 5 題
+    const pPrev = boot("topic.html", "?t=" + t.id + "&p=" + (qPageIdx + 4));
     const allB = pPrev.$$(".card .btn").filter((b) => /全部顯示/.test(b.textContent || ""))[0];
     if (allB) allB.click();
     const pvBtn = pPrev.$$(".card .btn").filter((b) => /上一題/.test(b.textContent || ""))[0];
