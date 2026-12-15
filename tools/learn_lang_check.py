@@ -54,7 +54,7 @@ SIMPLE2TRAD = {
 
 SITE_FILES = ["index.html", "foundations.html", "revision.html", "topic.html", "start.html", "wrong.html",
               "quadratic-inequalities.html", "README.md",
-              os.path.join("assets", "app.js"), os.path.join("assets", "style.css")]
+              os.path.join("assets", "app.js"), os.path.join("assets", "circle.js"), os.path.join("assets", "style.css")]
 
 
 def scan(path: str, label: str, hits: list[str]) -> int:

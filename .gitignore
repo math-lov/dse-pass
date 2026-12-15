@@ -43,7 +43,7 @@ learn/From Other AI/
 # Local browser verification screenshots
 output/playwright/
 
-# 老師本機專用：出卷工作流 Skill 與真卷拆解／改數對照表（絕不推上公開 repo）
+# 本機工作目錄（不入庫）
 .agents/skills/exam-practice-pack/
 local-teacher/
 

@@ -649,7 +649,7 @@ window.LEARN_INDEX = {
    }
   }
  },
- "generatedAt": "2026-12-14T23:47:21Z",
+ "generatedAt": "2026-12-15T02:12:55Z",
  "counts": {
   "topics": 15,
   "held": 0,

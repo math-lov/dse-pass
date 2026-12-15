@@ -402,6 +402,30 @@ const nextAnimBtn = circleCard.querySelector(".cg-anim-box .cg-next");
 while (nextAnimBtn && !nextAnimBtn.disabled) nextAnimBtn.click();
 ok(!!animSvg && !!animSvg.querySelector(".cg-answer") && !circleCard.querySelector(".katex-error"),
    "stepping through the circle animation renders the final answer badge cleanly");
+const exProgPack = boot("revision.html", "?pack=term1-exam", JSON.stringify({
+  mc: { "ex1-m01": { correct: true, picked: SOLS["ex1-m01"].answer, final: true } }, long: {}, cards: {}, weak: {}
+}));
+const ex01Card = exProgPack.$('.pack-topic[href*="t=ex01"]');
+ok(!!ex01Card && /已完成\s*[1-9]\d*%/.test(ex01Card.textContent), "ex01 answers count toward revision pack completion percentage");
+const wrongEx = boot("wrong.html", "", JSON.stringify({
+  mc: { "ex1-m12": { correct: false, picked: "B", tries: 2, final: true } }, long: {}, cards: {}, weak: {}
+}));
+ok(!!wrongEx.$(".section-title") && /卷二模擬練習 1/.test(wrongEx.$(".section-title").textContent) &&
+   !/undefined/.test(wrongEx.$("#wrong-body").textContent),
+   "wrong.html groups missed ex01 items under Paper 2 Practice 1 without undefined labels");
+wrongEx.$(".wrong-item button").click();
+ok(/t=ex01&q=ex1-m12/.test(wrongEx.ctx.window.__LEARN_LAST_NAV),
+   "practise again from wrong.html navigates directly to t=ex01&q=ex1-m12");
+const hintAnimPage = boot("topic.html", "?t=ex01&p=3&pack=term1-exam");
+const hintCard = hintAnimPage.$('.card[data-qid="ex1-m12"]');
+let guard = 0;
+while (guard++ < 10) {
+  const hintBtn = Array.from(hintCard.querySelectorAll(".hint-row button")).find(b => /提示 \d+/.test(b.textContent));
+  if (!hintBtn) break;
+  hintBtn.click();
+}
+ok(!!hintCard.querySelector(".cg-anim-box .cg-svg"),
+   "revealing all step-by-step hints mounts the animated circle player");
 const fromPack = boot("topic.html", "?course=factorization&from=uniform-test");
 ok(fromPack.$('#topic-context a[href="revision.html?pack=uniform-test"]'), "foundation course retains a return link to the originating pack");
 const nextFromPack = fromPack.$$('#pagenav .pg').filter(b => !b.classList.contains("current"))[0];

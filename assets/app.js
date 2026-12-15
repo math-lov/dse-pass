@@ -306,11 +306,18 @@
     if (lessons.length && lessons.every(function (lid) { return !!store.cards[lid]; })) done += 1;
     return Math.min(100, Math.round(done / total * 100));
   }
-  /* 題目屬於哪個課題：以 id 前綴判斷（eph-ws01-… → ws01）
-     課題可以帶小寫尾碼（一份工作紙拆成兩課時，例如 ws05a／ws05b）。 */
+  /* 題目屬於哪個課題：支援 eph-ws0N / as0N、模擬卷 exN 及日後卷一 p1… 前綴。 */
+  function topicIdOf(qid) {
+    var m = /^eph-([a-z]+\d+[a-z]?)-/.exec(qid);
+    if (m) return m[1];
+    m = /^ex(\d+)-/.exec(qid);
+    if (m) return "ex" + (m[1].length < 2 ? "0" + m[1] : m[1]);
+    m = /^(p1[a-z]*\d+)-/.exec(qid);
+    if (m) return m[1];
+    return null;
+  }
   function belongsTo(qid, t) {
-    var m = /^eph-(ws\d+[a-z]?|as\d+)-/.exec(qid);
-    return m && m[1] === t.id;
+    return topicIdOf(qid) === t.id;
   }
 
   /* ── 首頁 ───────────────────────────────────────────────────────────── */
@@ -613,7 +620,7 @@
         var pdfSec = el("section", "pack-pdfs");
         pdfSec.appendChild(biNode({ zh: "列印紙本試卷（學生版 PDF）", en: "Printable papers (Student PDF)" }, "h2", "list-heading"));
         pdfSec.appendChild(biNode({
-          zh: "可下載列印後計時 1 小時作答，完成後回到上方對應練習核對答案、記錄錯題及觀看圓形互動題解。",
+          zh: "可下載列印後計時 1 小時作答，完成後回到上方對應練習核對答案、加入弱點升級庫及觀看圓形互動題解。",
           en: "Download and print for a 1-hour timed attempt, then return above to check answers, track weak spots, and view animated circle solutions."
         }, "p", "muted"));
         var pdfLinks = el("div", "related-links");
@@ -2472,6 +2479,10 @@
         drawStep(revealed);
         revealed++;
         showHints();
+        if (revealed >= steps.length) {
+          ensureCircleAnim();
+          appendFigures(tail, q);
+        }
       };
       var all = btnPair("btn btn-sm btn-ghost", { zh: "看完整解答", en: "Show the full solution" });
       all.onclick = function () {
@@ -2760,8 +2771,7 @@
 
     var groups = {};
     ids.forEach(function (qid) {
-      var m = /^eph-(ws\d+[a-z]?|as\d+)-/.exec(qid);
-      var t = m ? m[1] : "其他";
+      var t = topicIdOf(qid) || "其他";
       (groups[t] = groups[t] || []).push(qid);
     });
     var names = {};        /* id → {zh,en} 課題名（雙語）*/
@@ -2783,10 +2793,11 @@
         var auto = !!(wrec && wrec.auto);      // 長題答案核對兩次都錯 → 自動加入
         var manual = !st && wrec && !auto;     // 自己加入的長／短答（紙上作答，無選項）
         var m = /-q(\d+)$/.exec(qid);
+        var tn = names[t] || { zh: t, en: t };
         var rec = el("div");
         rec.appendChild(biSpan({
-          zh: (names[t] || {}).zh + " · 練習 " + (m ? parseInt(m[1], 10) : qid),
-          en: ((names[t] || {}).en || (names[t] || {}).zh) + " · practice " +
+          zh: tn.zh + " · 練習 " + (m ? parseInt(m[1], 10) : qid),
+          en: (tn.en || tn.zh) + " · practice " +
               (m ? parseInt(m[1], 10) : qid)
         }));
         q.appendChild(rec);
