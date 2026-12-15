@@ -153,6 +153,8 @@ class LearnMaterial:
                 })
             payload = {key: deepcopy(topic.get(key)) for key in ("id", "stage", "unit", "subtopic", "source")}
             payload.update({key: deepcopy(topic.get(key, {})) for key in ("name", "intro")})
+            if topic.get("pdf"):
+                payload["pdf"] = deepcopy(topic["pdf"])
             payload.update({"cmdHints": deepcopy(topic.get("cmdHints", [])), "lessons": lessons,
                             "stats": {"mc": sum(len(p) for les in lessons for p in les["pages"]),
                                       "long": sum(len(les["long"]) for les in lessons),
@@ -160,6 +162,8 @@ class LearnMaterial:
                                       "pages": sum(len(les["pages"]) for les in lessons)}})
             topics.append(payload)
             entry = {key: deepcopy(payload[key]) for key in ("id", "stage", "unit", "name", "intro", "source", "stats")}
+            if payload.get("pdf"):
+                entry["pdf"] = deepcopy(payload["pdf"])
             entry["lessonIds"] = [les.get("id") for les in topic.get("lessons", [])]
             index.append(entry)
 

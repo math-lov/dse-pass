@@ -172,6 +172,13 @@ Object.keys(solutions).forEach((qid) => {
     if (t.nudge) ["zh", "en"].forEach((lang) => checkField(t.nudge[lang], `${qid} · trap ${t.opt} nudge.${lang}`));
   });
   (sol.alt || []).forEach((alternative, i) => checkText(alternative.name, `${qid} · alternative ${i}.name`));
+  if (sol.anim) {
+    checkText(sol.anim.intro, `${qid} · anim.intro`);
+    (sol.anim.steps || []).forEach((ast, ai) => {
+      ["zh", "en"].forEach((lang) => checkField(ast[lang], `${qid} · anim.step[${ai}].${lang}`));
+      (ast.mathLines || []).forEach((ml, mi) => check(ml, `${qid} · anim.step[${ai}].mathLines[${mi}]`));
+    });
+  }
   const q = bank.questions.find((x) => x.id === qid);
   const isMc = q && q.type === "mc";
   if (isMc && !["A", "B", "C", "D"].includes(s.answer)) {

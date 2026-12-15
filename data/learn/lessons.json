@@ -41,6 +41,17 @@
           "en": "Open the marking & solutions"
         }
       }
+    },
+    {
+      "id": 3,
+      "name": {
+        "zh": "第三階段 · 上學期考試練習（卷二）",
+        "en": "Stage 3 · 1st Term Exam Practice (Paper 2)"
+      },
+      "note": {
+        "zh": "現已推出 3 份 36 題卷二（MC）模擬卷，附逐步題解與圓形幾何動畫；3 份卷一長題目練習將陸續推出。",
+        "en": "Three 36-question Paper 2 (MC) practice sets with worked solutions and circle animations are ready now; three Paper 1 sets will be added soon."
+      }
     }
   ],
   "topics": [
@@ -1793,6 +1804,372 @@
             [
               "eph-ws06-w07",
               "eph-ws06-w08"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex01",
+      "stage": 3,
+      "unit": 5,
+      "subtopic": "term1-exam-practice",
+      "source": "S5 Term 1 Exam Practice 1",
+      "pdf": "papers/s5-t1-p2-set1.pdf",
+      "name": {
+        "zh": "卷二模擬練習 1（36 題 MC）",
+        "en": "Paper 2 Practice 1 (36 MCQs)"
+      },
+      "intro": {
+        "zh": "上學期考試卷二模擬練習第 1 份，共 36 題多項選擇題（甲部 24 題＋乙部 12 題），涵蓋中五上學期核心課題，直接開始作答並附逐步題解（圓形題附互動圖解）。",
+        "en": "1st Term Exam Paper 2 Practice 1: 36 MCQs (Section A Q1–24, Section B Q25–36) covering S5 Term 1 topics. Go straight to the questions with worked solutions and animated circle explanations."
+      },
+      "cmdHints": [
+        {
+          "en": "has equal roots",
+          "zh": "「有重根」：設判別式 $\\Delta = b^2 - 4ac = 0$"
+        },
+        {
+          "en": "perpendicular",
+          "zh": "「垂直」：兩直線斜率乘積 $= -1$"
+        },
+        {
+          "en": "for any real number",
+          "zh": "「對任意實數」：開口向上且恆正需 $\\Delta < 0$"
+        },
+        {
+          "en": "at least one",
+          "zh": "「至少一個」：用 $1 -$「零個」或「全數 $-$ 零個」更快"
+        },
+        {
+          "en": "without replacement",
+          "zh": "「不放回」：第二次抽樣總數及同類數量各減 $1$"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "ex01-1",
+          "title": {
+            "zh": "甲部 · 第 1 至 24 題",
+            "en": "Section A · Questions 1–24"
+          },
+          "conceptCards": [],
+          "longQuestionIds": [],
+          "mcPages": [
+            [
+              "ex1-m01",
+              "ex1-m02",
+              "ex1-m03"
+            ],
+            [
+              "ex1-m04",
+              "ex1-m05",
+              "ex1-m06"
+            ],
+            [
+              "ex1-m07",
+              "ex1-m08",
+              "ex1-m09"
+            ],
+            [
+              "ex1-m10",
+              "ex1-m11",
+              "ex1-m12"
+            ],
+            [
+              "ex1-m13",
+              "ex1-m14",
+              "ex1-m15"
+            ],
+            [
+              "ex1-m16",
+              "ex1-m17",
+              "ex1-m18"
+            ],
+            [
+              "ex1-m19",
+              "ex1-m20",
+              "ex1-m21"
+            ],
+            [
+              "ex1-m22",
+              "ex1-m23",
+              "ex1-m24"
+            ]
+          ]
+        },
+        {
+          "id": "ex01-2",
+          "title": {
+            "zh": "乙部 · 第 25 至 36 題",
+            "en": "Section B · Questions 25–36"
+          },
+          "conceptCards": [],
+          "longQuestionIds": [],
+          "mcPages": [
+            [
+              "ex1-m25",
+              "ex1-m26",
+              "ex1-m27"
+            ],
+            [
+              "ex1-m28",
+              "ex1-m29",
+              "ex1-m30"
+            ],
+            [
+              "ex1-m31",
+              "ex1-m32",
+              "ex1-m33"
+            ],
+            [
+              "ex1-m34",
+              "ex1-m35",
+              "ex1-m36"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex02",
+      "stage": 3,
+      "unit": 5,
+      "subtopic": "term1-exam-practice",
+      "source": "S5 Term 1 Exam Practice 2",
+      "pdf": "papers/s5-t1-p2-set2.pdf",
+      "name": {
+        "zh": "卷二模擬練習 2（36 題 MC）",
+        "en": "Paper 2 Practice 2 (36 MCQs)"
+      },
+      "intro": {
+        "zh": "上學期考試卷二模擬練習第 2 份，共 36 題多項選擇題（甲部 24 題＋乙部 12 題），涵蓋中五上學期核心課題，直接開始作答並附逐步題解（圓形題附互動圖解）。",
+        "en": "1st Term Exam Paper 2 Practice 2: 36 MCQs (Section A Q1–24, Section B Q25–36) covering S5 Term 1 topics. Go straight to the questions with worked solutions and animated circle explanations."
+      },
+      "cmdHints": [
+        {
+          "en": "has equal roots",
+          "zh": "「有重根」：設判別式 $\\Delta = b^2 - 4ac = 0$"
+        },
+        {
+          "en": "perpendicular",
+          "zh": "「垂直」：兩直線斜率乘積 $= -1$"
+        },
+        {
+          "en": "for any real number",
+          "zh": "「對任意實數」：開口向上且恆正需 $\\Delta < 0$"
+        },
+        {
+          "en": "at least one",
+          "zh": "「至少一個」：用 $1 -$「零個」或「全數 $-$ 零個」更快"
+        },
+        {
+          "en": "without replacement",
+          "zh": "「不放回」：第二次抽樣總數及同類數量各減 $1$"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "ex02-1",
+          "title": {
+            "zh": "甲部 · 第 1 至 24 題",
+            "en": "Section A · Questions 1–24"
+          },
+          "conceptCards": [],
+          "longQuestionIds": [],
+          "mcPages": [
+            [
+              "ex2-m01",
+              "ex2-m02",
+              "ex2-m03"
+            ],
+            [
+              "ex2-m04",
+              "ex2-m05",
+              "ex2-m06"
+            ],
+            [
+              "ex2-m07",
+              "ex2-m08",
+              "ex2-m09"
+            ],
+            [
+              "ex2-m10",
+              "ex2-m11",
+              "ex2-m12"
+            ],
+            [
+              "ex2-m13",
+              "ex2-m14",
+              "ex2-m15"
+            ],
+            [
+              "ex2-m16",
+              "ex2-m17",
+              "ex2-m18"
+            ],
+            [
+              "ex2-m19",
+              "ex2-m20",
+              "ex2-m21"
+            ],
+            [
+              "ex2-m22",
+              "ex2-m23",
+              "ex2-m24"
+            ]
+          ]
+        },
+        {
+          "id": "ex02-2",
+          "title": {
+            "zh": "乙部 · 第 25 至 36 題",
+            "en": "Section B · Questions 25–36"
+          },
+          "conceptCards": [],
+          "longQuestionIds": [],
+          "mcPages": [
+            [
+              "ex2-m25",
+              "ex2-m26",
+              "ex2-m27"
+            ],
+            [
+              "ex2-m28",
+              "ex2-m29",
+              "ex2-m30"
+            ],
+            [
+              "ex2-m31",
+              "ex2-m32",
+              "ex2-m33"
+            ],
+            [
+              "ex2-m34",
+              "ex2-m35",
+              "ex2-m36"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex03",
+      "stage": 3,
+      "unit": 5,
+      "subtopic": "term1-exam-practice",
+      "source": "S5 Term 1 Exam Practice 3",
+      "pdf": "papers/s5-t1-p2-set3.pdf",
+      "name": {
+        "zh": "卷二模擬練習 3（36 題 MC）",
+        "en": "Paper 2 Practice 3 (36 MCQs)"
+      },
+      "intro": {
+        "zh": "上學期考試卷二模擬練習第 3 份，共 36 題多項選擇題（甲部 24 題＋乙部 12 題），涵蓋中五上學期核心課題，直接開始作答並附逐步題解（圓形題附互動圖解）。",
+        "en": "1st Term Exam Paper 2 Practice 3: 36 MCQs (Section A Q1–24, Section B Q25–36) covering S5 Term 1 topics. Go straight to the questions with worked solutions and animated circle explanations."
+      },
+      "cmdHints": [
+        {
+          "en": "has equal roots",
+          "zh": "「有重根」：設判別式 $\\Delta = b^2 - 4ac = 0$"
+        },
+        {
+          "en": "perpendicular",
+          "zh": "「垂直」：兩直線斜率乘積 $= -1$"
+        },
+        {
+          "en": "for any real number",
+          "zh": "「對任意實數」：開口向上且恆正需 $\\Delta < 0$"
+        },
+        {
+          "en": "at least one",
+          "zh": "「至少一個」：用 $1 -$「零個」或「全數 $-$ 零個」更快"
+        },
+        {
+          "en": "without replacement",
+          "zh": "「不放回」：第二次抽樣總數及同類數量各減 $1$"
+        }
+      ],
+      "lessons": [
+        {
+          "id": "ex03-1",
+          "title": {
+            "zh": "甲部 · 第 1 至 24 題",
+            "en": "Section A · Questions 1–24"
+          },
+          "conceptCards": [],
+          "longQuestionIds": [],
+          "mcPages": [
+            [
+              "ex3-m01",
+              "ex3-m02",
+              "ex3-m03"
+            ],
+            [
+              "ex3-m04",
+              "ex3-m05",
+              "ex3-m06"
+            ],
+            [
+              "ex3-m07",
+              "ex3-m08",
+              "ex3-m09"
+            ],
+            [
+              "ex3-m10",
+              "ex3-m11",
+              "ex3-m12"
+            ],
+            [
+              "ex3-m13",
+              "ex3-m14",
+              "ex3-m15"
+            ],
+            [
+              "ex3-m16",
+              "ex3-m17",
+              "ex3-m18"
+            ],
+            [
+              "ex3-m19",
+              "ex3-m20",
+              "ex3-m21"
+            ],
+            [
+              "ex3-m22",
+              "ex3-m23",
+              "ex3-m24"
+            ]
+          ]
+        },
+        {
+          "id": "ex03-2",
+          "title": {
+            "zh": "乙部 · 第 25 至 36 題",
+            "en": "Section B · Questions 25–36"
+          },
+          "conceptCards": [],
+          "longQuestionIds": [],
+          "mcPages": [
+            [
+              "ex3-m25",
+              "ex3-m26",
+              "ex3-m27"
+            ],
+            [
+              "ex3-m28",
+              "ex3-m29",
+              "ex3-m30"
+            ],
+            [
+              "ex3-m31",
+              "ex3-m32",
+              "ex3-m33"
+            ],
+            [
+              "ex3-m34",
+              "ex3-m35",
+              "ex3-m36"
             ]
           ]
         }

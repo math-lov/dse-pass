@@ -122,6 +122,28 @@
       ],
       "relatedCourseIds": [],
       "stageId": 2
+    },
+    {
+      "id": "term1-exam",
+      "grade": "s5",
+      "name": {
+        "zh": "上學期考試練習（卷二 · 卷一稍後推出）",
+        "en": "1st Term Exam Practice (Paper 2 · Paper 1 coming soon)"
+      },
+      "scope": {
+        "zh": "現已推出 3 份卷二模擬卷（各 36 題 MC，涵蓋二次方程與複數、直線、多項式、不等式、變分、圓與切線、排列組合與概率）；3 份卷一長題目練習將於稍後推出。",
+        "en": "3 Paper 2 practice sets (36 MCQs each: quadratics & complex numbers, straight lines, polynomials, inequalities, variations, circles & tangents, P&C, and probability) are ready now; 3 Paper 1 sets will be added soon."
+      },
+      "topicIds": [
+        "ex01",
+        "ex02",
+        "ex03"
+      ],
+      "relatedCourseIds": [
+        "quadratic-equations",
+        "polynomials"
+      ],
+      "stageId": 3
     }
   ]
 }

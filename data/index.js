@@ -41,6 +41,17 @@ window.LEARN_INDEX = {
      "en": "Open the marking & solutions"
     }
    }
+  },
+  {
+   "id": 3,
+   "name": {
+    "zh": "第三階段 · 上學期考試練習（卷二）",
+    "en": "Stage 3 · 1st Term Exam Practice (Paper 2)"
+   },
+   "note": {
+    "zh": "現已推出 3 份 36 題卷二（MC）模擬卷，附逐步題解與圓形幾何動畫；3 份卷一長題目練習將陸續推出。",
+    "en": "Three 36-question Paper 2 (MC) practice sets with worked solutions and circle animations are ready now; three Paper 1 sets will be added soon."
+   }
   }
  ],
  "topics": [
@@ -329,6 +340,81 @@ window.LEARN_INDEX = {
     "ws06-2",
     "ws06-3"
    ]
+  },
+  {
+   "id": "ex01",
+   "stage": 3,
+   "unit": 5,
+   "name": {
+    "zh": "卷二模擬練習 1（36 題 MC）",
+    "en": "Paper 2 Practice 1 (36 MCQs)"
+   },
+   "intro": {
+    "zh": "上學期考試卷二模擬練習第 1 份，共 36 題多項選擇題（甲部 24 題＋乙部 12 題），涵蓋中五上學期核心課題，直接開始作答並附逐步題解（圓形題附互動圖解）。",
+    "en": "1st Term Exam Paper 2 Practice 1: 36 MCQs (Section A Q1–24, Section B Q25–36) covering S5 Term 1 topics. Go straight to the questions with worked solutions and animated circle explanations."
+   },
+   "source": "S5 Term 1 Exam Practice 1",
+   "stats": {
+    "mc": 36,
+    "long": 0,
+    "cards": 0,
+    "pages": 12
+   },
+   "pdf": "papers/s5-t1-p2-set1.pdf",
+   "lessonIds": [
+    "ex01-1",
+    "ex01-2"
+   ]
+  },
+  {
+   "id": "ex02",
+   "stage": 3,
+   "unit": 5,
+   "name": {
+    "zh": "卷二模擬練習 2（36 題 MC）",
+    "en": "Paper 2 Practice 2 (36 MCQs)"
+   },
+   "intro": {
+    "zh": "上學期考試卷二模擬練習第 2 份，共 36 題多項選擇題（甲部 24 題＋乙部 12 題），涵蓋中五上學期核心課題，直接開始作答並附逐步題解（圓形題附互動圖解）。",
+    "en": "1st Term Exam Paper 2 Practice 2: 36 MCQs (Section A Q1–24, Section B Q25–36) covering S5 Term 1 topics. Go straight to the questions with worked solutions and animated circle explanations."
+   },
+   "source": "S5 Term 1 Exam Practice 2",
+   "stats": {
+    "mc": 36,
+    "long": 0,
+    "cards": 0,
+    "pages": 12
+   },
+   "pdf": "papers/s5-t1-p2-set2.pdf",
+   "lessonIds": [
+    "ex02-1",
+    "ex02-2"
+   ]
+  },
+  {
+   "id": "ex03",
+   "stage": 3,
+   "unit": 5,
+   "name": {
+    "zh": "卷二模擬練習 3（36 題 MC）",
+    "en": "Paper 2 Practice 3 (36 MCQs)"
+   },
+   "intro": {
+    "zh": "上學期考試卷二模擬練習第 3 份，共 36 題多項選擇題（甲部 24 題＋乙部 12 題），涵蓋中五上學期核心課題，直接開始作答並附逐步題解（圓形題附互動圖解）。",
+    "en": "1st Term Exam Paper 2 Practice 3: 36 MCQs (Section A Q1–24, Section B Q25–36) covering S5 Term 1 topics. Go straight to the questions with worked solutions and animated circle explanations."
+   },
+   "source": "S5 Term 1 Exam Practice 3",
+   "stats": {
+    "mc": 36,
+    "long": 0,
+    "cards": 0,
+    "pages": 12
+   },
+   "pdf": "papers/s5-t1-p2-set3.pdf",
+   "lessonIds": [
+    "ex03-1",
+    "ex03-2"
+   ]
   }
  ],
  "assessments": [],
@@ -456,6 +542,28 @@ window.LEARN_INDEX = {
     ],
     "relatedCourseIds": [],
     "stageId": 2
+   },
+   {
+    "id": "term1-exam",
+    "grade": "s5",
+    "name": {
+     "zh": "上學期考試練習（卷二 · 卷一稍後推出）",
+     "en": "1st Term Exam Practice (Paper 2 · Paper 1 coming soon)"
+    },
+    "scope": {
+     "zh": "現已推出 3 份卷二模擬卷（各 36 題 MC，涵蓋二次方程與複數、直線、多項式、不等式、變分、圓與切線、排列組合與概率）；3 份卷一長題目練習將於稍後推出。",
+     "en": "3 Paper 2 practice sets (36 MCQs each: quadratics & complex numbers, straight lines, polynomials, inequalities, variations, circles & tangents, P&C, and probability) are ready now; 3 Paper 1 sets will be added soon."
+    },
+    "topicIds": [
+     "ex01",
+     "ex02",
+     "ex03"
+    ],
+    "relatedCourseIds": [
+     "quadratic-equations",
+     "polynomials"
+    ],
+    "stageId": 3
    }
   ]
  },
@@ -541,11 +649,11 @@ window.LEARN_INDEX = {
    }
   }
  },
- "generatedAt": "2026-12-03T14:18:54Z",
+ "generatedAt": "2026-12-14T23:47:21Z",
  "counts": {
-  "topics": 12,
+  "topics": 15,
   "held": 0,
-  "mc": 323,
+  "mc": 431,
   "long": 358,
   "cards": 69,
   "blocked": 0

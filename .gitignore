@@ -42,3 +42,12 @@ learn/From Other AI/
 
 # Local browser verification screenshots
 output/playwright/
+
+# 老師本機專用：出卷工作流 Skill 與真卷拆解／改數對照表（絕不推上公開 repo）
+.agents/skills/exam-practice-pack/
+local-teacher/
+
+# 公開發佈的學生版模擬練習卷 PDF（只限 papers/，不含教師版或來源試卷）
+!papers/
+!papers/*.pdf
+

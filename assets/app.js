@@ -608,6 +608,27 @@
         list.appendChild(a);
       });
       host.appendChild(list);
+      var pdfTopics = packTopics.filter(function (t) { return !!t.pdf; });
+      if (pdfTopics.length) {
+        var pdfSec = el("section", "pack-pdfs");
+        pdfSec.appendChild(biNode({ zh: "列印紙本試卷（學生版 PDF）", en: "Printable papers (Student PDF)" }, "h2", "list-heading"));
+        pdfSec.appendChild(biNode({
+          zh: "可下載列印後計時 1 小時作答，完成後回到上方對應練習核對答案、記錄錯題及觀看圓形互動題解。",
+          en: "Download and print for a 1-hour timed attempt, then return above to check answers, track weak spots, and view animated circle solutions."
+        }, "p", "muted"));
+        var pdfLinks = el("div", "related-links");
+        pdfTopics.forEach(function (t) {
+          var a = linkPair(t.pdf, {
+            zh: ((t.name && t.name.zh) || t.id) + "（PDF）",
+            en: ((t.name && t.name.en) || t.id) + " (PDF)"
+          }, "btn btn-sm pack-pdf-link");
+          a.target = "_blank";
+          a.rel = "noopener";
+          pdfLinks.appendChild(a);
+        });
+        pdfSec.appendChild(pdfLinks);
+        host.appendChild(pdfSec);
+      }
       var links = el("div", "related-links");
       (pack.relatedCourseIds || []).forEach(function (id) {
         var course = findById(availableCourses(), id);
@@ -716,6 +737,12 @@
       if (pack) host.appendChild(linkPair(packUrl(pack), { zh: "返回溫習包 · " + pack.name.zh, en: "Back to pack · " + pack.name.en }, "context-back"));
       else host.appendChild(linkPair("foundations.html", { zh: "所有課題", en: "All topics" }, "context-back"));
       if (context.showFoundation && course) host.appendChild(linkPair(courseUrl(course, pack), { zh: "重溫基礎 · " + course.name.zh, en: "Revisit the basics · " + course.name.en }, "context-foundation"));
+      if (TOPIC && TOPIC.pdf) {
+        var pdfBtn = linkPair(TOPIC.pdf, { zh: "下載本卷 PDF（列印用）", en: "Download paper PDF (print)" }, "btn btn-sm btn-ghost topic-pdf-btn");
+        pdfBtn.target = "_blank";
+        pdfBtn.rel = "noopener";
+        host.appendChild(pdfBtn);
+      }
       host.appendChild(masteryToggleBtn(id));
     }
     var sections = qs("#course-sections");
@@ -2306,7 +2333,8 @@
     card.setAttribute("data-qid", q.id);
     var head = el("div", "q-head");
     head.appendChild(el("span", "q-code", q.code || q.id));
-    head.appendChild(el("span", "q-diff", "★".repeat(q.difficulty || 1) + "☆".repeat(3 - (q.difficulty || 1))));
+    var diff = Math.max(1, Math.min(3, q.difficulty || 1));
+    head.appendChild(el("span", "q-diff", "★".repeat(diff) + "☆".repeat(3 - diff)));
     if (q.source) head.appendChild(el("span", "q-source", q.source));
     var qStatus = el("span", "q-status hidden");
     head.appendChild(qStatus);
@@ -2358,16 +2386,33 @@
 
     var hintRow = el("div", "hint-row");
     var stepsHost = el("div", "steps");
+    var animHost = el("div", "cg-anim-mount");
     var tail = el("div");
     card.appendChild(hintRow);
-    card.appendChild(tail);        /* 答案／陷阱／tip 先出，題解步驟排在下面 */
+    card.appendChild(tail);        /* 答案／陷阱／tip 先出，互動圖解與題解步驟排在下面 */
+    card.appendChild(animHost);
     card.appendChild(stepsHost);
 
     var sol = q.solution || {};
     var steps = sol.steps || [];
     var revealed = 0;
+    var animMounted = false;
     var hinted = false;              // 是否看過提示（看提示不扣分，只是記錄）
     var state = { picked: null, locked: false };
+
+    function ensureCircleAnim() {
+      if (!sol.anim || !window.S5A_CIRCLE || animMounted) return;
+      animMounted = true;
+      var box = el("div", "cg-anim-box");
+      box.appendChild(biNode({
+        zh: "逐步圓形圖解（按「下一步」逐拍觀看）",
+        en: "Step-by-step Circle Animation (click Next step)"
+      }, "div", "cg-anim-head"));
+      var holder = el("div", "anim-host");
+      box.appendChild(holder);
+      animHost.appendChild(box);
+      window.S5A_CIRCLE.mount(holder, sol.anim);
+    }
 
     ["A", "B", "C", "D"].forEach(function (L) {
       var b = el("button", "opt");
@@ -2433,6 +2478,7 @@
         hinted = true;
         while (revealed < steps.length) { drawStep(revealed); revealed++; }
         showHints();
+        ensureCircleAnim();
         appendFigures(tail, q);        // 睇晒步驟＝放棄作答 → 圖都可以出場
       };
       hintRow.appendChild(b);
@@ -2625,6 +2671,7 @@
 
     function showTail(picked) {
       tail.innerHTML = "";
+      ensureCircleAnim();
       if (!picked) {
         var ok = el("div", "answer-line");
         ok.appendChild(biSpan({ zh: "答案：" + q.answer + " ✓", en: "Answer: " + q.answer + " ✓" }));

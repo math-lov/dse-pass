@@ -44,7 +44,7 @@ STAMP_RE = re.compile(r'window\.__V\s*=\s*[^;]+;')
 # 樣式表本身都要帶 ?v=：只計入 hash 而 link 冇 query，瀏覽器仍會用舊 CSS。
 CSS_LINK_RE = re.compile(r'href="assets/style\.css(?:\?v=[^"]*)?"')
 STAMP_HTML = ("index.html", "foundations.html", "revision.html", "topic.html", "wrong.html")
-STAMP_ASSETS = ("assets/app.js", "assets/learn-progress.js", "assets/learn-math.js", "assets/learn-reading.js", "assets/i18n.js", "assets/style.css",
+STAMP_ASSETS = ("assets/app.js", "assets/circle.js", "assets/learn-progress.js", "assets/learn-math.js", "assets/learn-reading.js", "assets/i18n.js", "assets/style.css",
                 "data/learn/bank.json", "data/learn/lessons.json",
                 "data/learn/solutions.json", "data/learn/concepts.json",
                 "data/learn/checks.json", "data/learn/prompt-templates.json",

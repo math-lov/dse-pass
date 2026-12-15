@@ -28,6 +28,7 @@ const autoRenderJs = fs.readFileSync(path.join(learn, "vendor", "katex", "auto-r
 const readingJs = fs.readFileSync(path.join(learn, "assets", "learn-reading.js"), "utf8");
 const mathJs = fs.readFileSync(path.join(learn, "assets", "learn-math.js"), "utf8");
 const progressJs = fs.readFileSync(path.join(learn, "assets", "learn-progress.js"), "utf8");
+const circleJs = fs.readFileSync(path.join(learn, "assets", "circle.js"), "utf8");
 const appJs = fs.readFileSync(path.join(learn, "assets", "app.js"), "utf8");
 const i18nJs = fs.readFileSync(path.join(learn, "assets", "i18n.js"), "utf8");
 const indexJs = fs.readFileSync(path.join(learn, "data", "index.js"), "utf8");
@@ -63,6 +64,7 @@ function boot(page, search, storage) {
   vm.runInContext(readingJs, ctx, { filename: "learn-reading.js" });
   vm.runInContext(mathJs, ctx, { filename: "learn-math.js" });
   vm.runInContext(progressJs, ctx, { filename: "learn-progress.js" });
+  vm.runInContext(circleJs, ctx, { filename: "circle.js" });
   vm.runInContext(appJs, ctx, { filename: "app.js" });
   if (typeof ctx.window.__LEARN_START === "function") ctx.window.__LEARN_START();
   const doc = dom.window.document;
@@ -357,10 +359,49 @@ ok(/course=factorization/.test(practice.ctx.window.__LEARN_LAST_NAV), "turning a
 const years = boot("revision.html", "");
 ok(years.$$(".grade-link").length === 1 && /中五/.test(years.$(".grade-link").textContent), "only years with existing revision packs are offered");
 const year = boot("revision.html", "?grade=s5");
-ok(year.$$(".pack-link").length === 1, "year page shows its revision packs");
+ok(year.$$(".pack-link").length === 2, "year page shows its revision packs");
+ok(!!year.$('.pack-link[href="revision.html?pack=uniform-test"]') && !!year.$('.pack-link[href="revision.html?pack=term1-exam"]'), "year page lists both Uniform Test and 1st Term Exam packs");
 const pack = boot("revision.html", "?pack=uniform-test");
 ok(pack.$$(".pack-topic").length === 4, "pack contains the four existing warm-up sets");
 ok(!pack.$(".related-courses"), "pack without linked Maths Unpacked courses does not render an empty related section");
+ok(!pack.$(".pack-pdfs"), "uniform-test pack without PDFs does not render an empty PDF section");
+const examPack = boot("revision.html", "?pack=term1-exam");
+ok(examPack.$$(".pack-topic").length === 3, "1st term exam pack contains the three practice papers");
+ok(examPack.$$(".related-courses a").length === 2, "1st term exam pack links to its two related foundation courses");
+const examPdfLinks = examPack.$$(".pack-pdfs .pack-pdf-link");
+ok(examPdfLinks.length === 3 &&
+   examPdfLinks.every((a, i) => a.getAttribute("href") === `papers/s5-t1-p2-set${i + 1}.pdf` &&
+     a.target === "_blank" && /noopener/.test(a.rel) &&
+     fs.existsSync(path.join(root, `papers/s5-t1-p2-set${i + 1}.pdf`))),
+   "1st term exam pack lists all 3 existing Student PDF downloads cleanly");
+const examTopic = boot("topic.html", "?t=ex01&pack=term1-exam");
+ok(examTopic.$('.site-nav [aria-current="page"]').getAttribute("href") === "revision.html", "exam practice topic keeps the revision area selected");
+ok(!!examTopic.$('#topic-context a[href="revision.html?pack=term1-exam"]'), "exam practice topic links back to the 1st term exam pack");
+const topicPdfBtn = examTopic.$('#topic-context .topic-pdf-btn');
+ok(!!topicPdfBtn && topicPdfBtn.getAttribute("href") === "papers/s5-t1-p2-set1.pdf" &&
+   topicPdfBtn.target === "_blank" && /noopener/.test(topicPdfBtn.rel),
+   "exam practice topic header offers a direct printable PDF download button");
+ok(examTopic.$$("#pagenav .pg").length === 12 && !examTopic.$('#pagenav button[data-kind="cards"]') &&
+   examTopic.$('#topic-body .card[data-qid]').getAttribute("data-qid") === "ex1-m01",
+   "exam practice opens directly on MC Page 1 with no Learn card section");
+let examAllPagesOk = true;
+for (const tid of ["ex01", "ex02", "ex03"]) {
+  for (let p = 0; p < 12; p++) {
+    const pg = boot("topic.html", `?t=${tid}&p=${p}&pack=term1-exam`);
+    if (pg.$$("#topic-body .card[data-qid]").length !== 3 || pg.$(".katex-error")) examAllPagesOk = false;
+  }
+}
+ok(examAllPagesOk, "all 36 pages across ex01/ex02/ex03 render 3 MC cards cleanly with zero KaTeX errors");
+const circlePage = boot("topic.html", "?t=ex01&p=3&pack=term1-exam");
+circlePage.ctx.window.matchMedia = () => ({ matches: true });
+const circleCard = circlePage.$('.card[data-qid="ex1-m12"]');
+answerCard(circleCard, SOLS["ex1-m12"].answer);
+const animSvg = circleCard.querySelector(".cg-anim-box .cg-svg");
+ok(!!animSvg, "answering a circle question mounts the animated circle player");
+const nextAnimBtn = circleCard.querySelector(".cg-anim-box .cg-next");
+while (nextAnimBtn && !nextAnimBtn.disabled) nextAnimBtn.click();
+ok(!!animSvg && !!animSvg.querySelector(".cg-answer") && !circleCard.querySelector(".katex-error"),
+   "stepping through the circle animation renders the final answer badge cleanly");
 const fromPack = boot("topic.html", "?course=factorization&from=uniform-test");
 ok(fromPack.$('#topic-context a[href="revision.html?pack=uniform-test"]'), "foundation course retains a return link to the originating pack");
 const nextFromPack = fromPack.$$('#pagenav .pg').filter(b => !b.classList.contains("current"))[0];
@@ -397,10 +438,11 @@ ok(!!aiStep && aiStep.querySelectorAll("ul li").length === 3,
 console.log("\n— 課題頁：分頁列 —");
 // 每課的頁數：1 張概念卡頁 ＋ 每條長題各一頁 ＋ 每頁 MC（長題不再合併成「示範集」）
 const expectedPages = (t) => t.lessons.reduce(
-  (n, l) => n + 1 + l.longQuestionIds.length + l.mcPages.length, 0);
-const firstMcIndex = (t) => 1 + t.lessons[0].longQuestionIds.length;
+  (n, l) => n + ((l.conceptCards || []).length ? 1 : 0) + l.longQuestionIds.length + l.mcPages.length, 0);
+const firstMcIndex = (t) => ((t.lessons[0].conceptCards || []).length ? 1 : 0) + t.lessons[0].longQuestionIds.length;
 
 for (const t of LESSONS.topics) {
+  const hasCards = (t.lessons[0].conceptCards || []).length > 0;
   const p0 = boot("topic.html", "?t=" + t.id + "&p=0");
   ok((p0.$("#topic-name").textContent || "").trim().length > 0,
      t.id + " renders its topic name (" + p0.$("#topic-name").textContent + ")");
@@ -408,8 +450,13 @@ for (const t of LESSONS.topics) {
   ok(navCells >= 1 && navCells <= expectedPages(t),
      t.id + " 分頁列只渲染需要顯示的格（" + navCells + " / 邏輯上最多 " + expectedPages(t) + "）");
   ok(!!p0.$("#pagenav .pg.current"), t.id + " 分頁列標出「現時頁」");
-  ok(p0.$$(".ccard-head h3").length === 1, t.id + " shows one concept card at a time");
-  ok(p0.$$(".concept-body").length === 1, t.id + " renders the card body");
+  if (hasCards) {
+    ok(p0.$$(".ccard-head h3").length === 1, t.id + " shows one concept card at a time");
+    ok(p0.$$(".concept-body").length === 1, t.id + " renders the card body");
+  } else {
+    ok(p0.$$(".ccard-head h3").length === 0 && p0.$$("#topic-body .card[data-qid]").length > 0,
+       t.id + " goes directly to practice questions with no Learn card section");
+  }
   ok(p0.$$(".cmd-hints .ch-chip").length >= 4 && p0.$$(".cmd-hints .ch-chip").length <= 6,
      t.id + " keeps 4–6 command-word chips (got " + p0.$$(".cmd-hints .ch-chip").length + ")");
 

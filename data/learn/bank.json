@@ -15011,6 +15011,2424 @@
         "C": "1",
         "D": "x"
       }
+    },
+    {
+      "id": "ex1-m01",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 5,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "EX1-Q01",
+      "source": "S5 Term 1 Exam Practice 1 · Quadratic Equations",
+      "stem": {
+        "text": "Solve $(x-k)(3x-3k)=6(x-k)$.",
+        "en": "Solve $(x-k)(3x-3k)=6(x-k)$.",
+        "zh": "解 $(x-k)(3x-3k)=6(x-k)$。"
+      },
+      "options": {
+        "A": "$x=k$",
+        "B": "$x=k+2$",
+        "C": "$x=k$ or $x=k+2$",
+        "D": "$x=k$ or $x=k-2$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m02",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 5,
+      "subtopic": "quadratic-graphs",
+      "difficulty": 1,
+      "code": "EX1-Q02",
+      "source": "S5 Term 1 Exam Practice 1 · Quadratic Graphs",
+      "stem": {
+        "text": "Which of the following equations may be represented by the graph as shown?",
+        "en": "Which of the following equations may be represented by the graph as shown?",
+        "zh": "下列哪一個方程可由圖中所示的圖像表示？"
+      },
+      "options": {
+        "A": "$y=x^2-3x-4$",
+        "B": "$y=x^2+3x-4$",
+        "C": "$y=x^2+3x+4$",
+        "D": "$y=-x^2-3x+4$"
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex1-m03",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 5,
+      "subtopic": "discriminant",
+      "difficulty": 2,
+      "code": "EX1-Q03",
+      "source": "S5 Term 1 Exam Practice 1 · Discriminant",
+      "stem": {
+        "text": "If the quadratic equation $2x^2-4kx+9k=0$ has equal roots, then $k=$",
+        "en": "If the quadratic equation $2x^2-4kx+9k=0$ has equal roots, then $k=$",
+        "zh": "若二次方程 $2x^2-4kx+9k=0$ 有重根，則 $k=$"
+      },
+      "options": {
+        "A": "$\\frac{9}{2}$.",
+        "B": "$0$ or $9$.",
+        "C": "$0$ or $-\\frac{9}{2}$.",
+        "D": "$0$ or $\\frac{9}{2}$."
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m04",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 10,
+      "subtopic": "straight-lines",
+      "difficulty": 2,
+      "code": "EX1-Q04",
+      "source": "S5 Term 1 Exam Practice 1 · Straight Lines",
+      "stem": {
+        "text": "The straight line $L$ is perpendicular to the straight line $3x-5y+10=0$. If the $y$-intercept of $L$ is $-2$, find the equation of $L$.",
+        "en": "The straight line $L$ is perpendicular to the straight line $3x-5y+10=0$. If the $y$-intercept of $L$ is $-2$, find the equation of $L$.",
+        "zh": "直線 $L$ 垂直於直線 $3x-5y+10=0$。若 $L$ 的 $y$ 截距為 $-2$，求 $L$ 的方程。"
+      },
+      "options": {
+        "A": "$5x+3y+6=0$",
+        "B": "$5x+3y-6=0$",
+        "C": "$5x-3y-6=0$",
+        "D": "$3x-5y-10=0$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m05",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 10,
+      "subtopic": "straight-lines",
+      "difficulty": 3,
+      "code": "EX1-Q05",
+      "source": "S5 Term 1 Exam Practice 1 · Straight Lines",
+      "stem": {
+        "text": "In the figure, the equations of the straight lines $L_1$ and $L_2$ are $ax+y=b$ and $cx+y=d$ respectively. Which of the following are true?\nI. $a > 0$\nII. $c < 0$\nIII. $b > d$\nIV. $ad > 0$",
+        "en": "In the figure, the equations of the straight lines $L_1$ and $L_2$ are $ax+y=b$ and $cx+y=d$ respectively. Which of the following are true?\nI. $a > 0$\nII. $c < 0$\nIII. $b > d$\nIV. $ad > 0$",
+        "zh": "圖中直線 $L_1$ 和 $L_2$ 的方程分別為 $ax+y=b$ 和 $cx+y=d$。下列哪些正確？\nI. $a > 0$\nII. $c < 0$\nIII. $b > d$\nIV. $ad > 0$"
+      },
+      "options": {
+        "A": "I, II and IV only",
+        "B": "I, II and III only",
+        "C": "I, III and IV only",
+        "D": "II, III and IV only"
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex1-m06",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 6,
+      "subtopic": "remainder-theorem",
+      "difficulty": 2,
+      "code": "EX1-Q06",
+      "source": "S5 Term 1 Exam Practice 1 · Polynomials",
+      "stem": {
+        "text": "Let $P(x)=x^{2027}-4x+k$, where $k$ is a constant. When $P(x)$ is divided by $x+1$, the remainder is $7$. Find the remainder when $P(x)$ is divided by $x-1$.",
+        "en": "Let $P(x)=x^{2027}-4x+k$, where $k$ is a constant. When $P(x)$ is divided by $x+1$, the remainder is $7$. Find the remainder when $P(x)$ is divided by $x-1$.",
+        "zh": "設 $P(x)=x^{2027}-4x+k$，其中 $k$ 為常數。當 $P(x)$ 除以 $x+1$ 時，餘數為 $7$。求當 $P(x)$ 除以 $x-1$ 時的餘數。"
+      },
+      "options": {
+        "A": "$1$",
+        "B": "$3$",
+        "C": "$5$",
+        "D": "$9$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m07",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 11,
+      "subtopic": "compound-inequalities",
+      "difficulty": 2,
+      "code": "EX1-Q07",
+      "source": "S5 Term 1 Exam Practice 1 · Inequalities",
+      "stem": {
+        "text": "Solve $3(x-2) \\ge x+4$ or $2x+9 < 3$.",
+        "en": "Solve $3(x-2) \\ge x+4$ or $2x+9 < 3$.",
+        "zh": "解 $3(x-2) \\ge x+4$ 或 $2x+9 < 3$。"
+      },
+      "options": {
+        "A": "$x \\ge 5$",
+        "B": "$x < -3$",
+        "C": "$x < -3$ or $x \\ge 5$",
+        "D": "$-3 < x \\le 5$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m08",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 5,
+      "subtopic": "quadratic-inequalities",
+      "difficulty": 2,
+      "code": "EX1-Q08",
+      "source": "S5 Term 1 Exam Practice 1 · Quadratic Inequalities",
+      "stem": {
+        "text": "Refer to the graph of $y=ax^2+bx+c$, which touches the $x$-axis at $x=3$. The solutions of $ax^2+bx+c \\ge 0$ are",
+        "en": "Refer to the graph of $y=ax^2+bx+c$, which touches the $x$-axis at $x=3$. The solutions of $ax^2+bx+c \\ge 0$ are",
+        "zh": "參考拋物線 $y=ax^2+bx+c$ 的圖像（與 $x$ 軸相切於 $x=3$）。不等式 $ax^2+bx+c \\ge 0$ 的解為"
+      },
+      "options": {
+        "A": "no solutions.",
+        "B": "$x=3$.",
+        "C": "all real values of $x$ except $x=3$.",
+        "D": "all real values of $x$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex1-m09",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 11,
+      "subtopic": "compound-inequalities",
+      "difficulty": 2,
+      "code": "EX1-Q09",
+      "source": "S5 Term 1 Exam Practice 1 · Inequalities",
+      "stem": {
+        "text": "How many positive integral solutions does the compound inequality '$-x+5 \\ge 2x-4$ and $5x+17 > 2$' have?",
+        "en": "How many positive integral solutions does the compound inequality '$-x+5 \\ge 2x-4$ and $5x+17 > 2$' have?",
+        "zh": "複合不等式「$-x+5 \\ge 2x-4$ 及 $5x+17 > 2$」有多少個正整數解？"
+      },
+      "options": {
+        "A": "$2$",
+        "B": "$3$",
+        "C": "$4$",
+        "D": "$5$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m10",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 15,
+      "subtopic": "variations",
+      "difficulty": 2,
+      "code": "EX1-Q10",
+      "source": "S5 Term 1 Exam Practice 1 · Variations",
+      "stem": {
+        "text": "It is given that $y$ varies directly as $x$ and inversely as $z^2$ ($z>0$). When $x=12$ and $z=2$, $y=6$. When $x=27$ and $y=6$, find $z$.",
+        "en": "It is given that $y$ varies directly as $x$ and inversely as $z^2$ ($z>0$). When $x=12$ and $z=2$, $y=6$. When $x=27$ and $y=6$, find $z$.",
+        "zh": "已知 $y$ 隨 $x$ 正變且隨 $z^2$ 反變（$z>0$）。當 $x=12$ 及 $z=2$ 時，$y=6$。當 $x=27$ 及 $y=6$ 時，求 $z$。"
+      },
+      "options": {
+        "A": "$1.5$",
+        "B": "$2$",
+        "C": "$3$",
+        "D": "$9$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m11",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 15,
+      "subtopic": "variations",
+      "difficulty": 3,
+      "code": "EX1-Q11",
+      "source": "S5 Term 1 Exam Practice 1 · Variations",
+      "stem": {
+        "text": "If $p$ varies directly as the square of $x$ and inversely as the square root of $y$, which of the following must be constant?",
+        "en": "If $p$ varies directly as the square of $x$ and inversely as the square root of $y$, which of the following must be constant?",
+        "zh": "若 $p$ 隨 $x$ 的平方正變且隨 $y$ 的平方根反變，則下列何者必為常數？"
+      },
+      "options": {
+        "A": "$\\frac{p^2 x^4}{y}$",
+        "B": "$\\frac{p y}{x^2}$",
+        "C": "$\\frac{p^2 y}{x^2}$",
+        "D": "$\\frac{p^2 y}{x^4}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m12",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 14,
+      "subtopic": "circle-properties",
+      "difficulty": 2,
+      "code": "EX1-Q12",
+      "source": "S5 Term 1 Exam Practice 1 · Basic Properties of Circles",
+      "stem": {
+        "text": "In the figure, $O$ is the centre of the circle $ABCD$. $AD$ and $OC$ intersect at the point $E$. If $\\angle AOE = 76^\\circ$ and $\\angle AEC = 106^\\circ$, then $\\angle CBD =$",
+        "en": "In the figure, $O$ is the centre of the circle $ABCD$. $AD$ and $OC$ intersect at the point $E$. If $\\angle AOE = 76^\\circ$ and $\\angle AEC = 106^\\circ$, then $\\angle CBD =$",
+        "zh": "圖中 $O$ 為圓 $ABCD$ 的圓心。$AD$ 與 $OC$ 相交於點 $E$。若 $\\angle AOE = 76^\\circ$ 及 $\\angle AEC = 106^\\circ$，則 $\\angle CBD =$"
+      },
+      "options": {
+        "A": "$22^\\circ$.",
+        "B": "$30^\\circ$.",
+        "C": "$38^\\circ$.",
+        "D": "$44^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex1-m13",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 14,
+      "subtopic": "circle-properties",
+      "difficulty": 3,
+      "code": "EX1-Q13",
+      "source": "S5 Term 1 Exam Practice 1 · Basic Properties of Circles",
+      "stem": {
+        "text": "In the figure, $ABCDE$ is a circle. It is given that $AC // ED$ and $AC$ is the angle bisector of $\\angle BAD$. If $\\angle ACB = \\angle DAE = 30^\\circ$, then $\\angle ADC =$",
+        "en": "In the figure, $ABCDE$ is a circle. It is given that $AC // ED$ and $AC$ is the angle bisector of $\\angle BAD$. If $\\angle ACB = \\angle DAE = 30^\\circ$, then $\\angle ADC =$",
+        "zh": "圖中 $ABCDE$ 為一圓。已知 $AC // ED$ 且 $AC$ 是 $\\angle BAD$ 的角平分線。若 $\\angle ACB = \\angle DAE = 30^\\circ$，則 $\\angle ADC =$"
+      },
+      "options": {
+        "A": "$40^\\circ$.",
+        "B": "$60^\\circ$.",
+        "C": "$70^\\circ$.",
+        "D": "$80^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex1-m14",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 14,
+      "subtopic": "circle-properties",
+      "difficulty": 2,
+      "code": "EX1-Q14",
+      "source": "S5 Term 1 Exam Practice 1 · Basic Properties of Circles",
+      "stem": {
+        "text": "In the figure, $O$ is the centre of the circle. $BM = MC$, $AOM$ and $BMC$ are straight lines. $OM = 6\\text{ cm}$ and $OC = 10\\text{ cm}$. Find $AC$.",
+        "en": "In the figure, $O$ is the centre of the circle. $BM = MC$, $AOM$ and $BMC$ are straight lines. $OM = 6\\text{ cm}$ and $OC = 10\\text{ cm}$. Find $AC$.",
+        "zh": "圖中 $O$ 為圓心。$BM = MC$，$AOM$ 及 $BMC$ 均為直線。若 $OM = 6\\text{ cm}$ 及 $OC = 10\\text{ cm}$，求 $AC$。"
+      },
+      "options": {
+        "A": "$8\\text{ cm}$",
+        "B": "$8\\sqrt{2}\\text{ cm}$",
+        "C": "$8\\sqrt{3}\\text{ cm}$",
+        "D": "$8\\sqrt{5}\\text{ cm}$"
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex1-m15",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 14,
+      "subtopic": "circle-properties",
+      "difficulty": 3,
+      "code": "EX1-Q15",
+      "source": "S5 Term 1 Exam Practice 1 · Basic Properties of Circles",
+      "stem": {
+        "text": "In the figure, $ABCDE$ is a circle. $AC$ and $BE$ are diameters of the circle. Let $P$ be the point of intersection of $AC$ and $BD$. If $\\angle ABE = 42^\\circ$ and $\\angle DBE = 20^\\circ$, then $\\angle APD =$",
+        "en": "In the figure, $ABCDE$ is a circle. $AC$ and $BE$ are diameters of the circle. Let $P$ be the point of intersection of $AC$ and $BD$. If $\\angle ABE = 42^\\circ$ and $\\angle DBE = 20^\\circ$, then $\\angle APD =$",
+        "zh": "圖中 $ABCDE$ 為一圓。$AC$ 及 $BE$ 均為該圓的直徑。設 $P$ 為 $AC$ 與 $BD$ 的交點。若 $\\angle ABE = 42^\\circ$ 及 $\\angle DBE = 20^\\circ$，則 $\\angle APD =$"
+      },
+      "options": {
+        "A": "$96^\\circ$.",
+        "B": "$104^\\circ$.",
+        "C": "$112^\\circ$.",
+        "D": "$124^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex1-m16",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 14,
+      "subtopic": "circle-properties",
+      "difficulty": 2,
+      "code": "EX1-Q16",
+      "source": "S5 Term 1 Exam Practice 1 · Basic Properties of Circles",
+      "stem": {
+        "text": "In the figure, $PR$ is a diameter of the circle $PQRS$. $PR$ and $QS$ intersect at the point $T$. If $\\angle PSQ = 38^\\circ$ and $\\angle PTQ = 72^\\circ$, then $\\angle PQS =$",
+        "en": "In the figure, $PR$ is a diameter of the circle $PQRS$. $PR$ and $QS$ intersect at the point $T$. If $\\angle PSQ = 38^\\circ$ and $\\angle PTQ = 72^\\circ$, then $\\angle PQS =$",
+        "zh": "圖中 $PR$ 為圓 $PQRS$ 的直徑。$PR$ 與 $QS$ 相交於點 $T$。若 $\\angle PSQ = 38^\\circ$ 及 $\\angle PTQ = 72^\\circ$，則 $\\angle PQS =$"
+      },
+      "options": {
+        "A": "$56^\\circ$.",
+        "B": "$38^\\circ$.",
+        "C": "$34^\\circ$.",
+        "D": "$52^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex1-m17",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 14,
+      "subtopic": "circle-properties",
+      "difficulty": 2,
+      "code": "EX1-Q17",
+      "source": "S5 Term 1 Exam Practice 1 · Basic Properties of Circles",
+      "stem": {
+        "text": "In the figure, $AD$ is a diameter of the circle $ABCDE$. If $\\angle BAD = 52^\\circ$ and $BC = CD$, then $\\angle AEC =$",
+        "en": "In the figure, $AD$ is a diameter of the circle $ABCDE$. If $\\angle BAD = 52^\\circ$ and $BC = CD$, then $\\angle AEC =$",
+        "zh": "圖中 $AD$ 為圓 $ABCDE$ 的直徑。若 $\\angle BAD = 52^\\circ$ 及 $BC = CD$，則 $\\angle AEC =$"
+      },
+      "options": {
+        "A": "$38^\\circ$.",
+        "B": "$52^\\circ$.",
+        "C": "$64^\\circ$.",
+        "D": "$76^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex1-m18",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 11,
+      "subtopic": "quadratic-inequalities",
+      "difficulty": 2,
+      "code": "EX1-Q18",
+      "source": "S5 Term 1 Exam Practice 1 · Quadratic Inequalities",
+      "stem": {
+        "text": "Which of the following inequalities has its solutions represented by the number line shown?",
+        "en": "Which of the following inequalities has its solutions represented by the number line shown?",
+        "zh": "下列哪一個不等式的解由圖中的數線表示？"
+      },
+      "options": {
+        "A": "$x^2+2x-8 \\le 0$",
+        "B": "$x^2-2x-8 \\ge 0$",
+        "C": "$x^2+2x-8 > 0$",
+        "D": "$x^2+2x-8 \\ge 0$"
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex1-m19",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 2,
+      "code": "EX1-Q19",
+      "source": "S5 Term 1 Exam Practice 1 · Probability",
+      "stem": {
+        "text": "Two numbers are randomly drawn at the same time from six cards numbered $1, 2, 3, 4, 5$ and $6$ respectively. Find the probability that the product of the numbers drawn is not less than $10$.",
+        "en": "Two numbers are randomly drawn at the same time from six cards numbered $1, 2, 3, 4, 5$ and $6$ respectively. Find the probability that the product of the numbers drawn is not less than $10$.",
+        "zh": "同時從寫有數字 $1, 2, 3, 4, 5$ 及 $6$ 的六張卡中隨機抽出兩張。求所抽出兩個數字之積不少於 $10$ 的概率。"
+      },
+      "options": {
+        "A": "$\\frac{8}{15}$",
+        "B": "$\\frac{7}{15}$",
+        "C": "$\\frac{2}{5}$",
+        "D": "$\\frac{3}{5}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m20",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 16,
+      "subtopic": "counting",
+      "difficulty": 1,
+      "code": "EX1-Q20",
+      "source": "S5 Term 1 Exam Practice 1 · Counting",
+      "stem": {
+        "text": "A quiz has $6$ true-false questions and $8$ multiple-choice questions with $5$ options each. In how many ways can the quiz be answered by wild guessing?",
+        "en": "A quiz has $6$ true-false questions and $8$ multiple-choice questions with $5$ options each. In how many ways can the quiz be answered by wild guessing?",
+        "zh": "一個測驗有 $6$ 道是非題和 $8$ 道各有 $5$ 個選項的多項選擇題。若全卷亂猜作答，共有多少種不同的填寫方式？"
+      },
+      "options": {
+        "A": "$6^2 \\times 8^5$",
+        "B": "$6 \\times 2 + 8 \\times 5$",
+        "C": "$2^6 \\times 5^8$",
+        "D": "$2^8 \\times 5^6$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m21",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 16,
+      "subtopic": "permutation",
+      "difficulty": 2,
+      "code": "EX1-Q21",
+      "source": "S5 Term 1 Exam Practice 1 · Permutation",
+      "stem": {
+        "text": "How many $3$-digit even numbers can be formed by choosing '$1$', '$2$', '$4$', '$5$', '$7$' and '$8$' as the digits without repetition?",
+        "en": "How many $3$-digit even numbers can be formed by choosing '$1$', '$2$', '$4$', '$5$', '$7$' and '$8$' as the digits without repetition?",
+        "zh": "從「$1$」、「$2$」、「$4$」、「$5$」、「$7$」及「$8$」中選取數字（不可重複），可組成多少個 $3$ 位偶數？"
+      },
+      "options": {
+        "A": "$20$",
+        "B": "$60$",
+        "C": "$108$",
+        "D": "$120$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m22",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 3,
+      "code": "EX1-Q22",
+      "source": "S5 Term 1 Exam Practice 1 · Probability",
+      "stem": {
+        "text": "A letter is chosen randomly from each of the two words 'MATHEMATICS' and 'GEOMETRY'. Find the probability that the two letters chosen are different.",
+        "en": "A letter is chosen randomly from each of the two words 'MATHEMATICS' and 'GEOMETRY'. Find the probability that the two letters chosen are different.",
+        "zh": "從英文字「MATHEMATICS」與「GEOMETRY」中各自隨機抽出一個字母。求抽出的兩個字母不相同的概率。"
+      },
+      "options": {
+        "A": "$\\frac{41}{44}$",
+        "B": "$\\frac{3}{44}$",
+        "C": "$\\frac{19}{22}$",
+        "D": "$\\frac{43}{44}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m23",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 5,
+      "subtopic": "sum-product-roots",
+      "difficulty": 3,
+      "code": "EX1-Q23",
+      "source": "S5 Term 1 Exam Practice 1 · Quadratic Equations",
+      "stem": {
+        "text": "If $\\alpha$ and $\\beta$ are the roots of the quadratic equation $x^2-7x+k=0$, then $\\alpha^2+7\\beta =$",
+        "en": "If $\\alpha$ and $\\beta$ are the roots of the quadratic equation $x^2-7x+k=0$, then $\\alpha^2+7\\beta =$",
+        "zh": "若 $\\alpha$ 及 $\\beta$ 為二次方程 $x^2-7x+k=0$ 的根，則 $\\alpha^2+7\\beta =$"
+      },
+      "options": {
+        "A": "$14-k$.",
+        "B": "$49-k$.",
+        "C": "$49+k$.",
+        "D": "$7-k$."
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m24",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 5,
+      "subtopic": "complex-numbers",
+      "difficulty": 2,
+      "code": "EX1-Q24",
+      "source": "S5 Term 1 Exam Practice 1 · Complex Numbers",
+      "stem": {
+        "text": "Let $k$ be a real number. If $\\frac{k+3i}{1-i}$ is a purely imaginary number, then $k=$",
+        "en": "Let $k$ be a real number. If $\\frac{k+3i}{1-i}$ is a purely imaginary number, then $k=$",
+        "zh": "設 $k$ 為實數。若 $\\frac{k+3i}{1-i}$ 為純虛數，則 $k=$"
+      },
+      "options": {
+        "A": "$-3$.",
+        "B": "$-1$.",
+        "C": "$0$.",
+        "D": "$3$."
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m25",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 3,
+      "code": "EX1-Q25",
+      "source": "S5 Term 1 Exam Practice 1 · Probability",
+      "stem": {
+        "text": "When a girl throws a dart, the probability that she hits the target is $0.7$. If she throws the dart $3$ times independently, find the probability that she hits the target at least $2$ times.",
+        "en": "When a girl throws a dart, the probability that she hits the target is $0.7$. If she throws the dart $3$ times independently, find the probability that she hits the target at least $2$ times.",
+        "zh": "一名女生擲飛鏢時命中目標的概率為 $0.7$。若她獨立擲飛鏢 $3$ 次，求她命中目標至少 $2$ 次的概率。"
+      },
+      "options": {
+        "A": "$0.343$",
+        "B": "$0.441$",
+        "C": "$0.784$",
+        "D": "$0.973$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m26",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 3,
+      "code": "EX1-Q26",
+      "source": "S5 Term 1 Exam Practice 1 · Probability",
+      "stem": {
+        "text": "Bag $X$ contains $3$ red balls and $5$ green balls while bag $Y$ contains $2$ red balls and $4$ green balls. If a bag is randomly chosen and then a ball is randomly drawn from the bag, find the probability that a green ball is drawn.",
+        "en": "Bag $X$ contains $3$ red balls and $5$ green balls while bag $Y$ contains $2$ red balls and $4$ green balls. If a bag is randomly chosen and then a ball is randomly drawn from the bag, find the probability that a green ball is drawn.",
+        "zh": "袋 $X$ 載有 $3$ 個紅球及 $5$ 個綠球，而袋 $Y$ 載有 $2$ 個紅球及 $4$ 個綠球。若隨機選出一個袋，再從該袋隨機抽出一個球，求抽出綠球的概率。"
+      },
+      "options": {
+        "A": "$\\frac{17}{48}$",
+        "B": "$\\frac{9}{14}$",
+        "C": "$\\frac{5}{12}$",
+        "D": "$\\frac{31}{48}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m27",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 14,
+      "subtopic": "tangents",
+      "difficulty": 3,
+      "code": "EX1-Q27",
+      "source": "S5 Term 1 Exam Practice 1 · Tangents to Circles",
+      "stem": {
+        "text": "In the figure, $AB$ and $AC$ are the tangents to the circle at $B$ and $C$ respectively. $BD$ is a diameter of the circle. $AC$ produced and $BD$ produced meet at $E$. If $AB = 30\\text{ cm}$ and $AE = 34\\text{ cm}$, then $BD =$",
+        "en": "In the figure, $AB$ and $AC$ are the tangents to the circle at $B$ and $C$ respectively. $BD$ is a diameter of the circle. $AC$ produced and $BD$ produced meet at $E$. If $AB = 30\\text{ cm}$ and $AE = 34\\text{ cm}$, then $BD =$",
+        "zh": "圖中 $AB$ 及 $AC$ 分別為圓於 $B$ 及 $C$ 的切線。$BD$ 為該圓的直徑。$AC$ 的延線與 $BD$ 的延線相交於 $E$。若 $AB = 30\\text{ cm}$ 及 $AE = 34\\text{ cm}$，則 $BD =$"
+      },
+      "options": {
+        "A": "$12\\text{ cm}$",
+        "B": "$15\\text{ cm}$",
+        "C": "$16\\text{ cm}$",
+        "D": "$18\\text{ cm}$"
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex1-m28",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 14,
+      "subtopic": "tangents",
+      "difficulty": 3,
+      "code": "EX1-Q28",
+      "source": "S5 Term 1 Exam Practice 1 · Tangents to Circles",
+      "stem": {
+        "text": "In the figure, $TA$ is the tangent to the circle $ABCD$ at the point $A$. $CD$ produced and $TA$ produced meet at the point $E$. It is given that $AB = CD$, $\\angle BAT = 28^\\circ$ and $\\angle AED = 64^\\circ$. Find $\\angle ABC$.",
+        "en": "In the figure, $TA$ is the tangent to the circle $ABCD$ at the point $A$. $CD$ produced and $TA$ produced meet at the point $E$. It is given that $AB = CD$, $\\angle BAT = 28^\\circ$ and $\\angle AED = 64^\\circ$. Find $\\angle ABC$.",
+        "zh": "圖中 $TA$ 為圓 $ABCD$ 於點 $A$ 的切線。$CD$ 的延線與 $TA$ 的延線相交於點 $E$。已知 $AB = CD$、$\\angle BAT = 28^\\circ$ 及 $\\angle AED = 64^\\circ$。求 $\\angle ABC$。"
+      },
+      "options": {
+        "A": "$72^\\circ$",
+        "B": "$64^\\circ$",
+        "C": "$58^\\circ$",
+        "D": "$76^\\circ$"
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex1-m29",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 14,
+      "subtopic": "concyclic-points",
+      "difficulty": 3,
+      "code": "EX1-Q29",
+      "source": "S5 Term 1 Exam Practice 1 · Tests for Concyclic Points",
+      "stem": {
+        "text": "In the figure, $A, B$ and $C$ are points on the sides of $\\triangle PQR$. Which of the following must be true?",
+        "en": "In the figure, $A, B$ and $C$ are points on the sides of $\\triangle PQR$. Which of the following must be true?",
+        "zh": "圖中 $A, B$ 及 $C$ 分別為 $\\triangle PQR$ 各邊上的點。下列哪一項必為正確？"
+      },
+      "options": {
+        "A": "$P, C, A$ and $B$ are concyclic.",
+        "B": "$Q, B, A$ and $C$ are concyclic.",
+        "C": "$R, B, A$ and $C$ are concyclic.",
+        "D": "None of the above"
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex1-m30",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 14,
+      "subtopic": "tangents",
+      "difficulty": 3,
+      "code": "EX1-Q30",
+      "source": "S5 Term 1 Exam Practice 1 · Tangents to Circles",
+      "stem": {
+        "text": "In the figure, $ABC$ and $CDE$ are circles such that $ADC$ is a straight line. $PQ$ is the common tangent to the two circles at $C$. $AB$ is the tangent to the circle $CDE$ at $E$. If $\\angle ADE = 108^\\circ$ and $\\angle BCQ = 32^\\circ$, then $\\angle ABC =$",
+        "en": "In the figure, $ABC$ and $CDE$ are circles such that $ADC$ is a straight line. $PQ$ is the common tangent to the two circles at $C$. $AB$ is the tangent to the circle $CDE$ at $E$. If $\\angle ADE = 108^\\circ$ and $\\angle BCQ = 32^\\circ$, then $\\angle ABC =$",
+        "zh": "圖中 $ABC$ 及 $CDE$ 為兩個圓，且 $ADC$ 為一直線。$PQ$ 為該兩圓於 $C$ 的公切線。$AB$ 為圓 $CDE$ 於 $E$ 的切線。若 $\\angle ADE = 108^\\circ$ 及 $\\angle BCQ = 32^\\circ$，則 $\\angle ABC =$"
+      },
+      "options": {
+        "A": "$32^\\circ$.",
+        "B": "$58^\\circ$.",
+        "C": "$64^\\circ$.",
+        "D": "$68^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex1-m31",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 11,
+      "subtopic": "quadratic-inequalities",
+      "difficulty": 3,
+      "code": "EX1-Q31",
+      "source": "S5 Term 1 Exam Practice 1 · Quadratic Inequalities",
+      "stem": {
+        "text": "Let $m$ be a constant. Find the range of values of $m$ such that $x^2+2mx+2m+3 > 0$ for any real number $x$.",
+        "en": "Let $m$ be a constant. Find the range of values of $m$ such that $x^2+2mx+2m+3 > 0$ for any real number $x$.",
+        "zh": "設 $m$ 為常數。求 $m$ 值的範圍，使得對任意實數 $x$，均有 $x^2+2mx+2m+3 > 0$。"
+      },
+      "options": {
+        "A": "$-1 < m < 3$",
+        "B": "$-3 < m < 1$",
+        "C": "$m < -1$ or $m > 3$",
+        "D": "$-1 \\le m \\le 3$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m32",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 3,
+      "code": "EX1-Q32",
+      "source": "S5 Term 1 Exam Practice 1 · Probability",
+      "stem": {
+        "text": "There are $8$ cans of apple juice and $5$ cans of orange juice in a bag. If $4$ cans are randomly chosen from the bag at the same time, find the probability that at most $2$ cans of orange juice are chosen.",
+        "en": "There are $8$ cans of apple juice and $5$ cans of orange juice in a bag. If $4$ cans are randomly chosen from the bag at the same time, find the probability that at most $2$ cans of orange juice are chosen.",
+        "zh": "袋中有 $8$ 罐蘋果汁及 $5$ 罐橙汁。若同時從袋中隨機選出 $4$ 罐，求選出至多 $2$ 罐橙汁的概率。"
+      },
+      "options": {
+        "A": "$\\frac{17}{143}$",
+        "B": "$\\frac{127}{143}$",
+        "C": "$\\frac{126}{143}$",
+        "D": "$\\frac{16}{143}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m33",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 16,
+      "subtopic": "combination",
+      "difficulty": 3,
+      "code": "EX1-Q33",
+      "source": "S5 Term 1 Exam Practice 1 · Combination",
+      "stem": {
+        "text": "A club consists of $7$ boys and $11$ girls. If a team of $6$ students is selected from the club and the team consists of at least one boy, how many different teams can be formed?",
+        "en": "A club consists of $7$ boys and $11$ girls. If a team of $6$ students is selected from the club and the team consists of at least one boy, how many different teams can be formed?",
+        "zh": "一個學會由 $7$ 名男生及 $11$ 名女生組成。若從中選出 $6$ 名學生組成一隊，且該隊至少有 $1$ 名男生，問可組成多少支不同的隊伍？"
+      },
+      "options": {
+        "A": "$462$",
+        "B": "$18\\,102$",
+        "C": "$18\\,564$",
+        "D": "$19\\,026$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m34",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 16,
+      "subtopic": "permutation",
+      "difficulty": 3,
+      "code": "EX1-Q34",
+      "source": "S5 Term 1 Exam Practice 1 · Permutation",
+      "stem": {
+        "text": "A queue is formed by $5$ boys and $3$ girls. If no two girls are next to each other, how many different queues can be formed?",
+        "en": "A queue is formed by $5$ boys and $3$ girls. If no two girls are next to each other, how many different queues can be formed?",
+        "zh": "$5$ 名男生與 $3$ 名女生排成一列。若沒有兩名女生相鄰，問可排成多少種不同的隊列？"
+      },
+      "options": {
+        "A": "$720$",
+        "B": "$2400$",
+        "C": "$7200$",
+        "D": "$14\\,400$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m35",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 3,
+      "code": "EX1-Q35",
+      "source": "S5 Term 1 Exam Practice 1 · Probability",
+      "stem": {
+        "text": "A box contains $2$ white balls, $1$ yellow ball and $3$ red balls. A boy and a girl take turns to draw one ball randomly from the box with replacement until one of them draws a white ball or a yellow ball. The boy draws a ball first. Find the probability that the girl draws a white ball.",
+        "en": "A box contains $2$ white balls, $1$ yellow ball and $3$ red balls. A boy and a girl take turns to draw one ball randomly from the box with replacement until one of them draws a white ball or a yellow ball. The boy draws a ball first. Find the probability that the girl draws a white ball.",
+        "zh": "盒內有 $2$ 個白球、$1$ 個黃球及 $3$ 個紅球。一名男生與一名女生輪流從盒中隨機抽出一球（每次抽後放回），直至其中一人抽出白球或黃球為止。男生先抽，求女生抽出白球的概率。"
+      },
+      "options": {
+        "A": "$\\frac{2}{9}$",
+        "B": "$\\frac{1}{6}$",
+        "C": "$\\frac{4}{9}$",
+        "D": "$\\frac{1}{3}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex1-m36",
+      "type": "mc",
+      "topic": "ex01",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 3,
+      "code": "EX1-Q36",
+      "source": "S5 Term 1 Exam Practice 1 · Probability",
+      "stem": {
+        "text": "A box contains $4$ red cups, $3$ blue cups and $3$ green cups. If two cups are drawn randomly from the box one by one without replacement, find the probability that the two cups are of the same colour.",
+        "en": "A box contains $4$ red cups, $3$ blue cups and $3$ green cups. If two cups are drawn randomly from the box one by one without replacement, find the probability that the two cups are of the same colour.",
+        "zh": "盒內有 $4$ 隻紅杯、$3$ 隻藍杯及 $3$ 隻綠杯。若不放回地從盒中逐一隨機抽出兩隻杯，求兩隻杯顏色相同的概率。"
+      },
+      "options": {
+        "A": "$\\frac{17}{50}$",
+        "B": "$\\frac{4}{15}$",
+        "C": "$\\frac{11}{15}$",
+        "D": "$\\frac{1}{5}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m01",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 5,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "EX2-Q01",
+      "source": "S5 Term 1 Exam Practice 2 · Quadratic Equations",
+      "stem": {
+        "text": "Let $k$ be a constant. Solve $(x+2k)(x-k)=4(x+2k)$.",
+        "en": "Let $k$ be a constant. Solve $(x+2k)(x-k)=4(x+2k)$.",
+        "zh": "設 $k$ 為常數。解 $(x+2k)(x-k)=4(x+2k)$。"
+      },
+      "options": {
+        "A": "$x=k+4$",
+        "B": "$x=-2k$ or $x=k-4$",
+        "C": "$x=2k$ or $x=k+4$",
+        "D": "$x=-2k$ or $x=k+4$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m02",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 5,
+      "subtopic": "quadratic-graphs",
+      "difficulty": 1,
+      "code": "EX2-Q02",
+      "source": "S5 Term 1 Exam Practice 2 · Quadratic Graphs",
+      "stem": {
+        "text": "Which of the following equations may be represented by the graph as shown?",
+        "en": "Which of the following equations may be represented by the graph as shown?",
+        "zh": "下列哪一個方程可由圖中所示的圖像表示？"
+      },
+      "options": {
+        "A": "$y=-x^2+x+6$",
+        "B": "$y=-x^2-x+6$",
+        "C": "$y=-x^2-x-6$",
+        "D": "$y=x^2+x-6$"
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex2-m03",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 5,
+      "subtopic": "discriminant",
+      "difficulty": 2,
+      "code": "EX2-Q03",
+      "source": "S5 Term 1 Exam Practice 2 · Discriminant",
+      "stem": {
+        "text": "If the quadratic equation $x^2-4kx+4k+3=0$ has equal roots, find the value(s) of $k$.",
+        "en": "If the quadratic equation $x^2-4kx+4k+3=0$ has equal roots, find the value(s) of $k$.",
+        "zh": "若二次方程 $x^2-4kx+4k+3=0$ 有重根，求 $k$ 的值。"
+      },
+      "options": {
+        "A": "$-\\frac{1}{2}$ or $\\frac{3}{2}$",
+        "B": "$\\frac{1}{2}$ or $-\\frac{3}{2}$",
+        "C": "$\\frac{3}{2}$",
+        "D": "$-1$ or $3$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m04",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 10,
+      "subtopic": "straight-lines",
+      "difficulty": 2,
+      "code": "EX2-Q04",
+      "source": "S5 Term 1 Exam Practice 2 · Straight Lines",
+      "stem": {
+        "text": "If the two straight lines $L_1: mx+4y=0$ and $L_2: mx-16y=0$ are perpendicular to each other, find the value(s) of $m$.",
+        "en": "If the two straight lines $L_1: mx+4y=0$ and $L_2: mx-16y=0$ are perpendicular to each other, find the value(s) of $m$.",
+        "zh": "若兩條直線 $L_1: mx+4y=0$ 及 $L_2: mx-16y=0$ 互相垂直，求 $m$ 的值。"
+      },
+      "options": {
+        "A": "$0$",
+        "B": "$8$",
+        "C": "$-8$ or $8$",
+        "D": "$-4$ or $4$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m05",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 10,
+      "subtopic": "straight-lines",
+      "difficulty": 3,
+      "code": "EX2-Q05",
+      "source": "S5 Term 1 Exam Practice 2 · Straight Lines",
+      "stem": {
+        "text": "In the figure, the equations of the straight lines $L_1$ and $L_2$ are $ax+y=b$ and $cx+y=d$ respectively. Which of the following are true?\nI. $a > 0$\nII. $c > a$\nIII. $b < d$\nIV. $bd > 0$",
+        "en": "In the figure, the equations of the straight lines $L_1$ and $L_2$ are $ax+y=b$ and $cx+y=d$ respectively. Which of the following are true?\nI. $a > 0$\nII. $c > a$\nIII. $b < d$\nIV. $bd > 0$",
+        "zh": "圖中直線 $L_1$ 和 $L_2$ 的方程分別為 $ax+y=b$ 和 $cx+y=d$。下列哪些正確？\nI. $a > 0$\nII. $c > a$\nIII. $b < d$\nIV. $bd > 0$"
+      },
+      "options": {
+        "A": "I, II and III only",
+        "B": "I, II and IV only",
+        "C": "I, III and IV only",
+        "D": "II, III and IV only"
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex2-m06",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 6,
+      "subtopic": "factor-remainder-theorem",
+      "difficulty": 2,
+      "code": "EX2-Q06",
+      "source": "S5 Term 1 Exam Practice 2 · Polynomials",
+      "stem": {
+        "text": "Let $P(x)=2x^3+ax^2-5x+6$, where $a$ is a constant. If $P(x)$ is divisible by $x-2$, find the remainder when $P(x)$ is divided by $x+1$.",
+        "en": "Let $P(x)=2x^3+ax^2-5x+6$, where $a$ is a constant. If $P(x)$ is divisible by $x-2$, find the remainder when $P(x)$ is divided by $x+1$.",
+        "zh": "設 $P(x)=2x^3+ax^2-5x+6$，其中 $a$ 為常數。若 $P(x)$ 可被 $x-2$ 整除，求當 $P(x)$ 除以 $x+1$ 時的餘數。"
+      },
+      "options": {
+        "A": "$-6$",
+        "B": "$6$",
+        "C": "$12$",
+        "D": "$0$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m07",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 11,
+      "subtopic": "compound-inequalities",
+      "difficulty": 2,
+      "code": "EX2-Q07",
+      "source": "S5 Term 1 Exam Practice 2 · Inequalities",
+      "stem": {
+        "text": "The solution of $\\frac{2x+3}{3} \\le 3x+8$ or $7-3x < 16$ is",
+        "en": "The solution of $\\frac{2x+3}{3} \\le 3x+8$ or $7-3x < 16$ is",
+        "zh": "$\\frac{2x+3}{3} \\le 3x+8$ 或 $7-3x < 16$ 的解為"
+      },
+      "options": {
+        "A": "$x > -3$.",
+        "B": "$x < -3$.",
+        "C": "$x \\ne -3$.",
+        "D": "$x \\ge -3$."
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m08",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 5,
+      "subtopic": "quadratic-inequalities",
+      "difficulty": 2,
+      "code": "EX2-Q08",
+      "source": "S5 Term 1 Exam Practice 2 · Quadratic Inequalities",
+      "stem": {
+        "text": "Refer to the graph of $y=ax^2+bx+c$, which touches the $x$-axis at $x=2$. The solutions of $ax^2+bx+c < 0$ are",
+        "en": "Refer to the graph of $y=ax^2+bx+c$, which touches the $x$-axis at $x=2$. The solutions of $ax^2+bx+c < 0$ are",
+        "zh": "參考拋物線 $y=ax^2+bx+c$ 的圖像（與 $x$ 軸相切於 $x=2$）。不等式 $ax^2+bx+c < 0$ 的解為"
+      },
+      "options": {
+        "A": "no solutions.",
+        "B": "all real values of $x$.",
+        "C": "all real values of $x$ except $x=2$.",
+        "D": "$x=2$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex2-m09",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 11,
+      "subtopic": "compound-inequalities",
+      "difficulty": 2,
+      "code": "EX2-Q09",
+      "source": "S5 Term 1 Exam Practice 2 · Inequalities",
+      "stem": {
+        "text": "How many integers satisfy the compound inequality '$3(x+1) > 2x-1$ and $5x-7 \\le 3x+1$'?",
+        "en": "How many integers satisfy the compound inequality '$3(x+1) > 2x-1$ and $5x-7 \\le 3x+1$'?",
+        "zh": "有多少個整數滿足複合不等式「$3(x+1) > 2x-1$ 及 $5x-7 \\le 3x+1$」？"
+      },
+      "options": {
+        "A": "$8$",
+        "B": "$7$",
+        "C": "$9$",
+        "D": "$4$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m10",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 15,
+      "subtopic": "variations",
+      "difficulty": 2,
+      "code": "EX2-Q10",
+      "source": "S5 Term 1 Exam Practice 2 · Variations",
+      "stem": {
+        "text": "$y$ is partly constant and partly varies directly as $x^2$. When $x=2$, $y=13$; when $x=3$, $y=23$. Find $y$ when $x=4$.",
+        "en": "$y$ is partly constant and partly varies directly as $x^2$. When $x=2$, $y=13$; when $x=3$, $y=23$. Find $y$ when $x=4$.",
+        "zh": "$y$ 的一部分為常數，另一部分隨 $x^2$ 正變。當 $x=2$ 時，$y=13$；當 $x=3$ 時，$y=23$。求當 $x=4$ 時 $y$ 的值。"
+      },
+      "options": {
+        "A": "$33$",
+        "B": "$37$",
+        "C": "$41$",
+        "D": "$52$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m11",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 15,
+      "subtopic": "variations",
+      "difficulty": 3,
+      "code": "EX2-Q11",
+      "source": "S5 Term 1 Exam Practice 2 · Variations",
+      "stem": {
+        "text": "It is given that $y$ varies directly as $x$ and inversely as $z^2$. If $x$ is increased by $20\\%$ and $z$ is decreased by $20\\%$, find the percentage change in $y$.",
+        "en": "It is given that $y$ varies directly as $x$ and inversely as $z^2$. If $x$ is increased by $20\\%$ and $z$ is decreased by $20\\%$, find the percentage change in $y$.",
+        "zh": "已知 $y$ 隨 $x$ 正變且隨 $z^2$ 反變。若 $x$ 增加 $20\\%$ 而 $z$ 減少 $20\\%$，求 $y$ 的百分變化。"
+      },
+      "options": {
+        "A": "$+40\\%$",
+        "B": "$+50\\%$",
+        "C": "$+87.5\\%$",
+        "D": "$-23.2\\%$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m12",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 14,
+      "subtopic": "circle-properties",
+      "difficulty": 2,
+      "code": "EX2-Q12",
+      "source": "S5 Term 1 Exam Practice 2 · Basic Properties of Circles",
+      "stem": {
+        "text": "In the figure, $O$ is the centre of the circle $ABCD$. If $\\angle BCD = 84^\\circ$ and $\\angle OAB = 52^\\circ$, then $\\angle AOD =$",
+        "en": "In the figure, $O$ is the centre of the circle $ABCD$. If $\\angle BCD = 84^\\circ$ and $\\angle OAB = 52^\\circ$, then $\\angle AOD =$",
+        "zh": "圖中 $O$ 為圓 $ABCD$ 的圓心。若 $\\angle BCD = 84^\\circ$ 及 $\\angle OAB = 52^\\circ$，則 $\\angle AOD =$"
+      },
+      "options": {
+        "A": "$84^\\circ$.",
+        "B": "$88^\\circ$.",
+        "C": "$104^\\circ$.",
+        "D": "$92^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex2-m13",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 14,
+      "subtopic": "circle-properties",
+      "difficulty": 3,
+      "code": "EX2-Q13",
+      "source": "S5 Term 1 Exam Practice 2 · Basic Properties of Circles",
+      "stem": {
+        "text": "In the figure, $PQRS$ is a rhombus. $R$ is the centre of the circle $QST$ and $PST$ is a straight line. $QT$ and $RS$ intersect at $U$. If $\\angle PSR = 114^\\circ$, then $\\angle SUT =$",
+        "en": "In the figure, $PQRS$ is a rhombus. $R$ is the centre of the circle $QST$ and $PST$ is a straight line. $QT$ and $RS$ intersect at $U$. If $\\angle PSR = 114^\\circ$, then $\\angle SUT =$",
+        "zh": "圖中 $PQRS$ 為一菱形。$R$ 為圓 $QST$ 的圓心，且 $PST$ 為一直線。$QT$ 與 $RS$ 相交於 $U$。若 $\\angle PSR = 114^\\circ$，則 $\\angle SUT =$"
+      },
+      "options": {
+        "A": "$57^\\circ$.",
+        "B": "$66^\\circ$.",
+        "C": "$81^\\circ$.",
+        "D": "$99^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex2-m14",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 14,
+      "subtopic": "circle-properties",
+      "difficulty": 2,
+      "code": "EX2-Q14",
+      "source": "S5 Term 1 Exam Practice 2 · Basic Properties of Circles",
+      "stem": {
+        "text": "In the figure, $O$ is the centre of the circle and $OM \\perp PQ$. If $PQ = 16\\text{ cm}$ and $OM = 6\\text{ cm}$, find the diameter of the circle.",
+        "en": "In the figure, $O$ is the centre of the circle and $OM \\perp PQ$. If $PQ = 16\\text{ cm}$ and $OM = 6\\text{ cm}$, find the diameter of the circle.",
+        "zh": "圖中 $O$ 為圓心，且 $OM \\perp PQ$。若 $PQ = 16\\text{ cm}$ 及 $OM = 6\\text{ cm}$，求該圓的直徑。"
+      },
+      "options": {
+        "A": "$20\\text{ cm}$",
+        "B": "$10\\text{ cm}$",
+        "C": "$12\\text{ cm}$",
+        "D": "$32\\text{ cm}$"
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex2-m15",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 14,
+      "subtopic": "circle-properties",
+      "difficulty": 3,
+      "code": "EX2-Q15",
+      "source": "S5 Term 1 Exam Practice 2 · Basic Properties of Circles",
+      "stem": {
+        "text": "In the figure, $ABCDE$ is a circle. It is given that $AB // ED$. $AD$ and $BE$ intersect at the point $F$. If $\\angle BCD = 138^\\circ$, then $\\angle DFE =$",
+        "en": "In the figure, $ABCDE$ is a circle. It is given that $AB // ED$. $AD$ and $BE$ intersect at the point $F$. If $\\angle BCD = 138^\\circ$, then $\\angle DFE =$",
+        "zh": "圖中 $ABCDE$ 為一圓。已知 $AB // ED$。$AD$ 與 $BE$ 相交於點 $F$。若 $\\angle BCD = 138^\\circ$，則 $\\angle DFE =$"
+      },
+      "options": {
+        "A": "$84^\\circ$.",
+        "B": "$96^\\circ$.",
+        "C": "$102^\\circ$.",
+        "D": "$108^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex2-m16",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 14,
+      "subtopic": "circle-properties",
+      "difficulty": 3,
+      "code": "EX2-Q16",
+      "source": "S5 Term 1 Exam Practice 2 · Basic Properties of Circles",
+      "stem": {
+        "text": "In the figure, $O$ is the centre of the circle $ABCDEF$. $\\triangle PQR$ intersects the circle at $A, B, C, D, E$ and $F$. If $\\angle QPR = 42^\\circ$ and $AB = CD = EF$, then $\\angle QOR =$",
+        "en": "In the figure, $O$ is the centre of the circle $ABCDEF$. $\\triangle PQR$ intersects the circle at $A, B, C, D, E$ and $F$. If $\\angle QPR = 42^\\circ$ and $AB = CD = EF$, then $\\angle QOR =$",
+        "zh": "圖中 $O$ 為圓 $ABCDEF$ 的圓心。$\\triangle PQR$ 與該圓相交於 $A, B, C, D, E$ 及 $F$。若 $\\angle QPR = 42^\\circ$ 及 $AB = CD = EF$，則 $\\angle QOR =$"
+      },
+      "options": {
+        "A": "$42^\\circ$.",
+        "B": "$84^\\circ$.",
+        "C": "$138^\\circ$.",
+        "D": "$111^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex2-m17",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 14,
+      "subtopic": "circle-properties",
+      "difficulty": 3,
+      "code": "EX2-Q17",
+      "source": "S5 Term 1 Exam Practice 2 · Basic Properties of Circles",
+      "stem": {
+        "text": "In the figure, $PQR$ is a right-angled triangle with $\\angle PQR = 90^\\circ$. Let $A$ and $B$ be points lying on $PR$ and $QR$ respectively such that $PQBA$ is a cyclic quadrilateral. If $PQ = 15\\text{ cm}$, $PA = 13\\text{ cm}$ and $QB = 5\\text{ cm}$, then $AR =$",
+        "en": "In the figure, $PQR$ is a right-angled triangle with $\\angle PQR = 90^\\circ$. Let $A$ and $B$ be points lying on $PR$ and $QR$ respectively such that $PQBA$ is a cyclic quadrilateral. If $PQ = 15\\text{ cm}$, $PA = 13\\text{ cm}$ and $QB = 5\\text{ cm}$, then $AR =$",
+        "zh": "圖中 $PQR$ 為一直角三角形且 $\\angle PQR = 90^\\circ$。設 $A$ 及 $B$ 分別為 $PR$ 及 $QR$ 上的點，使得 $PQBA$ 為圓內接四邊形。若 $PQ = 15\\text{ cm}$、$PA = 13\\text{ cm}$ 及 $QB = 5\\text{ cm}$，則 $AR =$"
+      },
+      "options": {
+        "A": "$12\\text{ cm}$.",
+        "B": "$10\\text{ cm}$.",
+        "C": "$15\\text{ cm}$.",
+        "D": "$16\\text{ cm}$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex2-m18",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 11,
+      "subtopic": "quadratic-inequalities",
+      "difficulty": 2,
+      "code": "EX2-Q18",
+      "source": "S5 Term 1 Exam Practice 2 · Quadratic Inequalities",
+      "stem": {
+        "text": "Which of the following inequalities has its solutions represented by the number line shown?",
+        "en": "Which of the following inequalities has its solutions represented by the number line shown?",
+        "zh": "下列哪一個不等式的解由圖中的數線表示？"
+      },
+      "options": {
+        "A": "$x^2-3x-10 \\le 0$",
+        "B": "$x^2-3x-10 < 0$",
+        "C": "$x^2+3x-10 < 0$",
+        "D": "$x^2-3x-10 > 0$"
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex2-m19",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 2,
+      "code": "EX2-Q19",
+      "source": "S5 Term 1 Exam Practice 2 · Probability",
+      "stem": {
+        "text": "Two numbers are randomly drawn at the same time from five balls numbered $2, 4, 6, 8$ and $10$ respectively. Find the probability that the sum of the numbers drawn is a multiple of $4$.",
+        "en": "Two numbers are randomly drawn at the same time from five balls numbered $2, 4, 6, 8$ and $10$ respectively. Find the probability that the sum of the numbers drawn is a multiple of $4$.",
+        "zh": "同時從分別寫有 $2, 4, 6, 8$ 及 $10$ 的五個球中隨機抽出兩個數字。求所抽出兩個數字之和為 $4$ 的倍數之概率。"
+      },
+      "options": {
+        "A": "$\\frac{3}{10}$",
+        "B": "$\\frac{1}{2}$",
+        "C": "$\\frac{2}{5}$",
+        "D": "$\\frac{3}{5}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m20",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 16,
+      "subtopic": "counting",
+      "difficulty": 1,
+      "code": "EX2-Q20",
+      "source": "S5 Term 1 Exam Practice 2 · Counting",
+      "stem": {
+        "text": "A passcode consists of $2$ English uppercase letters (from A to Z) followed by $4$ digits (from $0$ to $9$). If repetition of letters and digits is allowed, how many different passcodes can be formed?",
+        "en": "A passcode consists of $2$ English uppercase letters (from A to Z) followed by $4$ digits (from $0$ to $9$). If repetition of letters and digits is allowed, how many different passcodes can be formed?",
+        "zh": "一個密碼由 $2$ 個英文字母（A 至 Z）及隨後的 $4$ 個數字（$0$ 至 $9$）組成。若字母和數字均允許重複，問可組成多少個不同的密碼？"
+      },
+      "options": {
+        "A": "$26 \\times 2 + 10 \\times 4$",
+        "B": "$2^{26} \\times 4^{10}$",
+        "C": "$P^{26}_2 \\times P^{10}_4$",
+        "D": "$26^2 \\times 10^4$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m21",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 16,
+      "subtopic": "permutation",
+      "difficulty": 2,
+      "code": "EX2-Q21",
+      "source": "S5 Term 1 Exam Practice 2 · Permutation",
+      "stem": {
+        "text": "How many $4$-digit numbers greater than $5000$ can be formed by choosing '$2$', '$3$', '$5$', '$6$' and '$8$' as the digits without repetition?",
+        "en": "How many $4$-digit numbers greater than $5000$ can be formed by choosing '$2$', '$3$', '$5$', '$6$' and '$8$' as the digits without repetition?",
+        "zh": "從「$2$」、「$3$」、「$5$」、「$6$」及「$8$」中選取數字（不可重複），可組成多少個大於 $5000$ 的 $4$ 位數？"
+      },
+      "options": {
+        "A": "$72$",
+        "B": "$48$",
+        "C": "$120$",
+        "D": "$375$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m22",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 3,
+      "code": "EX2-Q22",
+      "source": "S5 Term 1 Exam Practice 2 · Probability",
+      "stem": {
+        "text": "Box $A$ contains five cards numbered $1, 2, 3, 4$ and $5$ respectively while box $B$ contains four cards numbered $4, 5, 6$ and $7$ respectively. If a card is randomly drawn from each box, find the probability that the product of the two numbers drawn is divisible by $4$.",
+        "en": "Box $A$ contains five cards numbered $1, 2, 3, 4$ and $5$ respectively while box $B$ contains four cards numbered $4, 5, 6$ and $7$ respectively. If a card is randomly drawn from each box, find the probability that the product of the two numbers drawn is divisible by $4$.",
+        "zh": "盒 $A$ 載有分別寫有 $1, 2, 3, 4$ 及 $5$ 的五張卡，而盒 $B$ 載有分別寫有 $4, 5, 6$ 及 $7$ 的四張卡。若從每個盒各自隨機抽出一張卡，求抽出兩數之積可被 $4$ 整除的概率。"
+      },
+      "options": {
+        "A": "$\\frac{7}{20}$",
+        "B": "$\\frac{2}{5}$",
+        "C": "$\\frac{1}{2}$",
+        "D": "$\\frac{9}{20}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m23",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 5,
+      "subtopic": "quadratic-equations",
+      "difficulty": 3,
+      "code": "EX2-Q23",
+      "source": "S5 Term 1 Exam Practice 2 · Quadratic Equations",
+      "stem": {
+        "text": "If $\\alpha$ is a root of the quadratic equation $3x^2-6x+2=0$, then $6\\alpha^2-12\\alpha+7=$",
+        "en": "If $\\alpha$ is a root of the quadratic equation $3x^2-6x+2=0$, then $6\\alpha^2-12\\alpha+7=$",
+        "zh": "若 $\\alpha$ 為二次方程 $3x^2-6x+2=0$ 的根，則 $6\\alpha^2-12\\alpha+7=$"
+      },
+      "options": {
+        "A": "$1$.",
+        "B": "$3$.",
+        "C": "$5$.",
+        "D": "$11$."
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m24",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 5,
+      "subtopic": "complex-numbers",
+      "difficulty": 2,
+      "code": "EX2-Q24",
+      "source": "S5 Term 1 Exam Practice 2 · Complex Numbers",
+      "stem": {
+        "text": "Let $k$ be a real number. If $(3+i)(k-2i)$ is a real number, then $k=$",
+        "en": "Let $k$ be a real number. If $(3+i)(k-2i)$ is a real number, then $k=$",
+        "zh": "設 $k$ 為實數。若 $(3+i)(k-2i)$ 為實數，則 $k=$"
+      },
+      "options": {
+        "A": "$-\\frac{2}{3}$.",
+        "B": "$2$.",
+        "C": "$6$.",
+        "D": "$-6$."
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m25",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 3,
+      "code": "EX2-Q25",
+      "source": "S5 Term 1 Exam Practice 2 · Probability",
+      "stem": {
+        "text": "There are three questions in a mathematics quiz. The probabilities that Amy answers the first, second and third questions correctly are $\\frac{1}{3}$, $\\frac{1}{4}$ and $\\frac{1}{6}$ respectively, and the events are independent. Find the probability that Amy answers at most $2$ questions correctly.",
+        "en": "There are three questions in a mathematics quiz. The probabilities that Amy answers the first, second and third questions correctly are $\\frac{1}{3}$, $\\frac{1}{4}$ and $\\frac{1}{6}$ respectively, and the events are independent. Find the probability that Amy answers at most $2$ questions correctly.",
+        "zh": "一個數學測驗共有三題。美美獨立答對第一、第二及第三題的概率分別為 $\\frac{1}{3}$、$\\frac{1}{4}$ 及 $\\frac{1}{6}$。求美美至多答對 $2$ 題的概率。"
+      },
+      "options": {
+        "A": "$\\frac{1}{72}$",
+        "B": "$\\frac{71}{72}$",
+        "C": "$\\frac{5}{12}$",
+        "D": "$\\frac{7}{12}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m26",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 3,
+      "code": "EX2-Q26",
+      "source": "S5 Term 1 Exam Practice 2 · Probability",
+      "stem": {
+        "text": "A box contains $4$ blue cards and $2$ yellow cards. If cards are drawn one by one without replacement, find the probability that the first blue card is drawn in at most $2$ trials.",
+        "en": "A box contains $4$ blue cards and $2$ yellow cards. If cards are drawn one by one without replacement, find the probability that the first blue card is drawn in at most $2$ trials.",
+        "zh": "盒內有 $4$ 張藍卡及 $2$ 張黃卡。若不放回地逐一抽卡，求在至多 $2$ 次抽卡內抽出第一張藍卡的概率。"
+      },
+      "options": {
+        "A": "$\\frac{14}{15}$",
+        "B": "$\\frac{1}{15}$",
+        "C": "$\\frac{4}{5}$",
+        "D": "$\\frac{13}{15}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m27",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 14,
+      "subtopic": "tangents",
+      "difficulty": 3,
+      "code": "EX2-Q27",
+      "source": "S5 Term 1 Exam Practice 2 · Tangents to Circles",
+      "stem": {
+        "text": "In the figure, $AC$ is a diameter of the circle $ABCD$. Denote the point of intersection of $AC$ and $BD$ by $E$. It is given that $TD$ is the tangent to the circle at $D$. If $\\angle BEC = 102^\\circ$ and $\\angle CDT = 37^\\circ$, then $\\angle CDE =$",
+        "en": "In the figure, $AC$ is a diameter of the circle $ABCD$. Denote the point of intersection of $AC$ and $BD$ by $E$. It is given that $TD$ is the tangent to the circle at $D$. If $\\angle BEC = 102^\\circ$ and $\\angle CDT = 37^\\circ$, then $\\angle CDE =$",
+        "zh": "圖中 $AC$ 為圓 $ABCD$ 的直徑。將 $AC$ 與 $BD$ 的交點記為 $E$。已知 $TD$ 為圓於 $D$ 的切線。若 $\\angle BEC = 102^\\circ$ 及 $\\angle CDT = 37^\\circ$，則 $\\angle CDE =$"
+      },
+      "options": {
+        "A": "$37^\\circ$.",
+        "B": "$41^\\circ$.",
+        "C": "$53^\\circ$.",
+        "D": "$49^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex2-m28",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 14,
+      "subtopic": "tangents",
+      "difficulty": 3,
+      "code": "EX2-Q28",
+      "source": "S5 Term 1 Exam Practice 2 · Tangents to Circles",
+      "stem": {
+        "text": "In the figure, $ABCD$ is a circle. $AC$ and $BD$ intersect at the point $E$. $BD$ is produced to the point $T$ such that $TC$ is tangent to the circle. It is given that $AB // TC$. If $\\angle AED = 82^\\circ$ and $\\angle CTE = 24^\\circ$, then $\\angle ADE =$",
+        "en": "In the figure, $ABCD$ is a circle. $AC$ and $BD$ intersect at the point $E$. $BD$ is produced to the point $T$ such that $TC$ is tangent to the circle. It is given that $AB // TC$. If $\\angle AED = 82^\\circ$ and $\\angle CTE = 24^\\circ$, then $\\angle ADE =$",
+        "zh": "圖中 $ABCD$ 為一圓。$AC$ 與 $BD$ 相交於點 $E$。延長 $BD$ 至點 $T$ 使 $TC$ 為圓的切線。已知 $AB // TC$。若 $\\angle AED = 82^\\circ$ 及 $\\angle CTE = 24^\\circ$，則 $\\angle ADE =$"
+      },
+      "options": {
+        "A": "$34^\\circ$.",
+        "B": "$58^\\circ$.",
+        "C": "$64^\\circ$.",
+        "D": "$68^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex2-m29",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 14,
+      "subtopic": "tangents",
+      "difficulty": 3,
+      "code": "EX2-Q29",
+      "source": "S5 Term 1 Exam Practice 2 · Tangents to Circles",
+      "stem": {
+        "text": "In the figure, $ABCD$ is a circle. $PA$ and $QB$ are the tangents to the circle at $A$ and $B$ respectively. If $\\angle ADC = 76^\\circ$, $\\angle CBQ = 41^\\circ$ and $\\angle DAP = 44^\\circ$, then $\\angle BCD =$",
+        "en": "In the figure, $ABCD$ is a circle. $PA$ and $QB$ are the tangents to the circle at $A$ and $B$ respectively. If $\\angle ADC = 76^\\circ$, $\\angle CBQ = 41^\\circ$ and $\\angle DAP = 44^\\circ$, then $\\angle BCD =$",
+        "zh": "圖中 $ABCD$ 為一圓。$PA$ 及 $QB$ 分別為圓於 $A$ 及 $B$ 的切線。若 $\\angle ADC = 76^\\circ$、$\\angle CBQ = 41^\\circ$ 及 $\\angle DAP = 44^\\circ$，則 $\\angle BCD =$"
+      },
+      "options": {
+        "A": "$79^\\circ$.",
+        "B": "$76^\\circ$.",
+        "C": "$82^\\circ$.",
+        "D": "$101^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex2-m30",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 14,
+      "subtopic": "tangents",
+      "difficulty": 3,
+      "code": "EX2-Q30",
+      "source": "S5 Term 1 Exam Practice 2 · Tangents to Circles",
+      "stem": {
+        "text": "In the figure, $O$ is the centre of the circle $ABC$. $DE$ is the tangent to the circle at $A$. If $AB$ is the angle bisector of $\\angle CAE$ and $\\angle BOC = 116^\\circ$, then $\\angle ACO =$",
+        "en": "In the figure, $O$ is the centre of the circle $ABC$. $DE$ is the tangent to the circle at $A$. If $AB$ is the angle bisector of $\\angle CAE$ and $\\angle BOC = 116^\\circ$, then $\\angle ACO =$",
+        "zh": "圖中 $O$ 為圓 $ABC$ 的圓心。$DE$ 為圓於 $A$ 的切線。若 $AB$ 是 $\\angle CAE$ 的角平分線且 $\\angle BOC = 116^\\circ$，則 $\\angle ACO =$"
+      },
+      "options": {
+        "A": "$24^\\circ$.",
+        "B": "$26^\\circ$.",
+        "C": "$29^\\circ$.",
+        "D": "$32^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex2-m31",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 11,
+      "subtopic": "quadratic-inequalities",
+      "difficulty": 3,
+      "code": "EX2-Q31",
+      "source": "S5 Term 1 Exam Practice 2 · Quadratic Inequalities",
+      "stem": {
+        "text": "Let $k$ be a non-zero constant. Find the range of values of $k$ such that $kx^2+6x+k < 0$ for any real number $x$.",
+        "en": "Let $k$ be a non-zero constant. Find the range of values of $k$ such that $kx^2+6x+k < 0$ for any real number $x$.",
+        "zh": "設 $k$ 為非零常數。求 $k$ 值的範圍，使得對任意實數 $x$，均有 $kx^2+6x+k < 0$。"
+      },
+      "options": {
+        "A": "$k < -3$ or $k > 3$",
+        "B": "$-3 < k < 3$",
+        "C": "$k > 3$",
+        "D": "$k < -3$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m32",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 3,
+      "code": "EX2-Q32",
+      "source": "S5 Term 1 Exam Practice 2 · Probability",
+      "stem": {
+        "text": "There are $2$ green cups, $6$ blue cups and $7$ red cups in a box. If $4$ cups are randomly drawn from the box at the same time, find the probability that at least $1$ blue cup is drawn.",
+        "en": "There are $2$ green cups, $6$ blue cups and $7$ red cups in a box. If $4$ cups are randomly drawn from the box at the same time, find the probability that at least $1$ blue cup is drawn.",
+        "zh": "盒內有 $2$ 隻綠杯、$6$ 隻藍杯及 $7$ 隻紅杯。若同時從盒中隨機抽出 $4$ 隻杯，求抽出至少 $1$ 隻藍杯的概率。"
+      },
+      "options": {
+        "A": "$\\frac{6}{65}$",
+        "B": "$\\frac{1}{91}$",
+        "C": "$\\frac{59}{65}$",
+        "D": "$\\frac{90}{91}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m33",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 16,
+      "subtopic": "combination",
+      "difficulty": 3,
+      "code": "EX2-Q33",
+      "source": "S5 Term 1 Exam Practice 2 · Combination",
+      "stem": {
+        "text": "A committee of $5$ members is formed from $6$ boys and $8$ girls. If the committee must consist of at least $2$ boys and at least $2$ girls, how many different committees can be formed?",
+        "en": "A committee of $5$ members is formed from $6$ boys and $8$ girls. If the committee must consist of at least $2$ boys and at least $2$ girls, how many different committees can be formed?",
+        "zh": "從 $6$ 名男生及 $8$ 名女生中選出 $5$ 人組成一個委員會。若委員會須包含至少 $2$ 名男生及至少 $2$ 名女生，問可組成多少個不同的委員會？"
+      },
+      "options": {
+        "A": "$1400$",
+        "B": "$2002$",
+        "C": "$560$",
+        "D": "$840$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m34",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 16,
+      "subtopic": "permutation",
+      "difficulty": 3,
+      "code": "EX2-Q34",
+      "source": "S5 Term 1 Exam Practice 2 · Permutation",
+      "stem": {
+        "text": "$5$ adults and $3$ children stand in a row for a photograph. If all $3$ children must stand next to each other, how many different arrangements can be formed?",
+        "en": "$5$ adults and $3$ children stand in a row for a photograph. If all $3$ children must stand next to each other, how many different arrangements can be formed?",
+        "zh": "$5$ 名成人及 $3$ 名小童排成一橫行拍照。若該 $3$ 名小童必須全部相鄰而立，問可排出多少種不同的排列方式？"
+      },
+      "options": {
+        "A": "$720$",
+        "B": "$4320$",
+        "C": "$1440$",
+        "D": "$40\\,320$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m35",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 3,
+      "code": "EX2-Q35",
+      "source": "S5 Term 1 Exam Practice 2 · Probability",
+      "stem": {
+        "text": "Alex, Ben and $5$ other students queue in a straight line randomly. Find the probability that Alex and Ben stand next to each other.",
+        "en": "Alex, Ben and $5$ other students queue in a straight line randomly. Find the probability that Alex and Ben stand next to each other.",
+        "zh": "亞歷、阿斌及另外 $5$ 名學生隨機排成一直線。求亞歷與阿斌相鄰而立的概率。"
+      },
+      "options": {
+        "A": "$\\frac{1}{7}$",
+        "B": "$\\frac{1}{6}$",
+        "C": "$\\frac{2}{7}$",
+        "D": "$\\frac{5}{7}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex2-m36",
+      "type": "mc",
+      "topic": "ex02",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 3,
+      "code": "EX2-Q36",
+      "source": "S5 Term 1 Exam Practice 2 · Probability",
+      "stem": {
+        "text": "A box contains $4$ white balls, $3$ black balls and $5$ orange balls. If two balls are drawn randomly from the box one by one without replacement, find the probability that the two balls are of different colours.",
+        "en": "A box contains $4$ white balls, $3$ black balls and $5$ orange balls. If two balls are drawn randomly from the box one by one without replacement, find the probability that the two balls are of different colours.",
+        "zh": "盒內有 $4$ 個白球、$3$ 個黑球及 $5$ 個橙球。若不放回地從盒中逐一隨機抽出兩個球，求兩個球顏色不同的概率。"
+      },
+      "options": {
+        "A": "$\\frac{19}{66}$",
+        "B": "$\\frac{47}{72}$",
+        "C": "$\\frac{25}{72}$",
+        "D": "$\\frac{47}{66}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m01",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 5,
+      "subtopic": "quadratic-equations",
+      "difficulty": 2,
+      "code": "EX3-Q01",
+      "source": "S5 Term 1 Exam Practice 3 · Quadratic Equations",
+      "stem": {
+        "text": "Let $m$ be a constant. Solve $(x-2m)(x+m)=2(x-2m)$.",
+        "en": "Let $m$ be a constant. Solve $(x-2m)(x+m)=2(x-2m)$.",
+        "zh": "設 $m$ 為常數。解 $(x-2m)(x+m)=2(x-2m)$。"
+      },
+      "options": {
+        "A": "$x=2-m$",
+        "B": "$x=2m$ or $x=2-m$",
+        "C": "$x=2m$ or $x=-m-2$",
+        "D": "$x=-2m$ or $x=2-m$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m02",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 5,
+      "subtopic": "quadratic-graphs",
+      "difficulty": 1,
+      "code": "EX3-Q02",
+      "source": "S5 Term 1 Exam Practice 3 · Quadratic Graphs",
+      "stem": {
+        "text": "Which of the following equations may be represented by the graph as shown?",
+        "en": "Which of the following equations may be represented by the graph as shown?",
+        "zh": "下列哪一個方程可由圖中所示的圖像表示？"
+      },
+      "options": {
+        "A": "$y=x^2+6x+5$",
+        "B": "$y=-x^2+6x-5$",
+        "C": "$y=x^2-6x-5$",
+        "D": "$y=x^2-6x+5$"
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex3-m03",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 5,
+      "subtopic": "discriminant",
+      "difficulty": 2,
+      "code": "EX3-Q03",
+      "source": "S5 Term 1 Exam Practice 3 · Discriminant",
+      "stem": {
+        "text": "If the quadratic equation $x^2-4bx+12b=0$ has equal roots, then $b=$",
+        "en": "If the quadratic equation $x^2-4bx+12b=0$ has equal roots, then $b=$",
+        "zh": "若二次方程 $x^2-4bx+12b=0$ 有重根，則 $b=$"
+      },
+      "options": {
+        "A": "$0$ or $3$.",
+        "B": "$3$.",
+        "C": "$0$ or $12$.",
+        "D": "$12$."
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m04",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 10,
+      "subtopic": "straight-lines",
+      "difficulty": 2,
+      "code": "EX3-Q04",
+      "source": "S5 Term 1 Exam Practice 3 · Straight Lines",
+      "stem": {
+        "text": "The straight line $L$ is perpendicular to the straight line $3x+2y-5=0$. If $L$ passes through $(6, -1)$, find the equation of $L$.",
+        "en": "The straight line $L$ is perpendicular to the straight line $3x+2y-5=0$. If $L$ passes through $(6, -1)$, find the equation of $L$.",
+        "zh": "直線 $L$ 垂直於直線 $3x+2y-5=0$。若 $L$ 通過 $(6, -1)$，求 $L$ 的方程。"
+      },
+      "options": {
+        "A": "$2x-3y+15=0$",
+        "B": "$3x+2y-16=0$",
+        "C": "$2x-3y-15=0$",
+        "D": "$2x+3y-9=0$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m05",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 10,
+      "subtopic": "straight-lines",
+      "difficulty": 3,
+      "code": "EX3-Q05",
+      "source": "S5 Term 1 Exam Practice 3 · Straight Lines",
+      "stem": {
+        "text": "In the figure, the equations of the straight lines $L_1$ and $L_2$ are $ax+y=b$ and $cx+y=d$ respectively. Which of the following are true?\nI. $a < 0$\nII. $c > 0$\nIII. $b > d$\nIV. $ac < 0$",
+        "en": "In the figure, the equations of the straight lines $L_1$ and $L_2$ are $ax+y=b$ and $cx+y=d$ respectively. Which of the following are true?\nI. $a < 0$\nII. $c > 0$\nIII. $b > d$\nIV. $ac < 0$",
+        "zh": "圖中直線 $L_1$ 和 $L_2$ 的方程分別為 $ax+y=b$ 和 $cx+y=d$。下列哪些正確？\nI. $a < 0$\nII. $c > 0$\nIII. $b > d$\nIV. $ac < 0$"
+      },
+      "options": {
+        "A": "I, II and III only",
+        "B": "I, II and IV only",
+        "C": "I, III and IV only",
+        "D": "II, III and IV only"
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex3-m06",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 6,
+      "subtopic": "remainder-theorem",
+      "difficulty": 2,
+      "code": "EX3-Q06",
+      "source": "S5 Term 1 Exam Practice 3 · Polynomials",
+      "stem": {
+        "text": "Let $P(x)=x^3+kx^2-7x+4$, where $k$ is a constant. When $P(x)$ is divided by $x-2$, the remainder is $10$. Find the remainder when $P(x)$ is divided by $x+2$.",
+        "en": "Let $P(x)=x^3+kx^2-7x+4$, where $k$ is a constant. When $P(x)$ is divided by $x-2$, the remainder is $10$. Find the remainder when $P(x)$ is divided by $x+2$.",
+        "zh": "設 $P(x)=x^3+kx^2-7x+4$，其中 $k$ 為常數。當 $P(x)$ 除以 $x-2$ 時，餘數為 $10$。求當 $P(x)$ 除以 $x+2$ 時的餘數。"
+      },
+      "options": {
+        "A": "$-2$",
+        "B": "$10$",
+        "C": "$14$",
+        "D": "$22$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m07",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 11,
+      "subtopic": "compound-inequalities",
+      "difficulty": 2,
+      "code": "EX3-Q07",
+      "source": "S5 Term 1 Exam Practice 3 · Inequalities",
+      "stem": {
+        "text": "The solution of $5(x-1) \\le 3x+3$ and $\\frac{x+7}{2} > 1$ is",
+        "en": "The solution of $5(x-1) \\le 3x+3$ and $\\frac{x+7}{2} > 1$ is",
+        "zh": "$5(x-1) \\le 3x+3$ 及 $\\frac{x+7}{2} > 1$ 的解為"
+      },
+      "options": {
+        "A": "$-5 < x \\le 4$.",
+        "B": "$-5 \\le x < 4$.",
+        "C": "$x > -5$.",
+        "D": "$x \\le 4$."
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m08",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 5,
+      "subtopic": "quadratic-inequalities",
+      "difficulty": 2,
+      "code": "EX3-Q08",
+      "source": "S5 Term 1 Exam Practice 3 · Quadratic Inequalities",
+      "stem": {
+        "text": "Refer to the graph of $y=ax^2+bx+c$, which cuts the $x$-axis at $-1$ and $4$. The solutions of $ax^2+bx+c \\le 0$ are",
+        "en": "Refer to the graph of $y=ax^2+bx+c$, which cuts the $x$-axis at $-1$ and $4$. The solutions of $ax^2+bx+c \\le 0$ are",
+        "zh": "參考拋物線 $y=ax^2+bx+c$ 的圖像（與 $x$ 軸交於 $-1$ 及 $4$）。不等式 $ax^2+bx+c \\le 0$ 的解為"
+      },
+      "options": {
+        "A": "$x \\le -1$ or $x \\ge 4$.",
+        "B": "$-1 < x < 4$.",
+        "C": "$-1 \\le x \\le 4$.",
+        "D": "no solutions."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex3-m09",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 11,
+      "subtopic": "compound-inequalities",
+      "difficulty": 2,
+      "code": "EX3-Q09",
+      "source": "S5 Term 1 Exam Practice 3 · Inequalities",
+      "stem": {
+        "text": "How many negative integral solutions does the compound inequality '$3x+14 > 2$ and $2x-5 \\le -3$' have?",
+        "en": "How many negative integral solutions does the compound inequality '$3x+14 > 2$ and $2x-5 \\le -3$' have?",
+        "zh": "複合不等式「$3x+14 > 2$ 及 $2x-5 \\le -3$」有多少個負整數解？"
+      },
+      "options": {
+        "A": "$5$",
+        "B": "$4$",
+        "C": "$2$",
+        "D": "$3$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m10",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 15,
+      "subtopic": "variations",
+      "difficulty": 2,
+      "code": "EX3-Q10",
+      "source": "S5 Term 1 Exam Practice 3 · Variations",
+      "stem": {
+        "text": "It is given that $x$ varies as $y^2$ and $\\sqrt{z}$. When $y=4$ and $z=9$, $x=48$. When $x=36$ and $y=3$, $z=$",
+        "en": "It is given that $x$ varies as $y^2$ and $\\sqrt{z}$. When $y=4$ and $z=9$, $x=48$. When $x=36$ and $y=3$, $z=$",
+        "zh": "已知 $x$ 隨 $y^2$ 及 $\\sqrt{z}$ 聯變。當 $y=4$ 及 $z=9$ 時，$x=48$。當 $x=36$ 及 $y=3$ 時，$z=$"
+      },
+      "options": {
+        "A": "$4$.",
+        "B": "$16$.",
+        "C": "$64$.",
+        "D": "$144$."
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m11",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 15,
+      "subtopic": "variations",
+      "difficulty": 3,
+      "code": "EX3-Q11",
+      "source": "S5 Term 1 Exam Practice 3 · Variations",
+      "stem": {
+        "text": "If $w$ varies directly as the cube of $x$ and inversely as the square of $y$, which of the following must be constant?",
+        "en": "If $w$ varies directly as the cube of $x$ and inversely as the square of $y$, which of the following must be constant?",
+        "zh": "若 $w$ 隨 $x$ 的立方正變且隨 $y$ 的平方反變，則下列何者必為常數？"
+      },
+      "options": {
+        "A": "$\\frac{x^3}{w y^2}$",
+        "B": "$\\frac{w x^3}{y^2}$",
+        "C": "$\\frac{w y}{x^3}$",
+        "D": "$\\frac{w^2 y^2}{x^6}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m12",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 14,
+      "subtopic": "circle-properties",
+      "difficulty": 2,
+      "code": "EX3-Q12",
+      "source": "S5 Term 1 Exam Practice 3 · Basic Properties of Circles",
+      "stem": {
+        "text": "In the figure, $PQ$ is a diameter of the circle $PQRS$. If $QR = RS$ and $\\angle PQS = 32^\\circ$, then $\\angle SQR =$",
+        "en": "In the figure, $PQ$ is a diameter of the circle $PQRS$. If $QR = RS$ and $\\angle PQS = 32^\\circ$, then $\\angle SQR =$",
+        "zh": "圖中 $PQ$ 為圓 $PQRS$ 的直徑。若 $QR = RS$ 及 $\\angle PQS = 32^\\circ$，則 $\\angle SQR =$"
+      },
+      "options": {
+        "A": "$26^\\circ$.",
+        "B": "$32^\\circ$.",
+        "C": "$29^\\circ$.",
+        "D": "$58^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex3-m13",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 14,
+      "subtopic": "circle-properties",
+      "difficulty": 3,
+      "code": "EX3-Q13",
+      "source": "S5 Term 1 Exam Practice 3 · Basic Properties of Circles",
+      "stem": {
+        "text": "In the figure, $AB$ is a diameter of the circle $ABCD$. If $DC // AB$ and $\\angle CAB = 28^\\circ$, then $\\angle CAD =$",
+        "en": "In the figure, $AB$ is a diameter of the circle $ABCD$. If $DC // AB$ and $\\angle CAB = 28^\\circ$, then $\\angle CAD =$",
+        "zh": "圖中 $AB$ 為圓 $ABCD$ 的直徑。若 $DC // AB$ 及 $\\angle CAB = 28^\\circ$，則 $\\angle CAD =$"
+      },
+      "options": {
+        "A": "$28^\\circ$.",
+        "B": "$34^\\circ$.",
+        "C": "$56^\\circ$.",
+        "D": "$62^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex3-m14",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 14,
+      "subtopic": "circle-properties",
+      "difficulty": 2,
+      "code": "EX3-Q14",
+      "source": "S5 Term 1 Exam Practice 3 · Basic Properties of Circles",
+      "stem": {
+        "text": "In the figure, $O$ is the centre of the circle of radius $13\\text{ cm}$. $OMC$ is a straight line perpendicular to the chord $AB$ at $M$. If $AB = 24\\text{ cm}$, find $MC$.",
+        "en": "In the figure, $O$ is the centre of the circle of radius $13\\text{ cm}$. $OMC$ is a straight line perpendicular to the chord $AB$ at $M$. If $AB = 24\\text{ cm}$, find $MC$.",
+        "zh": "圖中 $O$ 為半徑 $13\\text{ cm}$ 的圓心。$OMC$ 為一直線且於 $M$ 垂直於弦 $AB$。若 $AB = 24\\text{ cm}$，求 $MC$。"
+      },
+      "options": {
+        "A": "$5\\text{ cm}$",
+        "B": "$12\\text{ cm}$",
+        "C": "$18\\text{ cm}$",
+        "D": "$8\\text{ cm}$"
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex3-m15",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 14,
+      "subtopic": "circle-properties",
+      "difficulty": 3,
+      "code": "EX3-Q15",
+      "source": "S5 Term 1 Exam Practice 3 · Basic Properties of Circles",
+      "stem": {
+        "text": "In the figure, $PQRS$ is a circle. It is given that $PQ = QR$, $\\angle PQR = 104^\\circ$ and $\\angle QPS = 120^\\circ$. Find $\\angle PRS$.",
+        "en": "In the figure, $PQRS$ is a circle. It is given that $PQ = QR$, $\\angle PQR = 104^\\circ$ and $\\angle QPS = 120^\\circ$. Find $\\angle PRS$.",
+        "zh": "圖中 $PQRS$ 為一圓。已知 $PQ = QR$、$\\angle PQR = 104^\\circ$ 及 $\\angle QPS = 120^\\circ$。求 $\\angle PRS$。"
+      },
+      "options": {
+        "A": "$16^\\circ$",
+        "B": "$38^\\circ$",
+        "C": "$22^\\circ$",
+        "D": "$60^\\circ$"
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex3-m16",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 14,
+      "subtopic": "circle-properties",
+      "difficulty": 2,
+      "code": "EX3-Q16",
+      "source": "S5 Term 1 Exam Practice 3 · Basic Properties of Circles",
+      "stem": {
+        "text": "In the figure, $O$ is the centre of the circle. $AD$ is a diameter of the circle. $ADC$ is a straight line. $DB = DC$ and $\\angle DCB = 28^\\circ$. Find $x$.",
+        "en": "In the figure, $O$ is the centre of the circle. $AD$ is a diameter of the circle. $ADC$ is a straight line. $DB = DC$ and $\\angle DCB = 28^\\circ$. Find $x$.",
+        "zh": "圖中 $O$ 為圓心。$AD$ 為圓的直徑，$ADC$ 為一直線。若 $DB = DC$ 及 $\\angle DCB = 28^\\circ$，求 $x$。"
+      },
+      "options": {
+        "A": "$34^\\circ$",
+        "B": "$28^\\circ$",
+        "C": "$56^\\circ$",
+        "D": "$62^\\circ$"
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex3-m17",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 14,
+      "subtopic": "circle-properties",
+      "difficulty": 2,
+      "code": "EX3-Q17",
+      "source": "S5 Term 1 Exam Practice 3 · Basic Properties of Circles",
+      "stem": {
+        "text": "In the figure, $O$ is the centre of the circle. $\\widehat{AB} : \\widehat{BC} = 3 : 4$ and $2\\widehat{BC} = \\widehat{CA}$. Find $\\angle BOC$.",
+        "en": "In the figure, $O$ is the centre of the circle. $\\widehat{AB} : \\widehat{BC} = 3 : 4$ and $2\\widehat{BC} = \\widehat{CA}$. Find $\\angle BOC$.",
+        "zh": "圖中 $O$ 為圓心。$\\widehat{AB} : \\widehat{BC} = 3 : 4$ 及 $2\\widehat{BC} = \\widehat{CA}$。求 $\\angle BOC$。"
+      },
+      "options": {
+        "A": "$72^\\circ$",
+        "B": "$48^\\circ$",
+        "C": "$80^\\circ$",
+        "D": "$96^\\circ$"
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex3-m18",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 11,
+      "subtopic": "quadratic-inequalities",
+      "difficulty": 2,
+      "code": "EX3-Q18",
+      "source": "S5 Term 1 Exam Practice 3 · Quadratic Inequalities",
+      "stem": {
+        "text": "Which of the following inequalities has its solutions represented by the number line shown?",
+        "en": "Which of the following inequalities has its solutions represented by the number line shown?",
+        "zh": "下列哪一個不等式的解由圖中的數線表示？"
+      },
+      "options": {
+        "A": "$x^2+4x-5 \\ge 0$",
+        "B": "$x^2-4x-5 \\ge 0$",
+        "C": "$x^2+4x-5 \\le 0$",
+        "D": "$x^2+4x-5 > 0$"
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex3-m19",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 2,
+      "code": "EX3-Q19",
+      "source": "S5 Term 1 Exam Practice 3 · Probability",
+      "stem": {
+        "text": "A bag contains five cards numbered $1, 3, 3, 4$ and $6$ respectively. Two cards are randomly drawn from the bag at the same time. Find the probability that the sum of the numbers drawn is greater than $7$.",
+        "en": "A bag contains five cards numbered $1, 3, 3, 4$ and $6$ respectively. Two cards are randomly drawn from the bag at the same time. Find the probability that the sum of the numbers drawn is greater than $7$.",
+        "zh": "袋中有五張分別寫有 $1, 3, 3, 4$ 及 $6$ 的卡。同時從袋中隨機抽出兩張卡。求所抽出兩數之和大於 $7$ 的概率。"
+      },
+      "options": {
+        "A": "$\\frac{1}{5}$",
+        "B": "$\\frac{3}{10}$",
+        "C": "$\\frac{2}{5}$",
+        "D": "$\\frac{1}{2}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m20",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 16,
+      "subtopic": "counting",
+      "difficulty": 1,
+      "code": "EX3-Q20",
+      "source": "S5 Term 1 Exam Practice 3 · Counting",
+      "stem": {
+        "text": "A survey has $8$ yes-no questions and $6$ multiple-choice questions with $3$ options each. If every question must be answered with one choice, in how many ways can the survey be completed?",
+        "en": "A survey has $8$ yes-no questions and $6$ multiple-choice questions with $3$ options each. If every question must be answered with one choice, in how many ways can the survey be completed?",
+        "zh": "一份問卷有 $8$ 道「是／否」問題和 $6$ 道各有 $3$ 個選項的多項選擇題。若每題必須選答一個選項，問共有多少種不同的填寫方式？"
+      },
+      "options": {
+        "A": "$8^2 \\times 6^3$",
+        "B": "$8 \\times 2 + 6 \\times 3$",
+        "C": "$2^8 \\times 3^6$",
+        "D": "$2^6 \\times 3^8$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m21",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 16,
+      "subtopic": "permutation",
+      "difficulty": 3,
+      "code": "EX3-Q21",
+      "source": "S5 Term 1 Exam Practice 3 · Permutation",
+      "stem": {
+        "text": "How many $4$-digit even numbers can be formed by choosing '$0$', '$1$', '$3$', '$4$' and '$7$' as the digits without repetition?",
+        "en": "How many $4$-digit even numbers can be formed by choosing '$0$', '$1$', '$3$', '$4$' and '$7$' as the digits without repetition?",
+        "zh": "從「$0$」、「$1$」、「$3$」、「$4$」及「$7$」中選取數字（不可重複），可組成多少個 $4$ 位偶數？"
+      },
+      "options": {
+        "A": "$42$",
+        "B": "$48$",
+        "C": "$36$",
+        "D": "$24$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m22",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 3,
+      "code": "EX3-Q22",
+      "source": "S5 Term 1 Exam Practice 3 · Probability",
+      "stem": {
+        "text": "A letter is chosen randomly from each of the two words 'SUCCESS' and 'SCHOOL'. Find the probability that the two letters chosen are different.",
+        "en": "A letter is chosen randomly from each of the two words 'SUCCESS' and 'SCHOOL'. Find the probability that the two letters chosen are different.",
+        "zh": "從英文字「SUCCESS」與「SCHOOL」中各自隨機抽出一個字母。求抽出的兩個字母不相同的概率。"
+      },
+      "options": {
+        "A": "$\\frac{5}{42}$",
+        "B": "$\\frac{19}{21}$",
+        "C": "$\\frac{11}{14}$",
+        "D": "$\\frac{37}{42}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m23",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 5,
+      "subtopic": "sum-product-roots",
+      "difficulty": 3,
+      "code": "EX3-Q23",
+      "source": "S5 Term 1 Exam Practice 3 · Quadratic Equations",
+      "stem": {
+        "text": "If $\\alpha$ and $\\beta$ are the roots of the quadratic equation $x^2+6x+q=0$, then $\\alpha^2-6\\beta =$",
+        "en": "If $\\alpha$ and $\\beta$ are the roots of the quadratic equation $x^2+6x+q=0$, then $\\alpha^2-6\\beta =$",
+        "zh": "若 $\\alpha$ 及 $\\beta$ 為二次方程 $x^2+6x+q=0$ 的根，則 $\\alpha^2-6\\beta =$"
+      },
+      "options": {
+        "A": "$-36-q$.",
+        "B": "$36+q$.",
+        "C": "$36-q$.",
+        "D": "$-6-q$."
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m24",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 5,
+      "subtopic": "complex-numbers",
+      "difficulty": 2,
+      "code": "EX3-Q24",
+      "source": "S5 Term 1 Exam Practice 3 · Complex Numbers",
+      "stem": {
+        "text": "Let $k$ be a real number. If $2k + \\frac{25}{4-3i}$ is a purely imaginary number, then $k=$",
+        "en": "Let $k$ be a real number. If $2k + \\frac{25}{4-3i}$ is a purely imaginary number, then $k=$",
+        "zh": "設 $k$ 為實數。若 $2k + \\frac{25}{4-3i}$ 為純虛數，則 $k=$"
+      },
+      "options": {
+        "A": "$-4$.",
+        "B": "$-2$.",
+        "C": "$0$.",
+        "D": "$2$."
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m25",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 3,
+      "code": "EX3-Q25",
+      "source": "S5 Term 1 Exam Practice 3 · Probability",
+      "stem": {
+        "text": "Kelly shoots four free throws in a basketball practice. If the probability of each throw scoring is $\\frac{2}{3}$ independently, find the probability that Kelly misses at least one throw.",
+        "en": "Kelly shoots four free throws in a basketball practice. If the probability of each throw scoring is $\\frac{2}{3}$ independently, find the probability that Kelly misses at least one throw.",
+        "zh": "凱莉在籃球練習中投籃四次。若每次投中籃的概率獨立為 $\\frac{2}{3}$，求凱莉至少投失一球的概率。"
+      },
+      "options": {
+        "A": "$\\frac{16}{81}$",
+        "B": "$\\frac{1}{81}$",
+        "C": "$\\frac{65}{81}$",
+        "D": "$\\frac{80}{81}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m26",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 3,
+      "code": "EX3-Q26",
+      "source": "S5 Term 1 Exam Practice 3 · Probability",
+      "stem": {
+        "text": "David has $7$ keys in which $2$ of them can open a door. If he tries the keys one by one without replacement, find the probability that he can open the door with no more than $2$ trials.",
+        "en": "David has $7$ keys in which $2$ of them can open a door. If he tries the keys one by one without replacement, find the probability that he can open the door with no more than $2$ trials.",
+        "zh": "大衛有 $7$ 把鎖匙，其中 $2$ 把能打開門鎖。若他不放回地逐一嘗試，求他在不超過 $2$ 次試驗內打開門鎖的概率。"
+      },
+      "options": {
+        "A": "$\\frac{10}{21}$",
+        "B": "$\\frac{2}{7}$",
+        "C": "$\\frac{24}{49}$",
+        "D": "$\\frac{11}{21}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m27",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 14,
+      "subtopic": "tangents",
+      "difficulty": 3,
+      "code": "EX3-Q27",
+      "source": "S5 Term 1 Exam Practice 3 · Tangents to Circles",
+      "stem": {
+        "text": "In the figure, $O$ is the centre of the circle $ABC$. $DE$ is the tangent to the circle at $A$. If $\\angle BAD = 70^\\circ$ and $\\angle BCO = 26^\\circ$, then $\\angle ABC =$",
+        "en": "In the figure, $O$ is the centre of the circle $ABC$. $DE$ is the tangent to the circle at $A$. If $\\angle BAD = 70^\\circ$ and $\\angle BCO = 26^\\circ$, then $\\angle ABC =$",
+        "zh": "圖中 $O$ 為圓 $ABC$ 的圓心。$DE$ 為圓於 $A$ 的切線。若 $\\angle BAD = 70^\\circ$ 及 $\\angle BCO = 26^\\circ$，則 $\\angle ABC =$"
+      },
+      "options": {
+        "A": "$44^\\circ$.",
+        "B": "$46^\\circ$.",
+        "C": "$52^\\circ$.",
+        "D": "$64^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex3-m28",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 14,
+      "subtopic": "tangents",
+      "difficulty": 3,
+      "code": "EX3-Q28",
+      "source": "S5 Term 1 Exam Practice 3 · Tangents to Circles",
+      "stem": {
+        "text": "In the figure, $TA$ is the tangent to the circle $ABCDE$ at the point $A$. $BC$ produced and $ED$ produced meet at the point $P$. If $\\angle ACB = 40^\\circ$, $\\angle DAT = 52^\\circ$ and $\\angle CPD = 26^\\circ$, then $\\angle CBE =$",
+        "en": "In the figure, $TA$ is the tangent to the circle $ABCDE$ at the point $A$. $BC$ produced and $ED$ produced meet at the point $P$. If $\\angle ACB = 40^\\circ$, $\\angle DAT = 52^\\circ$ and $\\angle CPD = 26^\\circ$, then $\\angle CBE =$",
+        "zh": "圖中 $TA$ 為圓 $ABCDE$ 於點 $A$ 的切線。$BC$ 的延線與 $ED$ 的延線相交於點 $P$。若 $\\angle ACB = 40^\\circ$、$\\angle DAT = 52^\\circ$ 及 $\\angle CPD = 26^\\circ$，則 $\\angle CBE =$"
+      },
+      "options": {
+        "A": "$66^\\circ$.",
+        "B": "$64^\\circ$.",
+        "C": "$78^\\circ$.",
+        "D": "$88^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex3-m29",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 14,
+      "subtopic": "tangents",
+      "difficulty": 3,
+      "code": "EX3-Q29",
+      "source": "S5 Term 1 Exam Practice 3 · Tangents to Circles",
+      "stem": {
+        "text": "In the figure, $TA$ is the tangent to the circle $ABCDE$ at the point $A$. If $\\angle BAD = 62^\\circ$, $\\angle EAT = 40^\\circ$ and $\\angle DCE = 24^\\circ$, then $\\angle ADB =$",
+        "en": "In the figure, $TA$ is the tangent to the circle $ABCDE$ at the point $A$. If $\\angle BAD = 62^\\circ$, $\\angle EAT = 40^\\circ$ and $\\angle DCE = 24^\\circ$, then $\\angle ADB =$",
+        "zh": "圖中 $TA$ 為圓 $ABCDE$ 於點 $A$ 的切線。若 $\\angle BAD = 62^\\circ$、$\\angle EAT = 40^\\circ$ 及 $\\angle DCE = 24^\\circ$，則 $\\angle ADB =$"
+      },
+      "options": {
+        "A": "$48^\\circ$.",
+        "B": "$52^\\circ$.",
+        "C": "$54^\\circ$.",
+        "D": "$64^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex3-m30",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 14,
+      "subtopic": "tangents",
+      "difficulty": 3,
+      "code": "EX3-Q30",
+      "source": "S5 Term 1 Exam Practice 3 · Tangents to Circles",
+      "stem": {
+        "text": "In the figure, $PQS$ is a circle. $PQ$ is produced to $R$ such that $RS$ is the tangent to the circle at $S$. $I$ is the in-centre of $\\triangle QRS$. If $\\angle IRQ = 14^\\circ$ and $\\angle PSQ = 68^\\circ$, then $\\angle QPS =$",
+        "en": "In the figure, $PQS$ is a circle. $PQ$ is produced to $R$ such that $RS$ is the tangent to the circle at $S$. $I$ is the in-centre of $\\triangle QRS$. If $\\angle IRQ = 14^\\circ$ and $\\angle PSQ = 68^\\circ$, then $\\angle QPS =$",
+        "zh": "圖中 $PQS$ 為一圓。延長 $PQ$ 至 $R$ 使 $RS$ 為圓於 $S$ 的切線。$I$ 為 $\\triangle QRS$ 的內心。若 $\\angle IRQ = 14^\\circ$ 及 $\\angle PSQ = 68^\\circ$，則 $\\angle QPS =$"
+      },
+      "options": {
+        "A": "$28^\\circ$.",
+        "B": "$34^\\circ$.",
+        "C": "$56^\\circ$.",
+        "D": "$42^\\circ$."
+      },
+      "review": null,
+      "figBefore": true
+    },
+    {
+      "id": "ex3-m31",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 11,
+      "subtopic": "quadratic-inequalities",
+      "difficulty": 3,
+      "code": "EX3-Q31",
+      "source": "S5 Term 1 Exam Practice 3 · Quadratic Inequalities",
+      "stem": {
+        "text": "Let $p$ be a constant. Find the range of values of $p$ such that $2x^2-4px+5p-3 > 0$ for any real number $x$.",
+        "en": "Let $p$ be a constant. Find the range of values of $p$ such that $2x^2-4px+5p-3 > 0$ for any real number $x$.",
+        "zh": "設 $p$ 為常數。求 $p$ 值的範圍，使得對任意實數 $x$，均有 $2x^2-4px+5p-3 > 0$。"
+      },
+      "options": {
+        "A": "$p < 1$ or $p > \\frac{3}{2}$",
+        "B": "$1 < p < \\frac{3}{2}$",
+        "C": "$1 \\le p \\le \\frac{3}{2}$",
+        "D": "$-\\frac{3}{2} < p < -1$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m32",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 3,
+      "code": "EX3-Q32",
+      "source": "S5 Term 1 Exam Practice 3 · Probability",
+      "stem": {
+        "text": "There are $7$ boys and $6$ girls in a class committee. If $4$ students are randomly chosen at the same time, find the probability that at most $2$ boys are chosen.",
+        "en": "There are $7$ boys and $6$ girls in a class committee. If $4$ students are randomly chosen at the same time, find the probability that at most $2$ boys are chosen.",
+        "zh": "一個班會中有 $7$ 名男生及 $6$ 名女生。若同時隨機選出 $4$ 名學生，求選出至多 $2$ 名男生的概率。"
+      },
+      "options": {
+        "A": "$\\frac{94}{143}$",
+        "B": "$\\frac{49}{143}$",
+        "C": "$\\frac{108}{143}$",
+        "D": "$\\frac{1}{13}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m33",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 16,
+      "subtopic": "combination",
+      "difficulty": 3,
+      "code": "EX3-Q33",
+      "source": "S5 Term 1 Exam Practice 3 · Combination",
+      "stem": {
+        "text": "A group of $5$ volunteers is selected from $8$ boys and $10$ girls. If the group must consist of at least one girl, how many different groups can be formed?",
+        "en": "A group of $5$ volunteers is selected from $8$ boys and $10$ girls. If the group must consist of at least one girl, how many different groups can be formed?",
+        "zh": "從 $8$ 名男生及 $10$ 名女生中選出 $5$ 名義工組成一小隊。若小隊須包含至少 $1$ 名女生，問可組成多少個不同的小隊？"
+      },
+      "options": {
+        "A": "$56$",
+        "B": "$8568$",
+        "C": "$8316$",
+        "D": "$8512$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m34",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 16,
+      "subtopic": "permutation",
+      "difficulty": 3,
+      "code": "EX3-Q34",
+      "source": "S5 Term 1 Exam Practice 3 · Permutation",
+      "stem": {
+        "text": "A queue is formed by $4$ boys and $4$ girls. If no two boys are next to each other, how many different queues can be formed?",
+        "en": "A queue is formed by $4$ boys and $4$ girls. If no two boys are next to each other, how many different queues can be formed?",
+        "zh": "$4$ 名男生與 $4$ 名女生排成一列。若沒有兩名男生相鄰，問可排成多少種不同的隊列？"
+      },
+      "options": {
+        "A": "$576$",
+        "B": "$1152$",
+        "C": "$2880$",
+        "D": "$40\\,320$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m35",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 3,
+      "code": "EX3-Q35",
+      "source": "S5 Term 1 Exam Practice 3 · Probability",
+      "stem": {
+        "text": "Eric, Fiona and $4$ other runners compete in a race with no ties. If all finishing orders are equally likely, find the probability that Fiona finishes immediately before Eric.",
+        "en": "Eric, Fiona and $4$ other runners compete in a race with no ties. If all finishing orders are equally likely, find the probability that Fiona finishes immediately before Eric.",
+        "zh": "艾歷、菲奧娜及另外 $4$ 名跑手參加比賽（沒有並列名次）。若所有名次排列機會均等，求菲奧娜緊接在艾歷之前衝線的概率。"
+      },
+      "options": {
+        "A": "$\\frac{1}{3}$",
+        "B": "$\\frac{1}{6}$",
+        "C": "$\\frac{1}{15}$",
+        "D": "$\\frac{1}{30}$"
+      },
+      "review": null
+    },
+    {
+      "id": "ex3-m36",
+      "type": "mc",
+      "topic": "ex03",
+      "unit": 17,
+      "subtopic": "probability",
+      "difficulty": 3,
+      "code": "EX3-Q36",
+      "source": "S5 Term 1 Exam Practice 3 · Probability",
+      "stem": {
+        "text": "A box contains $4$ red pens, $5$ blue pens and $6$ green pens. If two pens are drawn randomly from the box one by one without replacement, then the probability that the two pens are of the same colour is",
+        "en": "A box contains $4$ red pens, $5$ blue pens and $6$ green pens. If two pens are drawn randomly from the box one by one without replacement, then the probability that the two pens are of the same colour is",
+        "zh": "盒內有 $4$ 支紅筆、$5$ 支藍筆及 $6$ 支綠筆。若不放回地從盒中逐一隨機抽出兩支筆，則兩支筆顏色相同的概率為"
+      },
+      "options": {
+        "A": "$\\frac{31}{105}$.",
+        "B": "$\\frac{74}{105}$.",
+        "C": "$\\frac{77}{225}$.",
+        "D": "$\\frac{1}{3}$."
+      },
+      "review": null
     }
   ]
 }
