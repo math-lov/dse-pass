@@ -5998,10 +5998,10 @@
       {
         "part": "(b)",
         "options": [
-          "x = -1,\\; \\frac{3}{2},\\; 2",
-          "x = 1,\\; -\\frac{3}{2},\\; -2",
-          "x = 1,\\; \\frac{3}{2},\\; -2",
-          "x = 1,\\; -\\frac{2}{3},\\; -2"
+          "\\begin{gathered}(x+1)(2x-3)(x-2)\\\\x = -1,\\; \\frac{3}{2},\\; 2\\end{gathered}",
+          "\\begin{gathered}(x-1)(2x+3)(x+2)\\\\x = 1,\\; -\\frac{3}{2},\\; -2\\end{gathered}",
+          "\\begin{gathered}(x-1)(2x-3)(x+2)\\\\x = 1,\\; \\frac{3}{2},\\; -2\\end{gathered}",
+          "\\begin{gathered}(x-1)(2x+3)(x+2)\\\\x = 1,\\; -\\frac{2}{3},\\; -2\\end{gathered}"
         ],
         "answer": "B"
       }
@@ -6150,20 +6150,20 @@
       {
         "part": "(a)",
         "options": [
-          "\\text{AA } (\\angle PAB = \\angle PCA,\\; \\text{common } \\angle P)",
-          "\\text{SAS } (PA/PC = PB/PA)",
-          "\\text{RHS } (PA = PC, AB = AC)",
-          "\\text{SSS } (PA:PC = AB:CA = PB:PA)"
+          "\\begin{gathered}\\angle APB=\\angle CPA\\\\\\angle PAB=\\angle PCA\\end{gathered}",
+          "\\begin{gathered}\\angle APB=\\angle CPA\\\\\\angle PAB=\\angle PAC\\end{gathered}",
+          "\\begin{gathered}\\angle APB=\\angle CPA\\\\\\angle PBA=\\angle PCA\\end{gathered}",
+          "\\begin{gathered}\\angle APB=\\angle CPA\\\\\\angle PAB=\\angle APC\\end{gathered}"
         ],
         "answer": "A"
       },
       {
         "part": "(b)",
         "options": [
-          "\\angle OAP + \\angle OMP = 180^\\circ \\text{ (opp. } \\angle \\text{s supp.)}",
-          "\\angle AOP = \\angle AMP \\text{ (alt. segment)}",
-          "OA = OM \\text{ and } AP = MP",
-          "\\text{ext. } \\angle = \\text{int. opp. } \\angle"
+          "\\angle OAP=\\angle OMP=90^\\circ",
+          "\\angle OAP=\\angle OPM=90^\\circ",
+          "\\angle AOP=\\angle OMP=90^\\circ",
+          "\\angle AOP=\\angle OPM=90^\\circ"
         ],
         "answer": "A"
       },
@@ -6520,7 +6520,7 @@
         "options": [
           "\\frac{13}{16}",
           "\\frac{37}{47}",
-          "\\frac{39}{48}",
+          "\\frac{40}{47}",
           "\\frac{39}{47}"
         ],
         "answer": "D"
@@ -6530,20 +6530,20 @@
       {
         "part": "(a)",
         "options": [
-          "\\text{AA } (\\angle ADB = \\angle ABE = 90^\\circ, \\text{ common } \\angle A)",
-          "\\text{SAS } (AD/AB = AB/AE)",
-          "\\text{RHS } (AB = AE, BD = BE)",
-          "\\text{SSS } (AB:AE = BD:BE = AD:AB)"
+          "\\begin{gathered}\\angle BAD\\!=\\!\\angle EAB\\\\\\angle ADB\\!=\\!\\angle ABE\\!=\\!90^\\circ\\end{gathered}",
+          "\\begin{gathered}\\angle BAD\\!=\\!\\angle EAB\\\\\\angle ABD\\!=\\!\\angle ABE\\!=\\!90^\\circ\\end{gathered}",
+          "\\begin{gathered}\\angle BAD\\!=\\!\\angle EAB\\\\\\angle ADB\\!=\\!\\angle AEB\\!=\\!90^\\circ\\end{gathered}",
+          "\\begin{gathered}\\angle BAD\\!=\\!\\angle EAB\\\\\\angle ABD\\!=\\!\\angle AEB\\!=\\!90^\\circ\\end{gathered}"
         ],
         "answer": "A"
       },
       {
         "part": "(b)",
         "options": [
-          "\\angle OME + \\angle OBE = 180^\\circ \\text{ (opp. } \\angle \\text{s supp.)}",
-          "\\angle MOE = \\angle MBE \\text{ (alt. segment)}",
-          "OM = OB \\text{ and } ME = BE",
-          "\\text{ext. } \\angle = \\text{int. opp. } \\angle"
+          "\\angle OME=\\angle OBE=90^\\circ",
+          "\\angle OME=\\angle OEB=90^\\circ",
+          "\\angle MOE=\\angle OBE=90^\\circ",
+          "\\angle MOE=\\angle OEB=90^\\circ"
         ],
         "answer": "A"
       },
@@ -6780,10 +6780,10 @@
       {
         "part": "(b)",
         "options": [
-          "x + 1",
-          "2x",
-          "2x + 2",
-          "x - 1"
+          "\\begin{gathered}\\text{H.C.F.}=p(x)\\\\\\text{L.C.M.}=q(x)\\\\\\text{Sum}=x+1\\end{gathered}",
+          "\\begin{gathered}\\text{H.C.F.}=q(x)\\\\\\text{L.C.M.}=p(x)\\\\\\text{Sum}=2x\\end{gathered}",
+          "\\begin{gathered}\\text{H.C.F.}=q(x)\\\\\\text{L.C.M.}=p(x)\\\\\\text{Sum}=2x+2\\end{gathered}",
+          "\\begin{gathered}\\text{H.C.F.}=x+2\\\\\\text{L.C.M.}=p(x)\\\\\\text{Sum}=x-1\\end{gathered}"
         ],
         "answer": "B"
       }
@@ -6876,7 +6876,7 @@
         "answer": "A"
       },
       {
-        "part": "(b)",
+        "part": "(b)(i)",
         "options": [
           "\\frac{3}{10}",
           "\\frac{3}{20}",
@@ -6910,20 +6910,20 @@
       {
         "part": "(a)",
         "options": [
-          "\\text{AA } (\\angle QSP = \\angle SPT = 90^\\circ,\\; \\angle QPS = \\angle MTP)",
-          "\\text{SAS } (QS/SP = SP/PT)",
-          "\\text{RHS } (QP = ST, PS = PT)",
-          "\\text{SSS } (QS:SP = SP:PT = QP:ST)"
+          "\\begin{gathered}\\angle QSP=\\angle SPT=90^\\circ\\\\\\angle QPS=\\angle STP\\end{gathered}",
+          "\\begin{gathered}\\angle QSP=\\angle SPT=90^\\circ\\\\\\angle QPS=\\angle PST\\end{gathered}",
+          "\\begin{gathered}\\angle QSP=\\angle SPT=90^\\circ\\\\\\angle PQS=\\angle STP\\end{gathered}",
+          "\\begin{gathered}\\angle QSP=\\angle SPT=90^\\circ\\\\\\angle PQS=\\angle SPT\\end{gathered}"
         ],
         "answer": "A"
       },
       {
         "part": "(b)",
         "options": [
-          "\\angle ASM + \\angle APM = 180^\\circ \\text{ (opp. } \\angle \\text{s supp.)}",
-          "\\angle AMS = \\angle APS \\text{ (alt. segment)}",
-          "AS = AP \\text{ and } MS = MP",
-          "\\text{ext. } \\angle = \\text{int. opp. } \\angle"
+          "\\angle ASM=\\angle APM=90^\\circ",
+          "\\angle ASM=\\angle AMP=90^\\circ",
+          "\\angle SAP=\\angle APM=90^\\circ",
+          "\\angle SAP=\\angle AMP=90^\\circ"
         ],
         "answer": "A"
       },

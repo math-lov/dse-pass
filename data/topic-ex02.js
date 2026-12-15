@@ -76,8 +76,8 @@ window.LEARN_TOPIC_EX02 = {
           "en": "Step 1 · Transpose and factor out the common factor"
          },
          "math": "(x+2k)(x-k)-4(x+2k)=0\n\\Rightarrow (x+2k)(x-k-4)=0",
-         "zh": "把右式移到左邊並抽出公因式 $(x+2k)$，得 $(x+2k)(x-k-4)=0$。",
-         "en": "Move the right side to the left and factor out $(x+2k)$ to get $(x+2k)(x-k-4)=0$."
+         "zh": "兩邊都有 $x+2k$，直接約去會漏掉它等於零的情況。把右式移到左邊並抽出公因式 $(x+2k)$，得 $(x+2k)(x-k-4)=0$。",
+         "en": "Both sides contain $x+2k$. Cancelling could lose the case where it is zero. Move the right side to the left and factor out $(x+2k)$ to get $(x+2k)(x-k-4)=0$."
         },
         {
          "title": {
@@ -96,9 +96,24 @@ window.LEARN_TOPIC_EX02 = {
          "en": "Cancelled $(x+2k)$ and missed $x=-2k$."
         },
         {
+         "opt": "B",
+         "zh": "由 $x-k-4=0$ 應把 $4$ 加回兩邊，得 $k+4$。",
+         "en": "Add $4$ to both sides of $x-k-4=0$ to obtain $k+4$."
+        },
+        {
          "opt": "C",
          "zh": "解 $x+2k=0$ 時忘了變負號。",
          "en": "Forgot the minus sign when solving $x+2k=0$."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "試 $k=1$，原式變成 $(x+2)(x-5)=0$，兩根為 $-2,5$，只有 D 符合。",
+         "en": "Set $k=1$. Rearrangement gives $(x+2)(x-5)=0$, with roots $-2,5$ as in D alone."
         }
        ],
        "tip": {
@@ -148,8 +163,8 @@ window.LEARN_TOPIC_EX02 = {
           "en": "Step 2 · Expand the factorised equation"
          },
          "math": "y=-(x+3)(x-2)=-(x^2+x-6)=-x^2-x+6",
-         "zh": "代入 $y=-(x+3)(x-2)$ 展開得 $y=-x^2-x+6$（$y$ 截距為 $+6>0$）。答案是 B。",
-         "en": "Expanding $y=-(x+3)(x-2)$ yields $y=-x^2-x+6$, matching the positive $y$-intercept. The answer is B."
+         "zh": "每個截點 $r$ 給出因式 $x-r$，再按選項和開口方向定首項係數。代入 $y=-(x+3)(x-2)$ 展開得 $y=-x^2-x+6$（$y$ 截距為 $+6>0$）。答案是 B。",
+         "en": "Each intercept $r$ gives a factor $x-r$. Use the choices and opening direction for the leading coefficient. Expanding $y=-(x+3)(x-2)$ yields $y=-x^2-x+6$, matching the positive $y$-intercept. The answer is B."
         }
        ],
        "traps": [
@@ -159,14 +174,29 @@ window.LEARN_TOPIC_EX02 = {
          "en": "Swapped the root signs into $-(x-3)(x+2)$."
         },
         {
+         "opt": "C",
+         "zh": "代 $x=0$ 得 $-6$，與圖中正截距矛盾。",
+         "en": "At $x=0$ this gives $-6$, contrary to the positive intercept."
+        },
+        {
          "opt": "D",
          "zh": "忽略拋物線開口向下。",
          "en": "Ignored that the parabola opens downward."
         }
        ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "把截點 $x=2$ 代入四式，只有 B、D 得 $y=0$。圖像開口向下，故選二次項係數為負的 B。",
+         "en": "At the intercept $x=2$, only B and D give $y=0$. The graph opens downwards, so choose B with a negative leading coefficient."
+        }
+       ],
        "tip": {
-        "zh": "先用開口方向排除 $x^2$ 係數為正的選項，再把兩根寫成 $-(x-r_1)(x-r_2)$ 展開。",
-        "en": "Eliminate upward-opening equations first, then expand $-(x-r_1)(x-r_2)$."
+        "zh": "從圖像讀出兩根後寫 $y=a(x-r_1)(x-r_2)$，再用開口定符號、已知點定大小。",
+        "en": "Use $y=a(x-r_1)(x-r_2)$. The opening gives the sign of $a$ and a known point fixes its magnitude."
        }
       },
       "answer": "B",
@@ -210,8 +240,8 @@ window.LEARN_TOPIC_EX02 = {
           "en": "Step 1 · Set the discriminant equal to zero"
          },
          "math": "\\Delta = (-4k)^2 - 4(1)(4k+3) = 0",
-         "zh": "方程有重根，故 $\\Delta = b^2 - 4ac = 0$。",
-         "en": "For equal roots, the discriminant $\\Delta = b^2 - 4ac = 0$."
+         "zh": "重根表示兩個解重合，求根公式中的根號部分須為零。方程有重根，故 $\\Delta = b^2 - 4ac = 0$。",
+         "en": "Equal roots coincide, so the square-root term in the quadratic formula must vanish. For equal roots, the discriminant $\\Delta = b^2 - 4ac = 0$."
         },
         {
          "title": {
@@ -230,9 +260,24 @@ window.LEARN_TOPIC_EX02 = {
          "en": "Reversed the signs of the roots when solving $(2k+1)(2k-3)=0$."
         },
         {
+         "opt": "C",
+         "zh": "漏了 $2k+1=0$ 得出的負根。",
+         "en": "This misses the negative root from $2k+1=0$."
+        },
+        {
          "opt": "D",
          "zh": "忘記除以 $2$，直接取了 $-1$ 及 $3$。",
          "en": "Forgot to divide by $2$ in $2k+1=0$ and $2k-3=0$."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "兩個 $k$ 值應滿足和為 $1$、積為 $-3/4$，A 兩項均符合。",
+         "en": "The two values of $k$ must sum to $1$ and multiply to $-3/4$. A passes both checks."
         }
        ],
        "tip": {
@@ -274,8 +319,8 @@ window.LEARN_TOPIC_EX02 = {
           "en": "Step 1 · Find the slopes of both lines"
          },
          "math": "m_1 = -\\frac{m}{4}\nm_2 = \\frac{m}{16}",
-         "zh": "$L_1$ 可寫為 $y=-\\frac{m}{4}x$，$L_2$ 可寫為 $y=\\frac{m}{16}x$，讀出兩斜率。",
-         "en": "Rewrite $L_1$ and $L_2$ in slope-intercept form to get slopes $-\\frac{m}{4}$ and $\\frac{m}{16}$."
+         "zh": "題目給出兩條垂直且斜率存在的直線，先找斜率再令它們的積為 $-1$。$L_1$ 可寫為 $y=-\\frac{m}{4}x$，$L_2$ 可寫為 $y=\\frac{m}{16}x$，讀出兩斜率。",
+         "en": "The perpendicular lines have finite slopes, so find them and set their product to $-1$. Rewrite $L_1$ and $L_2$ in slope-intercept form to get slopes $-\\frac{m}{4}$ and $\\frac{m}{16}$."
         },
         {
          "title": {
@@ -289,6 +334,11 @@ window.LEARN_TOPIC_EX02 = {
        ],
        "traps": [
         {
+         "opt": "A",
+         "zh": "代入 $0$ 後兩斜率均為 $0$，積也為 $0$。",
+         "en": "At $0$ both slopes vanish, giving product $0$."
+        },
+        {
          "opt": "B",
          "zh": "開方時只取了正根 $8$，漏掉 $-8$。",
          "en": "Kept only the positive square root $8$."
@@ -297,6 +347,16 @@ window.LEARN_TOPIC_EX02 = {
          "opt": "D",
          "zh": "把 $4\\times 16=64$ 錯算成 $16$，得出 $\\pm 4$。",
          "en": "Miscalculated $4\\times 16$ as $16$."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "代 $m=8$ 得斜率 $-2,1/2$。改用 $-8$ 時兩斜率同時變號，積仍是 $-1$。",
+         "en": "At $m=8$ the slopes are $-2,1/2$. At $-8$ both signs change and the product stays $-1$."
         }
        ],
        "tip": {
@@ -337,8 +397,8 @@ window.LEARN_TOPIC_EX02 = {
           "en": "Step 1 · Read slopes and $y$-intercepts"
          },
          "math": "L_1: y=-ax+b, \\qquad L_2: y=-cx+d",
-         "zh": "兩條線都向右下傾斜（斜率為負），故 $-a<0 \\Rightarrow a>0$ 且 $-c<0 \\Rightarrow c>0$（I 正確）。又 $b<0<d$，所以 $b<d$（III 正確）且 $bd<0$（IV 錯誤）。",
-         "en": "Both lines slope downward, so $-a<0 \\Rightarrow a>0$ and $-c<0 \\Rightarrow c>0$ (I is true). Also $b<0<d$, so $b<d$ (III is true) and $bd<0$ (IV is false)."
+         "zh": "先把 $y$ 單獨放在左邊，留意移項後 $x$ 的係數變號。兩條線都向右下傾斜（斜率為負），故 $-a<0 \\Rightarrow a>0$ 且 $-c<0 \\Rightarrow c>0$（I 正確）。又 $b<0<d$，所以 $b<d$（III 正確）且 $bd<0$（IV 錯誤）。",
+         "en": "Isolate $y$ first. Moving the term in $x$ across changes its sign. Both lines slope downward, so $-a<0 \\Rightarrow a>0$ and $-c<0 \\Rightarrow c>0$ (I is true). Also $b<0<d$, so $b<d$ (III is true) and $bd<0$ (IV is false)."
         },
         {
          "title": {
@@ -360,6 +420,21 @@ window.LEARN_TOPIC_EX02 = {
          "opt": "C",
          "zh": "比較負斜率大小時方向搞反。",
          "en": "Reversed the comparison between the two negative slopes."
+        },
+        {
+         "opt": "D",
+         "zh": "漏了 I。$L_1$ 向右下降，$-a<0$ 給出 $a>0$。",
+         "en": "I is missing. The falling line has $-a<0$, so $a>0$."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "兩截距分居原點上下，故 $bd<0$。刪去所有含 IV 的組合便只餘 A。",
+         "en": "The intercepts straddle the origin, so $bd<0$. Reject every choice containing IV to leave A."
         }
        ],
        "tip": {
@@ -424,13 +499,28 @@ window.LEARN_TOPIC_EX02 = {
        "traps": [
         {
          "opt": "A",
-         "zh": "代入 $P(-1)$ 時把符號算反。",
-         "en": "Sign error when evaluating $P(-1)$."
+         "zh": "在 $-1$ 處，前三項 $-2-3+5=0$，常數項仍是正 $6$。",
+         "en": "At $-1$ the first terms give $-2-3+5=0$. The constant remains positive $6$."
         },
         {
          "opt": "C",
          "zh": "求出 $a=-3$ 後誤代入了 $a=+3$ 去算 $P(-1)$。",
          "en": "Used $a=+3$ instead of $a=-3$ when computing $P(-1)$."
+        },
+        {
+         "opt": "D",
+         "zh": "零餘式只適用於已知因式 $x-2$，另一除式須另代 $-1$。",
+         "en": "Zero is the remainder for the given factor $x-2$. Test $-1$ for the other divisor."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "由 $P(2)=0$ 得 $P(x)=(x-2)(2x^2+x-3)$，代 $-1$ 得 $(-3)(-2)=6$。",
+         "en": "Factor as $P(x)=(x-2)(2x^2+x-3)$. At $-1$ this gives $(-3)(-2)=6$."
         }
        ],
        "tip": {
@@ -493,8 +583,23 @@ window.LEARN_TOPIC_EX02 = {
         },
         {
          "opt": "B",
-         "zh": "除以負數 $-7$ 或 $-3$ 時忘記反轉不等號。",
-         "en": "Forgot to reverse the inequality sign when dividing by a negative number."
+         "zh": "試 $x=0$，第一式有 $1\\le8$，故不能只取 $-3$ 左側。",
+         "en": "At $x=0$ the first test gives $1\\le8$, so the solution cannot lie entirely left of $-3$."
+        },
+        {
+         "opt": "C",
+         "zh": "$-3$ 使第一式取等號，符合「或」，不應剔除。",
+         "en": "At $-3$ the first test holds with equality, so “or” includes it."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "試 $x=-3$，第一式左右均為 $-1$。再試 $-4$，兩式均不成立。",
+         "en": "At $x=-3$ both sides of the first inequality equal $-1$. At $-4$ neither inequality holds."
         }
        ],
        "tip": {
@@ -535,8 +640,8 @@ window.LEARN_TOPIC_EX02 = {
           "en": "Step 1 · Read the position of the curve"
          },
          "math": "y \\le 0 \\text{ for all } x\ny=0 \\text{ only at } x=2",
-         "zh": "拋物線開口向下且僅在 $x=2$ 處觸及 $x$ 軸，其餘所有點都在 $x$ 軸下方（$y<0$）。",
-         "en": "The parabola opens downward and touches the $x$-axis only at $x=2$; everywhere else it lies strictly below the $x$-axis."
+         "zh": "不等式比較的是 $y$ 和零，所以先看曲線與橫軸的相對位置。拋物線開口向下且僅在 $x=2$ 處觸及 $x$ 軸，其餘所有點都在 $x$ 軸下方（$y<0$）。",
+         "en": "The inequality compares $y$ with zero, so read the curve relative to the horizontal axis. The parabola opens downward and touches the $x$-axis only at $x=2$; everywhere else it lies strictly below the $x$-axis."
         },
         {
          "title": {
@@ -550,14 +655,29 @@ window.LEARN_TOPIC_EX02 = {
        ],
        "traps": [
         {
+         "opt": "A",
+         "zh": "誤把開口向下的圖像當成開口向上。",
+         "en": "Treated the downward-opening parabola as opening upward."
+        },
+        {
          "opt": "B",
          "zh": "忘了嚴格小於 $0$ 不能包含 $y=0$ 的切點 $x=2$。",
          "en": "Forgot to exclude $x=2$ where $y=0$."
         },
         {
-         "opt": "A",
-         "zh": "誤把開口向下的圖像當成開口向上。",
-         "en": "Treated the downward-opening parabola as opening upward."
+         "opt": "D",
+         "zh": "$x=2$ 正好使 $y=0$，是唯一不合嚴格不等式的值。",
+         "en": "At $x=2$, $y=0$. This is the only value failing the strict inequality."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "在 $2$ 左右各看一點，兩點都在軸下，只有接觸點的高度為零。",
+         "en": "Check a point on each side of $2$. Both lie below the axis, with zero height only at contact."
         }
        ],
        "tip": {
@@ -606,8 +726,8 @@ window.LEARN_TOPIC_EX02 = {
           "en": "Step 1 · Solve both linear inequalities"
          },
          "math": "3x+3 > 2x-1\n\\Rightarrow x > -4\n2x \\le 8\n\\Rightarrow x \\le 4",
-         "zh": "第一式得 $x > -4$，第二式得 $x \\le 4$。",
-         "en": "The first gives $x > -4$ and the second gives $x \\le 4$."
+         "zh": "「及」要求兩式同時成立。第一式兩邊減 $2x+3$ 得 $x>-4$，第二式除以 $2$ 得 $x\\le4$。",
+         "en": "Both tests must hold. Subtract $2x+3$ in the first to get $x>-4$ and divide the second by $2$ to get $x\\le4$."
         },
         {
          "title": {
@@ -626,9 +746,24 @@ window.LEARN_TOPIC_EX02 = {
          "en": "Excluded the right endpoint $4$."
         },
         {
+         "opt": "C",
+         "zh": "把兩端都計入會有 $9$ 個，但 $-4$ 須剔除。",
+         "en": "Including both ends gives nine, but the strict lower bound excludes $-4$."
+        },
+        {
          "opt": "D",
          "zh": "只數了正整數 $\\{1,2,3,4\\}$ 而漏了 $0$ 與負整數。",
          "en": "Counted only positive integers $\\{1,2,3,4\\}$."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "負整數有 $3$ 個，連同 $0$ 和 $4$ 個正整數，共 $3+1+4=8$ 個。",
+         "en": "There are three negative integers, zero and four positive integers, giving $3+1+4=8$."
         }
        ],
        "tip": {
@@ -669,9 +804,9 @@ window.LEARN_TOPIC_EX02 = {
           "zh": "第 1 步 · 設部分變方程並聯立求解",
           "en": "Step 1 · Set up and solve simultaneous equations"
          },
-         "math": "y = a + bx^2\n\\begin{cases} a+4b=13 \\\\ a+9b=23 \\end{cases}\n\\Rightarrow 5b=10\n\\Rightarrow b=2,\\; a=5",
-         "zh": "設 $y = a + bx^2$（$a, b$ 為非零常數），代入兩組數值相減得 $b=2, a=5$。",
-         "en": "Let $y = a + bx^2$. Substituting the two pairs and subtracting gives $5b=10$, so $b=2$ and $a=5$."
+         "math": "y=a+bx^2\na+4b=13,\\quad a+9b=23\n5b=23-13=10\nb=2,\\quad a=13-4(2)=5",
+         "zh": "一部分固定，另一部分隨 $x^2$ 正變，故設 $y=a+bx^2$。把第二式減第一式消去 $a$，得 $5b=10$，再代回 $a=13-4(2)=5$。",
+         "en": "The fixed part is $a$ and the varying part is $bx^2$. Subtract the first equation from the second to get $5b=10$. Then $a=13-4(2)=5$."
         },
         {
          "title": {
@@ -685,19 +820,34 @@ window.LEARN_TOPIC_EX02 = {
        ],
        "traps": [
         {
-         "opt": "D",
-         "zh": "誤當成純粹正變 $y=kx^2$（得 $\\frac{13}{4}\\times 16=52$）。",
-         "en": "Treated it as pure direct variation $y=kx^2$."
-        },
-        {
          "opt": "A",
          "zh": "設成隨 $x$ 正變而忘記平方 $x^2$（線性推算得 $33$）。",
          "en": "Used linear variation $a+bx$ instead of $a+bx^2$."
+        },
+        {
+         "opt": "C",
+         "zh": "從 $23$ 增至 $41$ 需要增加 $18$，但平方的差只有 $7$，應增加 $14$。",
+         "en": "A rise from $23$ to $41$ needs $18$, but the squared inputs differ by only $7$, giving a rise of $14$."
+        },
+        {
+         "opt": "D",
+         "zh": "誤當成純粹正變 $y=kx^2$（得 $\\frac{13}{4}\\times 16=52$）。",
+         "en": "Treated it as pure direct variation $y=kx^2$."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "$x^2$ 由 $9$ 增至 $16$，增加 $7$，所以 $y$ 應增加 $2(7)=14$，得 $23+14=37$。",
+         "en": "As $x^2$ increases from $9$ to $16$, $y$ rises by $2(7)=14$ to $23+14=37$."
         }
        ],
        "tip": {
-        "zh": "部分變需要設兩個未知常數（$a + bx^2$），絕對不能設成單一變分 $kx^2$。",
-        "en": "Partial variation requires two constants ($y = a + bx^2$), not a single constant $kx^2$."
+        "zh": "部分變先分清固定部分和隨量改變的部分，兩部分各設一個常數。",
+        "en": "For partial variation, identify the fixed and varying parts and give each its own constant."
        }
       },
       "answer": "B",
@@ -732,8 +882,8 @@ window.LEARN_TOPIC_EX02 = {
           "en": "Step 1 · Express the ratio of new to old $y$"
          },
          "math": "y_{\\text{new}}\n= \\frac{k(1.2x)}{(0.8z)^2}\n= \\frac{1.2}{0.64}\\cdot\\frac{kx}{z^2}\n= 1.875y",
-         "zh": "將 $x$ 換成 $1.2x$、$z$ 換成 $0.8z$，注意分母是 $(0.8z)^2 = 0.64z^2$。",
-         "en": "Replace $x$ by $1.2x$ and $z$ by $0.8z$, noting that the denominator becomes $(0.8z)^2 = 0.64z^2$."
+         "zh": "以原來的非零數值為基準，增加兩成乘 $1.2$，減少兩成乘 $0.8$。將 $x$ 換成 $1.2x$、$z$ 換成 $0.8z$，注意分母是 $(0.8z)^2 = 0.64z^2$。",
+         "en": "Use the original nonzero values as bases. A 20 percent rise and fall give factors of $1.2$ and $0.8$. Replace $x$ by $1.2x$ and $z$ by $0.8z$, noting that the denominator becomes $(0.8z)^2 = 0.64z^2$."
         },
         {
          "title": {
@@ -747,6 +897,11 @@ window.LEARN_TOPIC_EX02 = {
        ],
        "traps": [
         {
+         "opt": "A",
+         "zh": "把兩個 $20\\%$ 直接相加會得 $40\\%$，但分母要先平方再計倍率。",
+         "en": "Adding the two changes gives $40\\%$. The denominator factor must be squared before division."
+        },
+        {
          "opt": "B",
          "zh": "分母忘記平方，直接算 $\\frac{1.2}{0.8}=1.5$（$+50\\%$）。",
          "en": "Forgot to square $0.8$ in the denominator."
@@ -757,9 +912,19 @@ window.LEARN_TOPIC_EX02 = {
          "en": "Multiplied by $0.8^2$ instead of dividing by it."
         }
        ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "取原值 $x=z=k=1$，原來 $y=1$，新值 $1.2/0.64=1.875$，增加 $0.875$。",
+         "en": "Try $x=z=k=1$. Then $y$ rises from $1$ to $1.2/0.64=1.875$, an increase of $0.875$."
+        }
+       ],
        "tip": {
-        "zh": "百分變化題最忌把分母的平方忘掉；$(0.8)^2=0.64$ 後才除上分子 $1.2$。",
-        "en": "Do not forget to square the scale factor in the denominator: $(0.8)^2 = 0.64$."
+        "zh": "求百分變化先計新舊倍率，例如 $1.2\\div0.64$，再減 $1$ 並乘 $100\\%$。",
+        "en": "Find the new-to-old ratio, here $1.2\\div0.64$, then subtract $1$ and multiply by $100\\%$."
        }
       },
       "answer": "C",
@@ -810,6 +975,11 @@ window.LEARN_TOPIC_EX02 = {
        ],
        "traps": [
         {
+         "opt": "A",
+         "zh": "$84^\\circ$ 的頂點在 C，應先求其內對角 $\\angle BAD$。",
+         "en": "The $84^\\circ$ angle is at C. Find its opposite angle $\\angle BAD$ first."
+        },
+        {
          "opt": "B",
          "zh": "求出兩底角之和 $88^\\circ$ 後誤當作 $\\angle AOD$。",
          "en": "Confused $2\\times 44^\\circ = 88^\\circ$ with $\\angle AOD$."
@@ -818,6 +988,16 @@ window.LEARN_TOPIC_EX02 = {
          "opt": "C",
          "zh": "誤把 $\\angle OAB=52^\\circ$ 直接乘 $2$。",
          "en": "Doubled $52^\\circ$ directly."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "由 $92^\\circ$ 倒推兩底角各為 $44^\\circ$，再加 $52^\\circ$ 得 $96^\\circ$，與 $84^\\circ$ 互補。",
+         "en": "An apex angle of $92^\\circ$ gives base angles of $44^\\circ$. Adding $52^\\circ$ gives $96^\\circ$, supplementary to $84^\\circ$."
         }
        ],
        "tip": {
@@ -904,8 +1084,8 @@ window.LEARN_TOPIC_EX02 = {
         ],
         "steps": [
          {
-          "zh": "由圓內接四邊形對角互補求 $\\angle BAD = 96^\\circ$，再減去 $\\angle OAB = 52^\\circ$ 得 $\\angle OAD = 44^\\circ$。",
-          "en": "Opposite angles of cyclic quad $ABCD$ give $\\angle BAD = 96^\\circ$, so $\\angle OAD = 96^\\circ - 52^\\circ = 44^\\circ$.",
+          "zh": "在圓內接四邊形中先求 C 的內對角，再扣去 A 處已知的一部分。",
+          "en": "Find the angle opposite C in the cyclic quadrilateral, then subtract the known part at A.",
           "mathLines": [
            "\\angle BAD = 180^\\circ - 84^\\circ = 96^\\circ",
            "\\angle OAD = 96^\\circ - 52^\\circ = 44^\\circ"
@@ -931,8 +1111,8 @@ window.LEARN_TOPIC_EX02 = {
           ]
          },
          {
-          "zh": "因 $OA = OD$（半徑）得 $\\angle ODA = 44^\\circ$，故 $\\angle AOD = 180^\\circ - 44^\\circ - 44^\\circ = 92^\\circ$。",
-          "en": "Since $OA = OD$ (radii), $\\angle ODA = 44^\\circ$, giving $\\angle AOD = 92^\\circ$.",
+          "zh": "OA、OD 是半徑。兩底角相等，從平角扣去兩個底角。",
+          "en": "Radii OA and OD give equal base angles. Subtract both from a straight angle.",
           "mathLines": [
            "\\angle ODA = 44^\\circ",
            "\\angle AOD = 180^\\circ - 88^\\circ = 92^\\circ"
@@ -1047,6 +1227,11 @@ window.LEARN_TOPIC_EX02 = {
        ],
        "traps": [
         {
+         "opt": "A",
+         "zh": "$57^\\circ$ 是 $114^\\circ$ 的一半，但 $U$ 在圓內，不能直接套用圓周角定理。",
+         "en": "Halving $114^\\circ$ gives $57^\\circ$. Vertex $U$ lies inside the circle, so the inscribed angle theorem does not apply."
+        },
+        {
          "opt": "B",
          "zh": "算出 $\\angle RST=66^\\circ$ 後誤以為等於 $\\angle SUT$。",
          "en": "Confused $\\angle RST=66^\\circ$ with $\\angle SUT$."
@@ -1057,9 +1242,19 @@ window.LEARN_TOPIC_EX02 = {
          "en": "Found the supplementary angle $99^\\circ$ instead."
         }
        ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "在 $\\triangle SUT$，$\\angle UST=66^\\circ$。又 $\\angle RTS=66^\\circ$、$\\angle RTU=33^\\circ$，餘角為 $180^\\circ-66^\\circ-33^\\circ=81^\\circ$。",
+         "en": "In $\\triangle SUT$, $\\angle UST=66^\\circ$. Since $\\angle RTS=66^\\circ$ and $\\angle RTU=33^\\circ$, the last angle is $180^\\circ-66^\\circ-33^\\circ=81^\\circ$."
+        }
+       ],
        "tip": {
-        "zh": "圓心在 $R$ 上且菱形四邊等長，意味著 $RQ=RS=RT$ 都是圓半徑，連續使用等腰三角形即可。",
-        "en": "Since $R$ is the centre and $PQRS$ is a rhombus, $RQ=RS=RT$ are all radii."
+        "zh": "菱形的邊和半徑若共用一段，先標出所有等長線段，再找等腰三角形。",
+        "en": "When a side of a rhombus is also a radius, mark all the equal lengths and look for isosceles triangles."
        },
        "anim": {
         "points": {
@@ -1156,8 +1351,8 @@ window.LEARN_TOPIC_EX02 = {
         ],
         "steps": [
          {
-          "zh": "由菱形性質得 $\\angle QRS = 66^\\circ$ 及鄰角 $\\angle RST = 66^\\circ$；又因 $RS = RT$（半徑），求得 $\\angle SRT = 48^\\circ$。",
-          "en": "In rhombus $PQRS$, $\\angle QRS = 66^\\circ$ and $\\angle RST = 66^\\circ$. With radii $RS = RT$, $\\angle SRT = 48^\\circ$.",
+          "zh": "菱形的鄰角互補，P、S、T 又共線。利用等半徑 RS、RT 找頂角。",
+          "en": "Adjacent angles of the rhombus are supplementary and P, S, T are collinear. Use equal radii RS and RT for the apex angle.",
           "mathLines": [
            "\\angle QRS = \\angle RST = 66^\\circ",
            "\\angle SRT = 180^\\circ - 2(66^\\circ) = 48^\\circ"
@@ -1210,8 +1405,8 @@ window.LEARN_TOPIC_EX02 = {
           ]
          },
          {
-          "zh": "合併得 $\\angle QRT = 114^\\circ$，因 $RQ = RT$（半徑），故 $\\angle RQT = 33^\\circ$。",
-          "en": "Thus $\\angle QRT = 114^\\circ$; since $RQ = RT$ (radii), $\\angle RQT = 33^\\circ$.",
+          "zh": "合併 R 處兩角。RQ 和 RT 同為半徑，故餘下兩個底角相等。",
+          "en": "Combine the angles at R. Radii RQ and RT make the two remaining base angles equal.",
           "mathLines": [
            "\\angle QRT = 66^\\circ + 48^\\circ = 114^\\circ",
            "\\angle RQT = \\frac{180^\\circ - 114^\\circ}{2} = 33^\\circ"
@@ -1236,8 +1431,8 @@ window.LEARN_TOPIC_EX02 = {
           ]
          },
          {
-          "zh": "在 $\\triangle RQU$ 求得 $\\angle QUR = 81^\\circ$，由對頂角相等得 $\\angle SUT = 81^\\circ$。",
-          "en": "In $\\triangle RQU$, $\\angle QUR = 81^\\circ$, so vertically opposite angle $\\angle SUT = 81^\\circ$.",
+          "zh": "先求三角形 QUR 在 U 處的角，再用對頂角相等。",
+          "en": "Find the angle at U in triangle QUR, then use vertically opposite angles.",
           "mathLines": [
            "\\angle SUT = \\angle QUR = 180^\\circ - 66^\\circ - 33^\\circ = 81^\\circ"
           ],
@@ -1333,9 +1528,24 @@ window.LEARN_TOPIC_EX02 = {
          "en": "Found the radius $10\\text{ cm}$ instead of the diameter."
         },
         {
+         "opt": "C",
+         "zh": "$2(6)=12$ 把弦心距當成半徑，甚至比弦長 $16$ 短。",
+         "en": "Doubling the chord distance gives $12$, shorter than the chord of length $16$."
+        },
+        {
          "opt": "D",
-         "zh": "未把弦長 $PQ=16$ 除以 $2$ 就套入計算。",
-         "en": "Forgot to halve $PQ=16\\text{ cm}$."
+         "zh": "$2(16)=32$ 把弦長當半徑。半徑是直角三角形的斜邊 $OQ$。",
+         "en": "Doubling $16$ treats the chord as a radius. The radius is the hypotenuse $OQ$."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "把 $6,8$ 同除以 $2$，認出 $3,4,5$ 直角三角形。半徑是 $10$，直徑是 $20$。",
+         "en": "Halve $6,8$ to see the $3,4,5$ triangle. The radius is $10$ and the diameter is $20$."
         }
        ],
        "tip": {
@@ -1402,8 +1612,8 @@ window.LEARN_TOPIC_EX02 = {
         },
         "steps": [
          {
-          "zh": "由圓心至弦的垂線平分弦，故 $MQ = \\frac{16}{2} = 8\\text{ cm}$。",
-          "en": "The perpendicular from the centre bisects the chord, so $MQ = 8\\text{ cm}$.",
+          "zh": "圓心到弦的垂線平分弦，直角三角形只用半條弦。",
+          "en": "A perpendicular from the centre bisects the chord. Use half the chord in the right triangle.",
           "mathLines": [
            "MQ = \\frac{16}{2} = 8\\text{ cm}"
           ],
@@ -1434,8 +1644,8 @@ window.LEARN_TOPIC_EX02 = {
           ]
          },
          {
-          "zh": "在直角 $\\triangle OMQ$ 用畢氏定理求得半徑 $OQ = 10\\text{ cm}$，故直徑 $= 20\\text{ cm}$。",
-          "en": "Pythagoras in $\\triangle OMQ$ gives radius $OQ = 10\\text{ cm}$, so diameter $= 20\\text{ cm}$.",
+          "zh": "用畢氏定理求出的斜邊是半徑，題目求直徑，還要乘二。",
+          "en": "Pythagoras gives the radius as hypotenuse. Double it for the diameter.",
           "mathLines": [
            "OQ = \\sqrt{8^2 + 6^2} = 10\\text{ cm}",
            "\\text{Diameter} = 2\\times 10 = 20\\text{ cm}"
@@ -1535,8 +1745,23 @@ window.LEARN_TOPIC_EX02 = {
         },
         {
          "opt": "C",
-         "zh": "在平行線轉角或等腰減算時出現角度誤差。",
-         "en": "Made an arithmetic slip when transferring the alternate angle."
+         "zh": "若頂角是 $102^\\circ$，兩底角各為 $39^\\circ$，與已求的 $42^\\circ$ 不符。",
+         "en": "An apex angle of $102^\\circ$ would give base angles of $39^\\circ$, contradicting $42^\\circ$."
+        },
+        {
+         "opt": "D",
+         "zh": "試把 $108^\\circ$ 放回三角形，$108+42+42=192$，超過 $180$。",
+         "en": "Testing $108^\\circ$ gives $108+42+42=192$, exceeding the angle sum of $180$ degrees."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "$\\angle AFE$ 是 $\\triangle DFE$ 的外角，等於 $42^\\circ+42^\\circ=84^\\circ$，故鄰角是 $96^\\circ$。",
+         "en": "The exterior angle $\\angle AFE$ of $\\triangle DFE$ is $42^\\circ+42^\\circ=84^\\circ$. Its supplement is $96^\\circ$."
         }
        ],
        "tip": {
@@ -1633,8 +1858,8 @@ window.LEARN_TOPIC_EX02 = {
         ],
         "steps": [
          {
-          "zh": "在圓內接四邊形 $BCDE$ 求 $\\angle BED = 42^\\circ$，再由同弓形圓周角得 $\\angle BAD = 42^\\circ$。",
-          "en": "In cyclic quad $BCDE$, $\\angle BED = 180^\\circ - 138^\\circ = 42^\\circ$; same segment gives $\\angle BAD = 42^\\circ$.",
+          "zh": "先用對角互補，再找同弓形中對弦 BD 的圓周角。",
+          "en": "Use supplementary opposite angles, then equal angles on chord BD in the same segment.",
           "mathLines": [
            "\\angle BED = 180^\\circ - 138^\\circ = 42^\\circ",
            "\\angle BAD = \\angle BED = 42^\\circ"
@@ -1668,8 +1893,8 @@ window.LEARN_TOPIC_EX02 = {
           ]
          },
          {
-          "zh": "由 $AB // ED$ 得內錯角 $\\angle ADE = 42^\\circ$，最後於 $\\triangle DFE$ 求得 $\\angle DFE = 96^\\circ$。",
-          "en": "Alternate angles ($AB // ED$) give $\\angle ADE = 42^\\circ$, so $\\angle DFE = 180^\\circ - 42^\\circ - 42^\\circ = 96^\\circ$.",
+          "zh": "平行線的內錯角相等。三角形 DFE 有兩個已知底角。",
+          "en": "Alternate angles are equal. Both base angles of triangle DFE are now known.",
           "mathLines": [
            "\\angle ADE = 42^\\circ",
            "\\angle DFE = 180^\\circ - 42^\\circ - 42^\\circ = 96^\\circ"
@@ -1756,8 +1981,8 @@ window.LEARN_TOPIC_EX02 = {
           "en": "Step 1 · Equal chords imply $O$ is the incentre"
          },
          "math": "AB = CD = EF\n\\Rightarrow O \\text{ is equidistant from } PQ, QR, RP\n\\Rightarrow OQ, OR \\text{ bisect } \\angle PQR, \\angle PRQ",
-         "zh": "等弦與圓心的距離相等，故 $O$ 到三邊距離相等，即 $O$ 為 $\\triangle PQR$ 的內心，因此 $OQ$ 與 $OR$ 分別平分 $\\angle PQR$ 及 $\\angle PRQ$。",
-         "en": "Equal chords are equidistant from $O$, so $O$ is the incentre of $\\triangle PQR$, meaning $OQ$ and $OR$ bisect $\\angle PQR$ and $\\angle PRQ$."
+         "zh": "從 O 向三弦作垂線，以垂線長比較 O 至各邊的距離。等弦與圓心的距離相等，故 $O$ 到三邊距離相等，即 $O$ 為 $\\triangle PQR$ 的內心，因此 $OQ$ 與 $OR$ 分別平分 $\\angle PQR$ 及 $\\angle PRQ$。",
+         "en": "Drop perpendiculars from O to the three chords to compare the distances to the sides. Equal chords are equidistant from $O$, so $O$ is the incentre of $\\triangle PQR$, meaning $OQ$ and $OR$ bisect $\\angle PQR$ and $\\angle PRQ$."
         },
         {
          "title": {
@@ -1771,19 +1996,34 @@ window.LEARN_TOPIC_EX02 = {
        ],
        "traps": [
         {
-         "opt": "C",
-         "zh": "忘了取角平分線的一半，直接算出 $180^\\circ - 42^\\circ = 138^\\circ$。",
-         "en": "Forgot to halve $\\angle PQR + \\angle PRQ$, getting $138^\\circ$."
+         "opt": "A",
+         "zh": "若忘記平分兩底角，便會算成 $180^\\circ-138^\\circ=42^\\circ$。",
+         "en": "Leaving both base angles unhalved gives $180^\\circ-138^\\circ=42^\\circ$."
         },
         {
          "opt": "B",
          "zh": "誤當成圓心角為圓周角兩倍，算成 $2\\times 42^\\circ=84^\\circ$。",
          "en": "Mistakenly doubled $42^\\circ$ to $84^\\circ$."
+        },
+        {
+         "opt": "C",
+         "zh": "$138^\\circ$ 是原三角形另外兩角之和。先平分這個和，再從 $180^\\circ$ 減去。",
+         "en": "The other two original angles total $138^\\circ$. Halve their sum before subtracting it from $180^\\circ$."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "內心與兩頂點所成的角為 $90^\\circ$ 加第三角的一半，得 $90^\\circ+21^\\circ=111^\\circ$。",
+         "en": "The angle at the incentre equals $90^\\circ$ plus half the third angle, giving $90^\\circ+21^\\circ=111^\\circ$."
         }
        ],
        "tip": {
-        "zh": "「三條弦相等」在圓與三角形綜合題中是標準信號：代表圓心 $O$ 是內心，立刻用 $90^\\circ + \\frac{1}{2}\\angle P$。",
-        "en": "Equal chords on all three sides mean $O$ is the incentre of $\\triangle PQR$, giving $\\angle QOR = 90^\\circ + \\frac{1}{2}\\angle P$."
+        "zh": "三邊在同一圓截出等弦時，圓心到三邊等距，若圓心在三角形內，它就是內心。",
+        "en": "If the sides cut equal chords in one circle, the centre is equidistant from all three sides. If inside the triangle, it is the incentre."
        },
        "anim": {
         "points": {
@@ -1791,34 +2031,34 @@ window.LEARN_TOPIC_EX02 = {
           "centre": true
          },
          "P": {
-          "at": 96.332207,
-          "r": 2.009108
+          "at": 90.373658,
+          "r": 2.288151
          },
          "Q": {
-          "at": 328.832207,
-          "r": 1.377994
+          "at": 325.873658,
+          "r": 1.447724
          },
          "R": {
-          "at": 217.832207,
-          "r": 1.182729
+          "at": 214.873658,
+          "r": 1.447724
          },
          "A": {
-          "at": 71.277727
+          "at": 56.288864
          },
          "B": {
-          "at": 343.386687
+          "at": 346.458452
          },
          "C": {
-          "at": 314.277727
+          "at": 305.288864
          },
          "D": {
-          "at": 226.386687
+          "at": 235.458452
          },
          "E": {
-          "at": 209.277727
+          "at": 194.288864
          },
          "F": {
-          "at": 121.386687
+          "at": 124.458452
          }
         },
         "segments": [
@@ -1880,8 +2120,8 @@ window.LEARN_TOPIC_EX02 = {
         ],
         "steps": [
          {
-          "zh": "等弦與圓心等距，故 $O$ 到三邊距離相等而為 $\\triangle PQR$ 的內心，$OQ$ 與 $OR$ 分別平分 $\\angle PQR$ 及 $\\angle PRQ$。",
-          "en": "Equal chords are equidistant from centre $O$, so $O$ is the incentre of $\\triangle PQR$; $OQ$ and $OR$ bisect $\\angle PQR$ and $\\angle PRQ$.",
+          "zh": "三條等弦到圓心的垂直距離相等，故 O 是內心，位於角平分線上。",
+          "en": "The three equal chords are equidistant from the centre. Thus O is the incentre, on the angle bisectors.",
           "mathLines": [
            "OQ, OR \\text{ bisect } \\angle PQR, \\angle PRQ"
           ],
@@ -1900,8 +2140,8 @@ window.LEARN_TOPIC_EX02 = {
           ]
          },
          {
-          "zh": "先求 $\\angle OQR + \\angle ORQ = \\frac{180^\\circ - 42^\\circ}{2} = 69^\\circ$，於 $\\triangle OQR$ 得 $\\angle QOR = 111^\\circ$。",
-          "en": "Compute $\\angle OQR + \\angle ORQ = 69^\\circ$, so $\\angle QOR = 180^\\circ - 69^\\circ = 111^\\circ$.",
+          "zh": "Q、R 兩角各取一半，兩個半角的和便是原來總和的一半。",
+          "en": "Halving each angle at Q and R halves their sum.",
           "mathLines": [
            "\\angle OQR + \\angle ORQ = \\frac{180^\\circ - 42^\\circ}{2} = 69^\\circ",
            "\\angle QOR = 180^\\circ - 69^\\circ = 111^\\circ"
@@ -1928,9 +2168,9 @@ window.LEARN_TOPIC_EX02 = {
           "answer": "∠QOR = 111° (D)"
          }
         ],
-        "cx": 200.319,
-        "cy": 257.887,
-        "r": 108.113,
+        "cx": 209.473,
+        "cy": 267.463,
+        "r": 98.537,
         "layout": "side-by-side",
         "hideSolvedGoals": true,
         "readable": true
@@ -1940,7 +2180,7 @@ window.LEARN_TOPIC_EX02 = {
       "verify": "checked",
       "figures": [
        {
-        "svg": "<svg viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"'STIX Two Text', 'Source Serif 4', Georgia, 'Noto Sans TC', 'Microsoft JhengHei', serif\" role=\"img\"><circle cx=\"119.8\" cy=\"149.5\" r=\"64.0\" fill=\"none\" stroke=\"#221f1c\" stroke-width=\"1.6\"/><line x1=\"108.0\" y1=\"42.0\" x2=\"228.0\" y2=\"204.0\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"228.0\" y1=\"204.0\" x2=\"36.0\" y2=\"204.0\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"36.0\" y1=\"204.0\" x2=\"108.0\" y2=\"42.0\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"119.8\" y1=\"149.5\" x2=\"228.0\" y2=\"204.0\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"119.8\" y1=\"149.5\" x2=\"36.0\" y2=\"204.0\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><path fill=\"none\" stroke=\"#24578a\" stroke-width=\"1.35\" d=\"M 134.1,156.7 A 16.0,16.0 0 0 1 106.4,158.2\"/><circle cx=\"119.8\" cy=\"149.5\" r=\"2.4\" fill=\"#221f1c\"/><text x=\"119.8\" y=\"139.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">O</text><circle cx=\"108.0\" cy=\"42.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"108.0\" y=\"32.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">P</text><circle cx=\"228.0\" cy=\"204.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"238.0\" y=\"212.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">Q</text><circle cx=\"36.0\" cy=\"204.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"26.0\" y=\"212.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">R</text><circle cx=\"143.6\" cy=\"90.1\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"153.6\" y=\"86.1\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">A</text><circle cx=\"183.6\" cy=\"144.1\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"193.6\" y=\"140.1\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">B</text><circle cx=\"153.4\" cy=\"204.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"153.4\" y=\"218.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">C</text><circle cx=\"86.3\" cy=\"204.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"86.3\" y=\"218.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">D</text><circle cx=\"56.4\" cy=\"158.1\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"45.4\" y=\"160.1\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">E</text><circle cx=\"83.7\" cy=\"96.7\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"72.7\" y=\"93.7\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">F</text></svg>",
+        "svg": "<svg viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"'STIX Two Text', 'Source Serif 4', Georgia, 'Noto Sans TC', 'Microsoft JhengHei', serif\" role=\"img\"><circle cx=\"130.0\" cy=\"164.9\" r=\"61.1\" fill=\"none\" stroke=\"#221f1c\" stroke-width=\"1.6\"/><line x1=\"130.0\" y1=\"25.0\" x2=\"202.9\" y2=\"215.0\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"202.9\" y1=\"215.0\" x2=\"57.1\" y2=\"215.0\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"57.1\" y1=\"215.0\" x2=\"130.0\" y2=\"25.0\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"130.0\" y1=\"164.9\" x2=\"202.9\" y2=\"215.0\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"130.0\" y1=\"164.9\" x2=\"57.1\" y2=\"215.0\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><path fill=\"none\" stroke=\"#24578a\" stroke-width=\"1.35\" d=\"M 143.2,173.9 A 16.0,16.0 0 0 1 116.8,173.9\"/><circle cx=\"130.0\" cy=\"164.9\" r=\"2.4\" fill=\"#221f1c\"/><text x=\"130.0\" y=\"154.9\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">O</text><circle cx=\"130.0\" cy=\"25.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"130.0\" y=\"15.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">P</text><circle cx=\"202.9\" cy=\"215.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"212.9\" y=\"223.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">Q</text><circle cx=\"57.1\" cy=\"215.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"47.1\" y=\"223.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">R</text><circle cx=\"164.3\" cy=\"114.2\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"174.3\" y=\"110.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">A</text><circle cx=\"189.3\" cy=\"179.6\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"199.3\" y=\"175.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">B</text><circle cx=\"165.0\" cy=\"215.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"165.0\" y=\"229.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">C</text><circle cx=\"95.0\" cy=\"215.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"95.0\" y=\"229.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">D</text><circle cx=\"70.7\" cy=\"179.6\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"59.7\" y=\"181.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">E</text><circle cx=\"95.7\" cy=\"114.2\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"84.7\" y=\"111.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">F</text></svg>",
         "caption": {
          "en": "Not drawn to scale.",
          "zh": "圖形未必按比例繪畫。"
@@ -1974,61 +2214,93 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 找出相似三角形 $\\triangle RBA \\sim \\triangle RPQ$",
-          "en": "Step 1 · Show $\\triangle RBA \\sim \\triangle RPQ$"
+          "zh": "第 1 步 · 連接 PB，找出兩個直角",
+          "en": "Step 1 · Join PB and locate the right angles"
          },
-         "math": "\\angle RBA = \\angle P\n\\angle R = \\angle R\n\\Rightarrow \\triangle RBA \\sim \\triangle RPQ \\\n(\\text{AAA})",
-         "zh": "因 $PQBA$ 為圓內接四邊形，外角 $\\angle RBA = \\angle P$，且 $\\angle R$ 為公共角，故 $\\triangle RBA \\sim \\triangle RPQ$（亦知 $\\angle RAB = 90^\\circ$）。",
-         "en": "Since $PQBA$ is cyclic, exterior angle $\\angle RBA = \\angle P$, and $\\angle R$ is common, so $\\triangle RBA \\sim \\triangle RPQ$."
+         "math": "\\angle PAB=180^\\circ-90^\\circ=90^\\circ\nPB^2=15^2+5^2=250\nAB^2=250-13^2=81\n\\Rightarrow AB=9",
+         "zh": "圓內接四邊形 $PQBA$ 對角互補。連接 PB 後，兩個直角三角形共用斜邊 PB。先在 $\\triangle PQB$ 求 $PB^2$，再在 $\\triangle PAB$ 減去 $PA^2$。",
+         "en": "Opposite angles of cyclic $PQBA$ are supplementary. Join PB, the common hypotenuse. Find $PB^2$ in $\\triangle PQB$, then subtract $PA^2$ in $\\triangle PAB$."
         },
         {
          "title": {
-          "zh": "第 2 步 · 利用畢氏定理與相似比列方程",
-          "en": "Step 2 · Use Pythagoras and similar ratios"
+          "zh": "第 2 步 · 按相似次序配對",
+          "en": "Step 2 · Match corresponding sides"
          },
-         "math": "\\frac{AR}{QR} = \\frac{BR}{PR}\nPR = x+13\nQR = \\sqrt{(x+13)^2 - 15^2}",
-         "zh": "設 $AR = x$，則 $PR = x+13$。由相似比知 $x(x+13) = QR(QR-5)$。檢驗整數解 $x=12$ 得 $PR=25$、$QR=20$（$15^2+20^2=25^2$），且 $12\\times 25 = 300 = 20\\times 15$ 成立。答案是 A。",
-         "en": "Let $AR = x$, so $PR = x+13$ and $x(x+13) = QR(QR-5)$. Checking $x=12$ gives $PR=25, QR=20$ ($15^2+20^2=25^2$), and $12\\times 25 = 20\\times 15 = 300$ holds. The answer is A."
+         "math": "\\triangle RBA\\sim\\triangle RPQ\n\\frac{AR}{QR}=\\frac{BR}{PR}=\\frac{AB}{PQ}\n=\\frac9{15}=\\frac35",
+         "zh": "A、Q 處都是直角，R 處為公共角，故兩三角形相似（AA）。先用已知的 $AB$ 和 $PQ$ 求相似比。",
+         "en": "Right angles at A and Q and the common angle at R give AA similarity. Use the known lengths $AB$ and $PQ$ to find the scale factor."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 把整段和餘段寫清楚",
+          "en": "Step 3 · Express whole and remaining lengths"
+         },
+         "math": "\\frac{x}{y}=\\frac35\n\\Rightarrow y=\\frac53x\n\\frac{y-5}{x+13}=\\frac35",
+         "zh": "設 $AR=x$、$QR=y$。整段 $PR=x+13$，而 $BR$ 是從 $QR$ 扣去 $QB$ 後餘下的 $y-5$。",
+         "en": "Let $AR=x$ and $QR=y$. The whole length $PR=x+13$, while $BR$ is the remaining $y-5$ after removing $QB$."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 代入消去 y",
+          "en": "Step 4 · Eliminate y"
+         },
+         "math": "5(y-5)=3(x+13)\n\\frac{25}{3}x-25=3x+39\n25x-75=9x+117\n16x=192\n\\Rightarrow AR=12\\text{ cm}",
+         "zh": "把 $y=5x/3$ 代入第二式，兩邊同乘 $3$ 去分母，再把含 $x$ 的項移至左邊。答案是 A。",
+         "en": "Substitute $y=5x/3$ into the second equation. Multiply both sides by $3$ to clear the denominator and collect the terms in $x$ on the left. The answer is A."
         }
        ],
        "traps": [
         {
-         "opt": "C",
-         "zh": "誤以為 $QR=15$ 或直接取了 $PQ$ 的長度。",
-         "en": "Assumed $AR = PQ = 15\\text{ cm}$."
+         "opt": "B",
+         "zh": "若 $AR=10$，由比例得 $QR=50/3$，但 $15^2+(50/3)^2\\ne23^2$。",
+         "en": "If $AR=10$, similarity gives $QR=50/3$, but $15^2+(50/3)^2\\ne23^2$."
         },
         {
-         "opt": "B",
-         "zh": "錯把 $AR$ 當成與 $QB=5$ 成兩倍關係。",
-         "en": "Guessed $AR = 2 \\times QB$."
+         "opt": "C",
+         "zh": "若 $AR=15$，則 $QR=25$，但 $15^2+25^2\\ne28^2$。",
+         "en": "Taking $AR=15$ gives $QR=25$, but $15^2+25^2\\ne28^2$."
+        },
+        {
+         "opt": "D",
+         "zh": "若 $AR=16$，則 $QR=80/3$，但 $15^2+(80/3)^2\\ne29^2$。",
+         "en": "Taking $AR=16$ gives $QR=80/3$, but $15^2+(80/3)^2\\ne29^2$."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "試 $AR=12$，則 $PR=25$，由 $15,20,25$ 得 $QR=20$。核對 $12/20=15/25$。",
+         "en": "Try $AR=12$. Then $PR=25$ and the $15,20,25$ triangle gives $QR=20$. Check $12/20=15/25$."
         }
        ],
        "tip": {
-        "zh": "遇見圓內接四邊形嵌在三角形一角，立刻聯想到「外角＝內對角」造出相似三角形 $\\triangle RBA \\sim \\triangle RPQ$。",
-        "en": "A cyclic quadrilateral sharing a corner of a triangle immediately gives similar triangles via exterior angle = interior opposite angle."
+        "zh": "圓內接四邊形有直角時，先標出另一個直角，再找共用斜邊的三角形。",
+        "en": "Mark the opposite right angle in a cyclic quadrilateral, then look for triangles sharing a hypotenuse."
        },
        "anim": {
-        "circle": false,
         "points": {
+         "O": {
+          "centre": true,
+          "hidden": true
+         },
          "Q": {
-          "at": 100.159358,
-          "r": 1.140175
+          "at": 70.158731
          },
          "P": {
-          "at": 179.667881,
-          "r": 1.204159
+          "at": 213.288833
          },
          "R": {
-          "at": 350.505534,
-          "r": 1.30384
+          "at": 344.922373,
+          "r": 2.408319
          },
          "B": {
-          "at": 77.779223,
-          "r": 0.806226
+          "at": 33.288833
          },
          "A": {
-          "at": 309.90424,
-          "r": 0.141421
+          "at": 323.898526
          }
         },
         "segments": [
@@ -2072,8 +2344,8 @@ window.LEARN_TOPIC_EX02 = {
             "Q"
            ],
            "text": "15",
-           "dx": -10.4,
-           "dy": -9.4
+           "dx": -11.0,
+           "dy": -8.7
           },
           {
            "id": "pa",
@@ -2082,8 +2354,8 @@ window.LEARN_TOPIC_EX02 = {
             "A"
            ],
            "text": "13",
-           "dx": 2.1,
-           "dy": 12.6
+           "dx": 2.9,
+           "dy": 12.5
           },
           {
            "id": "qb",
@@ -2092,55 +2364,103 @@ window.LEARN_TOPIC_EX02 = {
             "B"
            ],
            "text": "5",
-           "dx": 10.0,
-           "dy": -11.2
+           "dx": 9.3,
+           "dy": -11.8
           }
          ]
         },
         "steps": [
          {
-          "zh": "由圓內接四邊形 $PQBA$ 的外角得 $\\angle RBA = \\angle P$，加上共用角 $\\angle R$，得 $\\triangle RBA \\sim \\triangle RPQ$（AAA）。",
-          "en": "Exterior angle of cyclic quad $PQBA$ gives $\\angle RBA = \\angle P$; with common $\\angle R$, $\\triangle RBA \\sim \\triangle RPQ$.",
+          "zh": "連接 PB。圓內接四邊形的對角互補，兩個直角三角形共用斜邊 PB。",
+          "en": "Join PB. Supplementary opposite angles give two right triangles sharing hypotenuse PB.",
           "mathLines": [
-           "\\angle RBA = \\angle P",
-           "\\Rightarrow \\triangle RBA \\sim \\triangle RPQ\\ (\\text{AAA})"
+           "\\angle PAB=90^\\circ",
+           "PB^2=15^2+5^2=250",
+           "AB^2=250-13^2=81",
+           "AB=9"
           ],
-          "ref": "(ext. ∠, cyclic quad.; similar △s)",
+          "ref": "(opp. ∠s, cyclic quad.; Pyth. thm.)",
+          "lines": [
+           [
+            "P",
+            "B",
+            "accent"
+           ]
+          ],
+          "arcs": [
+           [
+            "A",
+            "P",
+            "B",
+            "90°",
+            "claim",
+            16
+           ]
+          ],
+          "polygons": [
+           [
+            "P",
+            "Q",
+            "B"
+           ],
+           [
+            "P",
+            "A",
+            "B"
+           ]
+          ]
+         },
+         {
+          "zh": "A、Q 處的直角及 R 處的公共角給出相似三角形，按頂點次序配對。",
+          "en": "Use the right angles at A and Q and the common angle at R. Match sides in vertex order.",
+          "mathLines": [
+           "\\triangle RBA\\sim\\triangle RPQ",
+           "\\frac{AR}{QR}=\\frac{BR}{PR}=\\frac9{15}=\\frac35"
+          ],
+          "ref": "(AA; corr. sides, similar △s)",
           "polygons": [
            [
             "R",
             "B",
             "A"
+           ],
+           [
+            "R",
+            "P",
+            "Q"
            ]
           ],
           "arcs": [
            [
-            "B",
-            "R",
             "A",
-            "θ",
-            "claim",
-            22
-           ],
-           [
-            "P",
-            "Q",
             "R",
-            "θ",
+            "B",
+            "90°",
             "claim",
-            22
+            16
            ]
           ]
          },
          {
-          "zh": "利用相似邊比例 $\\frac{AR}{QR} = \\frac{BR}{PR}$，代入 $QR=\\sqrt{(x+13)^2-15^2}$ 解得 $AR = 12\\text{ cm}$。",
-          "en": "Use $\\frac{AR}{QR} = \\frac{BR}{PR}$ with $BR = QR - 5$ and $PR = x+13$; solving yields $AR = 12\\text{ cm}$ ($15$-$20$-$25$).",
+          "zh": "設 $AR=x$ 和 $QR=y$。先分清整段 PR 和餘段 BR，再代入相似比。",
+          "en": "Let $AR=x$ and $QR=y$. Express PR and BR before substituting into the ratios.",
           "mathLines": [
-           "\\frac{x}{QR} = \\frac{QR - 5}{x + 13}",
-           "x(x+13) = QR(QR-5)",
-           "\\Rightarrow AR = 12\\text{ cm}"
+           "PR=x+13,\\quad BR=y-5",
+           "y=5x/3",
+           "5(y-5)=3(x+13)"
           ],
-          "ref": "(corr. sides, similar △s)",
+          "ref": "(corr. sides, similar △s)"
+         },
+         {
+          "zh": "代入消去 y，兩邊同乘三去分母，再合併同類項。",
+          "en": "Substitute for y, multiply both sides by three and collect like terms.",
+          "mathLines": [
+           "\\frac{25}{3}x-25=3x+39",
+           "25x-75=9x+117",
+           "16x=192",
+           "AR=12\\text{ cm}"
+          ],
+          "ref": "(substitution)",
           "segmentLabels": [
            {
             "id": "ar",
@@ -2149,17 +2469,17 @@ window.LEARN_TOPIC_EX02 = {
              "R"
             ],
             "text": "AR = 12",
-            "dx": 11.0,
-            "dy": 20.7
+            "dx": 7.9,
+            "dy": 19.0
            }
           ],
           "final": true,
           "answer": "AR = 12 cm (A)"
          }
         ],
-        "cx": 204.478,
-        "cy": 265.208,
-        "r": 134.933,
+        "cx": 143.04,
+        "cy": 204.0,
+        "r": 101.04,
         "layout": "side-by-side",
         "hideSolvedGoals": true,
         "readable": true
@@ -2169,7 +2489,7 @@ window.LEARN_TOPIC_EX02 = {
       "verify": "checked",
       "figures": [
        {
-        "svg": "<svg viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"'STIX Two Text', 'Source Serif 4', Georgia, 'Noto Sans TC', 'Microsoft JhengHei', serif\" role=\"img\"><line x1=\"36.0\" y1=\"198.0\" x2=\"118.0\" y2=\"48.0\" stroke=\"#221f1c\" stroke-width=\"1.4\"/><line x1=\"118.0\" y1=\"48.0\" x2=\"228.0\" y2=\"198.0\" stroke=\"#221f1c\" stroke-width=\"1.4\"/><line x1=\"36.0\" y1=\"198.0\" x2=\"228.0\" y2=\"198.0\" stroke=\"#221f1c\" stroke-width=\"1.4\"/><line x1=\"128.0\" y1=\"198.0\" x2=\"146.0\" y2=\"86.0\" stroke=\"#221f1c\" stroke-width=\"1.4\"/><polyline fill=\"none\" stroke=\"#221f1c\" stroke-width=\"1.15\" points=\"113.7,55.9 119.0,63.2 123.3,55.3\"/><circle cx=\"118.0\" cy=\"48.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"118.0\" y=\"38.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">Q</text><circle cx=\"36.0\" cy=\"198.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"26.0\" y=\"208.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">P</text><circle cx=\"228.0\" cy=\"198.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"238.0\" y=\"208.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">R</text><circle cx=\"146.0\" cy=\"86.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"157.0\" y=\"82.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">B</text><circle cx=\"128.0\" cy=\"198.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"128.0\" y=\"212.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">A</text></svg>",
+        "svg": "<svg viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"'STIX Two Text', 'Source Serif 4', Georgia, 'Noto Sans TC', 'Microsoft JhengHei', serif\" role=\"img\"><line x1=\"30.0\" y1=\"190.0\" x2=\"102.0\" y2=\"94.0\" stroke=\"#221f1c\" stroke-width=\"1.4\"/><line x1=\"102.0\" y1=\"94.0\" x2=\"230.0\" y2=\"190.0\" stroke=\"#221f1c\" stroke-width=\"1.4\"/><line x1=\"30.0\" y1=\"190.0\" x2=\"230.0\" y2=\"190.0\" stroke=\"#221f1c\" stroke-width=\"1.4\"/><line x1=\"134.0\" y1=\"190.0\" x2=\"134.0\" y2=\"118.0\" stroke=\"#221f1c\" stroke-width=\"1.4\"/><polyline fill=\"none\" stroke=\"#221f1c\" stroke-width=\"1.15\" points=\"96.6,101.2 103.8,106.6 109.2,99.4\"/><circle cx=\"102.0\" cy=\"94.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"102.0\" y=\"84.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">Q</text><circle cx=\"30.0\" cy=\"190.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"20.0\" y=\"200.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">P</text><circle cx=\"230.0\" cy=\"190.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"240.0\" y=\"200.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">R</text><circle cx=\"134.0\" cy=\"118.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"145.0\" y=\"114.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">B</text><circle cx=\"134.0\" cy=\"190.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"134.0\" y=\"204.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">A</text></svg>",
         "caption": {
          "en": "Not drawn to scale.",
          "zh": "圖形未必按比例繪畫。"
@@ -2216,8 +2536,8 @@ window.LEARN_TOPIC_EX02 = {
           "en": "Step 2 · Form the quadratic inequality"
          },
          "math": "(x+2)(x-5) < 0\n\\Rightarrow x^2-3x-10 < 0",
-         "zh": "取中間夾區間對應 $<0$，展開 $(x+2)(x-5) = x^2-3x-10 < 0$。答案是 B。",
-         "en": "The bounded interval corresponds to $<0$, giving $(x+2)(x-5) = x^2-3x-10 < 0$. The answer is B."
+         "zh": "先寫出兩個在端點等於零的因式，再看所選範圍內它們是否同號。取中間夾區間對應 $<0$，展開 $(x+2)(x-5) = x^2-3x-10 < 0$。答案是 B。",
+         "en": "Write factors that vanish at the endpoints and test whether their signs agree in the shaded range. The bounded interval corresponds to $<0$, giving $(x+2)(x-5) = x^2-3x-10 < 0$. The answer is B."
         }
        ],
        "traps": [
@@ -2230,11 +2550,26 @@ window.LEARN_TOPIC_EX02 = {
          "opt": "C",
          "zh": "展開 $(x+2)(x-5)$ 時把一次項符號搞錯。",
          "en": "Got the wrong sign on the $x$ term when expanding $(x+2)(x-5)$."
+        },
+        {
+         "opt": "D",
+         "zh": "試 $x=0$，圖中包括這點，但 $-10>0$ 不成立。",
+         "en": "The graph includes $0$, yet $-10>0$ fails."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "取區間內的 $0$ 得 $-10$。再試 $5$ 得 $0$，空心點不包括等號。",
+         "en": "Inside the interval $0$ gives $-10$. At $5$ the value is $0$, excluded by the open endpoint."
         }
        ],
        "tip": {
-        "zh": "空心圈不含等號（$<$ 或 $>$）；中間相連區間對應二次式 $<0$。",
-        "en": "Open circles mean strict inequality; a bounded interval between two roots corresponds to $<0$."
+        "zh": "二次項係數為正且有兩相異實根時，兩根之間為負、兩側為正，實心端點才包括等號。",
+        "en": "With a positive leading coefficient and two distinct real roots, the sign is negative between the roots and positive outside. Filled endpoints include equality."
        }
       },
       "answer": "B",
@@ -2276,10 +2611,10 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 列出全部 $C^5_2 = 10$ 個組合之和",
-          "en": "Step 1 · List all $10$ pairs and their sums"
+          "zh": "第 1 步 · 從十組中列出和為四的倍數的配對",
+          "en": "Step 1 · List qualifying pairs among the ten"
          },
-         "math": "\\{2,6\\}:8,\\\n\\{2,10\\}:12,\\\n\\{4,8\\}:12,\\\n\\{6,10\\}:16",
+         "math": "\\{2,6\\}:8,\\quad\\{2,10\\}:12\n\\{4,8\\}:12,\\quad\\{6,10\\}:16",
          "zh": "從 $5$ 個球抽 $2$ 個共有 $10$ 種組合；其中兩數之和為 $4$ 的倍數只有 $\\{2,6\\},\\{2,10\\},\\{4,8\\},\\{6,10\\}$ 共 $4$ 組。",
          "en": "There are $C^5_2=10$ pairs in total, and $4$ of them have a sum divisible by $4$: $\\{2,6\\},\\{2,10\\},\\{4,8\\},\\{6,10\\}$."
         },
@@ -2303,6 +2638,21 @@ window.LEARN_TOPIC_EX02 = {
          "opt": "B",
          "zh": "誤多算了其他偶數和（如 $6$ 或 $10$）。",
          "en": "Counted an even sum that is not a multiple of $4$."
+        },
+        {
+         "opt": "D",
+         "zh": "$6/10$ 是兩組各取一個的概率，這些和除以 $4$ 都餘 $2$。",
+         "en": "The six cross-group pairs give $6/10$, but their sums all leave remainder $2$ on division by $4$."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "把球分為 $\\{4,8\\}$ 和 $\\{2,6,10\\}$。同組才可湊成 $4$ 的倍數，故有 $1+3=4$ 組。",
+         "en": "Split into $\\{4,8\\}$ and $\\{2,6,10\\}$. Only within-group pairs work, giving $1+3=4$ pairs."
         }
        ],
        "tip": {
@@ -2342,8 +2692,8 @@ window.LEARN_TOPIC_EX02 = {
           "en": "Step 1 · Count choices per position"
          },
          "math": "26 \\times 26 \\times 10 \\times 10 \\times 10 \\times 10",
-         "zh": "前兩位各有 $26$ 種字母選法，後四位各有 $10$ 種數字選法（允許重複）。",
-         "en": "Each of the $2$ letter positions has $26$ choices and each of the $4$ digit positions has $10$ choices (with repetition)."
+         "zh": "每一格都要填，且每個選擇都可配下一格的所有選擇，所以要相乘。前兩位各有 $26$ 種字母選法，後四位各有 $10$ 種數字選法（允許重複）。",
+         "en": "Each position must be filled and permits every choice at the next position, so multiply the counts. Each of the $2$ letter positions has $26$ choices and each of the $4$ digit positions has $10$ choices (with repetition)."
         },
         {
          "title": {
@@ -2357,14 +2707,29 @@ window.LEARN_TOPIC_EX02 = {
        ],
        "traps": [
         {
-         "opt": "C",
-         "zh": "忽略「允許重複」而錯用了 $P^{26}_2 \\times P^{10}_4$。",
-         "en": "Used $P^{26}_2 \\times P^{10}_4$ even though repetition is allowed."
+         "opt": "A",
+         "zh": "每個前綴都可配所有後綴，用加法便漏掉這些配搭。",
+         "en": "Every prefix can accompany every suffix. Addition misses these pairings."
         },
         {
          "opt": "B",
          "zh": "把選項數與位數對調了。",
          "en": "Swapped the base and exponent."
+        },
+        {
+         "opt": "C",
+         "zh": "忽略「允許重複」而錯用了 $P^{26}_2 \\times P^{10}_4$。",
+         "en": "Used $P^{26}_2 \\times P^{10}_4$ even though repetition is allowed."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "固定一組字母時，數字可由 $0000$ 到 $9999$，共 $10000$ 種，再乘 $26^2$。",
+         "en": "For a fixed letter pair, the digits run from $0000$ to $9999$, giving $10000$ strings. Multiply by $26^2$."
         }
        ],
        "tip": {
@@ -2403,9 +2768,9 @@ window.LEARN_TOPIC_EX02 = {
           "zh": "第 1 步 · 確定千位數字的限制",
           "en": "Step 1 · Fix the thousands digit"
          },
-         "math": "\\text{Thousands digit} \\in \\{5, 6, 8\\} \\\n(3 \\text{ choices})",
-         "zh": "要組成大於 $5000$ 的四位數，千位只能選 $5, 6$ 或 $8$，共 $3$ 種選擇。",
-         "en": "To be greater than $5000$, the thousands digit must be $5, 6$, or $8$ ($3$ choices)."
+         "math": "\\text{Thousands digit} \\in \\{5, 6, 8\\} \\; (3 \\text{ choices})",
+         "zh": "先處理限制最多的一位，填好後便不能重用該數字。要組成大於 $5000$ 的四位數，千位只能選 $5, 6$ 或 $8$，共 $3$ 種選擇。",
+         "en": "Start with the most restricted position and remove that digit from the choices. To be greater than $5000$, the thousands digit must be $5, 6$, or $8$ ($3$ choices)."
         },
         {
          "title": {
@@ -2427,11 +2792,26 @@ window.LEARN_TOPIC_EX02 = {
          "opt": "C",
          "zh": "忽略大於 $5000$ 的限制直接算 $P^5_4=120$。",
          "en": "Computed $P^5_4=120$ without restricting the thousands digit."
+        },
+        {
+         "opt": "D",
+         "zh": "$3(5^3)=375$ 容許重用已選的數字。每填一位，選擇數應減一。",
+         "en": "The count $3(5^3)=375$ reuses digits. Each filled place reduces the number available by one."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "全部有 $5(4)(3)(2)=120$ 個。扣除以 $2,3$ 開首的 $2(24)=48$ 個，餘 $72$ 個。",
+         "en": "From $5(4)(3)(2)=120$ numbers remove the $2(24)=48$ starting with $2$ or $3$, leaving $72$."
         }
        ],
        "tip": {
-        "zh": "「大於 $5000$」只要千位大於或等於 $5$（$5xxx$ 無論後面是什麼都大於 $5000$）。",
-        "en": "Any $4$-digit number starting with $5$ (using distinct digits) is already greater than $5000$."
+        "zh": "先定千位，再檢查其餘數字能否剛好湊成界值。本題沒有 $0$，以 $5$ 開首也合格。",
+        "en": "Fix the leading digit and check whether equality is possible. With no zero here, a leading $5$ qualifies."
        }
       },
       "answer": "A",
@@ -2467,9 +2847,9 @@ window.LEARN_TOPIC_EX02 = {
           "zh": "第 1 步 · 按盒 $B$ 抽出的數字分類計數",
           "en": "Step 1 · Count favourable pairs by box $B$'s card"
          },
-         "math": "B=4: 5 \\text{ ways}\nB=6: \\{2,4\\} \\\n(2)\nB=5\\text{ or }7: A=4 \\\n(1+1=2)",
-         "zh": "共有 $5\\times 4 = 20$ 種配對。若 $B$ 抽中 $4$，則 $A$ 任抽皆可（$5$ 種）；若 $B=6$（含一個因數 $2$），則 $A$ 須抽偶數 $2,4$（$2$ 種）；若 $B=5$ 或 $7$（奇數），則 $A$ 須抽 $4$（各 $1$ 種）。",
-         "en": "There are $20$ pairs. If $B=4$, any card from $A$ works ($5$); if $B=6$, $A$ must be even ($2,4$, giving $2$); if $B=5$ or $7$, $A$ must be $4$ ($2$)."
+         "math": "B=4: 5 \\text{ ways}\nB=6: \\{2,4\\} \\;(2)\nB=5\\text{ or }7: A=4 \\;(1+1=2)",
+         "zh": "積要含至少兩個因數 $2$，可由一張提供兩個，或兩張各提供一個。共有 $5\\times 4 = 20$ 種配對。若 $B$ 抽中 $4$，則 $A$ 任抽皆可（$5$ 種）；若 $B=6$（含一個因數 $2$），則 $A$ 須抽偶數 $2,4$（$2$ 種）；若 $B=5$ 或 $7$（奇數），則 $A$ 須抽 $4$（各 $1$ 種）。",
+         "en": "The product needs two factors of $2$. One card can supply both, or each can supply one. There are $20$ pairs. If $B=4$, any card from $A$ works ($5$); if $B=6$, $A$ must be even ($2,4$, giving $2$); if $B=5$ or $7$, $A$ must be $4$ ($2$)."
         },
         {
          "title": {
@@ -2484,18 +2864,33 @@ window.LEARN_TOPIC_EX02 = {
        "traps": [
         {
          "opt": "A",
-         "zh": "忘記「兩個偶數相乘」（$2\\times 6$）也是 $4$ 的倍數，少算了配對。",
-         "en": "Forgot that the product of two even numbers ($2\\times 6$) is divisible by $4$."
+         "zh": "若整欄漏去 $B=6$，便少了 $(2,6),(4,6)$，誤得 $7/20$。",
+         "en": "Skipping the entire $B=6$ column loses $(2,6),(4,6)$ and gives $7/20$."
         },
         {
          "opt": "B",
          "zh": "列表點算時漏數了 $(4,5)$ 或 $(4,7)$ 其中一個。",
          "en": "Missed one of the pairs $(4,5)$ or $(4,7)$."
+        },
+        {
+         "opt": "C",
+         "zh": "直接算 $5+4+1=10$ 把 $(4,4)$ 計了兩次，須扣一。",
+         "en": "The count $5+4+1=10$ includes $(4,4)$ twice. Subtract one copy."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "至少一張為 $4$ 有 $5+4-1=8$ 組。另加 $(2,6)$，共 $9$ 組。",
+         "en": "A $4$ on either card gives $5+4-1=8$ pairs. Add $(2,6)$ for nine."
         }
        ],
        "tip": {
-        "zh": "兩數之積要被 $4$ 整除，除了其中一數本身是 $4$ 的倍數外，別忘了「兩個偶數相乘」也行（例如 $2\\times 6=12$）。",
-        "en": "A product is divisible by $4$ if either factor is a multiple of $4$ OR both factors are even (like $2\\times 6$)."
+        "zh": "判斷乘積能否被 $4$ 整除，只需數兩個因數合共有沒有至少兩個質因數 $2$。",
+        "en": "For a product to be divisible by $4$, look for at least two factors of $2$ across the two numbers."
        }
       },
       "answer": "D",
@@ -2530,8 +2925,8 @@ window.LEARN_TOPIC_EX02 = {
           "en": "Step 1 · Substitute $\\alpha$ and isolate $3\\alpha^2-6\\alpha$"
          },
          "math": "3\\alpha^2 - 6\\alpha + 2 = 0\n\\Rightarrow 3\\alpha^2 - 6\\alpha = -2",
-         "zh": "把 $x=\\alpha$ 代入方程得 $3\\alpha^2 - 6\\alpha = -2$。",
-         "en": "Substituting $x=\\alpha$ gives $3\\alpha^2 - 6\\alpha = -2$."
+         "zh": "目標的首兩項剛好是原式首兩項的兩倍。把 $x=\\alpha$ 代入方程得 $3\\alpha^2 - 6\\alpha = -2$。",
+         "en": "The first two terms of the target double those in the equation. Substituting $x=\\alpha$ gives $3\\alpha^2 - 6\\alpha = -2$."
         },
         {
          "title": {
@@ -2545,14 +2940,29 @@ window.LEARN_TOPIC_EX02 = {
        ],
        "traps": [
         {
-         "opt": "D",
-         "zh": "把 $3\\alpha^2-6\\alpha+2=0$ 移項時錯寫成 $+2$（得 $2(2)+7=11$）。",
-         "en": "Forgot to change the sign of $+2$ when moving it to the right side."
+         "opt": "A",
+         "zh": "原式乘二時常數也要乘二。比較常數應算 $7-4$，不能多扣 $2$。",
+         "en": "Doubling the equation also doubles its constant. Use $7-4$ without subtracting another $2$."
         },
         {
          "opt": "C",
          "zh": "只代了 $-2$ 而忘了乘以倍數 $2$（得 $-2+7=5$）。",
          "en": "Forgot the factor of $2$ when substituting $-2$."
+        },
+        {
+         "opt": "D",
+         "zh": "把 $3\\alpha^2-6\\alpha+2=0$ 移項時錯寫成 $+2$（得 $2(2)+7=11$）。",
+         "en": "Forgot to change the sign of $+2$ when moving it to the right side."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "把目標寫成 $2(3\\alpha^2-6\\alpha+2)+3$。括號等於零，只餘 $3$。",
+         "en": "Write the target as $2(3\\alpha^2-6\\alpha+2)+3$. The bracket vanishes, leaving $3$."
         }
        ],
        "tip": {
@@ -2592,8 +3002,8 @@ window.LEARN_TOPIC_EX02 = {
           "en": "Step 1 · Expand the product"
          },
          "math": "(3+i)(k-2i)\n= 3k - 6i + ki - 2i^2\n= (3k+2) + (k-6)i",
-         "zh": "展開並利用 $i^2=-1$ 整理出實部與虛部。",
-         "en": "Expand and simplify using $i^2=-1$ to separate real and imaginary parts."
+         "zh": "乘積為實數，目標是讓兩個含 $i$ 的一次項相消。展開並利用 $i^2=-1$ 整理出實部與虛部。",
+         "en": "For a real product the two linear terms in $i$ must cancel. Expand and simplify using $i^2=-1$ to separate real and imaginary parts."
         },
         {
          "title": {
@@ -2612,9 +3022,24 @@ window.LEARN_TOPIC_EX02 = {
          "en": "Set the real part $3k+2=0$ instead of the imaginary part."
         },
         {
+         "opt": "B",
+         "zh": "代 $2$ 得虛部 $2-6=-4$，仍有 $-4i$。",
+         "en": "At $2$ the imaginary part is $2-6=-4$, leaving $-4i$."
+        },
+        {
          "opt": "D",
          "zh": "正負號出錯，把 $-6i+ki=0$ 寫成 $k=-6$。",
          "en": "Sign error when equating the imaginary part to $0$."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "代 $6$ 得 $(3+i)2(3-i)=2(9+1)=20$，沒有虛部。",
+         "en": "At $6$ the product is $(3+i)2(3-i)=2(9+1)=20$, with zero imaginary part."
         }
        ],
        "tip": {
@@ -2663,8 +3088,8 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 計算全對（3 題皆對）的補集概率",
-          "en": "Step 1 · Find the complement (all 3 correct)"
+          "zh": "第 1 步 · 先求三題全對的概率",
+          "en": "Step 1 · Find the probability of three correct answers"
          },
          "math": "P(\\text{all 3 correct})\n= \\frac{1}{3}\\times\\frac{1}{4}\\times\\frac{1}{6}\n= \\frac{1}{72}",
          "zh": "「至多答對 $2$ 題」的反面就是「$3$ 題全對」，概率為三者相乘 $\\frac{1}{72}$。",
@@ -2690,11 +3115,26 @@ window.LEARN_TOPIC_EX02 = {
          "opt": "C",
          "zh": "誤把三題全錯的概率 $\\frac{2}{3}\\times\\frac{3}{4}\\times\\frac{5}{6}=\\frac{5}{12}$ 當作答案。",
          "en": "Computed the probability of getting all $3$ wrong ($\\frac{5}{12}$)."
+        },
+        {
+         "opt": "D",
+         "zh": "$7/12$ 是至少一題答對的概率，與至多兩題答對的限制不同。",
+         "en": "The value $7/12$ is the probability of at least one correct answer, which also allows three correct."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "用 $3,4,6$ 格分別表示三題的等可能結果，每題只有一格答對。共 $72$ 格組合，只有一組全對。",
+         "en": "Model the questions with $3,4,6$ equally likely slots, one correct slot each. Only one of $72$ combinations is all correct."
         }
        ],
        "tip": {
-        "zh": "總題數為 $3$ 時，「至多答對 $2$ 題」只漏了「全對」這 $1$ 種情況，直接用 $1 - P(\\text{all 3})$ 一步完成。",
-        "en": "Out of $3$ questions, 'at most $2$ correct' excludes only 'all $3$ correct', so use $1 - P(\\text{all 3})$."
+        "zh": "若「至多」只排除全對，便用 $1$ 減去全對的概率。",
+        "en": "If the upper limit excludes only a perfect score, subtract the probability of a perfect score from $1$."
        }
       },
       "answer": "B",
@@ -2725,8 +3165,8 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 計算前兩次皆抽出黃卡的補集",
-          "en": "Step 1 · Compute the complement (first two yellow)"
+          "zh": "第 1 步 · 先求首兩張皆黃的概率",
+          "en": "Step 1 · Find the probability of two yellow cards"
          },
          "math": "P(\\text{both yellow})\n= \\frac{2}{6}\\times\\frac{1}{5}\n= \\frac{1}{15}",
          "zh": "「至多 $2$ 次內抽到藍卡」的反面是「前 $2$ 次全抽黃卡」，不放回時概率為 $\\frac{2}{6}\\times\\frac{1}{5}=\\frac{1}{15}$。",
@@ -2749,14 +3189,29 @@ window.LEARN_TOPIC_EX02 = {
          "en": "Stopped at the complement $\\frac{1}{15}$."
         },
         {
+         "opt": "C",
+         "zh": "$4/5$ 已假設首張黃卡，漏了首張就抽中藍卡的機會。",
+         "en": "The value $4/5$ assumes a yellow first draw and misses success on the first draw."
+        },
+        {
          "opt": "D",
-         "zh": "第二次抽卡忘記分母要減 $1$（算成 $1-\\frac{2}{6}\\times\\frac{1}{6}$ 或錯計有放回）。",
-         "en": "Forgot to reduce the denominator without replacement."
+         "zh": "算 $1-(2/6)(2/5)=13/15$ 時忘了首張黃卡已取走，第二次只餘一張黃卡。",
+         "en": "The expression $1-(2/6)(2/5)=13/15$ keeps both yellow cards. Only one remains after drawing yellow."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "首張藍或先黃後藍，概率為 $4/6+(2/6)(4/5)=14/15$。",
+         "en": "Add first blue and yellow then blue to obtain $4/6+(2/6)(4/5)=14/15$."
         }
        ],
        "tip": {
-        "zh": "也可以正面加總：$\\frac{4}{6} + \\frac{2}{6}\\times\\frac{4}{5} = \\frac{2}{3} + \\frac{4}{15} = \\frac{14}{15}$，與補集法互相驗算。",
-        "en": "You can cross-check directly: $\\frac{4}{6} + \\frac{2}{6}\\times\\frac{4}{5} = \\frac{14}{15}$."
+        "zh": "不放回抽樣要同時更新餘下總數和已抽類別的數量。",
+        "en": "Without replacement update both the total and the count of the type drawn."
        }
       },
       "answer": "A",
@@ -2807,6 +3262,11 @@ window.LEARN_TOPIC_EX02 = {
        ],
        "traps": [
         {
+         "opt": "A",
+         "zh": "$37^\\circ$ 對應 $\\angle CAD$，頂點在 A，題目所求角的頂點在 D。",
+         "en": "The $37^\\circ$ angle is $\\angle CAD$ at A. The requested angle is at D."
+        },
+        {
          "opt": "B",
          "zh": "算出 $\\angle ADE=41^\\circ$ 後忘了用 $90^\\circ$ 相減。",
          "en": "Stopped at $\\angle ADE=41^\\circ$ without subtracting from $90^\\circ$."
@@ -2815,6 +3275,16 @@ window.LEARN_TOPIC_EX02 = {
          "opt": "C",
          "zh": "直接用 $90^\\circ - 37^\\circ = 53^\\circ$ 而忽略 $\\angle ADE$。",
          "en": "Subtracted $37^\\circ$ directly from $90^\\circ$."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "從答案倒推 $\\angle ADE=90^\\circ-49^\\circ=41^\\circ$，核對 $41+37+102=180$。",
+         "en": "Work back to $\\angle ADE=90^\\circ-49^\\circ=41^\\circ$ and check $41+37+102=180$."
         }
        ],
        "tip": {
@@ -2906,8 +3376,8 @@ window.LEARN_TOPIC_EX02 = {
         ],
         "steps": [
          {
-          "zh": "交錯弓形圓周角得 $\\angle CAD = 37^\\circ$，對頂角 $\\angle AED = 102^\\circ$，故於 $\\triangle AED$ 得 $\\angle ADE = 41^\\circ$。",
-          "en": "Alternate segment gives $\\angle CAD = 37^\\circ$, and $\\angle AED = 102^\\circ$ gives $\\angle ADE = 41^\\circ$ in $\\triangle AED$.",
+          "zh": "用切線與弦 CD 的夾角找 A 處的角，再用對頂角找 E 處的角。",
+          "en": "Use the tangent and chord CD for the angle at A and vertically opposite angles at E.",
           "mathLines": [
            "\\angle CAD = 37^\\circ, \\quad \\angle AED = 102^\\circ",
            "\\angle ADE = 180^\\circ - 102^\\circ - 37^\\circ = 41^\\circ"
@@ -2940,8 +3410,8 @@ window.LEARN_TOPIC_EX02 = {
           ]
          },
          {
-          "zh": "因 $AC$ 為直徑得 $\\angle ADC = 90^\\circ$，故 $\\angle CDE = 90^\\circ - 41^\\circ = 49^\\circ$。",
-          "en": "Diameter $AC$ gives $\\angle ADC = 90^\\circ$, so $\\angle CDE = 90^\\circ - 41^\\circ = 49^\\circ$.",
+          "zh": "直徑 AC 在 D 處對直角，扣去已知部分。",
+          "en": "Diameter AC gives a right angle at D. Subtract the known part.",
           "mathLines": [
            "\\angle ADC = 90^\\circ",
            "\\angle CDE = 90^\\circ - 41^\\circ = 49^\\circ"
@@ -3017,8 +3487,8 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 平行線內錯角與同弓形圓周角",
-          "en": "Step 1 · Parallel lines and same segment"
+          "zh": "第 1 步 · 由平行線和三角形內角和求角",
+          "en": "Step 1 · Use parallel lines and the triangle angle sum"
          },
          "math": "\\angle ABD = \\angle CTE = 24^\\circ\n\\Rightarrow \\angle BAC\n= 180^\\circ - (180^\\circ-82^\\circ) - 24^\\circ\n= 58^\\circ",
          "zh": "因 $AB // TC$，內錯角 $\\angle ABD = \\angle CTE = 24^\\circ$。在 $\\triangle ABE$ 中，$\\angle AEB = 98^\\circ$，故 $\\angle BAC = 58^\\circ$。",
@@ -3053,6 +3523,21 @@ window.LEARN_TOPIC_EX02 = {
          "opt": "B",
          "zh": "誤把 $\\angle BAC=58^\\circ$ 當作 $\\angle ADE$。",
          "en": "Confused $\\angle BAC=58^\\circ$ with $\\angle ADE$."
+        },
+        {
+         "opt": "D",
+         "zh": "若答案為 $68^\\circ$，$\\angle DAC$ 只有 $30^\\circ$，不合 $58^\\circ-24^\\circ$。",
+         "en": "An answer of $68^\\circ$ leaves only $30^\\circ$ for $\\angle DAC$, contradicting $58^\\circ-24^\\circ$."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "由 $64^\\circ$ 倒推 $\\angle DAC=180^\\circ-82^\\circ-64^\\circ=34^\\circ$，與 $58^\\circ-24^\\circ$ 相符。",
+         "en": "Work back from $64^\\circ$ to get $\\angle DAC=180^\\circ-82^\\circ-64^\\circ=34^\\circ$, matching $58^\\circ-24^\\circ$."
         }
        ],
        "tip": {
@@ -3066,23 +3551,23 @@ window.LEARN_TOPIC_EX02 = {
           "hidden": true
          },
          "A": {
-          "at": 48.078314
+          "at": 48.21476
          },
          "B": {
-          "at": 176.078314
+          "at": 176.21476
          },
          "C": {
-          "at": 292.078314
+          "at": 292.21476
          },
          "D": {
-          "at": 0.078314
+          "at": 0.21476
          },
          "E": {
-          "at": 1.775905,
+          "at": 1.912351,
           "r": 0.541158
          },
          "T": {
-          "at": 358.866443,
+          "at": 359.002889,
           "r": 2.537219
          }
         },
@@ -3154,8 +3639,8 @@ window.LEARN_TOPIC_EX02 = {
         ],
         "steps": [
          {
-          "zh": "由 $AB // TC$ 得內錯角 $\\angle ABD = 24^\\circ$；又於 $\\triangle ABE$ 得 $\\angle BAC = 58^\\circ$。",
-          "en": "Alternate angles ($AB // TC$) give $\\angle ABD = 24^\\circ$; $\\triangle ABE$ gives $\\angle BAC = 58^\\circ$.",
+          "zh": "由平行線內錯角找 B 處的角。E 處取鄰補角，再用三角形 ABE。",
+          "en": "Use alternate angles at B and the supplementary angle at E in triangle ABE.",
           "mathLines": [
            "\\angle ABD = 24^\\circ",
            "\\angle BAC = 180^\\circ - 98^\\circ - 24^\\circ = 58^\\circ"
@@ -3188,8 +3673,8 @@ window.LEARN_TOPIC_EX02 = {
           ]
          },
          {
-          "zh": "再由 $AB // TC$ 得 $\\angle ACT = 58^\\circ$，減同弓形角 $\\angle ACD = 24^\\circ$ 得 $\\angle DCT = 34^\\circ$，故 $\\angle DAC = 34^\\circ$。",
-          "en": "Parallel lines give $\\angle ACT = 58^\\circ$; subtract $\\angle ACD = 24^\\circ$ to get $\\angle DCT = 34^\\circ$, so $\\angle DAC = 34^\\circ$.",
+          "zh": "由平行線及同弓形得 ACT 與 ACD，兩角相減後用交錯弓形把角轉到 A。",
+          "en": "Parallel lines and the same segment give ACT and ACD. Subtract them and transfer the result to A by the alternate segment theorem.",
           "mathLines": [
            "\\angle DCT = 58^\\circ - 24^\\circ = 34^\\circ",
            "\\angle DAC = \\angle DCT = 34^\\circ"
@@ -3222,8 +3707,8 @@ window.LEARN_TOPIC_EX02 = {
           ]
          },
          {
-          "zh": "最後在 $\\triangle ADE$ 求得 $\\angle ADE = 180^\\circ - 82^\\circ - 34^\\circ = 64^\\circ$。",
-          "en": "Finally in $\\triangle ADE$, $\\angle ADE = 180^\\circ - 82^\\circ - 34^\\circ = 64^\\circ$.",
+          "zh": "A、E、C 共線，在三角形 ADE 求餘角。",
+          "en": "A, E and C are collinear. Find the remaining angle of triangle ADE.",
           "mathLines": [
            "\\angle ADE = 180^\\circ - 82^\\circ - 34^\\circ = 64^\\circ"
           ],
@@ -3249,9 +3734,9 @@ window.LEARN_TOPIC_EX02 = {
           "answer": "∠ADE = 64° (C)"
          }
         ],
-        "cx": 137.003,
+        "cx": 137.0,
         "cy": 204.0,
-        "r": 95.003,
+        "r": 95.0,
         "layout": "side-by-side",
         "hideSolvedGoals": true,
         "readable": true
@@ -3261,7 +3746,7 @@ window.LEARN_TOPIC_EX02 = {
       "verify": "checked",
       "figures": [
        {
-        "svg": "<svg viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"'STIX Two Text', 'Source Serif 4', Georgia, 'Noto Sans TC', 'Microsoft JhengHei', serif\" role=\"img\"><circle cx=\"102.0\" cy=\"122.0\" r=\"70.0\" fill=\"none\" stroke=\"#221f1c\" stroke-width=\"1.6\"/><line x1=\"148.8\" y1=\"70.0\" x2=\"32.2\" y2=\"117.1\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"148.8\" y1=\"70.0\" x2=\"128.2\" y2=\"186.9\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"32.2\" y1=\"117.1\" x2=\"279.6\" y2=\"125.8\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"148.8\" y1=\"70.0\" x2=\"172.0\" y2=\"122.0\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"128.2\" y1=\"186.9\" x2=\"279.6\" y2=\"125.8\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><path fill=\"none\" stroke=\"#24578a\" stroke-width=\"1.35\" d=\"M 158.0,121.5 A 14.0,14.0 0 0 1 166.3,109.2\"/><polyline fill=\"none\" stroke=\"#221f1c\" stroke-width=\"1.25\" points=\"94.6,95.7 87.7,94.7 92.0,89.2\"/><polyline fill=\"none\" stroke=\"#221f1c\" stroke-width=\"1.25\" points=\"199.8,154.2 206.7,155.2 202.4,160.7\"/><circle cx=\"148.8\" cy=\"70.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"157.5\" y=\"64.3\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">A</text><circle cx=\"32.2\" cy=\"117.1\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"20.2\" y=\"120.1\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">B</text><circle cx=\"128.2\" cy=\"186.9\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"128.2\" y=\"200.9\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">C</text><circle cx=\"172.0\" cy=\"122.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"181.0\" y=\"111.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">D</text><circle cx=\"279.6\" cy=\"125.8\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"248.0\" y=\"129.8\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">T</text><circle cx=\"139.9\" cy=\"120.9\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"130.9\" y=\"132.9\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">E</text></svg>",
+        "svg": "<svg viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"'STIX Two Text', 'Source Serif 4', Georgia, 'Noto Sans TC', 'Microsoft JhengHei', serif\" role=\"img\"><circle cx=\"84.0\" cy=\"122.0\" r=\"59.0\" fill=\"none\" stroke=\"#221f1c\" stroke-width=\"1.6\"/><line x1=\"123.5\" y1=\"78.2\" x2=\"25.1\" y2=\"117.9\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"123.5\" y1=\"78.2\" x2=\"106.1\" y2=\"176.7\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"25.1\" y1=\"117.9\" x2=\"233.7\" y2=\"125.2\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"123.5\" y1=\"78.2\" x2=\"143.0\" y2=\"122.0\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"106.1\" y1=\"176.7\" x2=\"233.7\" y2=\"125.2\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><path fill=\"none\" stroke=\"#24578a\" stroke-width=\"1.35\" d=\"M 129.0,121.5 A 14.0,14.0 0 0 1 137.3,109.2\"/><polyline fill=\"none\" stroke=\"#221f1c\" stroke-width=\"1.25\" points=\"78.4,100.1 71.5,99.1 75.8,93.7\"/><polyline fill=\"none\" stroke=\"#221f1c\" stroke-width=\"1.25\" points=\"165.8,148.8 172.7,149.8 168.4,155.3\"/><circle cx=\"123.5\" cy=\"78.2\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"132.2\" y=\"72.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">A</text><circle cx=\"25.1\" cy=\"117.9\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"13.1\" y=\"120.9\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">B</text><circle cx=\"106.1\" cy=\"176.7\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"106.1\" y=\"190.7\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">C</text><circle cx=\"143.0\" cy=\"122.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"152.0\" y=\"111.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">D</text><circle cx=\"233.7\" cy=\"125.2\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"243.7\" y=\"129.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">T</text><circle cx=\"115.9\" cy=\"121.1\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"106.9\" y=\"133.1\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">E</text></svg>",
         "caption": {
          "en": "Not drawn to scale.",
          "zh": "圖形未必按比例繪畫。"
@@ -3299,8 +3784,8 @@ window.LEARN_TOPIC_EX02 = {
           "en": "Step 1 · Transfer tangent angles via alternate segment"
          },
          "math": "\\angle ACD = \\angle DAP = 44^\\circ\n\\angle BAC = \\angle CBQ = 41^\\circ",
-         "zh": "由交錯弓形圓周角，切線 $PA$ 得 $\\angle ACD = 44^\\circ$，切線 $QB$ 得 $\\angle BAC = 41^\\circ$。",
-         "en": "By the alternate segment theorem, tangent $PA$ gives $\\angle ACD = 44^\\circ$ and tangent $QB$ gives $\\angle BAC = 41^\\circ$."
+         "zh": "先標出每條切線配合的弦，分別是 AD 和 BC。由交錯弓形圓周角，切線 $PA$ 得 $\\angle ACD = 44^\\circ$，切線 $QB$ 得 $\\angle BAC = 41^\\circ$。",
+         "en": "Identify the chord at each tangent first, AD and BC respectively. By the alternate segment theorem, tangent $PA$ gives $\\angle ACD = 44^\\circ$ and tangent $QB$ gives $\\angle BAC = 41^\\circ$."
         },
         {
          "title": {
@@ -3314,19 +3799,34 @@ window.LEARN_TOPIC_EX02 = {
        ],
        "traps": [
         {
-         "opt": "D",
-         "zh": "求出 $\\angle BAD=101^\\circ$ 後忘了用 $180^\\circ$ 相減。",
-         "en": "Stopped at $\\angle BAD=101^\\circ$ instead of subtracting from $180^\\circ$."
+         "opt": "B",
+         "zh": "$76^\\circ$ 是 D 處的角，與 C 處的角相鄰，沒有等角條件。",
+         "en": "The angle of $76^\\circ$ at D is adjacent to the one at C. Equality is not given."
         },
         {
          "opt": "C",
-         "zh": "把 $\\angle CBQ$ 與 $\\angle DAP$ 方向搞反。",
-         "en": "Reversed the two tangent angles."
+         "zh": "$82^\\circ$ 把 $41^\\circ$ 加倍，但 BCD 的頂點 C 在圓周上，沒有圓心角的倍數關係。",
+         "en": "Doubling $41^\\circ$ gives $82^\\circ$. Vertex C is on the circumference, so the centre-angle rule does not apply."
+        },
+        {
+         "opt": "D",
+         "zh": "求出 $\\angle BAD=101^\\circ$ 後忘了用 $180^\\circ$ 相減。",
+         "en": "Stopped at $\\angle BAD=101^\\circ$ instead of subtracting from $180^\\circ$."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "消去兩次出現的平角，直接算 $76^\\circ+44^\\circ-41^\\circ=79^\\circ$。",
+         "en": "Cancel the two straight angles to get $76^\\circ+44^\\circ-41^\\circ=79^\\circ$."
         }
        ],
        "tip": {
-        "zh": "切線條件配交錯弓形圓周角可以把 $\\angle DAP$ 換成 $\\angle ACD$、$\\angle CBQ$ 換成 $\\angle BAC$，再與 $\\angle ADC$ 匯聚到 $\\angle BAD$。",
-        "en": "Use the alternate segment theorem on both tangents to bring all angles around vertex $A$ and $\\triangle ACD$."
+        "zh": "有兩條切線時，逐個切點認清所夾的弦，再把兩個切線角轉成圓周角。",
+        "en": "At each point of contact, identify the chord and use the alternate segment theorem to turn each tangent angle into an angle at the circumference."
        },
        "anim": {
         "points": {
@@ -3335,23 +3835,23 @@ window.LEARN_TOPIC_EX02 = {
           "hidden": true
          },
          "A": {
-          "at": 303.294341
+          "at": 292.972579
          },
          "B": {
-          "at": 233.294341
+          "at": 222.972579
          },
          "C": {
-          "at": 151.294341
+          "at": 140.972579
          },
          "D": {
-          "at": 31.294341
+          "at": 20.972579
          },
          "P": {
-          "at": 345.281553,
+          "at": 334.959791,
           "r": 1.345362
          },
          "Q": {
-          "at": 191.307129,
+          "at": 180.985367,
           "r": 1.345362
          }
         },
@@ -3429,8 +3929,8 @@ window.LEARN_TOPIC_EX02 = {
         ],
         "steps": [
          {
-          "zh": "分別對切線 $PA$ 及 $QB$ 應用交錯弓形圓周角，得 $\\angle ACD = 44^\\circ$ 及 $\\angle BAC = 41^\\circ$。",
-          "en": "Apply the alternate segment theorem to tangents $PA$ and $QB$: $\\angle ACD = 44^\\circ$ and $\\angle BAC = 41^\\circ$.",
+          "zh": "分別對弦 AD、BC 使用交錯弓形圓周角定理。",
+          "en": "Apply the alternate segment theorem separately to chords AD and BC.",
           "mathLines": [
            "\\angle ACD = 44^\\circ, \\quad \\angle BAC = 41^\\circ"
           ],
@@ -3455,8 +3955,8 @@ window.LEARN_TOPIC_EX02 = {
           ]
          },
          {
-          "zh": "於 $\\triangle ACD$ 得 $\\angle CAD = 60^\\circ$，合算 $\\angle BAD = 101^\\circ$，再由圓內接四邊形對角互補得 $\\angle BCD = 79^\\circ$。",
-          "en": "In $\\triangle ACD$, $\\angle CAD = 60^\\circ$, so $\\angle BAD = 101^\\circ$; opposite angles of cyclic $ABCD$ give $\\angle BCD = 79^\\circ$.",
+          "zh": "在三角形 ACD 求餘角，合併 A 處兩角，最後利用對角互補。",
+          "en": "Find the remaining angle in triangle ACD, combine the angles at A and use supplementary opposite angles.",
           "mathLines": [
            "\\angle CAD = 180^\\circ - 76^\\circ - 44^\\circ = 60^\\circ",
            "\\angle BCD = 180^\\circ - (41^\\circ + 60^\\circ) = 79^\\circ"
@@ -3491,9 +3991,9 @@ window.LEARN_TOPIC_EX02 = {
           "answer": "∠BCD = 79° (A)"
          }
         ],
-        "cx": 211.156,
+        "cx": 218.272,
         "cy": 204.0,
-        "r": 128.222,
+        "r": 131.041,
         "layout": "side-by-side",
         "hideSolvedGoals": true,
         "readable": true
@@ -3503,7 +4003,7 @@ window.LEARN_TOPIC_EX02 = {
       "verify": "checked",
       "figures": [
        {
-        "svg": "<svg viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"'STIX Two Text', 'Source Serif 4', Georgia, 'Noto Sans TC', 'Microsoft JhengHei', serif\" role=\"img\"><circle cx=\"130.0\" cy=\"114.0\" r=\"74.0\" fill=\"none\" stroke=\"#221f1c\" stroke-width=\"1.6\"/><line x1=\"211.5\" y1=\"160.9\" x2=\"141.0\" y2=\"189.4\" stroke=\"#221f1c\" stroke-width=\"1.4\"/><line x1=\"119.0\" y1=\"189.4\" x2=\"48.5\" y2=\"160.9\" stroke=\"#221f1c\" stroke-width=\"1.4\"/><line x1=\"157.7\" y1=\"182.6\" x2=\"102.3\" y2=\"182.6\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"102.3\" y1=\"182.6\" x2=\"67.2\" y2=\"74.8\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"67.2\" y1=\"74.8\" x2=\"195.3\" y2=\"79.3\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"195.3\" y1=\"79.3\" x2=\"157.7\" y2=\"182.6\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><path fill=\"none\" stroke=\"#24578a\" stroke-width=\"1.35\" d=\"M 83.2,75.3 A 16.0,16.0 0 0 1 72.2,90.0\"/><circle cx=\"157.7\" cy=\"182.6\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"163.7\" y=\"197.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">A</text><circle cx=\"102.3\" cy=\"182.6\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"96.3\" y=\"197.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">B</text><circle cx=\"67.2\" cy=\"74.8\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"56.2\" y=\"71.9\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">C</text><circle cx=\"195.3\" cy=\"79.3\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"206.8\" y=\"77.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">D</text><circle cx=\"211.5\" cy=\"160.9\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"221.5\" y=\"156.9\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">P</text><circle cx=\"48.5\" cy=\"160.9\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"38.5\" y=\"156.9\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">Q</text></svg>",
+        "svg": "<svg viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"'STIX Two Text', 'Source Serif 4', Georgia, 'Noto Sans TC', 'Microsoft JhengHei', serif\" role=\"img\"><circle cx=\"130.0\" cy=\"114.0\" r=\"74.0\" fill=\"none\" stroke=\"#221f1c\" stroke-width=\"1.6\"/><line x1=\"211.5\" y1=\"160.9\" x2=\"141.0\" y2=\"189.4\" stroke=\"#221f1c\" stroke-width=\"1.4\"/><line x1=\"87.1\" y1=\"176.9\" x2=\"36.2\" y2=\"120.4\" stroke=\"#221f1c\" stroke-width=\"1.4\"/><line x1=\"157.7\" y1=\"182.6\" x2=\"75.0\" y2=\"163.5\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"75.0\" y1=\"163.5\" x2=\"73.3\" y2=\"66.4\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"73.3\" y1=\"66.4\" x2=\"199.5\" y2=\"88.7\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"199.5\" y1=\"88.7\" x2=\"157.7\" y2=\"182.6\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><path fill=\"none\" stroke=\"#24578a\" stroke-width=\"1.35\" d=\"M 89.1,69.2 A 16.0,16.0 0 0 1 73.6,82.4\"/><circle cx=\"157.7\" cy=\"182.6\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"163.7\" y=\"197.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">A</text><circle cx=\"75.0\" cy=\"163.5\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"69.0\" y=\"178.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">B</text><circle cx=\"73.3\" cy=\"66.4\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"63.4\" y=\"62.1\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">C</text><circle cx=\"199.5\" cy=\"88.7\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"211.8\" y=\"88.2\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">D</text><circle cx=\"211.5\" cy=\"160.9\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"221.5\" y=\"156.9\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">P</text><circle cx=\"36.2\" cy=\"120.4\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"26.2\" y=\"116.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">Q</text></svg>",
         "caption": {
          "en": "Not drawn to scale.",
          "zh": "圖形未必按比例繪畫。"
@@ -3556,19 +4056,34 @@ window.LEARN_TOPIC_EX02 = {
        ],
        "traps": [
         {
-         "opt": "D",
-         "zh": "誤把 $\\angle OCB=32^\\circ$ 當作 $\\angle ACO$。",
-         "en": "Confused $\\angle OCB=32^\\circ$ with $\\angle ACO$."
+         "opt": "A",
+         "zh": "若答案是 $24^\\circ$，則 $\\angle ACB=24^\\circ+32^\\circ=56^\\circ$，少了 $2^\\circ$。",
+         "en": "With $24^\\circ$ we get $\\angle ACB=24^\\circ+32^\\circ=56^\\circ$, two degrees short."
         },
         {
          "opt": "C",
          "zh": "錯把 $58^\\circ$ 直接除以 $2$。",
          "en": "Halved $58^\\circ$ directly."
+        },
+        {
+         "opt": "D",
+         "zh": "誤把 $\\angle OCB=32^\\circ$ 當作 $\\angle ACO$。",
+         "en": "Confused $\\angle OCB=32^\\circ$ with $\\angle ACO$."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "把 $26^\\circ$ 與 $32^\\circ$ 合起來得 $58^\\circ$，正好等於交錯弓形的角。",
+         "en": "Recombine $26^\\circ$ and $32^\\circ$ to get $58^\\circ$, matching the angle in the alternate segment."
         }
        ],
        "tip": {
-        "zh": "亦可在 $\\triangle OAC$ 中直接算：由 $\\angle BAE=58^\\circ$ 得圓心角 $\\angle AOB=116^\\circ$，故 $\\angle AOC = 360^\\circ-116^\\circ-116^\\circ=128^\\circ$，等腰底角 $\\angle ACO = (180^\\circ-128^\\circ)/2 = 26^\\circ$！",
-        "en": "Alternatively, in $\\triangle OAC$, $\\angle AOB = 2\\angle ACB = 116^\\circ$, so $\\angle AOC = 128^\\circ$ and $\\angle ACO = (180^\\circ-128^\\circ)/2 = 26^\\circ$."
+        "zh": "切線角可先轉成圓周角，若還要找半徑與弦的夾角，便連接圓心找等腰三角形。",
+        "en": "Convert the tangent angle to an angle at the circumference. For an angle between a radius and a chord, join the centre to both ends of the chord to form an isosceles triangle."
        },
        "anim": {
         "points": {
@@ -3647,8 +4162,8 @@ window.LEARN_TOPIC_EX02 = {
         ],
         "steps": [
          {
-          "zh": "由圓心角與圓周角關係得 $\\angle BAC = 58^\\circ$，因 $AB$ 平分 $\\angle CAE$ 得 $\\angle BAE = 58^\\circ$。",
-          "en": "Angle at circumference $\\angle BAC = 58^\\circ$; since $AB$ bisects $\\angle CAE$, $\\angle BAE = 58^\\circ$.",
+          "zh": "同弧圓周角是圓心角的一半，再用 AB 平分角的條件。",
+          "en": "Halve the central angle on the same arc, then use the angle bisector AB.",
           "mathLines": [
            "\\angle BAC = \\frac{116^\\circ}{2} = 58^\\circ",
            "\\angle BAE = \\angle BAC = 58^\\circ"
@@ -3674,8 +4189,8 @@ window.LEARN_TOPIC_EX02 = {
           ]
          },
          {
-          "zh": "由交錯弓形圓周角得 $\\angle ACB = 58^\\circ$；又於等腰 $\\triangle OBC$ 得 $\\angle OCB = 32^\\circ$，相減即得 $\\angle ACO = 26^\\circ$。",
-          "en": "Alternate segment gives $\\angle ACB = 58^\\circ$. In isosceles $\\triangle OBC$, $\\angle OCB = 32^\\circ$, so $\\angle ACO = 26^\\circ$.",
+          "zh": "交錯弓形給出整個 ACB。利用等半徑求 OCB，再從整個角扣去。",
+          "en": "The alternate segment gives angle ACB. Use equal radii to find OCB and subtract it.",
           "mathLines": [
            "\\angle ACB = 58^\\circ",
            "\\angle OCB = \\frac{180^\\circ - 116^\\circ}{2} = 32^\\circ",
@@ -3775,8 +4290,8 @@ window.LEARN_TOPIC_EX02 = {
           "en": "Step 2 · Apply $\\Delta < 0$ and intersect"
          },
          "math": "6^2 - 4(k)(k) < 0\n\\Rightarrow k^2 > 9\n\\Rightarrow k < -3 \\text{ or } k > 3",
-         "zh": "同時曲線不能觸及 $x$ 軸，故 $\\Delta < 0$ 得 $k<-3$ 或 $k>3$；結合 $k<0$ 得 $k < -3$。答案是 D。",
-         "en": "Also $\\Delta < 0$ gives $36 - 4k^2 < 0$, so $k<-3$ or $k>3$. Combining with $k<0$ yields $k < -3$. The answer is D."
+         "zh": "圖像還須完全不碰橫軸。由 $\\Delta<0$ 得 $36-4k^2<0$，除以 $-4$ 要轉號。將兩段解與 $k<0$ 取交集，只餘 $k<-3$。答案是 D。",
+         "en": "The graph must also avoid the horizontal axis. From $\\Delta<0$ obtain $36-4k^2<0$. Divide by $-4$ and reverse the sign. Intersect the two ranges with $k<0$ to keep $k<-3$. The answer is D."
         }
        ],
        "traps": [
@@ -3789,6 +4304,21 @@ window.LEARN_TOPIC_EX02 = {
          "opt": "B",
          "zh": "誤把 $\\Delta < 0$ 的方向搞反成 $k^2 < 9$。",
          "en": "Reversed the inequality sign in $36 - 4k^2 < 0$."
+        },
+        {
+         "opt": "C",
+         "zh": "取 $x=0$ 就得到正數 $k$，與恆負矛盾。",
+         "en": "At $x=0$ this gives positive $k$, contradicting strict negativity."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "代 $x=0$ 必須有 $k<0$。再代 $x=1$ 得 $2k+6<0$，只有 D 符合兩項必要條件。",
+         "en": "At $x=0$ we need $k<0$. At $x=1$ we need $2k+6<0$. Only D fits both necessary conditions."
         }
        ],
        "tip": {
@@ -3828,8 +4358,8 @@ window.LEARN_TOPIC_EX02 = {
           "en": "Step 1 · Find the probability of no blue cups"
          },
          "math": "P(\\text{no blue})\n= \\frac{C^{9}_4}{C^{15}_4}\n= \\frac{126}{1365}\n= \\frac{6}{65}",
-         "zh": "共 $15$ 隻杯中非藍杯有 $2+7=9$ 隻；全不抽到藍杯的概率為 $\\frac{C^9_4}{C^{15}_4}=\\frac{6}{65}$。",
-         "en": "Among $15$ cups, $2+7=9$ are non-blue. The probability of drawing no blue cups is $\\frac{C^9_4}{C^{15}_4}=\\frac{6}{65}$."
+         "zh": "同時抽取，交換次序仍是同一組，故用組合數。共 $15$ 隻杯中非藍杯有 $2+7=9$ 隻；全不抽到藍杯的概率為 $\\frac{C^9_4}{C^{15}_4}=\\frac{6}{65}$。",
+         "en": "Drawing together makes order irrelevant, so use combinations. Among $15$ cups, $2+7=9$ are non-blue. The probability of drawing no blue cups is $\\frac{C^9_4}{C^{15}_4}=\\frac{6}{65}$."
         },
         {
          "title": {
@@ -3848,9 +4378,24 @@ window.LEARN_TOPIC_EX02 = {
          "en": "Found the probability of no blue cups instead of subtracting from $1$."
         },
         {
+         "opt": "B",
+         "zh": "$1/91=15/1365$ 是四隻全藍，漏了只抽到一至三隻藍杯。",
+         "en": "The value $1/91=15/1365$ counts four blue cups and omits one to three blue cups."
+        },
+        {
          "opt": "D",
-         "zh": "誤只從紅杯算 $C^7_4$ 而漏了綠杯（得 $1-\\frac{35}{1365}=\\frac{38}{39}$）。",
-         "en": "Forgot to include the green cups among the non-blue cups."
+         "zh": "$90/91$ 只扣除了全藍的情況，要求至少一藍應扣除全非藍。",
+         "en": "This subtracts all blue. For at least one blue, subtract the case with no blue cups."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "改按次序抽，四隻都非藍的概率為 $(9/15)(8/14)(7/13)(6/12)=6/65$，與答案相加為 $1$。",
+         "en": "Drawing in order gives $(9/15)(8/14)(7/13)(6/12)=6/65$ for no blue. This and the answer sum to $1$."
         }
        ],
        "tip": {
@@ -3910,14 +4455,29 @@ window.LEARN_TOPIC_EX02 = {
          "en": "Ignored the constraints and computed $C^{14}_5=2002$."
         },
         {
+         "opt": "C",
+         "zh": "$560$ 只數三男兩女，兩男三女也合資格。",
+         "en": "The count $560$ includes only three boys and two girls. Two boys and three girls qualify too."
+        },
+        {
          "opt": "D",
          "zh": "只計算了「$2$ 男 $3$ 女」單一情況。",
          "en": "Counted only the $(2\\text{ boys}, 3\\text{ girls})$ case."
         }
        ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "兩組選法的比是 $560:840=2:3$，合計應是 $560(5/2)=1400$。",
+         "en": "The counts are in ratio $560:840=2:3$, so the total is $560(5/2)=1400$."
+        }
+       ],
        "tip": {
-        "zh": "亦可用補集驗算：總數 $C^{14}_5 = 2002$ 減去 $0$ 男 $5$ 女、$1$ 男 $4$ 女、$4$ 男 $1$ 女及 $5$ 男 $0$ 女，結果同樣是 $1400$。",
-        "en": "You can cross-check by subtracting the $0$-boy, $1$-boy, $4$-boy, and $5$-boy cases from $C^{14}_5 = 2002$."
+        "zh": "兩組人數都有下限時，先列出符合總人數的分配，每種分配內相乘，不同分配間相加。",
+        "en": "When both groups have minimum sizes, list the splits that give the required total, multiply within each split and add across splits."
        }
       },
       "answer": "A",
@@ -3954,8 +4514,8 @@ window.LEARN_TOPIC_EX02 = {
           "en": "Step 1 · Group the 3 children into one unit"
          },
          "math": "(5+1)! = 6! = 720",
-         "zh": "將 $3$ 名小童視為 $1$ 個單位，與 $5$ 名成人共 $6$ 個單位排列，有 $6!$ 種排法。",
-         "en": "Treat the $3$ children as $1$ block, giving $5+1=6$ units to arrange in $6!$ ways."
+         "zh": "先分清哪些人可以互換位置，再決定如何安排受限制的一組。將 $3$ 名小童視為 $1$ 個單位，與 $5$ 名成人共 $6$ 個單位排列，有 $6!$ 種排法。",
+         "en": "Keep individuals distinct when arranging the group subject to the restriction. Treat the $3$ children as $1$ block, giving $5+1=6$ units to arrange in $6!$ ways."
         },
         {
          "title": {
@@ -3974,9 +4534,24 @@ window.LEARN_TOPIC_EX02 = {
          "en": "Forgot to multiply by $3!$ for ordering the children inside the block."
         },
         {
+         "opt": "C",
+         "zh": "$6!(2)=1440$ 只容許兩種內部次序，三名小童有 $3!=6$ 種。",
+         "en": "The count $6!(2)=1440$ allows only two internal orders. Three children have $3!=6$ orders."
+        },
+        {
          "opt": "D",
          "zh": "忽略相鄰限制，直接計算 $8! = 40\\,320$。",
          "en": "Computed $8!$ without the adjacency restriction."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "先排成人，再把小童整組放入六個空隙之一，得 $5!(6)(3!)=4320$。",
+         "en": "Arrange the adults first, then put the children together into one of six gaps, giving $5!(6)(3!)=4320$."
         }
        ],
        "tip": {
@@ -4036,9 +4611,24 @@ window.LEARN_TOPIC_EX02 = {
          "en": "Forgot the factor of $2!$ for swapping Alex and Ben."
         },
         {
+         "opt": "B",
+         "zh": "$1/6$ 只考慮一人固定在端點。若在中間，左右都可相鄰。",
+         "en": "The value $1/6$ assumes one person is at an end. An interior position has neighbours on both sides."
+        },
+        {
          "opt": "D",
          "zh": "求成兩人不相鄰的概率 $1 - \\frac{2}{7} = \\frac{5}{7}$。",
          "en": "Found the probability that they are not adjacent."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "兩人佔七個位置中的兩個，共 $21$ 對。相鄰位置有六對，故 $6/21=2/7$。",
+         "en": "Two of seven positions give $21$ pairs. Six pairs are adjacent, so $6/21=2/7$."
         }
        ],
        "tip": {
@@ -4078,8 +4668,8 @@ window.LEARN_TOPIC_EX02 = {
           "en": "Step 1 · Find the probability of the same colour"
          },
          "math": "P(\\text{same colour})\n= \\frac{4}{12}\\cdot\\frac{3}{11} + \\frac{3}{12}\\cdot\\frac{2}{11} + \\frac{5}{12}\\cdot\\frac{4}{11}\n= \\frac{12+6+20}{132}\n= \\frac{19}{66}",
-         "zh": "共有 $12$ 個球；同色共有全白、全黑、全橙三種，合計 $\\frac{38}{132} = \\frac{19}{66}$。",
-         "en": "There are $12$ balls; the same-colour cases (both white, both black, both orange) sum to $\\frac{38}{132} = \\frac{19}{66}$."
+         "zh": "第一件取出後不放回，第二次的總數與剛抽中那種顏色的數量都減一。共有 $12$ 個球；同色共有全白、全黑、全橙三種，合計 $\\frac{38}{132} = \\frac{19}{66}$。",
+         "en": "Without replacement, reduce both the total and the count of the colour drawn by one. There are $12$ balls; the same-colour cases (both white, both black, both orange) sum to $\\frac{38}{132} = \\frac{19}{66}$."
         },
         {
          "title": {
@@ -4101,6 +4691,21 @@ window.LEARN_TOPIC_EX02 = {
          "opt": "B",
          "zh": "誤把第二次抽球的分母保持 $12$（有放回算法得 $\\frac{94}{144}=\\frac{47}{72}$）。",
          "en": "Used denominator $12$ on the second draw as if with replacement."
+        },
+        {
+         "opt": "C",
+         "zh": "$25/72=(16+9+25)/144$ 同時用了放回抽樣和同色事件。",
+         "en": "The value $25/72=(16+9+25)/144$ counts matching colours with replacement."
+        }
+       ],
+       "alt": [
+        {
+         "name": {
+          "zh": "快速驗算",
+          "en": "Quick check"
+         },
+         "zh": "不計次序，異色有 $4(3)+4(5)+3(5)=47$ 對，總數為 $66$ 對。",
+         "en": "Ignoring order, unlike colours give $4(3)+4(5)+3(5)=47$ out of $66$ pairs."
         }
        ],
        "tip": {

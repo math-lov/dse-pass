@@ -40,6 +40,11 @@
 
     function check(qid, part) {
       var record = data.lc[checkKey(qid, part)];
+      // The parcel check used to be labelled (b). Keep its earlier attempts
+      // readable until the student submits or skips under the new label.
+      if (!record && qid === "p1s3-q14" && part === "(b)(i)") {
+        record = data.lc[checkKey(qid, "(b)")];
+      }
       if (!record) return null;
       var result = Object.assign({}, record);
       // 長題核對只承認明確完成／跳過，與舊 MC 的規則不同。

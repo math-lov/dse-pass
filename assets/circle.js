@@ -761,7 +761,7 @@
     // Use the same geometry primitives for initial givens and for later-part
     // conditions. Rebuild from data on Back/Restart; never retain a future given.
     function syncGivens(n) {
-      var fixed = { arcs: [], ticks: [], parallel: [], segmentLabels: [], dimensions: [], notes: [], lines: [], arcMeasures: [], noRays: true };
+      var fixed = { arcs: [], circleArcs: [], ticks: [], parallel: [], segmentLabels: [], dimensions: [], notes: [], lines: [], arcMeasures: [], noRays: true };
       function add(source) {
         Object.keys(fixed).forEach(function (key) {
           if (Array.isArray(fixed[key])) fixed[key] = fixed[key].concat((source || {})[key] || []);
@@ -823,22 +823,15 @@
     /* 字幕內可以有 $...$：交給全站的 KaTeX 渲染（與題解同一個機制） */
     function setSay(node, txt, mathLines) {
       node.textContent = txt || "";
-      if (split && txt) {
-        node.textContent = "";
-        var offset = 0, match, math = /\$([^$]+)\$/g;
-        while ((match = math.exec(txt))) {
-          var words = txt.slice(offset, match.index).trim().replace(/[:：]$/, "");
-          if (words) node.appendChild(document.createTextNode(words));
-          (mathLines || [match[1]]).forEach(function (line) {
-            var equation = document.createElement("span");
-            equation.className = "cg-equation";
-            equation.textContent = "$\\displaystyle " + line + "$";
-            node.appendChild(equation);
-          });
-          offset = math.lastIndex;
-        }
-        var tail = txt.slice(offset);
-        if (!/^[\s.。]*$/.test(tail)) node.appendChild(document.createTextNode(tail));
+      // Keep point names and inline angles in the prose. A derivation belongs
+      // to the step as a whole, independent of the number of inline formulas.
+      if (split && txt && mathLines) {
+        mathLines.forEach(function (line) {
+          var equation = document.createElement("span");
+          equation.className = "cg-equation";
+          equation.textContent = "$\\displaystyle " + line + "$";
+          node.appendChild(equation);
+        });
       }
       if (!txt) return;
       if (window.renderMathInElement) {
@@ -880,7 +873,8 @@
     function goalArcs(list) {
       (list || []).forEach(function (A) {
         if (givenAngles[angleKey(A)]) return;
-        if (anim.hideSolvedGoals && Array.prototype.some.call(gLabels.querySelectorAll("[data-angle-key]"), function (node) {
+        // Right angles have a square path but no text label.
+        if (anim.hideSolvedGoals && Array.prototype.some.call(gStep.querySelectorAll("[data-angle-key]"), function (node) {
           return node.getAttribute("data-angle-key") === angleKey(A);
         })) return;
         var v = screen(pts[A[0]]), p1 = screen(pts[A[1]]), p2 = screen(pts[A[2]]);

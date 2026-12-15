@@ -16994,9 +16994,9 @@
       "code": "EX3-Q17",
       "source": "S5 Term 1 Exam Practice 3 · Basic Properties of Circles",
       "stem": {
-        "text": "In the figure, $O$ is the centre of the circle. $\\widehat{AB} : \\widehat{BC} = 3 : 4$ and $2\\widehat{BC} = \\widehat{CA}$. Find $\\angle BOC$.",
-        "en": "In the figure, $O$ is the centre of the circle. $\\widehat{AB} : \\widehat{BC} = 3 : 4$ and $2\\widehat{BC} = \\widehat{CA}$. Find $\\angle BOC$.",
-        "zh": "圖中 $O$ 為圓心。$\\widehat{AB} : \\widehat{BC} = 3 : 4$ 及 $2\\widehat{BC} = \\widehat{CA}$。求 $\\angle BOC$。"
+        "text": "In the figure, $O$ is the centre of the circle. $\\widehat{AB} : \\widehat{BC} = 3 : 4$. The arc from $C$ to $A$ that does not pass through $B$ is twice as long as arc $BC$. Find $\\angle BOC$.",
+        "en": "In the figure, $O$ is the centre of the circle. $\\widehat{AB} : \\widehat{BC} = 3 : 4$. The arc from $C$ to $A$ that does not pass through $B$ is twice as long as arc $BC$. Find $\\angle BOC$.",
+        "zh": "圖中 $O$ 為圓心。$\\widehat{AB} : \\widehat{BC} = 3 : 4$。由 $C$ 至 $A$ 而不經 $B$ 的弧長是弧 $BC$ 長度的兩倍。求 $\\angle BOC$。"
       },
       "options": {
         "A": "$72^\\circ$",
@@ -18396,9 +18396,9 @@
       "code": "P1S2-Q14",
       "source": "上學期考試模擬卷二（卷一長題）· 第 14 題",
       "stem": {
-        "text": "In a basketball free-throw challenge, Alan and Ben shoot independently. For each shot, the probabilities that Alan and Ben score are $\\frac{3}{4}$ and $\\frac{2}{3}$ respectively.",
-        "en": "In a basketball free-throw challenge, Alan and Ben shoot independently. For each shot, the probabilities that Alan and Ben score are $\\frac{3}{4}$ and $\\frac{2}{3}$ respectively.",
-        "zh": "在一項籃球罰球挑戰中，阿倫與阿明獨立投籃。每次投籃中，阿倫及阿明命中的概率分別為 $\\frac{3}{4}$ 及 $\\frac{2}{3}$。"
+        "text": "In a basketball free-throw challenge, Alan and Ben take free throws. The outcomes of all shots are independent. For each shot, the probabilities that Alan and Ben score are $\\frac{3}{4}$ and $\\frac{2}{3}$ respectively.",
+        "en": "In a basketball free-throw challenge, Alan and Ben take free throws. The outcomes of all shots are independent. For each shot, the probabilities that Alan and Ben score are $\\frac{3}{4}$ and $\\frac{2}{3}$ respectively.",
+        "zh": "阿倫與阿明參加一項籃球罰球挑戰，所有投籃的結果互相獨立。每次投籃中，阿倫及阿明命中的概率分別為 $\\frac{3}{4}$ 及 $\\frac{2}{3}$。"
       },
       "parts": [
         {
@@ -18910,9 +18910,9 @@
       "code": "P1S3-Q14",
       "source": "上學期考試模擬卷三（卷一長題）· 第 14 題",
       "stem": {
-        "text": "The weights (correct to the nearest ten grams) of $16$ parcels at a courier centre are listed below: $320, 410, 480, 550, 620, 690, 740, 810, 880, 950, 1060, 1180, 1290, 1420, 1580, 1750$. Two parcels are randomly selected from the $16$ parcels.",
-        "en": "The weights (correct to the nearest ten grams) of $16$ parcels at a courier centre are listed below: $320, 410, 480, 550, 620, 690, 740, 810, 880, 950, 1060, 1180, 1290, 1420, 1580, 1750$. Two parcels are randomly selected from the $16$ parcels.",
-        "zh": "以下記錄了一個速遞中心內 $16$ 件包裹的重量（準確至十克）：$320, 410, 480, 550, 620, 690, 740, 810, 880, 950, 1060, 1180, 1290, 1420, 1580, 1750$。現從該 $16$ 件包裹中隨機選出 $2$ 件。"
+        "text": "The weights (correct to the nearest ten grams) of $16$ parcels at a courier centre are listed below: $320, 410, 480, 550$, $620, 690, 740, 810$, $880, 950, 1060, 1180$, $1290, 1420, 1580, 1750$. Two parcels are randomly selected from the $16$ parcels.",
+        "en": "The weights (correct to the nearest ten grams) of $16$ parcels at a courier centre are listed below: $320, 410, 480, 550$, $620, 690, 740, 810$, $880, 950, 1060, 1180$, $1290, 1420, 1580, 1750$. Two parcels are randomly selected from the $16$ parcels.",
+        "zh": "以下記錄了一個速遞中心內 $16$ 件包裹的重量（準確至十克）：$320, 410, 480, 550$, $620, 690, 740, 810$, $880, 950, 1060, 1180$, $1290, 1420, 1580, 1750$。現從該 $16$ 件包裹中隨機選出 $2$ 件。"
       },
       "parts": [
         {
@@ -18923,11 +18923,11 @@
           "zh": "求至少選出最輕的兩件包裹中其中一件的概率。"
         },
         {
-          "label": "(b)",
+          "label": "(b)(i)",
           "marks": 2,
-          "text": "If the weight of a parcel is heavier than $1000\\text{ g}$, the probability that the parcel has priority insurance is $\\frac{3}{5}$. Otherwise, the probability that the parcel has priority insurance is $\\frac{1}{4}$. (i) One of the selected parcels is heavier than $1000\\text{ g}$ and the other is not heavier than $1000\\text{ g}$. Find the probability that both of them have priority insurance.",
-          "en": "If the weight of a parcel is heavier than $1000\\text{ g}$, the probability that the parcel has priority insurance is $\\frac{3}{5}$. Otherwise, the probability that the parcel has priority insurance is $\\frac{1}{4}$. (i) One of the selected parcels is heavier than $1000\\text{ g}$ and the other is not heavier than $1000\\text{ g}$. Find the probability that both of them have priority insurance.",
-          "zh": "若一件包裹的重量高於 $1000\\text{ g}$，其購買優先保險的概率為 $\\frac{3}{5}$；否則其購買優先保險的概率為 $\\frac{1}{4}$。(i) 若選出的兩件包裹中一件高於 $1000\\text{ g}$ 而另一件不高於 $1000\\text{ g}$，求兩件均購買優先保險的概率。"
+          "text": "If a parcel weighs more than $1000\\text{ g}$, the probability that the parcel has priority insurance is $\\frac{3}{5}$. Otherwise, the probability that the parcel has priority insurance is $\\frac{1}{4}$. Given the weights of the parcels, assume that their insurance decisions are independent. One of the selected parcels is heavier than $1000\\text{ g}$ and the other is not heavier than $1000\\text{ g}$. Find the probability that both of them have priority insurance.",
+          "en": "If a parcel weighs more than $1000\\text{ g}$, the probability that the parcel has priority insurance is $\\frac{3}{5}$. Otherwise, the probability that the parcel has priority insurance is $\\frac{1}{4}$. Given the weights of the parcels, assume that their insurance decisions are independent. One of the selected parcels is heavier than $1000\\text{ g}$ and the other is not heavier than $1000\\text{ g}$. Find the probability that both of them have priority insurance.",
+          "zh": "若一件包裹的重量高於 $1000\\text{ g}$，其購買優先保險的概率為 $\\frac{3}{5}$；否則其購買優先保險的概率為 $\\frac{1}{4}$。假設在已知各包裹重量的情況下，各包裹是否投保互相獨立。若選出的兩件包裹中一件高於 $1000\\text{ g}$ 而另一件不高於 $1000\\text{ g}$，求兩件均購買優先保險的概率。"
         },
         {
           "label": "(b)(ii)",
@@ -18957,9 +18957,9 @@
       "code": "P1S3-Q15",
       "source": "上學期考試模擬卷三（卷一長題）· 第 15 題",
       "stem": {
-        "text": "In the figure, $A$ and $B$ are the centres of two circles touching externally at $P$, and $QAPBU$ is a straight line. $ST$ is the common tangent to the circles at $S$ and $T$ respectively. The common tangent at $P$ meets $ST$ at $M$.",
-        "en": "In the figure, $A$ and $B$ are the centres of two circles touching externally at $P$, and $QAPBU$ is a straight line. $ST$ is the common tangent to the circles at $S$ and $T$ respectively. The common tangent at $P$ meets $ST$ at $M$.",
-        "zh": "圖中，$A$ 及 $B$ 分別為兩個外切於 $P$ 的圓的圓心，且 $QAPBU$ 是一條直線。$ST$ 分別於 $S$ 及 $T$ 切兩圓。兩圓於 $P$ 的公切線與 $ST$ 相交於 $M$。"
+        "text": "In the figure, $A$ and $B$ are the centres of two circles touching externally at $P$, and $QAPBU$ is a straight line. $Q$ and $U$ lie on the circles with centres $A$ and $B$ respectively. $ST$ is the common tangent to the circles at $S$ and $T$ respectively. The common tangent at $P$ meets $ST$ at $M$.",
+        "en": "In the figure, $A$ and $B$ are the centres of two circles touching externally at $P$, and $QAPBU$ is a straight line. $Q$ and $U$ lie on the circles with centres $A$ and $B$ respectively. $ST$ is the common tangent to the circles at $S$ and $T$ respectively. The common tangent at $P$ meets $ST$ at $M$.",
+        "zh": "圖中，$A$ 及 $B$ 分別為兩個外切於 $P$ 的圓的圓心，且 $QAPBU$ 是一條直線。$Q$ 及 $U$ 分別在以 $A$ 及 $B$ 為圓心的圓上。$ST$ 分別於 $S$ 及 $T$ 切兩圓。兩圓於 $P$ 的公切線與 $ST$ 相交於 $M$。"
       },
       "parts": [
         {

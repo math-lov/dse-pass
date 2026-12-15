@@ -62,8 +62,8 @@ window.LEARN_TOPIC_P1S2 = {
       "steps": [
        {
         "title": {
-         "zh": "移項並抽出公因式",
-         "en": "Move all terms left and factor out (x + 2)"
+         "zh": "第 1 步 · 移項並抽出公因式",
+         "en": "Step 1 · Move all terms left and factor out (x + 2)"
         },
         "math": "(x + 2)(3x - 5) - 2(x + 2) = 0\n\\Rightarrow (x + 2)(3x - 7) = 0",
         "zh": "不可直接約去兩邊的 $(x+2)$！應將右式移到左邊並抽出公因式 $(x + 2)$。",
@@ -72,8 +72,8 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "求得兩個根",
-         "en": "Obtain both roots"
+         "zh": "第 2 步 · 求得兩個根",
+         "en": "Step 2 · Obtain both roots"
         },
         "math": "x = -2 \\text{ or } x = \\frac{7}{3}",
         "zh": "令 $(x+2)=0$ 或 $(3x-7)=0$，得兩根 $x = -2$ 或 $x = \\frac{7}{3}$。",
@@ -83,10 +83,10 @@ window.LEARN_TOPIC_P1S2 = {
       ],
       "traps": [
        {
-        "label": "兩邊直接約去 (x + 2)",
-        "labelEn": "Cancelling (x + 2) from both sides",
-        "zh": "若兩邊除以 $(x+2)$，便會漏掉根 $x = -2$，只得一分或全失。",
-        "en": "Dividing both sides by $(x+2)$ loses the root $x = -2$."
+        "label": "約去公因式而漏根",
+        "labelEn": "Cancelling a possible zero factor",
+        "zh": "直接除以 $x+2$ 只會得到 $7/3$。代 $-2$ 入原式，兩邊同為零，所以也要保留。",
+        "en": "Dividing by $x+2$ leaves only $7/3$. At $-2$ both original sides vanish, so keep that root too."
        },
        {
         "label": "拆括號算錯常數項",
@@ -98,11 +98,11 @@ window.LEARN_TOPIC_P1S2 = {
       "alt": [
        {
         "name": {
-         "zh": "展開成一般式再分解",
-         "en": "Expand into standard form"
+         "zh": "快速驗算",
+         "en": "Quick check"
         },
-        "zh": "展開左邊得 $3x^2 + x - 10 = 2x + 4 \\Rightarrow 3x^2 - x - 14 = 0 \\Rightarrow (x+2)(3x-7)=0$。",
-        "en": "Expanding gives $3x^2 + x - 10 = 2x + 4 \\Rightarrow 3x^2 - x - 14 = 0 \\Rightarrow (x+2)(3x-7)=0$."
+        "zh": "代 $-2$ 時兩邊為零。代 $7/3$ 時 $3x-5=2$，兩邊同為 $2(x+2)$。",
+        "en": "Both sides vanish at $-2$. At $7/3$, $3x-5=2$, so both sides equal $2(x+2)$."
        }
       ],
       "tip": {
@@ -161,8 +161,8 @@ window.LEARN_TOPIC_P1S2 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 分別解兩條不等式",
-         "en": "(a) Solve each inequality separately"
+         "zh": "第 1 步 · (a) 分別解兩條不等式",
+         "en": "Step 1 · (a) Solve each inequality separately"
         },
         "math": "5x - 3 \\le 6x - 8 \\Rightarrow x \\ge 5\n-2x > 6 \\Rightarrow x < -3",
         "zh": "第一式乘 $2$ 得 $5x - 3 \\le 6x - 8 \\Rightarrow x \\ge 5$；第二式得 $-2x > 6$，兩邊同除 $-2$ 反號得 $x < -3$。",
@@ -171,8 +171,8 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "(a) 用「或」寫出並集解",
-         "en": "(a) Take the union with 'or'"
+         "zh": "第 2 步 · (a) 用「或」寫出並集解",
+         "en": "Step 2 · (a) Take the union with 'or'"
         },
         "math": "x < -3 \\text{ or } x \\ge 5",
         "zh": "因題目以「或（or）」連接，取兩者的並集得 $x < -3$ 或 $x \\ge 5$。",
@@ -181,12 +181,12 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "(b) 數出不在解集內的整數個數",
-         "en": "(b) Count integers not satisfying (a)"
+         "zh": "第 3 步 · (b) 數出不在解集內的整數個數",
+         "en": "Step 3 · (b) Count integers not satisfying (a)"
         },
-        "math": "-3 \\le x < 5\n\\{-3,-2,-1,0,1,2,3,4\\} \\Rightarrow 8",
-        "zh": "不滿足「$x < -3$ 或 $x \\ge 5$」即 $-3 \\le x < 5$，包括 $-3, -2, -1, 0, 1, 2, 3, 4$，共 $8$ 個整數。",
-        "en": "Integers failing $x < -3 \\text{ or } x \\ge 5$ satisfy $-3 \\le x < 5$, giving $-3, -2, -1, 0, 1, 2, 3, 4$ ($8$ integers).",
+        "math": "x\\ge-3\\quad\\text{and}\\quad x<5\n-3\\le x<5\n4-(-3)+1=8",
+        "zh": "要不符合「或」，兩條不等式必須同時不成立。排除 $x<-3$ 留下 $x\\ge-3$，再排除 $x\\ge5$ 留下 $x<5$。整數由 $-3$ 至 $4$。",
+        "en": "For “or” to fail, both inequalities must fail. Excluding $x<-3$ leaves $x\\ge-3$ and excluding $x\\ge5$ leaves $x<5$. The integers run from $-3$ to $4$.",
         "marking": "(1M+1A)"
        }
       ],
@@ -215,8 +215,8 @@ window.LEARN_TOPIC_P1S2 = {
        }
       ],
       "tip": {
-       "zh": "遇到「或（or）」型複合不等式，記住取並集；問「不滿足的整數」即先求補集範圍（注意等號剛好對調！）。",
-       "en": "For an 'or' inequality, take the union; for integers that fail it, reverse the inequality signs (strict $\\leftrightarrow$ inclusive) to get the complement."
+       "zh": "「或」取並集，求其補集時把兩個條件分別否定，再用「及」連接。",
+       "en": "Take the union for “or”. For its complement, negate each condition and join them with “and”."
       }
      },
      "answer": null,
@@ -265,8 +265,8 @@ window.LEARN_TOPIC_P1S2 = {
       "steps": [
        {
         "title": {
-         "zh": "寫出判別式等於 0",
-         "en": "Set the discriminant to 0"
+         "zh": "第 1 步 · 寫出判別式等於 0",
+         "en": "Step 1 · Set the discriminant to 0"
         },
         "math": "\\Delta = [2(k - 1)]^2 - 4(1)(k + 5) = 0",
         "zh": "有相等實根代表 $\\Delta = b^2 - 4ac = 0$，代入 $a=1$、$b=2(k-1)$、$c=k+5$。",
@@ -275,12 +275,12 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "展開、因式分解並求得 k",
-         "en": "Expand, factorise and solve for k"
+         "zh": "第 2 步 · 展開、因式分解並求得 k",
+         "en": "Step 2 · Expand, factorise and solve for k"
         },
         "math": "4(k^2 - 2k + 1) - 4k - 20 = 0\n\\Rightarrow k^2 - 3k - 4 = 0\n\\Rightarrow (k - 4)(k + 1) = 0\n\\Rightarrow k = -1 \\text{ or } k = 4",
-        "zh": "兩邊同除以 $4$ 得 $k^2 - 3k - 4 = 0$，十字相乘分解得出兩個可能值 $k = -1$ 或 $k = 4$。",
-        "en": "Dividing by $4$ gives $k^2 - 3k - 4 = 0$, which factorises to give $k = -1$ or $k = 4$.",
+        "zh": "先把 $2(k-1)$ 整體平方，再將每一項除以 $4$。兩邊同除以 $4$ 得 $k^2 - 3k - 4 = 0$，十字相乘分解得出兩個可能值 $k = -1$ 或 $k = 4$。",
+        "en": "Square the whole coefficient $2(k-1)$ before dividing every term by $4$. Dividing by $4$ gives $k^2 - 3k - 4 = 0$, which factorises to give $k = -1$ or $k = 4$.",
         "marking": "(1M+1A)"
        }
       ],
@@ -364,8 +364,8 @@ window.LEARN_TOPIC_P1S2 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 求 L2 斜率與 L1 垂線斜率",
-         "en": "(a) Find slopes of L2 and L1"
+         "zh": "第 1 步 · (a) 求 L2 斜率與 L1 垂線斜率",
+         "en": "Step 1 · (a) Find slopes of L2 and L1"
         },
         "math": "m_2 = \\frac{3}{4}\n\\Rightarrow m_1 = -\\frac{4}{3}",
         "zh": "把 $3x - 4y + 10 = 0$ 化為 $y = \\frac{3}{4}x + \\frac{5}{2}$，得 $L_2$ 斜率為 $\\frac{3}{4}$，故垂直線 $L_1$ 斜率為 $-\\frac{4}{3}$。",
@@ -374,8 +374,8 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "(a) 用點斜式寫出 L1 方程",
-         "en": "(a) Write equation of L1"
+         "zh": "第 2 步 · (a) 用點斜式寫出 L1 方程",
+         "en": "Step 2 · (a) Write equation of L1"
         },
         "math": "y - (-3) = -\\frac{4}{3}(x - 1)\n\\Rightarrow 4x + 3y + 5 = 0",
         "zh": "將點 $(1, -3)$ 與斜率 $-\\frac{4}{3}$ 代入點斜式並去分母，得 $4x + 3y + 5 = 0$。",
@@ -384,12 +384,12 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "(b) 聯立兩直線方程求交點",
-         "en": "(b) Solve simultaneous equations for intersection"
+         "zh": "第 3 步 · (b) 聯立兩直線方程求交點",
+         "en": "Step 3 · (b) Solve simultaneous equations for intersection"
         },
-        "math": "3x - 4y + 10 = 0\n4x + 3y + 5 = 0\n\\Rightarrow x = -2,\\; y = 1",
-        "zh": "用加減消元法解聯立方程（第一式乘 $3$ 加第二式乘 $4$ 得 $25x + 50 = 0$），求得交點為 $(-2, 1)$。",
-        "en": "Eliminating $y$ ($3\\times L_2 + 4\\times L_1$) gives $25x + 50 = 0$, so the intersection is $(-2, 1)$.",
+        "math": "3x-4y+10=0,\\quad4x+3y+5=0\n9x-12y+30=0\n16x+12y+20=0\n25x+50=0\\Rightarrow x=-2\n3(-2)-4y+10=0\\Rightarrow y=1",
+        "zh": "第一式乘 $3$，第二式乘 $4$，相加便可消去 $y$。用加減消元法解聯立方程（第一式乘 $3$ 加第二式乘 $4$ 得 $25x + 50 = 0$），求得交點為 $(-2, 1)$。",
+        "en": "Multiply the first equation by $3$ and the second by $4$, then add to eliminate $y$. Eliminating $y$ ($3\\times L_2 + 4\\times L_1$) gives $25x + 50 = 0$, so the intersection is $(-2, 1)$.",
         "marking": "(1M+1A)"
        }
       ],
@@ -490,18 +490,18 @@ window.LEARN_TOPIC_P1S2 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 列舉和為 9 的組合",
-         "en": "(a) List pairs with sum 9"
+         "zh": "第 1 步 · (a) 列舉和為 9 的組合",
+         "en": "Step 1 · (a) List pairs with sum 9"
         },
         "math": "\\{(3,6), (4,5), (5,4), (6,3)\\}\nP = \\frac{4}{36} = \\frac{1}{9}",
-        "zh": "兩枚骰子共有 $6\\times 6 = 36$ 種等可能結果，和為 $9$ 有 $4$ 種，故概率為 $\\frac{4}{36}=\\frac{1}{9}$。",
-        "en": "There are $36$ equally likely outcomes; $4$ have sum $9$, giving $P = \\frac{4}{36} = \\frac{1}{9}$.",
+        "zh": "先分第一枚和第二枚，$(3,6)$ 與 $(6,3)$ 是兩個不同結果。兩枚骰子共有 $6\\times 6 = 36$ 種等可能結果，和為 $9$ 有 $4$ 種，故概率為 $\\frac{4}{36}=\\frac{1}{9}$。",
+        "en": "Distinguish the first and second dice. The outcomes $(3,6)$ and $(6,3)$ are distinct. There are $36$ equally likely outcomes; $4$ have sum $9$, giving $P = \\frac{4}{36} = \\frac{1}{9}$.",
         "marking": "(1M+1A)"
        },
        {
         "title": {
-         "zh": "(b) 列舉積 ≥ 20 的組合",
-         "en": "(b) List pairs with product >= 20"
+         "zh": "第 2 步 · (b) 列舉積 ≥ 20 的組合",
+         "en": "Step 2 · (b) List pairs with product >= 20"
         },
         "math": "\\{(4,5),(4,6),(5,4),(5,5),\n(5,6),(6,4),(6,5),(6,6)\\}\nP = \\frac{8}{36} = \\frac{2}{9}",
         "zh": "積不少於 $20$（即 $\\ge 20$）共有 $8$ 組（注意 $(4,5)$ 與 $(5,4)$ 之積剛好是 $20$），概率為 $\\frac{8}{36}=\\frac{2}{9}$。",
@@ -510,12 +510,12 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "(c) 減去重疊情況 (4,5) 與 (5,4)",
-         "en": "(c) Subtract overlap {(4,5), (5,4)}"
+         "zh": "第 3 步 · (c) 減去重疊情況 (4,5) 與 (5,4)",
+         "en": "Step 3 · (c) Subtract overlap {(4,5), (5,4)}"
         },
         "math": "P = \\frac{4 + 8 - 2}{36} = \\frac{10}{36} = \\frac{5}{18}",
-        "zh": "$(4,5)$ 與 $(5,4)$ 同時滿足和為 $9$ 與積 $\\ge 20$，必須扣回這 $2$ 種重複情況，得 $\\frac{10}{36}=\\frac{5}{18}$。",
-        "en": "Both $(4,5)$ and $(5,4)$ satisfy both conditions, so subtract $2$ to avoid double counting: $P = \\frac{10}{36} = \\frac{5}{18}$.",
+        "zh": "把 (a) 和 (b) 的數目相加時，$(4,5)$ 和 $(5,4)$ 同時符合兩個條件，各被計了兩次，所以各扣一次。",
+        "en": "When adding the counts, $(4,5)$ and $(5,4)$ each satisfy both conditions and are each counted twice. Subtract one copy of each.",
         "marking": "(1M+1A)"
        }
       ],
@@ -536,11 +536,11 @@ window.LEARN_TOPIC_P1S2 = {
       "alt": [
        {
         "name": {
-         "zh": "畫 6×6 點數表直接打勾數點",
-         "en": "Count directly on a 6×6 grid"
+         "zh": "快速驗算",
+         "en": "Quick check"
         },
-        "zh": "列出 $6\\times 6$ 表直接點算聯集共有 $10$ 格，即時確認 $\\frac{10}{36}=\\frac{5}{18}$。",
-        "en": "Marking the $6\\times 6$ outcome grid directly shows $10$ valid cells out of $36$, i.e. $\\frac{5}{18}$."
+        "zh": "先取積不少於 $20$ 的八組，再補和為 $9$ 而積不足 $20$ 的 $(3,6),(6,3)$，合共十組。",
+        "en": "Start with eight products of at least $20$. Add $(3,6),(6,3)$, the two pairs summing to $9$ with smaller products, for ten outcomes."
        }
       ],
       "tip": {
@@ -626,8 +626,8 @@ window.LEARN_TOPIC_P1S2 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 無限制總選法",
-         "en": "(a) Total selections without restrictions"
+         "zh": "第 1 步 · (a) 無限制總選法",
+         "en": "Step 1 · (a) Total selections without restrictions"
         },
         "math": "C^{16}_6 = 8008",
         "zh": "從共 $9 + 7 = 16$ 名會員中任選 $6$ 人，方法數目為 $C^{16}_6 = 8008$。",
@@ -636,8 +636,8 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "(b) 高低年級各選 3 人",
-         "en": "(b) Equal numbers: 3 seniors and 3 juniors"
+         "zh": "第 2 步 · (b) 高低年級各選 3 人",
+         "en": "Step 2 · (b) Equal numbers: 3 seniors and 3 juniors"
         },
         "math": "C^9_3 \\times C^7_3 = 84 \\times 35 = 2940",
         "zh": "代表團共 $6$ 人且人數相等，即選 $3$ 名高年級及 $3$ 名低年級，共 $84 \\times 35 = 2940$ 種。",
@@ -646,12 +646,12 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "(c) 按「至多 2 名低年級」分三類",
-         "en": "(c) Split 'at most 2 juniors' into 3 cases"
+         "zh": "第 3 步 · (c) 按「至多 2 名低年級」分三類",
+         "en": "Step 3 · (c) Split 'at most 2 juniors' into 3 cases"
         },
         "math": "C^9_6 C^7_0 + C^9_5 C^7_1 + C^9_4 C^7_2\n= 84 + 882 + 2646 = 3612",
-        "zh": "「至多 $2$ 名低年級」包含 $0, 1, 2$ 名低年級三種情況（對應 $6, 5, 4$ 名高年級），相加得 $3612$。",
-        "en": "Sum the cases of $0, 1,$ and $2$ junior members: $84 + 126(7) + 126(21) = 3612$.",
+        "zh": "「至多兩名」包括沒有低年級會員。每一類先定低年級人數，再由高年級補足六名。「至多 $2$ 名低年級」包含 $0, 1, 2$ 名低年級三種情況（對應 $6, 5, 4$ 名高年級），相加得 $3612$。",
+        "en": "At most two includes zero juniors. Fix the junior count in each case and fill the six places with seniors. Sum the cases of $0, 1,$ and $2$ junior members: $84 + 126(7) + 126(21) = 3612$.",
         "marking": "(2M+1A)"
        }
       ],
@@ -672,11 +672,11 @@ window.LEARN_TOPIC_P1S2 = {
       "alt": [
        {
         "name": {
-         "zh": "按高年級人數互補核對 (c)",
-         "en": "Check (c) via complement"
+         "zh": "快速驗算",
+         "en": "Quick check"
         },
-        "zh": "「至多 $2$ 名低年級」即「至少 $4$ 名高年級」，補集為 $3, 2, 1, 0$ 名高年級：$8008 - (2940 + C^9_2 C^7_4 + C^9_1 C^7_5 + C^7_6) = 8008 - (2940+1260+189+7) = 3612$。",
-        "en": "Subtracting cases with $\\ge 3$ juniors ($2940 + 1260 + 189 + 7 = 4396$) from $8008$ also gives $3612$."
+        "zh": "以低年級人數 $0,1,2$ 核對三類。後兩類都可提出 $126$，總數為 $84+126(7+21)=3612$。",
+        "en": "Check the cases of $0,1,2$ juniors. The last two counts share a factor of $126$, giving $84+126(7+21)=3612$."
        }
       ],
       "tip": {
@@ -755,8 +755,8 @@ window.LEARN_TOPIC_P1S2 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 用半圓圓周角求 ∠ACB",
-         "en": "(a) Use angle in semi-circle for ∠ACB"
+         "zh": "第 1 步 · (a) 用半圓圓周角求 ∠ACB",
+         "en": "Step 1 · (a) Use angle in semi-circle for ∠ACB"
         },
         "math": "\\angle ABC = 90^\\circ\n\\angle ACB = 180^\\circ - 90^\\circ - 34^\\circ = 56^\\circ",
         "zh": "因為 $AC$ 是直徑，半圓圓周角 $\\angle ABC = 90^\\circ$；於 $\\triangle ABC$ 內角和得 $\\angle ACB = 56^\\circ$。",
@@ -765,12 +765,12 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "(b) 用交錯弓形圓周角或切線垂直直徑求 ∠BCP",
-         "en": "(b) Find ∠BCP via tangent perp diameter"
+         "zh": "第 2 步 · (b) 用交錯弓形圓周角或切線垂直直徑求 ∠BCP",
+         "en": "Step 2 · (b) Find ∠BCP via tangent perp diameter"
         },
         "math": "\\angle ACP = 90^\\circ\n\\angle BCP = 90^\\circ - 56^\\circ = 34^\\circ",
-        "zh": "切線 $PQ$ 垂直直徑 $AC$ 得 $\\angle ACP = 90^\\circ$，故 $\\angle BCP = 90^\\circ - 56^\\circ = 34^\\circ$。",
-        "en": "Since tangent $PQ \\perp AC$, $\\angle ACP = 90^\\circ$, so $\\angle BCP = 90^\\circ - 56^\\circ = 34^\\circ$.",
+        "zh": "先在切點 C 標出切線與直徑所成的直角，CB 把它分成兩部分。切線 $PQ$ 垂直直徑 $AC$ 得 $\\angle ACP = 90^\\circ$，故 $\\angle BCP = 90^\\circ - 56^\\circ = 34^\\circ$。",
+        "en": "At C mark the right angle between the tangent and diameter. CB splits it into two parts. Since tangent $PQ \\perp AC$, $\\angle ACP = 90^\\circ$, so $\\angle BCP = 90^\\circ - 56^\\circ = 34^\\circ$.",
         "marking": "(1M+1A)"
        }
       ],
@@ -871,20 +871,13 @@ window.LEARN_TOPIC_P1S2 = {
        ],
        "steps": [
         {
-         "zh": "因 $AC$ 為直徑，半圓圓周角 $\\angle ABC = 90^\\circ$，故 $\\angle ACB = 90^\\circ - 34^\\circ = 56^\\circ$。",
-         "en": "Since $AC$ is a diameter, $\\angle ABC = 90^\\circ$, so $\\angle ACB = 90^\\circ - 34^\\circ = 56^\\circ$.",
+         "zh": "直徑 AC 在 B 處對直角，另外兩個銳角互餘。",
+         "en": "Diameter AC gives a right angle at B. The other two angles are complementary.",
          "mathLines": [
           "\\angle ABC = 90^\\circ",
           "\\angle ACB = 56^\\circ"
          ],
          "ref": "(∠ in semi-circle; ∠ sum of △)",
-         "rightAngles": [
-          [
-           "B",
-           "A",
-           "C"
-          ]
-         ],
          "arcs": [
           [
            "C",
@@ -893,23 +886,24 @@ window.LEARN_TOPIC_P1S2 = {
            "56°",
            "claim",
            26
+          ],
+          [
+           "B",
+           "A",
+           "C",
+           "90°",
+           "claim",
+           16
           ]
          ]
         },
         {
-         "zh": "由切線垂直直徑得 $\\angle ACP = 90^\\circ$，故 $\\angle BCP = 90^\\circ - 56^\\circ = 34^\\circ$（亦可由交錯弓形圓周角直接得出）。",
-         "en": "Tangent $PQ \\perp AC$ gives $\\angle ACP = 90^\\circ$, so $\\angle BCP = 90^\\circ - 56^\\circ = 34^\\circ$.",
+         "zh": "切線垂直直徑。也可由交錯弓形直接讀出 A 處的等角。",
+         "en": "The tangent is perpendicular to the diameter. The alternate segment also gives the equal angle at A.",
          "mathLines": [
           "\\angle BCP = 90^\\circ - 56^\\circ = 34^\\circ"
          ],
          "ref": "(tangent ⊥ radius / ∠ in alt. segment)",
-         "rightAngles": [
-          [
-           "C",
-           "A",
-           "P"
-          ]
-         ],
          "arcs": [
           [
            "C",
@@ -918,6 +912,14 @@ window.LEARN_TOPIC_P1S2 = {
            "34°",
            "claim",
            26
+          ],
+          [
+           "C",
+           "A",
+           "P",
+           "90°",
+           "claim",
+           16
           ]
          ],
          "final": true,
@@ -1011,8 +1013,8 @@ window.LEARN_TOPIC_P1S2 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 用垂徑定理與畢氏定理求弦心距 OM、ON",
-         "en": "(a) Chord bisector + Pythagoras for OM and ON"
+         "zh": "第 1 步 · (a) 用垂徑定理與畢氏定理求弦心距 OM、ON",
+         "en": "Step 1 · (a) Chord bisector + Pythagoras for OM and ON"
         },
         "math": "MB = 12\\text{ cm},\\; NC = 5\\text{ cm}\nOM = \\sqrt{13^2 - 12^2} = 5\\text{ cm}\nON = \\sqrt{13^2 - 5^2} = 12\\text{ cm}",
         "zh": "由圓心至弦的垂線平分弦，得 $MB = 12\\text{ cm}$ 及 $NC = 5\\text{ cm}$；在直角 $\\triangle OMB$ 與 $\\triangle ONC$ 中，用畢氏定理求得 $OM = 5\\text{ cm}$ 及 $ON = 12\\text{ cm}$。",
@@ -1021,8 +1023,8 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "(b) 計算梯形高 MN 及面積",
-         "en": "(b) Height MN and trapezium area"
+         "zh": "第 2 步 · (b) 計算梯形高 MN 及面積",
+         "en": "Step 2 · (b) Height MN and trapezium area"
         },
         "math": "MN = 5 + 12 = 17\\text{ cm}\n\\text{Area} = \\frac{(24 + 10) \\times 17}{2} = 289\\text{ cm}^2",
         "zh": "兩弦位於圓心兩側，故兩弦距 $MN = 5 + 12 = 17\\text{ cm}$，梯形 $ABCD$ 面積為 $\\frac{(24+10)\\times 17}{2} = 289\\text{ cm}^2$。",
@@ -1031,12 +1033,12 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "(c) 用水平與垂直投影距離求 BC",
-         "en": "(c) Find BC by horizontal and vertical steps"
+         "zh": "第 3 步 · (c) 用水平與垂直投影距離求 BC",
+         "en": "Step 3 · (c) Find BC by horizontal and vertical steps"
         },
-        "math": "12 - 5 = 7\\text{ cm},\\; MN = 17\\text{ cm}\nBC = \\sqrt{7^2 + 17^2} = \\sqrt{338} = 13\\sqrt{2}\\text{ cm}",
-        "zh": "從 $C$ 向 $AB$ 作垂線，水平差 $12 - 5 = 7\\text{ cm}$、鉛垂高 $17\\text{ cm}$，故 $BC = \\sqrt{7^2 + 17^2} = \\sqrt{338} = 13\\sqrt{2}\\text{ cm}$。",
-        "en": "Dropping a perpendicular from $C$ to $AB$ gives horizontal gap $12 - 5 = 7\\text{ cm}$ and height $17\\text{ cm}$, so $BC = \\sqrt{7^2+17^2} = 13\\sqrt{2}\\text{ cm}$.",
+        "math": "BH=MB-NC=12-5=7\nCH=MN=17\nBC^2=7^2+17^2=338=2(13^2)\nBC=13\\sqrt2\\text{ cm}",
+        "zh": "從 C 向 AB 作垂線，垂足為 H。矩形 MHCN 給出 $MH=NC=5$ 和 $CH=MN=17$，故 $BH=12-5=7$。在直角 $\\triangle BHC$ 用畢氏定理。",
+        "en": "Drop CH perpendicular to AB at H. Rectangle MHCN gives $MH=NC=5$ and $CH=MN=17$, so $BH=12-5=7$. Apply Pythagoras in right triangle BHC.",
         "marking": "(1M+1A)"
        }
       ],
@@ -1057,16 +1059,16 @@ window.LEARN_TOPIC_P1S2 = {
       "alt": [
        {
         "name": {
-         "zh": "由 ∠BOC = 90° 快速得出 BC = 13√2",
-         "en": "Direct check via right-angled △OBC"
+         "zh": "快速驗算",
+         "en": "Quick check"
         },
-        "zh": "因 $\\triangle OMB \\cong \\triangle CNO$（$5$-$12$-$13$），故 $\\angle BOM + \\angle CON = 90^\\circ \\Rightarrow \\angle BOC = 90^\\circ$，於等腰直角 $\\triangle OBC$ 直接得 $BC = 13\\sqrt{2}\\text{ cm}$。",
-        "en": "Because $\\triangle OMB \\cong \\triangle CNO$, $\\angle BOM + \\angle CON = 90^\\circ$, making $\\triangle OBC$ right-angled isosceles with $BC = 13\\sqrt{2}\\text{ cm}$."
+        "zh": "核對兩股平方和 $49+289=338$，而 $(13\\sqrt2)^2=2(169)=338$，兩者相等。",
+        "en": "Check the sum of squares $49+289=338$ against $(13\\sqrt2)^2=2(169)=338$."
        }
       ],
       "tip": {
-       "zh": "雙平行弦題型先認準「同側相減、異側相加」；$5$-$12$-$13$ 與根號 $338 = 169\\times 2$ 亦能直接驗證 $\\angle BOC = 90^\\circ$。",
-       "en": "Parallel chords on opposite sides of $O$ mean distances add ($MN = OM + ON$); check both via $5$-$12$-$13$ triangles and right-angled $\\triangle OBC$."
+       "zh": "求兩平行弦的距離時，先看兩弦在圓心的哪一側，同側取弦心距之差的絕對值，異側則相加。",
+       "en": "For parallel chords on the same side of the centre, take the absolute difference of their distances from it. For opposite sides, add the distances."
       },
       "anim": {
        "points": {
@@ -1092,6 +1094,11 @@ window.LEARN_TOPIC_P1S2 = {
         "N": {
          "at": 269.78814,
          "r": 0.923077
+        },
+        "H": {
+         "at": 44.78814,
+         "r": 0.543928,
+         "hidden": true
         }
        },
        "segments": [
@@ -1118,21 +1125,9 @@ window.LEARN_TOPIC_P1S2 = {
        ],
        "intro": {
         "zh": "圓 $ABCD$ 半徑 $13\\text{ cm}$，平行弦 $AB = 24\\text{ cm}$ 與 $CD = 10\\text{ cm}$ 位於 $O$ 兩側且 $MON \\perp AB, CD$。求 $OM, ON$、梯形面積與 $BC$。",
-        "en": "Circle $ABCD$ has radius $13\\text{ cm}$. Parallel chords $AB=24\\text{ cm}$ and $CD=10\\text{ cm}$ lie on opposite sides of $O$ with $MON \\perp AB, CD$."
+        "en": "Circle $ABCD$ has radius $13\\text{ cm}$. Parallel chords $AB=24\\text{ cm}$ and $CD=10\\text{ cm}$ lie on opposite sides of $O$ with $MON \\perp AB, CD$. Find OM, ON, the area of the trapezium and BC."
        },
        "givens": {
-        "rightAngles": [
-         [
-          "M",
-          "O",
-          "B"
-         ],
-         [
-          "N",
-          "O",
-          "C"
-         ]
-        ],
         "parallel": [
          [
           "A",
@@ -1142,22 +1137,30 @@ window.LEARN_TOPIC_P1S2 = {
           "D",
           "C"
          ]
+        ],
+        "arcs": [
+         [
+          "M",
+          "O",
+          "B",
+          "90°",
+          "claim",
+          16
+         ],
+         [
+          "N",
+          "O",
+          "C",
+          "90°",
+          "claim",
+          16
+         ]
         ]
        },
-       "goal": [
-        [
-         "O",
-         "B",
-         "C",
-         "?",
-         "goal",
-         24
-        ]
-       ],
        "steps": [
         {
-         "zh": "垂徑平分弦得 $MB = 12\\text{ cm}$、$NC = 5\\text{ cm}$，於直角 $\\triangle OMB$、$\\triangle ONC$ 算得 $OM = 5\\text{ cm}$、$ON = 12\\text{ cm}$。",
-         "en": "Perpendiculars bisect chords ($MB=12, NC=5$); Pythagoras gives $OM = 5\\text{ cm}$ and $ON = 12\\text{ cm}$.",
+         "zh": "兩弦都被垂線平分。以半徑為斜邊，分別用半弦求兩個弦心距。",
+         "en": "The perpendicular bisects each chord. Use the radius as hypotenuse and the half-chords to find both distances.",
          "mathLines": [
           "OM = \\sqrt{13^2 - 12^2} = 5\\text{ cm}",
           "ON = \\sqrt{13^2 - 5^2} = 12\\text{ cm}"
@@ -1189,8 +1192,8 @@ window.LEARN_TOPIC_P1S2 = {
          ]
         },
         {
-         "zh": "兩弦在圓心兩側，高 $MN = 5 + 12 = 17\\text{ cm}$，故梯形面積 $= \\frac{(24 + 10)(17)}{2} = 289\\text{ cm}^2$。",
-         "en": "Height $MN = 5 + 12 = 17\\text{ cm}$, so trapezium $ABCD$ area $= \\frac{(24 + 10)(17)}{2} = 289\\text{ cm}^2$.",
+         "zh": "兩弦在圓心兩側，兩段距離相加才是梯形的高。",
+         "en": "The chords lie on opposite sides of the centre. Add their distances for the trapezium height.",
          "mathLines": [
           "MN = 17\\text{ cm}",
           "\\text{Area} = \\frac{(24 + 10)(17)}{2} = 289\\text{ cm}^2"
@@ -1206,16 +1209,27 @@ window.LEARN_TOPIC_P1S2 = {
          ]
         },
         {
-         "zh": "水平差距 $12 - 5 = 7\\text{ cm}$、鉛垂高 $17\\text{ cm}$，得 $BC = \\sqrt{7^2 + 17^2} = 13\\sqrt{2}\\text{ cm}$（亦見 $\\angle BOC = 90^\\circ$）。",
-         "en": "Horizontal gap $7\\text{ cm}$ and height $17\\text{ cm}$ give $BC = \\sqrt{7^2 + 17^2} = 13\\sqrt{2}\\text{ cm}$ (as $\\angle BOC = 90^\\circ$).",
+         "zh": "從 C 作垂線 CH 至 AB。兩股分別是半弦之差和梯形的高。",
+         "en": "Drop CH perpendicular to AB. The two legs are the difference of the half-chords and the trapezium height.",
          "mathLines": [
-          "BC = \\sqrt{7^2 + 17^2} = 13\\sqrt{2}\\text{ cm}"
+          "BH=12-5=7,\\quad CH=17",
+          "BC=\\sqrt{7^2+17^2}=13\\sqrt{2}\\text{ cm}"
          ],
          "ref": "(Pyth. thm.)",
-         "rightAngles": [
+         "show": [
+          "H"
+         ],
+         "lines": [
           [
-           "O",
+           "C",
+           "H",
+           "accent"
+          ]
+         ],
+         "polygons": [
+          [
            "B",
+           "H",
            "C"
           ]
          ],
@@ -1231,7 +1245,17 @@ window.LEARN_TOPIC_P1S2 = {
           }
          ],
          "final": true,
-         "answer": "(a) OM = 5 cm, ON = 12 cm   (b) 289 cm²   (c) 13√2 cm"
+         "answer": "(a) OM = 5 cm, ON = 12 cm   (b) 289 cm²   (c) 13√2 cm",
+         "arcs": [
+          [
+           "H",
+           "B",
+           "C",
+           "90°",
+           "claim",
+           16
+          ]
+         ]
         }
        ],
        "cx": 210.0,
@@ -1335,18 +1359,18 @@ window.LEARN_TOPIC_P1S2 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 建立部分變關係並代入條件",
-         "en": "(a) Set up partial variation equation"
+         "zh": "第 1 步 · (a) 建立部分變關係並代入條件",
+         "en": "Step 1 · (a) Set up partial variation equation"
         },
         "math": "C = k_1 + k_2 r^2\nk_1 + 400k_2 = 620\nk_1 + 1600k_2 = 1220",
-        "zh": "設 $C = k_1 + k_2 r^2$（$k_1, k_2 \\ne 0$），代入 $r=20, C=620$ 及 $r=40, C=1220$。",
-        "en": "Let $C = k_1 + k_2 r^2$ ($k_1, k_2 \\ne 0$) and substitute $(20, 620)$ and $(40, 1220)$.",
+        "zh": "成本包含固定部分。圓面積與半徑平方成正比，可把圓周率併入變分常數。設 $C = k_1 + k_2 r^2$（$k_1, k_2 \\ne 0$），代入 $r=20, C=620$ 及 $r=40, C=1220$。",
+        "en": "There is a fixed cost. Since area scales with the square of the radius, absorb the circle constant into the coefficient. Let $C = k_1 + k_2 r^2$ ($k_1, k_2 \\ne 0$) and substitute $(20, 620)$ and $(40, 1220)$.",
         "marking": "(1M)"
        },
        {
         "title": {
-         "zh": "(a) 解常數並計算 r = 30 成本",
-         "en": "(a) Solve constants and find C(30)"
+         "zh": "第 2 步 · (a) 解常數並計算 r = 30 成本",
+         "en": "Step 2 · (a) Solve constants and find C(30)"
         },
         "math": "1200k_2 = 600 \\Rightarrow k_2 = 0.5\nk_1 = 420\nC(30) = 420 + 0.5(30)^2 = 870",
         "zh": "相減消元得 $k_2 = 0.5$ 及 $k_1 = 420$；代入 $r = 30$ 得製作成本為 870 元。",
@@ -1355,8 +1379,8 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "(b) 比較一張 60 cm 與兩張 40 cm 成本",
-         "en": "(b) Compare one 60 cm vs two 40 cm tabletops"
+         "zh": "第 3 步 · (b) 比較一張 60 cm 與兩張 40 cm 成本",
+         "en": "Step 3 · (b) Compare one 60 cm vs two 40 cm tabletops"
         },
         "math": "C(60) = 420 + 0.5(60)^2 = 2220\n2 \\times 1220 = 2440\n2220 < 2440",
         "zh": "一張 $60\\text{ cm}$ 桌面成本為 2220 元，而兩張 $40\\text{ cm}$ 桌面總成本為 2440 元，因為 $2220 < 2440$，所以該宣稱不正確。",
@@ -1454,18 +1478,18 @@ window.LEARN_TOPIC_P1S2 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 分解除式並代入根求方程組",
-         "en": "(a) Factorise divisor and apply Remainder Theorem"
+         "zh": "第 1 步 · (a) 分解除式並代入根求方程組",
+         "en": "Step 1 · (a) Factorise divisor and apply Remainder Theorem"
         },
         "math": "x^2 - x - 2 = (x - 2)(x + 1)\np(2) = 5(2) - 8 = 2 \\Rightarrow 2a + b = 3\np(-1) = 5(-1) - 8 = -13 \\Rightarrow a - b = 0",
-        "zh": "由除法算式 $p(x) = (x-2)(x+1)Q(x) + 5x - 8$，分別代入 $x = 2$ 與 $x = -1$ 得 $2a + b = 3$ 及 $a - b = 0$。",
-        "en": "Using $p(x) = (x-2)(x+1)Q(x) + 5x - 8$, substituting $x = 2$ and $x = -1$ yields $2a + b = 3$ and $a - b = 0$.",
+        "zh": "選使除式等於零的數值，商式一項便會消失，只餘題給的餘式。由除法算式 $p(x) = (x-2)(x+1)Q(x) + 5x - 8$，分別代入 $x = 2$ 與 $x = -1$ 得 $2a + b = 3$ 及 $a - b = 0$。",
+        "en": "Use zeros of the divisor to cancel the quotient term and leave the given remainder. Using $p(x) = (x-2)(x+1)Q(x) + 5x - 8$, substituting $x = 2$ and $x = -1$ yields $2a + b = 3$ and $a - b = 0$.",
         "marking": "(2M)"
        },
        {
         "title": {
-         "zh": "(a) 解聯立方程求 a 與 b",
-         "en": "(a) Solve simultaneously for a and b"
+         "zh": "第 2 步 · (a) 解聯立方程求 a 與 b",
+         "en": "Step 2 · (a) Solve simultaneously for a and b"
         },
         "math": "3a = 3 \\Rightarrow a = 1,\\; b = 1",
         "zh": "兩式相加得 $3a = 3 \\Rightarrow a = 1$，代回得 $b = 1$。",
@@ -1474,22 +1498,22 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "(b) 求商式 x + 2 並解 p(x) = 5x - 8",
-         "en": "(b) Find quotient and solve p(x) = 5x - 8"
+         "zh": "第 3 步 · (b) 先減去餘式求商式",
+         "en": "Step 3 · (b) Subtract the remainder to find the quotient"
         },
-        "math": "p(x) - (5x - 8) = x^3 + x^2 - 4x - 4\n= (x^2 - x - 2)(x + 2)\n\\therefore Q(x) = x + 2",
-        "zh": "將 $x^3 + x^2 + x - 12$ 除以 $x^2 - x - 2$ 得商式 $x + 2$，因此 $p(x) - (5x-8) = (x-2)(x+1)(x+2) = 0$。",
-        "en": "Dividing $x^3+x^2+x-12$ by $x^2-x-2$ gives quotient $x+2$, so $p(x)-(5x-8) = (x-2)(x+1)(x+2)=0$.",
+        "math": "p(x)-(5x-8)=x^3+x^2-4x-4\n=x(x^2-x-2)+(2x^2-2x-4)\n=(x+2)(x^2-x-2)\nQ(x)=x+2",
+        "zh": "先減去餘式。首項 $x^3$ 除以 $x^2$ 得 $x$，扣去 $x$ 倍除式後餘下 $2x^2-2x-4$，剛好是除式的兩倍，故商為 $x+2$。",
+        "en": "Subtract the remainder. Dividing $x^3$ by $x^2$ gives $x$. Subtract $x$ times the divisor to leave $2x^2-2x-4$, twice the divisor. The quotient is $x+2$.",
         "marking": "(2M)"
        },
        {
         "title": {
-         "zh": "(b) 寫出三個實根",
-         "en": "(b) State all three roots"
+         "zh": "第 4 步 · (b) 寫出三個實根",
+         "en": "Step 4 · (b) State all three roots"
         },
-        "math": "x = 2,\\; x = -1 \\text{ or } x = -2",
-        "zh": "解得方程的三個實根為 $x = 2$、$-1$ 或 $-2$。",
-        "en": "Thus $x = 2$, $-1$ or $-2$.",
+        "math": "p(x)=5x-8\\iff p(x)-(5x-8)=0\n(x-2)(x+1)(x+2)=0\nx=2,\\;-1\\text{ or }-2",
+        "zh": "現在才用指定方程，令上一步的乘積等於零。三個一次因式各給一個根。",
+        "en": "Now impose the given equation by setting the product equal to zero. Each linear factor gives one root.",
         "marking": "(2A)"
        }
       ],
@@ -1518,8 +1542,8 @@ window.LEARN_TOPIC_P1S2 = {
        }
       ],
       "tip": {
-       "zh": "遇見「除以二次式，餘式為一次式 $ax+b$」：寫出除法恆等式並代入除式的兩個根；後半考 $p(x) = R(x)$（餘式）正是消去餘式後的因式相乘。",
-       "en": "When dividing by a quadratic, write $p(x) = D(x)Q(x) + R(x)$ and substitute the roots of $D(x)$; solving $p(x) = R(x)$ reduces straight to $D(x)Q(x) = 0$."
+       "zh": "二次除式有兩個相異實根時，把兩根分別代入除法恆等式，商式那一項便會消失。",
+       "en": "When a quadratic divisor has two distinct real roots, substitute each into the division identity to eliminate the term containing the quotient."
       }
      },
      "answer": null,
@@ -1583,18 +1607,18 @@ window.LEARN_TOPIC_P1S2 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 用等切線與交錯弓形圓周角求 ∠ABC",
-         "en": "(a) Use equal tangents and alternate segment"
+         "zh": "第 1 步 · (a) 用等切線與交錯弓形圓周角求 ∠ABC",
+         "en": "Step 1 · (a) Use equal tangents and alternate segment"
         },
         "math": "PA = PC\n\\angle PCA = \\frac{180^\\circ - 44^\\circ}{2} = 68^\\circ\n\\angle ABC = \\angle PCA = 68^\\circ",
-        "zh": "由切線性質 $PA = PC$，等腰 $\\triangle PAC$ 底角 $\\angle PCA = 68^\\circ$；再由交錯弓形圓周角得 $\\angle ABC = \\angle PCA = 68^\\circ$。",
-        "en": "By tangent properties, $PA = PC$, so $\\angle PCA = 68^\\circ$; by the angle in the alternate segment, $\\angle ABC = \\angle PCA = 68^\\circ$.",
+        "zh": "兩條切線來自同一外點 P，先連 AC，把已知頂角轉成底角。由切線性質 $PA = PC$，等腰 $\\triangle PAC$ 底角 $\\angle PCA = 68^\\circ$；再由交錯弓形圓周角得 $\\angle ABC = \\angle PCA = 68^\\circ$。",
+        "en": "Both tangents start at P. Join AC to turn the given apex angle into a base angle. By tangent properties, $PA = PC$, so $\\angle PCA = 68^\\circ$; by the angle in the alternate segment, $\\angle ABC = \\angle PCA = 68^\\circ$.",
         "marking": "(2M+2A)"
        },
        {
         "title": {
-         "zh": "(b) 用平行線與內角和求 ∠ACB",
-         "en": "(b) Use parallel lines and △ABC angle sum"
+         "zh": "第 2 步 · (b) 用平行線與內角和求 ∠ACB",
+         "en": "Step 2 · (b) Use parallel lines and △ABC angle sum"
         },
         "math": "\\angle BAC = \\angle PCA = 68^\\circ\n\\angle ACB = 180^\\circ - 68^\\circ - 68^\\circ = 44^\\circ",
         "zh": "由於 $AB // PC$，內錯角 $\\angle BAC = \\angle PCA = 68^\\circ$；於 $\\triangle ABC$ 內角和得 $\\angle ACB = 44^\\circ$。",
@@ -1603,8 +1627,8 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "(b) 用圓內接四邊形求 ∠ADC",
-         "en": "(b) Use cyclic quadrilateral ABCD for ∠ADC"
+         "zh": "第 3 步 · (b) 用圓內接四邊形求 ∠ADC",
+         "en": "Step 3 · (b) Use cyclic quadrilateral ABCD for ∠ADC"
         },
         "math": "\\angle ADC = 180^\\circ - 68^\\circ = 112^\\circ",
         "zh": "四邊形 $ABCD$ 為圓內接四邊形，對角互補，故 $\\angle ADC = 180^\\circ - \\angle ABC = 112^\\circ$。",
@@ -1637,8 +1661,8 @@ window.LEARN_TOPIC_P1S2 = {
        }
       ],
       "tip": {
-       "zh": "由圓外一點引兩條切線，記緊「$PA=PC$」與「交錯弓形圓周角」往往連環出擊。",
-       "en": "From two tangents meeting at $P$, pair $PA = PC$ with the alternate segment theorem to enter the circle immediately."
+       "zh": "見到同一外點引出的兩條切線，先連接兩個切點，找出等腰三角形的底角。",
+       "en": "For two tangents from the same point, join the points of contact to find the base angles of an isosceles triangle."
       },
       "anim": {
        "points": {
@@ -1647,19 +1671,19 @@ window.LEARN_TOPIC_P1S2 = {
          "hidden": true
         },
         "A": {
-         "at": 70.917787
+         "at": 71.306111
         },
         "B": {
-         "at": 158.917787
+         "at": 159.306111
         },
         "C": {
-         "at": 294.917787
+         "at": 295.306111
         },
         "D": {
-         "at": 10.917787
+         "at": 11.306111
         },
         "P": {
-         "at": 2.917787,
+         "at": 3.306111,
          "r": 2.669467
         }
        },
@@ -1731,8 +1755,8 @@ window.LEARN_TOPIC_P1S2 = {
        ],
        "steps": [
         {
-         "zh": "由等切線 $PA = PC$ 得 $\\angle PCA = 68^\\circ$，再由交錯弓形圓周角得 $\\angle ABC = 68^\\circ$。",
-         "en": "Since $PA = PC$, $\\angle PCA = 68^\\circ$; by the alternate segment theorem, $\\angle ABC = 68^\\circ$.",
+         "zh": "同一外點的切線等長，先求等腰三角形底角，再利用交錯弓形。",
+         "en": "Equal tangents give equal base angles. Transfer the angle to the alternate segment.",
          "mathLines": [
           "\\angle PCA = \\frac{180^\\circ - 44^\\circ}{2} = 68^\\circ",
           "\\angle ABC = \\angle PCA = 68^\\circ"
@@ -1770,8 +1794,8 @@ window.LEARN_TOPIC_P1S2 = {
          ]
         },
         {
-         "zh": "因 $AB // PC$ 得內錯角 $\\angle BAC = 68^\\circ$，於 $\\triangle ABC$ 得 $\\angle ACB = 44^\\circ$。",
-         "en": "Since $AB // PC$, alternate angles give $\\angle BAC = 68^\\circ$, so $\\angle ACB = 44^\\circ$.",
+         "zh": "AB 平行 PC，利用內錯角把角移到 A，便可在三角形 ABC 求餘角。",
+         "en": "Since AB is parallel to PC, use alternate angles at A, then find the remaining angle in triangle ABC.",
          "mathLines": [
           "\\angle BAC = 68^\\circ",
           "\\angle ACB = 180^\\circ - 68^\\circ - 68^\\circ = 44^\\circ"
@@ -1804,8 +1828,8 @@ window.LEARN_TOPIC_P1S2 = {
          ]
         },
         {
-         "zh": "於圓內接四邊形 $ABCD$ 中對角互補，得 $\\angle ADC = 180^\\circ - 68^\\circ = 112^\\circ$。",
-         "en": "In cyclic quadrilateral $ABCD$, opposite angles sum to $180^\\circ$: $\\angle ADC = 180^\\circ - 68^\\circ = 112^\\circ$.",
+         "zh": "B、D 在圓內接四邊形中相對，兩角互補。",
+         "en": "B and D are opposite vertices of the cyclic quadrilateral, so their angles are supplementary.",
          "mathLines": [
           "\\angle ADC = 180^\\circ - 68^\\circ = 112^\\circ"
          ],
@@ -1832,9 +1856,9 @@ window.LEARN_TOPIC_P1S2 = {
          "answer": "(a) 68°   (b) ∠ACB = 44°, ∠ADC = 112°"
         }
        ],
-       "cx": 133.653,
+       "cx": 133.677,
        "cy": 204.0,
-       "r": 91.653,
+       "r": 91.677,
        "layout": "side-by-side",
        "hideSolvedGoals": true,
        "readable": true
@@ -1866,7 +1890,7 @@ window.LEARN_TOPIC_P1S2 = {
      ],
      "figures": [
       {
-       "svg": "<svg viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"'STIX Two Text', 'Source Serif 4', Georgia, 'Noto Sans TC', 'Microsoft JhengHei', serif\" role=\"img\"><circle cx=\"94.0\" cy=\"132.0\" r=\"68.0\" fill=\"none\" stroke=\"#221f1c\" stroke-width=\"1.6\"/><line x1=\"275.5\" y1=\"132.0\" x2=\"119.5\" y2=\"69.0\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"275.5\" y1=\"132.0\" x2=\"119.5\" y2=\"195.0\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"119.5\" y1=\"69.0\" x2=\"31.9\" y2=\"104.3\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"31.9\" y1=\"104.3\" x2=\"119.5\" y2=\"195.0\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"119.5\" y1=\"195.0\" x2=\"161.3\" y2=\"122.5\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"161.3\" y1=\"122.5\" x2=\"119.5\" y2=\"69.0\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"119.5\" y1=\"69.0\" x2=\"119.5\" y2=\"195.0\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><path fill=\"none\" stroke=\"#b33c2e\" stroke-width=\"1.35\" d=\"M 255.1,140.2 A 22.0,22.0 0 0 1 255.1,123.8\"/><text x=\"240.5\" y=\"136.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#b33c2e\" font-weight=\"600\">44°</text><polyline fill=\"none\" stroke=\"#221f1c\" stroke-width=\"1.25\" points=\"79.8,88.8 72.9,87.8 77.1,82.3\"/><polyline fill=\"none\" stroke=\"#221f1c\" stroke-width=\"1.25\" points=\"193.4,161.4 200.3,162.4 196.0,167.9\"/><circle cx=\"119.5\" cy=\"69.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"122.5\" y=\"57.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">A</text><circle cx=\"31.9\" cy=\"104.3\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"18.9\" y=\"104.3\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">B</text><circle cx=\"119.5\" cy=\"195.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"121.5\" y=\"210.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">C</text><circle cx=\"161.3\" cy=\"122.5\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"173.3\" y=\"119.5\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">D</text><circle cx=\"275.5\" cy=\"132.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"248.0\" y=\"118.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">P</text></svg>",
+       "svg": "<svg viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"'STIX Two Text', 'Source Serif 4', Georgia, 'Noto Sans TC', 'Microsoft JhengHei', serif\" role=\"img\"><circle cx=\"80.0\" cy=\"132.0\" r=\"60.0\" fill=\"none\" stroke=\"#221f1c\" stroke-width=\"1.6\"/><line x1=\"240.2\" y1=\"132.0\" x2=\"102.5\" y2=\"76.4\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"240.2\" y1=\"132.0\" x2=\"102.5\" y2=\"187.6\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"102.5\" y1=\"76.4\" x2=\"25.2\" y2=\"107.6\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"25.2\" y1=\"107.6\" x2=\"102.5\" y2=\"187.6\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"102.5\" y1=\"187.6\" x2=\"139.4\" y2=\"123.6\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"139.4\" y1=\"123.6\" x2=\"102.5\" y2=\"76.4\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><line x1=\"102.5\" y1=\"76.4\" x2=\"102.5\" y2=\"187.6\" stroke=\"#221f1c\" stroke-width=\"1.35\"/><path fill=\"none\" stroke=\"#b33c2e\" stroke-width=\"1.35\" d=\"M 219.8,140.2 A 22.0,22.0 0 0 1 219.8,123.8\"/><text x=\"205.2\" y=\"136.0\" font-size=\"10.5\" text-anchor=\"middle\" fill=\"#b33c2e\" font-weight=\"600\">44°</text><polyline fill=\"none\" stroke=\"#221f1c\" stroke-width=\"1.25\" points=\"67.9,94.1 61.1,93.1 65.3,87.6\"/><polyline fill=\"none\" stroke=\"#221f1c\" stroke-width=\"1.25\" points=\"167.2,157.7 174.1,158.7 169.9,164.2\"/><circle cx=\"102.5\" cy=\"76.4\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"105.5\" y=\"64.4\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">A</text><circle cx=\"25.2\" cy=\"107.6\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"12.2\" y=\"107.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">B</text><circle cx=\"102.5\" cy=\"187.6\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"104.5\" y=\"202.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">C</text><circle cx=\"139.4\" cy=\"123.6\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"151.4\" y=\"120.6\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">D</text><circle cx=\"240.2\" cy=\"132.0\" r=\"2.2\" fill=\"#221f1c\"/><text x=\"240.2\" y=\"118.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#221f1c\" font-weight=\"600\" font-style=\"italic\">P</text></svg>",
        "before": true,
        "step": 1,
        "caption": {
@@ -1919,8 +1943,8 @@ window.LEARN_TOPIC_P1S2 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 無限制全排列",
-         "en": "(a) Total permutations of 7 students"
+         "zh": "第 1 步 · (a) 無限制全排列",
+         "en": "Step 1 · (a) Total permutations of 7 students"
         },
         "math": "7! = 5040",
         "zh": "$7$ 名不同學生排成一列，總排列數為 $7! = 5040$。",
@@ -1929,8 +1953,8 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "(b) 捆綁法求女生相鄰概率",
-         "en": "(b) Bundle method for girls together"
+         "zh": "第 2 步 · (b) 捆綁法求女生相鄰概率",
+         "en": "Step 2 · (b) Bundle method for girls together"
         },
         "math": "P = \\frac{5! \\times 3!}{7!} = \\frac{720}{5040} = \\frac{1}{7}",
         "zh": "把 $3$ 名女生綁成 $1$ 個整體，與 $4$ 名男生共 $5$ 組作全排列 $5!$，內部再排 $3!$，除以 $7!$ 得 $\\frac{1}{7}$。",
@@ -1939,12 +1963,12 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "(c) 插空法求女生不相鄰概率",
-         "en": "(c) Gap-insertion method for no adjacent girls"
+         "zh": "第 3 步 · (c) 插空法求女生不相鄰概率",
+         "en": "Step 3 · (c) Gap-insertion method for no adjacent girls"
         },
         "math": "P = \\frac{4! \\times P^5_3}{7!} = \\frac{24 \\times 60}{5040} = \\frac{2}{7}",
-        "zh": "先排 $4$ 名男生（$4!$ 種），產生前後共 $5$ 個空位；從中選 $3$ 個空位排入 $3$ 名女生（$P^5_3$），得概率 $\\frac{2}{7}$。",
-        "en": "Arrange $4$ boys ($4!$) creating $5$ gaps, then place $3$ girls into $3$ gaps ($P^5_3$): $P = \\frac{24\\times 60}{5040} = \\frac{2}{7}$.",
+        "zh": "不相鄰要求每個空隙最多容納一名女生，包括隊首和隊尾。先排 $4$ 名男生（$4!$ 種），產生前後共 $5$ 個空位；從中選 $3$ 個空位排入 $3$ 名女生（$P^5_3$），得概率 $\\frac{2}{7}$。",
+        "en": "For no adjacent girls, allow at most one girl per gap, including the two ends. Arrange $4$ boys ($4!$) creating $5$ gaps, then place $3$ girls into $3$ gaps ($P^5_3$): $P = \\frac{24\\times 60}{5040} = \\frac{2}{7}$.",
         "marking": "(2M+1A)"
        }
       ],
@@ -1965,16 +1989,16 @@ window.LEARN_TOPIC_P1S2 = {
       "alt": [
        {
         "name": {
-         "zh": "精簡約分心算核對",
-         "en": "Quick cancellation check"
+         "zh": "快速驗算",
+         "en": "Quick check"
         },
-        "zh": "$\\frac{5!\\cdot 3!}{7!} = \\frac{6}{7\\times 6} = \\frac{1}{7}$；$\\frac{4!\\cdot 5\\cdot 4\\cdot 3}{7!} = \\frac{5\\cdot 4\\cdot 3}{7\\cdot 6\\cdot 5} = \\frac{2}{7}$，約分快而準。",
-        "en": "Cancelling factorials gives $\\frac{3!}{7\\times 6} = \\frac{1}{7}$ and $\\frac{5\\times 4\\times 3}{7\\times 6\\times 5} = \\frac{2}{7}$."
+        "zh": "只看三名女生佔用的位置，共 $35$ 種。連續三位有五種，不相鄰有 $C^5_3=10$ 種，故得 $5/35,10/35$。",
+        "en": "Of the $35$ sets of positions for three girls, five are consecutive and $C^5_3=10$ are separated. The probabilities are $5/35,10/35$."
        }
       ],
       "tip": {
-       "zh": "「全相鄰」用捆綁法（記得內部排）；「全不相鄰」用插空法（不可用 $1$ 減全相鄰）。",
-       "en": "Use bundling (with internal permutations) for 'all together' and gap insertion for 'none adjacent'."
+       "zh": "「全部相鄰」要把整組捆綁再排組內次序，「互不相鄰」則每個空位最多放一人。",
+       "en": "For a group together, arrange the block and its members. To keep them all apart, put at most one member in each gap."
       }
      },
      "answer": null,
@@ -2059,28 +2083,28 @@ window.LEARN_TOPIC_P1S2 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 十字相乘因式分解並求閉區間解",
-         "en": "(a) Factorise and solve quadratic inequality"
+         "zh": "第 1 步 · (a) 十字相乘因式分解並求閉區間解",
+         "en": "Step 1 · (a) Factorise and solve quadratic inequality"
         },
-        "math": "(2x - 5)(x - 5) \\le 0\n\\Rightarrow \\frac{5}{2} \\le x \\le 5",
+        "math": "2x^2-10x-5x+25\\le0\n(2x-5)(x-5)\\le0\n\\frac52\\le x\\le5",
         "zh": "十字相乘得 $(2x - 5)(x - 5) \\le 0$，開口向上小於等於零取兩根之間（含端點），即 $\\frac{5}{2} \\le x \\le 5$。",
         "en": "Factorising gives $(2x - 5)(x - 5) \\le 0$, so $\\frac{5}{2} \\le x \\le 5$.",
         "marking": "(2M+1A)"
        },
        {
         "title": {
-         "zh": "(b) 根據面積與牆邊長度列兩條不等式",
-         "en": "(b) Set up area and length inequalities"
+         "zh": "第 2 步 · (b) 根據面積與牆邊長度列兩條不等式",
+         "en": "Step 2 · (b) Set up area and length inequalities"
         },
-        "math": "x(15 - 2x) \\ge 25 \\Rightarrow 2x^2 - 15x + 25 \\le 0\n15 - 2x \\ge 6 \\Rightarrow x \\le \\frac{9}{2}",
-        "zh": "平行於牆的一邊長 $(15 - 2x)\\text{ m}$。面積條件化為 $2x^2 - 15x + 25 \\le 0$，長度條件得 $x \\le \\frac{9}{2}$。",
-        "en": "The parallel side is $15 - 2x$; the area condition simplifies to $2x^2 - 15x + 25 \\le 0$, and $15 - 2x \\ge 6$ gives $x \\le \\frac{9}{2}$.",
+        "math": "x(15-2x)\\ge25\n-2x^2+15x-25\\ge0\n2x^2-15x+25\\le0\n15-2x\\ge6\\Rightarrow -2x\\ge-9\nx\\le\\frac92",
+        "zh": "兩條垂直牆的邊共用去 $2x$，餘下 $15-2x$ 是平行邊。面積不少於 $25$，整理後乘 $-1$ 要轉號。另要求平行邊至少長 $6$，除以 $-2$ 時也要轉號。",
+        "en": "The two sides perpendicular to the wall use $2x$, leaving $15-2x$ for the parallel side. For area at least $25$, reverse the sign when multiplying by $-1$. For parallel length at least $6$, reverse it again when dividing that inequality by $-2$.",
         "marking": "(2M)"
        },
        {
         "title": {
-         "zh": "(b) 取交集寫出 x 範圍",
-         "en": "(b) Intersect ranges from (a) and length limit"
+         "zh": "第 3 步 · (b) 取交集寫出 x 範圍",
+         "en": "Step 3 · (b) Intersect ranges from (a) and length limit"
         },
         "math": "\\frac{5}{2} \\le x \\le 5 \\text{ and } x \\le \\frac{9}{2}\n\\Rightarrow \\frac{5}{2} \\le x \\le \\frac{9}{2}",
         "zh": "結合 (a) 的結果 $\\frac{5}{2} \\le x \\le 5$ 與 $x \\le \\frac{9}{2}$，取交集得 $\\frac{5}{2} \\le x \\le \\frac{9}{2}$。",
@@ -2152,9 +2176,9 @@ window.LEARN_TOPIC_P1S2 = {
      "code": "P1S2-Q14",
      "source": "上學期考試模擬卷二（卷一長題）· 第 14 題",
      "stem": {
-      "text": "In a basketball free-throw challenge, Alan and Ben shoot independently. For each shot, the probabilities that Alan and Ben score are $\\frac{3}{4}$ and $\\frac{2}{3}$ respectively.",
-      "en": "In a basketball free-throw challenge, Alan and Ben shoot independently. For each shot, the probabilities that Alan and Ben score are $\\frac{3}{4}$ and $\\frac{2}{3}$ respectively.",
-      "zh": "在一項籃球罰球挑戰中，阿倫與阿明獨立投籃。每次投籃中，阿倫及阿明命中的概率分別為 $\\frac{3}{4}$ 及 $\\frac{2}{3}$。"
+      "text": "In a basketball free-throw challenge, Alan and Ben take free throws. The outcomes of all shots are independent. For each shot, the probabilities that Alan and Ben score are $\\frac{3}{4}$ and $\\frac{2}{3}$ respectively.",
+      "en": "In a basketball free-throw challenge, Alan and Ben take free throws. The outcomes of all shots are independent. For each shot, the probabilities that Alan and Ben score are $\\frac{3}{4}$ and $\\frac{2}{3}$ respectively.",
+      "zh": "阿倫與阿明參加一項籃球罰球挑戰，所有投籃的結果互相獨立。每次投籃中，阿倫及阿明命中的概率分別為 $\\frac{3}{4}$ 及 $\\frac{2}{3}$。"
      },
      "parts": [
       {
@@ -2192,8 +2216,8 @@ window.LEARN_TOPIC_P1S2 = {
       "steps": [
        {
         "title": {
-         "zh": "(a)(i) 阿倫兩投皆中概率",
-         "en": "(a)(i) Probability Alan scores both shots"
+         "zh": "第 1 步 · (a)(i) 阿倫兩投皆中概率",
+         "en": "Step 1 · (a)(i) Probability Alan scores both shots"
         },
         "math": "P = \\left(\\frac{3}{4}\\right)^2 = \\frac{9}{16}",
         "zh": "兩次投籃相互獨立，均命中的概率為 $\\left(\\frac{3}{4}\\right)^2 = \\frac{9}{16}$。",
@@ -2202,18 +2226,18 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "(a)(ii) 枚舉阿倫勝出阿明的三組情況",
-         "en": "(a)(ii) List cases where Alan > Ben"
+         "zh": "第 2 步 · (a)(ii) 枚舉阿倫勝出阿明的三組情況",
+         "en": "Step 2 · (a)(ii) List cases where Alan > Ben"
         },
-        "math": "P(A=1, B=0) = \\frac{3}{8} \\times \\frac{1}{9} = \\frac{1}{24}\nP(A=2, B \\le 1) = \\frac{9}{16}\\left(1 - \\frac{4}{9}\\right) = \\frac{5}{16}\nP = \\frac{1}{24} + \\frac{5}{16} = \\frac{17}{48}",
-        "zh": "分兩種情況：$(1,0)$ 概率為 $\\frac{6}{16}\\times\\frac{1}{9}=\\frac{1}{24}$；$(2,0)$ 或 $(2,1)$ 概率為 $\\frac{9}{16}\\times\\frac{5}{9}=\\frac{5}{16}$，相加得 $\\frac{17}{48}$。",
-        "en": "Either $(A=1, B=0)$ with probability $\\frac{1}{24}$ or $(A=2, B\\le 1)$ with probability $\\frac{5}{16}$, summing to $\\frac{17}{48}$.",
+        "math": "P(A=1)=2(3/4)(1/4)=3/8\nP(A=1,B=0)=(3/8)(1/9)=1/24\nP(B\\le1)=1-(2/3)^2=5/9\nP(A=2,B\\le1)=(9/16)(5/9)=5/16\n1/24+5/16=17/48",
+        "zh": "以兩人命中次數記錄結果。阿倫只中一次，必須是 $(1,0)$，而他可先中或後中。若他兩次全中，阿明可中零或一次，概率是 $1-(2/3)^2$。兩類互斥，最後相加。",
+        "en": "Record scores as ordered pairs. One hit by Alan requires $(1,0)$, with either shot scoring. If he scores twice, Ben may score zero or once, with probability $1-(2/3)^2$. Add the two disjoint cases.",
         "marking": "(2M+1A)"
        },
        {
         "title": {
-         "zh": "(b)(i) 第 1 球或第 3 球勝出之和",
-         "en": "(b)(i) Alan wins on shot 1 or shot 3"
+         "zh": "第 3 步 · (b)(i) 第 1 球或第 3 球勝出之和",
+         "en": "Step 3 · (b)(i) Alan wins on shot 1 or shot 3"
         },
         "math": "P(\\text{A wins}) = \\frac{3}{4} + \\frac{1}{4}\\cdot\\frac{1}{3}\\cdot\\frac{3}{4}\n= \\frac{3}{4} + \\frac{1}{16} = \\frac{13}{16}",
         "zh": "阿倫可於第 $1$ 球直接勝出（$\\frac{3}{4}$），或第 $1$、$2$ 球皆失手後於第 $3$ 球命中勝出（$\\frac{1}{4}\\times\\frac{1}{3}\\times\\frac{3}{4}=\\frac{1}{16}$），共 $\\frac{13}{16}$。",
@@ -2222,12 +2246,12 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "(b)(ii) 非和局條件下阿倫勝出概率",
-         "en": "(b)(ii) Conditional probability given no draw"
+         "zh": "第 4 步 · (b)(ii) 非和局條件下阿倫勝出概率",
+         "en": "Step 4 · (b)(ii) Conditional probability given no draw"
         },
         "math": "P(\\text{not draw}) = 1 - \\frac{1}{4}\\cdot\\frac{1}{3}\\cdot\\frac{1}{4} = \\frac{47}{48}\nP(A \\mid \\text{not draw}) = \\frac{13/16}{47/48} = \\frac{39}{47}",
-        "zh": "和局（$3$ 球全失）概率為 $\\frac{1}{4}\\times\\frac{1}{3}\\times\\frac{1}{4}=\\frac{1}{48}$，故非和局為 $\\frac{47}{48}$，條件概率 $= \\frac{13/16}{47/48} = \\frac{39}{47}$。",
-        "en": "Draw probability is $\\frac{1}{4}\\cdot\\frac{1}{3}\\cdot\\frac{1}{4}=\\frac{1}{48}$, so $P(\\text{not draw})=\\frac{47}{48}$ and conditional probability $=\\frac{13/16}{47/48}=\\frac{39}{47}$.",
+        "zh": "「非和局」把三球全失的 $1/48$ 剔除。阿倫勝出的 $13/16=39/48$ 全部屬於非和局，故在餘下 $47$ 份中佔 $39$ 份。",
+        "en": "Exclude the draw, three misses with probability $1/48$. Every Alan win belongs to the remaining outcomes. His $13/16=39/48$ represents $39$ of the remaining $47$ parts.",
         "marking": "(2M+1A)"
        }
       ],
@@ -2241,23 +2265,23 @@ window.LEARN_TOPIC_P1S2 = {
        {
         "label": "(b)(i) 誤以為第 2 球阿明必定要命中或沒算阿明失手 1/3",
         "labelEn": "Using 2/3 instead of 1/3 for Ben missing shot 2",
-        "zh": "要讓比賽進入第 $3$ 球，阿明在第 $2$ 球必須射失，機率是 $1 - \\frac{2}{3} = \\frac{1}{3}$。",
+        "zh": "要讓比賽進入第 $3$ 球，阿明在第 $2$ 球必須射失，概率是 $1 - \\frac{2}{3} = \\frac{1}{3}$。",
         "en": "To reach shot 3, Ben must MISS shot 2, which has probability $1 - \\frac{2}{3} = \\frac{1}{3}$."
        }
       ],
       "alt": [
        {
         "name": {
-         "zh": "用四個互斥結果總和等於 1 驗算 (b)",
-         "en": "Verify partition sum = 1 for the 3-shot round"
+         "zh": "快速驗算",
+         "en": "Quick check"
         },
-        "zh": "阿倫第 1 球勝 $\\frac{36}{48}$ ＋ 阿明第 2 球勝 $\\frac{1}{4}\\cdot\\frac{2}{3}=\\frac{8}{48}$ ＋ 阿倫第 3 球勝 $\\frac{3}{48}$ ＋ 和局 $\\frac{1}{48} = \\frac{48}{48} = 1$，故非和局下阿倫勝率為 $\\frac{39}{39+8} = \\frac{39}{47}$。",
-        "en": "Check outcomes: Alan wins ($36/48 + 3/48 = 39/48$), Ben wins ($8/48$), draw ($1/48$). Conditional ratio is $39 / (39 + 8) = \\frac{39}{47}$!"
+        "zh": "阿明勝出的概率為 $(1/4)(2/3)=8/48$。只比較勝出的兩人，阿倫佔 $39/(39+8)=39/47$。",
+        "en": "Ben wins with probability $(1/4)(2/3)=8/48$. Among wins only, Alan has $39/(39+8)=39/47$."
        }
       ],
       "tip": {
-       "zh": "獨立投籃次數比較用二項列舉最穩妥；驟死賽則把結局分成「$A$ 勝、$B$ 勝、和局」三條互斥路徑驗算總和為 $1$。",
-       "en": "Partition the sudden-death round into {Alan wins, Ben wins, draw} summing to $1$ so conditional probability is just a ratio of numerators."
+       "zh": "比較兩人的命中次數時，先按其中一人的命中次數分行，再列出另一人可勝出的次數。",
+       "en": "To compare scores, make one row for each possible score of one player and list the winning scores of the other."
       }
      },
      "answer": null,
@@ -2298,7 +2322,7 @@ window.LEARN_TOPIC_P1S2 = {
        "options": [
         "\\frac{13}{16}",
         "\\frac{37}{47}",
-        "\\frac{39}{48}",
+        "\\frac{40}{47}",
         "\\frac{39}{47}"
        ],
        "answer": "D"
@@ -2348,8 +2372,8 @@ window.LEARN_TOPIC_P1S2 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 用半圓圓周角與切線垂直半徑證相似",
-         "en": "(a) Prove △ABD ~ △AEB by AA"
+         "zh": "第 1 步 · (a) 用半圓圓周角與切線垂直半徑證相似",
+         "en": "Step 1 · (a) Prove △ABD ~ △AEB by AA"
         },
         "math": "\\angle ADB = 90^\\circ,\\; \\angle ABE = 90^\\circ\n\\angle BAD = \\angle EAB\n\\therefore \\triangle ABD \\sim \\triangle AEB \\text{ (AA)}",
         "zh": "由半圓圓周角得 $\\angle ADB = 90^\\circ$，切線垂直半徑得 $\\angle ABE = 90^\\circ$，再加上公共角 $\\angle BAD = \\angle EAB$，兩對角相等（AA），證得 $\\triangle ABD \\sim \\triangle AEB$。",
@@ -2358,8 +2382,8 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "(b) 用弦中點垂線與對角互補證共圓",
-         "en": "(b) Prove O, M, E, B concyclic"
+         "zh": "第 2 步 · (b) 用弦中點垂線與對角互補證共圓",
+         "en": "Step 2 · (b) Prove O, M, E, B concyclic"
         },
         "math": "OM \\perp AD \\Rightarrow \\angle OME = 90^\\circ\n\\angle OBE = 90^\\circ\n\\angle OME + \\angle OBE = 180^\\circ",
         "zh": "因為 $M$ 是弦 $AD$ 中點，圓心至弦中點的連線垂直於弦（$OM \\perp AD$），所以 $\\angle OME = 90^\\circ$；又 $\\angle OBE = 90^\\circ$，對角互補，故 $O, M, E, B$ 共圓。",
@@ -2368,22 +2392,22 @@ window.LEARN_TOPIC_P1S2 = {
        },
        {
         "title": {
-         "zh": "(c)(i) 用相似三角形比例求直徑及半徑",
-         "en": "(c)(i) Use similarity ratio to find radius"
+         "zh": "第 3 步 · (c)(i) 用相似三角形比例求直徑及半徑",
+         "en": "Step 3 · (c)(i) Use similarity ratio to find radius"
         },
         "math": "\\frac{AB}{AE} = \\frac{AD}{AB}\n\\Rightarrow AB^2 = 16 \\times (16 + 9) = 400\n\\Rightarrow AB = 20\\text{ cm}\n\\Rightarrow OB = 10\\text{ cm}",
-        "zh": "由 (a) 的相似關係得 $AB^2 = AD \\cdot AE = 16 \\times 25 = 400$，解出直徑 $AB = 20\\text{ cm}$，故半徑 $OB = 10\\text{ cm}$。",
-        "en": "From (a), $AB^2 = AD \\cdot AE = 16 \\times 25 = 400$, so $AB = 20\\text{ cm}$ and the radius $OB = 10\\text{ cm}$.",
+        "zh": "依相似三角形的頂點次序，AB 對應 AE，AD 對應 AB。先求整段 AE。由 (a) 的相似關係得 $AB^2 = AD \\cdot AE = 16 \\times 25 = 400$，解出直徑 $AB = 20\\text{ cm}$，故半徑 $OB = 10\\text{ cm}$。",
+        "en": "In the similarity order, AB matches AE and AD matches AB. Find the entire segment AE first. From (a), $AB^2 = AD \\cdot AE = 16 \\times 25 = 400$, so $AB = 20\\text{ cm}$ and the radius $OB = 10\\text{ cm}$.",
         "marking": "(2M+1A)"
        },
        {
         "title": {
-         "zh": "(c)(ii) 拆成兩個直角三角形求四邊形面積",
-         "en": "(c)(ii) Split quad OMEB into two right triangles"
+         "zh": "第 4 步 · (c)(ii) 拆成兩個直角三角形求四邊形面積",
+         "en": "Step 4 · (c)(ii) Split quad OMEB into two right triangles"
         },
         "math": "OM = \\sqrt{10^2 - 8^2} = 6\\text{ cm},\\; ME = 8 + 9 = 17\\text{ cm}\nBE = \\sqrt{25^2 - 20^2} = 15\\text{ cm}\n\\text{Area} = \\frac{1}{2}(6)(17) + \\frac{1}{2}(10)(15) = 126\\text{ cm}^2",
-        "zh": "於直角 $\\triangle OAM$ 中 $OA=10, AM=8 \\Rightarrow OM=6\\text{ cm}$，且 $ME = 8+9=17\\text{ cm}$；於直角 $\\triangle ABE$ 得 $BE = 15\\text{ cm}$。將四邊形面積拆成 $\\triangle OME + \\triangle OBE$ 計算得 $126\\text{ cm}^2$。",
-        "en": "In right $\\triangle OAM$, $OM = \\sqrt{10^2 - 8^2} = 6\\text{ cm}$ and $ME = 8 + 9 = 17\\text{ cm}$. In right $\\triangle ABE$, $BE = 15\\text{ cm}$. Thus Area $= \\frac{1}{2}(6)(17) + \\frac{1}{2}(10)(15) = 126\\text{ cm}^2$.",
+        "zh": "連 OE 分成兩個直角三角形。M 是 AD 中點，故 $AM=MD=8$。於直角 $\\triangle OAM$ 中 $OA=10, AM=8 \\Rightarrow OM=6\\text{ cm}$，且 $ME = 8+9=17\\text{ cm}$；於直角 $\\triangle ABE$ 得 $BE = 15\\text{ cm}$。將四邊形面積拆成 $\\triangle OME + \\triangle OBE$ 計算得 $126\\text{ cm}^2$。",
+        "en": "Join OE to form two right triangles. The midpoint M gives $AM=MD=8$. In right $\\triangle OAM$, $OM = \\sqrt{10^2 - 8^2} = 6\\text{ cm}$ and $ME = 8 + 9 = 17\\text{ cm}$. In right $\\triangle ABE$, $BE = 15\\text{ cm}$. Thus Area $= \\frac{1}{2}(6)(17) + \\frac{1}{2}(10)(15) = 126\\text{ cm}^2$.",
         "marking": "(2M+1A)"
        }
       ],
@@ -2412,8 +2436,8 @@ window.LEARN_TOPIC_P1S2 = {
        }
       ],
       "tip": {
-       "zh": "見直徑＋弦中點 $M$＋切線 $BE$：一舉連出兩個直角並證 $O, M, E, B$ 共圓；算凹／凸四邊形面積時沿斜邊 $OE$ 拆成兩直角三角形最安全。",
-       "en": "Diameter + chord mid-point $M$ + tangent $BE$ yield two right angles; split quad $OMEB$ along $OE$ (or compute $\\triangle ABE - \\triangle AMO$)."
+       "zh": "見到弦中點和切點，分別連到圓心找兩個直角，再看它們是否為四邊形的對角。",
+       "en": "Join the chord midpoint and the point of contact to the centre. Check whether the two right angles are opposite angles of a quadrilateral."
       },
       "anim": {
        "points": {
@@ -2466,7 +2490,7 @@ window.LEARN_TOPIC_P1S2 = {
        ],
        "intro": {
         "zh": "$AB$ 為圓 $ABD$ 直徑，$M$ 為弦 $AD$ 中點，$BE$ 切圓於 $B$。證明相似與共圓並求半徑及 $OMEB$ 面積。",
-        "en": "$AB$ is a diameter, $M$ is the mid-point of $AD$, and tangent $BE$ meets $AD$ produced at $E$. Prove (a)–(b) and find (c)."
+        "en": "$AB$ is a diameter, $M$ is the mid-point of $AD$, and tangent $BE$ meets $AD$ produced at $E$. Prove similarity and concyclicity, then find the radius and the area of OMEB."
        },
        "givens": {
         "ticks": [
@@ -2482,37 +2506,15 @@ window.LEARN_TOPIC_P1S2 = {
          ]
         ]
        },
-       "goal": [
-        [
-         "O",
-         "M",
-         "B",
-         "?",
-         "goal",
-         22
-        ]
-       ],
        "steps": [
         {
-         "zh": "半圓圓周角 $\\angle ADB = 90^\\circ$ 且切線 $\\angle ABE = 90^\\circ$，加上公共角 $\\angle BAD$，證得 $\\triangle ABD \\sim \\triangle AEB$。",
-         "en": "Since $\\angle ADB = \\angle ABE = 90^\\circ$ with common $\\angle BAD$, $\\triangle ABD \\sim \\triangle AEB$ (AA).",
+         "zh": "直徑在 D 處對直角，切線在 B 處垂直半徑。再用 A 處的公共角證明相似。",
+         "en": "The diameter gives a right angle at D and the tangent gives one at B. Use the common angle at A for similarity.",
          "mathLines": [
           "\\angle ADB = \\angle ABE = 90^\\circ",
           "\\triangle ABD \\sim \\triangle AEB \\text{ (AA)}"
          ],
          "ref": "(∠ in semi-circle; tangent ⊥ radius; AA)",
-         "rightAngles": [
-          [
-           "D",
-           "A",
-           "B"
-          ],
-          [
-           "B",
-           "A",
-           "E"
-          ]
-         ],
          "polygons": [
           [
            "A",
@@ -2524,22 +2526,33 @@ window.LEARN_TOPIC_P1S2 = {
            "E",
            "B"
           ]
+         ],
+         "arcs": [
+          [
+           "D",
+           "A",
+           "B",
+           "90°",
+           "claim",
+           16
+          ],
+          [
+           "B",
+           "A",
+           "E",
+           "90°",
+           "claim",
+           16
+          ]
          ]
         },
         {
-         "zh": "圓心連弦中點得 $OM \\perp AD$（$\\angle OME = 90^\\circ$），與 $\\angle OBE = 90^\\circ$ 對角互補，故 $O, M, E, B$ 共圓。",
-         "en": "$OM \\perp AD$ gives $\\angle OME = 90^\\circ$; with $\\angle OBE = 90^\\circ$, opposite angles sum to $180^\\circ$, so $O, M, E, B$ are concyclic.",
+         "zh": "M 是弦中點，OM 垂直 AD。M 和 B 處的直角互補，故四點共圓。",
+         "en": "M bisects the chord, so OM is perpendicular to AD. The opposite right angles at M and B prove concyclicity.",
          "mathLines": [
           "\\angle OME + \\angle OBE = 90^\\circ + 90^\\circ = 180^\\circ"
          ],
          "ref": "(line joining centre to mid-pt ⊥ chord; opp. ∠s supp.)",
-         "rightAngles": [
-          [
-           "M",
-           "O",
-           "E"
-          ]
-         ],
          "polygons": [
           [
            "O",
@@ -2547,11 +2560,21 @@ window.LEARN_TOPIC_P1S2 = {
            "E",
            "B"
           ]
+         ],
+         "arcs": [
+          [
+           "M",
+           "O",
+           "E",
+           "90°",
+           "claim",
+           16
+          ]
          ]
         },
         {
-         "zh": "由相似比 $AB^2 = AD \\cdot AE = 16 \\times 25 = 400$ 得直徑 $AB = 20\\text{ cm}$，故半徑 $OB = 10\\text{ cm}$。",
-         "en": "By similarity, $AB^2 = AD \\cdot AE = 16 \\times 25 = 400$, so $AB = 20\\text{ cm}$ and radius $OB = 10\\text{ cm}$.",
+         "zh": "按相似次序配對，AB 對應 AE，AD 對應 AB。求出直徑後才減半。",
+         "en": "Match AB with AE and AD with AB. Halve the diameter to obtain the radius.",
          "mathLines": [
           "AB^2 = 16 \\times 25 = 400 \\Rightarrow AB = 20\\text{ cm}",
           "OB = 10\\text{ cm}"
@@ -2570,8 +2593,8 @@ window.LEARN_TOPIC_P1S2 = {
          ]
         },
         {
-         "zh": "求得 $OM = 6$、$ME = 17$、$BE = 15$，將四邊形拆成兩個直角三角形求得面積為 $126\\text{ cm}^2$。",
-         "en": "Finding $OM=6$, $ME=17$, and $BE=15$ gives $\\text{Area}(OMEB) = \\frac{1}{2}(6)(17) + \\frac{1}{2}(10)(15) = 126\\text{ cm}^2$.",
+         "zh": "沿 OE 分開四邊形，分別以 OM 和 OB 作底，對應的高為 ME 和 BE。",
+         "en": "Split along OE. Use OM and OB as bases with respective heights ME and BE.",
          "mathLines": [
           "OM = 6,\\; ME = 17,\\; BE = 15",
           "\\text{Area} = 51 + 75 = 126\\text{ cm}^2"
@@ -2607,20 +2630,20 @@ window.LEARN_TOPIC_P1S2 = {
       {
        "part": "(a)",
        "options": [
-        "\\text{AA } (\\angle ADB = \\angle ABE = 90^\\circ, \\text{ common } \\angle A)",
-        "\\text{SAS } (AD/AB = AB/AE)",
-        "\\text{RHS } (AB = AE, BD = BE)",
-        "\\text{SSS } (AB:AE = BD:BE = AD:AB)"
+        "\\begin{gathered}\\angle BAD\\!=\\!\\angle EAB\\\\\\angle ADB\\!=\\!\\angle ABE\\!=\\!90^\\circ\\end{gathered}",
+        "\\begin{gathered}\\angle BAD\\!=\\!\\angle EAB\\\\\\angle ABD\\!=\\!\\angle ABE\\!=\\!90^\\circ\\end{gathered}",
+        "\\begin{gathered}\\angle BAD\\!=\\!\\angle EAB\\\\\\angle ADB\\!=\\!\\angle AEB\\!=\\!90^\\circ\\end{gathered}",
+        "\\begin{gathered}\\angle BAD\\!=\\!\\angle EAB\\\\\\angle ABD\\!=\\!\\angle AEB\\!=\\!90^\\circ\\end{gathered}"
        ],
        "answer": "A"
       },
       {
        "part": "(b)",
        "options": [
-        "\\angle OME + \\angle OBE = 180^\\circ \\text{ (opp. } \\angle \\text{s supp.)}",
-        "\\angle MOE = \\angle MBE \\text{ (alt. segment)}",
-        "OM = OB \\text{ and } ME = BE",
-        "\\text{ext. } \\angle = \\text{int. opp. } \\angle"
+        "\\angle OME=\\angle OBE=90^\\circ",
+        "\\angle OME=\\angle OEB=90^\\circ",
+        "\\angle MOE=\\angle OBE=90^\\circ",
+        "\\angle MOE=\\angle OEB=90^\\circ"
        ],
        "answer": "A"
       },

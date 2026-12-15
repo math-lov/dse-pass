@@ -32,6 +32,25 @@ test("load supplies defaults, retains other progress and does not rewrite storag
   assert.equal(storage.saved().long[qid], true);
 });
 
+test("renamed parcel part preserves earlier progress and prefers the current record", () => {
+  const id = "p1s3-q14";
+  const item = { part: "(b)(i)", answer: "B" };
+  const legacy = id + "|(b)";
+  const storage = memory({ lc: { [legacy]: { picked: "C", final: false, tries: 1 } } });
+  const book = progress.create(storage);
+  assert.equal(book.check(id, item.part).status, "retry");
+  assert.equal(book.check(id, "(b)(ii)"), null);
+  assert.equal(book.check("p1s2-q14", item.part), null);
+  assert.equal(storage.writes.length, 0);
+  assert.equal(book.submitCheck(id, item, "B").tries, 2);
+  const reopened = progress.create(storage);
+  assert.equal(reopened.check(id, item.part).status, "correct");
+  assert.equal(reopened.checksDone(id, [item]), true);
+  for (const prior of [{ skipped: true }, { final: true, correct: true }]) {
+    assert.equal(progress.create(memory({ lc: { [legacy]: prior } })).checksDone(id, [item]), true);
+  }
+});
+
 test("broken or blocked storage permits in-memory study", () => {
   for (const seed of ["invalid json", "null", "true", "[]"]) {
     const book = progress.create(memory(seed));

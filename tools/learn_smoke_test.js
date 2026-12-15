@@ -17,7 +17,7 @@
 const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
-const { JSDOM } = require("jsdom");
+const { JSDOM, VirtualConsole } = require("jsdom");
 
 const root = path.join(__dirname, "..");
 const learn = root;                     // 網站就在 repo 根目錄（Pages 由 root 提供）
@@ -42,9 +42,23 @@ const CHECKS = JSON.parse(fs.readFileSync(path.join(root, "data", "learn", "chec
 let fails = 0;
 const ok = (cond, label) => { console.log((cond ? "  PASS  " : "  FAIL  ") + label); if (!cond) fails++; };
 
+function testConsole(getWindow) {
+  // jsdom cannot leave the document. Check go() destinations via the
+  // recorded URL, and treat every other jsdom error as a test failure.
+  const virtualConsole = new VirtualConsole().forwardTo(console, { jsdomErrors: "none" });
+  virtualConsole.on("jsdomError", error => {
+    if (error.type === "not-implemented" && error.message === "Not implemented: navigation to another Document"
+        && getWindow().__LEARN_LAST_NAV) return;
+    console.error(error);
+    fails++;
+  });
+  return virtualConsole;
+}
+
 function boot(page, search, storage) {
   const html = fs.readFileSync(path.join(learn, page), "utf8");
   const dom = new JSDOM(html, {
+    virtualConsole: testConsole(() => dom.window),
     url: "https://example.test/" + (search || ""),
     pretendToBeVisual: true, runScripts: "outside-only",
   });
@@ -388,11 +402,56 @@ ok(!!topicPdfBtn && topicPdfBtn.getAttribute("href") === "papers/s5-t1-p2-set1.p
 ok(examTopic.$$("#pagenav .pg").length === 12 && !examTopic.$('#pagenav button[data-kind="cards"]') &&
    examTopic.$('#topic-body .card[data-qid]').getAttribute("data-qid") === "ex1-m01",
    "exam practice opens directly on MC Page 1 with no Learn card section");
+const revealedExam = new Set();
+let completedAnimations = 0;
+function checkExamSolution(card) {
+  const id = card.dataset.qid;
+  const solution = SOLS[id].solution;
+  const toggle = card.querySelector(".alt-toggle");
+  if (!toggle || card.querySelectorAll(".step").length !== solution.steps.length) {
+    throw new Error(id + " did not reveal all steps and the quick check");
+  }
+  if (id.startsWith("p1s")) {
+    solution.steps.forEach(({ title }, i) => {
+      if (!title.zh.startsWith(`第 ${i + 1} 步 · `) || !title.en.startsWith(`Step ${i + 1} · `)) {
+        throw new Error(id + " inconsistent bilingual step numbering");
+      }
+    });
+  }
+  toggle.click();
+  if (solution.anim) {
+    for (const step of solution.anim.steps) {
+      const next = card.querySelector(".cg-next");
+      if (!next || next.disabled) throw new Error(id + " stopped early");
+      next.click();
+      for (const lang of ["zh", "en"]) {
+        const equations = card.querySelectorAll(".cg-say .cg-" + lang + " .cg-equation");
+        if (equations.length !== step.mathLines.length) throw new Error(id + " repeated or missing equations");
+      }
+      if (card.querySelector(".katex-error")) throw new Error(id + " invalid animation math");
+    }
+    if (!card.querySelector(".cg-answer") || card.querySelector(".cg-goal-val")) {
+      throw new Error(id + " unfinished animation");
+    }
+    completedAnimations++;
+  }
+  if (card.querySelector(".katex-error")) throw new Error(id + " invalid solution math");
+  revealedExam.add(id);
+}
 let examAllPagesOk = true;
 for (const tid of ["ex01", "ex02", "ex03"]) {
   for (let p = 0; p < 12; p++) {
     const pg = boot("topic.html", `?t=${tid}&p=${p}&pack=term1-exam`);
     if (pg.$$("#topic-body .card[data-qid]").length !== 3 || pg.$(".katex-error")) examAllPagesOk = false;
+    pg.ctx.window.matchMedia = () => ({ matches: true });
+    for (const card of pg.$$("#topic-body .card[data-qid]")) {
+      const record = SOLS[card.dataset.qid];
+      const wrong = record.solution.traps.map(t => t.opt);
+      if (new Set(wrong).size !== 3 || wrong.includes(record.answer)) throw new Error(card.dataset.qid + " trap coverage");
+      settleWrong(card, wrong[0]);
+      checkExamSolution(card);
+    }
+    pg.dom.window.close();
   }
 }
 ok(examAllPagesOk, "all 36 pages across ex01/ex02/ex03 render 3 MC cards cleanly with zero KaTeX errors");
@@ -466,16 +525,20 @@ let p1Checked = 0;
 ["p1s1", "p1s2", "p1s3"].forEach((tid) => {
   for (let p = 0; p < 15; p++) {
     const pg = boot("topic.html", `?t=${tid}&p=${p}&pack=term1-exam`);
+    pg.ctx.window.matchMedia = () => ({ matches: true });
     const skip = pg.$(".lcheck-skip");
     if (skip) skip.click();
     const start = pg.$(".demo-try .btn-primary");
     if (start) start.click();
     const showAll = pg.$$(".row .btn").find(b => /全部顯示/.test(b.textContent));
     if (showAll) showAll.click();
+    checkExamSolution(pg.$("#topic-body .card[data-qid]"));
     p1KatexErrs += pg.$$(".katex-error").length;
+    pg.dom.window.close();
     p1Checked += 1;
   }
 });
+ok(revealedExam.size === 153 && completedAnimations === 42, "all 153 worked solutions, quick checks and 42 animations rendered");
 ok(p1Checked === 45 && p1KatexErrs === 0,
    `all 45 Paper 1 long questions render with zero KaTeX errors (errs=${p1KatexErrs})`);
 const p1s3Q5 = boot("topic.html", "?t=p1s3&p=4&pack=term1-exam");
@@ -890,6 +953,7 @@ function bootQuiz() {
   const file = "quadratic-inequalities.html";
   const html = fs.readFileSync(path.join(learn, file), "utf8");
   const dom = new JSDOM(html, {
+    virtualConsole: testConsole(() => dom.window),
     url: "https://example.test/" + file,
     pretendToBeVisual: true, runScripts: "outside-only",
   });

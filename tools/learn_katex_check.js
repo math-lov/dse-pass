@@ -136,7 +136,10 @@ Object.keys(solutions).forEach((qid) => {
   });
   (sol.steps || []).forEach((st, i) => {
     const tag = `${qid} · step ${i + 1}`;
-    check(st.math, tag + " math");
+    // formulaBlock renders each explicit line independently.
+    String(st.math || "").split(/\r?\n/).forEach((line, i) => {
+      if (line.trim()) check(line.trim(), tag + " math line " + (i + 1));
+    });
     (st.highlight || []).forEach((h, j) => check(h, `${tag} highlight[${j + 1}]`));
     checkText(st.title, tag + " title");
     checkDivision(st.division, tag + " division");

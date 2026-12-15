@@ -62,8 +62,8 @@ window.LEARN_TOPIC_P1S3 = {
       "steps": [
        {
         "title": {
-         "zh": "展開並移項成標準式",
-         "en": "Expand and rewrite in standard form"
+         "zh": "第 1 步 · 展開並移項成標準式",
+         "en": "Step 1 · Expand and rewrite in standard form"
         },
         "math": "3x^2 - 6x = 5x + 4\n\\Rightarrow 3x^2 - 11x - 4 = 0",
         "zh": "先展開左邊 $3x(x-2)=3x^2-6x$，再將右邊各項移到左邊並合併同類項。",
@@ -72,18 +72,18 @@ window.LEARN_TOPIC_P1S3 = {
        },
        {
         "title": {
-         "zh": "十字相乘因式分解",
-         "en": "Factorise by cross method"
+         "zh": "第 2 步 · 十字相乘因式分解",
+         "en": "Step 2 · Factorise by cross method"
         },
-        "math": "(3x + 1)(x - 4) = 0",
-        "zh": "把 $3x^2$ 分成 $3x\\cdot x$、$-4$ 分成 $1\\times(-4)$，交叉相加得 $-12x + x = -11x$。",
-        "en": "Split $3x^2 = 3x\\cdot x$ and $-4 = 1\\times(-4)$ so the cross term is $-12x + x = -11x$.",
+        "math": "3x^2-12x+x-4=0\n3x(x-4)+(x-4)=0\n(3x+1)(x-4)=0",
+        "zh": "找兩數積為 $3(-4)=-12$、和為 $-11$，即 $-12$ 和 $1$。把 $-11x$ 拆開後分組抽出 $x-4$。",
+        "en": "Find two numbers with product $3(-4)=-12$ and sum $-11$, namely $-12$ and $1$. Split $-11x$ accordingly and group to extract $x-4$.",
         "marking": "(1M)"
        },
        {
         "title": {
-         "zh": "求得兩個根",
-         "en": "Obtain both roots"
+         "zh": "第 3 步 · 求得兩個根",
+         "en": "Step 3 · Obtain both roots"
         },
         "math": "x = -\\frac{1}{3} \\text{ or } x = 4",
         "zh": "由零因式性質解出兩個根 $x = -\\frac{1}{3}$ 或 $x = 4$。",
@@ -171,20 +171,20 @@ window.LEARN_TOPIC_P1S3 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 建立總收入不等式並求解",
-         "en": "(a) Set up and solve revenue inequality"
+         "zh": "第 1 步 · (a) 建立總收入不等式並求解",
+         "en": "Step 1 · (a) Set up and solve revenue inequality"
         },
-        "math": "18x + 25(40 - x) \\ge 860\n1000 - 7x \\ge 860 \\Rightarrow 7x \\le 140\n\\therefore 0 \\le x \\le 20",
-        "zh": "總收入不少於 $860$ 元，列出 $18x + 25(40 - x) \\ge 860$，整理得 $7x \\le 140 \\Rightarrow x \\le 20$，結合數量非負得 $0 \\le x \\le 20$（或 $x \\le 20$）。",
-        "en": "Total revenue $\\ge 860$ gives $18x + 25(40 - x) \\ge 860$, simplifying to $7x \\le 140 \\Rightarrow x \\le 20$ (with $0 \\le x \\le 20$).",
+        "math": "18x+25(40-x)\\ge860\n1000-7x\\ge860\n-7x\\ge-140\\Rightarrow x\\le20\n0\\le x\\le20,\\quad x\\in\\mathbb{Z}",
+        "zh": "「不少於」包括剛好 $860$ 元。展開後兩邊減 $1000$，再除以 $-7$，不等號反向。書籤數是非負整數，所以由 $0$ 至 $20$。",
+        "en": "At least includes exactly 860 dollars. Expand, subtract $1000$ and divide by $-7$, reversing the sign. Bookmarks are counted in non-negative integers from $0$ to $20$.",
         "marking": "(2M+1A)"
        },
        {
         "title": {
-         "zh": "(b) 加入書籤數目下限條件求最小整數",
-         "en": "(b) Apply minimum proportion condition"
+         "zh": "第 2 步 · (b) 加入書籤數目下限條件求最小整數",
+         "en": "Step 2 · (b) Apply minimum proportion condition"
         },
-        "math": "x \\ge \\frac{1}{2}(40 - x)\n3x \\ge 40 \\Rightarrow x \\ge 13\\frac{1}{3}\n\\therefore \\text{least } x = 14",
+        "math": "2x\\ge40-x\\Rightarrow3x\\ge40\nx\\ge13\\frac13\n\\text{Least integer}=14",
         "zh": "由 $x \\ge \\frac{1}{2}(40 - x)$ 得 $3x \\ge 40 \\Rightarrow x \\ge 13\\frac{1}{3}$，因 $x$ 為整數，故最少須準備 $14$ 個書籤。",
         "en": "From $x \\ge \\frac{1}{2}(40 - x)$, $3x \\ge 40 \\Rightarrow x \\ge 13\\frac{1}{3}$; since $x$ is an integer, the least number is $14$.",
         "marking": "(1M+1A)"
@@ -265,8 +265,8 @@ window.LEARN_TOPIC_P1S3 = {
       "steps": [
        {
         "title": {
-         "zh": "寫出有實根的判別式條件",
-         "en": "Set Δ >= 0 for real roots"
+         "zh": "第 1 步 · 寫出有實根的判別式條件",
+         "en": "Step 1 · Set Δ >= 0 for real roots"
         },
         "math": "\\Delta = (-8)^2 - 4(2)(3k + 2) \\ge 0",
         "zh": "「有實根」包含兩相異實根與重根兩種情況，因此判別式須滿足 $\\Delta \\ge 0$。",
@@ -275,10 +275,10 @@ window.LEARN_TOPIC_P1S3 = {
        },
        {
         "title": {
-         "zh": "化簡並解出 k 的範圍",
-         "en": "Simplify and solve for k"
+         "zh": "第 2 步 · 化簡並解出 k 的範圍",
+         "en": "Step 2 · Simplify and solve for k"
         },
-        "math": "64 - 24k - 16 \\ge 0\n\\Rightarrow 48 - 24k \\ge 0\n\\Rightarrow k \\le 2",
+        "math": "64-8(3k+2)\\ge0\n48-24k\\ge0\n-24k\\ge-48\\Rightarrow k\\le2",
         "zh": "展開得 $48 - 24k \\ge 0$，移項除以 $24$，求得 $k \\le 2$。",
         "en": "Expanding gives $48 - 24k \\ge 0$, which simplifies to $k \\le 2$.",
         "marking": "(1M+1A)"
@@ -364,8 +364,8 @@ window.LEARN_TOPIC_P1S3 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 利用平行斜率寫出 L2 方程",
-         "en": "(a) Parallel slope and equation of L2"
+         "zh": "第 1 步 · (a) 利用平行斜率寫出 L2 方程",
+         "en": "Step 1 · (a) Parallel slope and equation of L2"
         },
         "math": "m_1 = \\frac{2}{3} \\Rightarrow m_2 = \\frac{2}{3}\ny - 2 = \\frac{2}{3}(x - 6)\n\\Rightarrow 2x - 3y - 6 = 0",
         "zh": "$L_1$ 斜率為 $\\frac{2}{3}$，平行線 $L_2$ 斜率相同，代入點 $(6,2)$ 化簡得 $2x - 3y - 6 = 0$。",
@@ -374,12 +374,12 @@ window.LEARN_TOPIC_P1S3 = {
        },
        {
         "title": {
-         "zh": "(b) 求四點軸截距並計四邊形面積",
-         "en": "(b) Find intercepts and compute area of ABDE"
+         "zh": "第 2 步 · (b) 求四點軸截距並計四邊形面積",
+         "en": "Step 2 · (b) Find intercepts and compute area of ABDE"
         },
         "math": "A(-6, 0),\\; B(0, 4),\\; D(3, 0),\\; E(0, -2)\nAD = 9,\\; BE = 6\n\\text{Area} = \\frac{1}{2}(9)(6) = 27",
-        "zh": "求得四點 $A(-6,0)$、$B(0,4)$、$D(3,0)$、$E(0,-2)$。因對角線 $AD$（長 $9$）與 $BE$（長 $6$）沿兩坐標軸互相垂直，面積 $= \\frac{1}{2}\\times 9\\times 6 = 27$。",
-        "en": "The intercepts are $A(-6,0)$, $B(0,4)$, $D(3,0)$, $E(0,-2)$. Since diagonals $AD = 9$ and $BE = 6$ are perpendicular along the axes, Area $= \\frac{1}{2}(9)(6) = 27$.",
+        "zh": "兩條對角線分別在兩軸上，互相垂直，可把四個小三角形的面積合併。求得四點 $A(-6,0)$、$B(0,4)$、$D(3,0)$、$E(0,-2)$。因對角線 $AD$（長 $9$）與 $BE$（長 $6$）沿兩坐標軸互相垂直，面積 $= \\frac{1}{2}\\times 9\\times 6 = 27$。",
+        "en": "The diagonals lie along the two axes and are perpendicular. Combine the four small triangle areas. The intercepts are $A(-6,0)$, $B(0,4)$, $D(3,0)$, $E(0,-2)$. Since diagonals $AD = 9$ and $BE = 6$ are perpendicular along the axes, Area $= \\frac{1}{2}(9)(6) = 27$.",
         "marking": "(2M+1A)"
        }
       ],
@@ -480,18 +480,18 @@ window.LEARN_TOPIC_P1S3 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 計算乘港鐵學生總數及概率",
-         "en": "(a) Total MTR riders and probability"
+         "zh": "第 1 步 · (a) 計算乘港鐵學生總數及概率",
+         "en": "Step 1 · (a) Total MTR riders and probability"
         },
         "math": "P(\\text{MTR}) = \\frac{14 + 22}{60} = \\frac{36}{60} = \\frac{3}{5}",
-        "zh": "乘港鐵共有 $14 + 22 = 36$ 人，除以總人數 $60$ 並約簡得 $\\frac{3}{5}$。",
-        "en": "In total $14 + 22 = 36$ students take the MTR, so $P = \\frac{36}{60} = \\frac{3}{5}$.",
+        "zh": "隨機挑選的對象來自全體學生，故三問的分母都是 $60$。乘港鐵共有 $14 + 22 = 36$ 人，除以總人數 $60$ 並約簡得 $\\frac{3}{5}$。",
+        "en": "Selection is from the entire group, so all three denominators are $60$. In total $14 + 22 = 36$ students take the MTR, so $P = \\frac{36}{60} = \\frac{3}{5}$.",
         "marking": "(1M+1A)"
        },
        {
         "title": {
-         "zh": "(b) 讀取「中五且乘巴士」格數",
-         "en": "(b) Read S5 and bus cell"
+         "zh": "第 2 步 · (b) 讀取「中五且乘巴士」格數",
+         "en": "Step 2 · (b) Read S5 and bus cell"
         },
         "math": "P(\\text{S5} \\cap \\text{Bus}) = \\frac{8}{60} = \\frac{2}{15}",
         "zh": "中五乘巴士有 $8$ 人，故概率為 $\\frac{8}{60} = \\frac{2}{15}$。",
@@ -500,8 +500,8 @@ window.LEARN_TOPIC_P1S3 = {
        },
        {
         "title": {
-         "zh": "(c) 加法法則扣減重複中五港鐵組",
-         "en": "(c) Addition rule for S5 or MTR"
+         "zh": "第 3 步 · (c) 加法法則扣減重複中五港鐵組",
+         "en": "Step 3 · (c) Addition rule for S5 or MTR"
         },
         "math": "P(\\text{S5} \\cup \\text{MTR}) = \\frac{30 + 36 - 22}{60}\n= \\frac{44}{60} = \\frac{11}{15}",
         "zh": "中五共 $30$ 人、乘港鐵共 $36$ 人，減去重疊的「中五且乘港鐵」$22$ 人得 $44$ 人，概率為 $\\frac{44}{60} = \\frac{11}{15}$。",
@@ -534,8 +534,8 @@ window.LEARN_TOPIC_P1S3 = {
        }
       ],
       "tip": {
-       "zh": "雙向列聯表最適合用「補格點數法」驗算聯集事件：找出不在集合內的格數，用 $1$ 減去最不會算漏！",
-       "en": "In a two-way table, verify union events via the complement cell(s) excluded from both conditions."
+       "zh": "各格等可能時，求「至少符合一項」可先數兩項都不符合的格，再用 $1$ 減去其概率。",
+       "en": "For equally likely cells, count those satisfying neither condition and subtract their probability from $1$ to find the probability of at least one."
       }
      },
      "answer": null,
@@ -616,8 +616,8 @@ window.LEARN_TOPIC_P1S3 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 先排兩端教師，再排其餘 7 人",
-         "en": "(a) Seat both ends with teachers, then the remaining 7"
+         "zh": "第 1 步 · (a) 先排兩端教師，再排其餘 7 人",
+         "en": "Step 1 · (a) Seat both ends with teachers, then the remaining 7"
         },
         "math": "P^5_2 \\times 7! = 20 \\times 5040 = 100800",
         "zh": "從 $5$ 名教師選 $2$ 人排在左右兩端（$P^5_2 = 20$ 種），中間 $7$ 個座位任排餘下 $7$ 人（$7! = 5040$ 種），共 $100800$ 種。",
@@ -626,8 +626,8 @@ window.LEARN_TOPIC_P1S3 = {
        },
        {
         "title": {
-         "zh": "(b) 捆綁 4 名學生為一組",
-         "en": "(b) Bundle all 4 students together"
+         "zh": "第 2 步 · (b) 捆綁 4 名學生為一組",
+         "en": "Step 2 · (b) Bundle all 4 students together"
         },
         "math": "6! \\times 4! = 720 \\times 24 = 17280",
         "zh": "把 $4$ 名學生綁成 $1$ 組，與 $5$ 名教師共 $6$ 個單位排列（$6!$），組內學生再自排（$4!$），共 $17280$ 種。",
@@ -636,12 +636,12 @@ window.LEARN_TOPIC_P1S3 = {
        },
        {
         "title": {
-         "zh": "(c) 固定 T-S-T-S-T-S-T-S-T 交錯次序",
-         "en": "(c) Alternate pattern T-S-T-S-T-S-T-S-T"
+         "zh": "第 3 步 · (c) 固定 T-S-T-S-T-S-T-S-T 交錯次序",
+         "en": "Step 3 · (c) Alternate pattern T-S-T-S-T-S-T-S-T"
         },
         "math": "5! \\times 4! = 120 \\times 24 = 2880",
-        "zh": "$5$ 名教師與 $4$ 名學生梅花間竹而坐，只能是「師-生-師-生-師-生-師-生-師」一種骨架，教師位 $5!$、學生位 $4!$，共 $2880$ 種。",
-        "en": "With $5$ teachers and $4$ students, alternating forces the layout T-S-T-S-T-S-T-S-T, giving $5! \\times 4! = 2880$ ways.",
+        "zh": "教師多一人，若兩類人交替排列，首尾必須同為教師。$5$ 名教師與 $4$ 名學生梅花間竹而坐，只能是「師-生-師-生-師-生-師-生-師」一種骨架，教師位 $5!$、學生位 $4!$，共 $2880$ 種。",
+        "en": "There is one extra teacher, so an alternating arrangement must begin and end with teachers. With $5$ teachers and $4$ students, alternating forces the layout T-S-T-S-T-S-T-S-T, giving $5! \\times 4! = 2880$ ways.",
         "marking": "(2M+1A)"
        }
       ],
@@ -670,8 +670,8 @@ window.LEARN_TOPIC_P1S3 = {
        }
       ],
       "tip": {
-       "zh": "兩端限制先處理端點（$P^5_2$）；相鄰問題先捆綁再乘組內全排；梅花間竹先數兩邊人數差是否為 $1$ 或 $0$。",
-       "en": "Place constrained ends first, bundle adjacent groups before permuting inside, and check group sizes ($5$ vs $4$) before doubling alternating counts."
+       "zh": "排列先處理限制最嚴的位置，若要兩組人交替排列，先看兩組人數相差是否最多一人。",
+       "en": "Fill the most restricted positions first. For alternating groups, first check that their sizes differ by at most one."
       }
      },
      "answer": null,
@@ -745,18 +745,18 @@ window.LEARN_TOPIC_P1S3 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 用切線垂直半徑及四邊形內角和求 ∠AOB",
-         "en": "(a) Use tangent perp radius and quad angle sum"
+         "zh": "第 1 步 · (a) 用切線垂直半徑及四邊形內角和求 ∠AOB",
+         "en": "Step 1 · (a) Use tangent perp radius and quad angle sum"
         },
         "math": "\\angle OAP = \\angle OBP = 90^\\circ\n\\angle AOB = 360^\\circ - 90^\\circ - 90^\\circ - 56^\\circ = 124^\\circ",
-        "zh": "由切線垂直半徑得 $\\angle OAP = \\angle OBP = 90^\\circ$；在四邊形 $OAPB$ 中，對角互補即得 $\\angle AOB = 124^\\circ$。",
-        "en": "By tangent $\\perp$ radius, $\\angle OAP = \\angle OBP = 90^\\circ$; in quad $OAPB$, $\\angle AOB = 180^\\circ - 56^\\circ = 124^\\circ$.",
+        "zh": "PA、PB 是切線，各與切點的半徑垂直。四邊形內角和為 $360^\\circ$，扣去兩個直角和 $\\angle APB$，餘下的就是 $\\angle AOB$。",
+        "en": "Each tangent is perpendicular to its radius at contact. Subtract the two right angles and $\\angle APB$ from the quadrilateral angle sum of $360^\\circ$ to find $\\angle AOB$.",
         "marking": "(1M+1A)"
        },
        {
         "title": {
-         "zh": "(b) 用圓心角與圓周角關係求 ∠ACB",
-         "en": "(b) Use angle at centre twice angle at circumference"
+         "zh": "第 2 步 · (b) 用圓心角與圓周角關係求 ∠ACB",
+         "en": "Step 2 · (b) Use angle at centre twice angle at circumference"
         },
         "math": "\\angle ACB = \\frac{1}{2}\\angle AOB = \\frac{124^\\circ}{2} = 62^\\circ",
         "zh": "同弧 $\\widehat{AB}$ 的圓周角等於圓心角的一半，故 $\\angle ACB = 62^\\circ$。",
@@ -865,24 +865,12 @@ window.LEARN_TOPIC_P1S3 = {
        ],
        "steps": [
         {
-         "zh": "由切線垂直半徑得 $\\angle OAP = \\angle OBP = 90^\\circ$，四邊形 $OAPB$ 內角和得 $\\angle AOB = 124^\\circ$。",
-         "en": "Tangent $\\perp$ radius gives $\\angle OAP = \\angle OBP = 90^\\circ$; in quad $OAPB$, $\\angle AOB = 180^\\circ - 56^\\circ = 124^\\circ$.",
+         "zh": "切點 A、B 各有直角。從四邊形內角和扣去三個已知角。",
+         "en": "Both contact points give right angles. Subtract the three known angles from the quadrilateral sum.",
          "mathLines": [
           "\\angle AOB = 360^\\circ - 90^\\circ - 90^\\circ - 56^\\circ = 124^\\circ"
          ],
          "ref": "(tangent ⊥ radius; ∠ sum of polygon)",
-         "rightAngles": [
-          [
-           "A",
-           "O",
-           "P"
-          ],
-          [
-           "B",
-           "O",
-           "P"
-          ]
-         ],
          "polygons": [
           [
            "O",
@@ -899,12 +887,28 @@ window.LEARN_TOPIC_P1S3 = {
            "124°",
            "claim",
            22
+          ],
+          [
+           "A",
+           "O",
+           "P",
+           "90°",
+           "claim",
+           16
+          ],
+          [
+           "B",
+           "O",
+           "P",
+           "90°",
+           "claim",
+           16
           ]
          ]
         },
         {
-         "zh": "同弧 $\\widehat{AB}$ 的圓周角等於圓心角的一半，得 $\\angle ACB = \\frac{124^\\circ}{2} = 62^\\circ$。",
-         "en": "The angle at the circumference is half the angle at the centre on arc $AB$: $\\angle ACB = 62^\\circ$.",
+         "zh": "圓周角和圓心角都對弧 AB，因此取圓心角的一半。",
+         "en": "Both angles subtend arc AB. Take half the central angle.",
          "mathLines": [
           "\\angle ACB = \\frac{124^\\circ}{2} = 62^\\circ"
          ],
@@ -1010,8 +1014,8 @@ window.LEARN_TOPIC_P1S3 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 等弦對等圓心角",
-         "en": "(a) Equal chords subtend equal angles at centre"
+         "zh": "第 1 步 · (a) 等弦對等圓心角",
+         "en": "Step 1 · (a) Equal chords subtend equal angles at centre"
         },
         "math": "AB = CD \\Rightarrow \\angle COD = \\angle AOB = 110^\\circ",
         "zh": "同圓中相等的弦對等圓心角，故 $\\angle COD = 110^\\circ$。",
@@ -1020,8 +1024,8 @@ window.LEARN_TOPIC_P1S3 = {
        },
        {
         "title": {
-         "zh": "(b) 由弧長與圓心角比例求弧 AB",
-         "en": "(b) Arc proportional to angle at centre"
+         "zh": "第 2 步 · (b) 由弧長與圓心角比例求弧 AB",
+         "en": "Step 2 · (b) Arc proportional to angle at centre"
         },
         "math": "\\frac{\\widehat{AB}}{\\widehat{BC}} = \\frac{\\angle AOB}{\\angle BOC}\n\\Rightarrow \\widehat{AB} = 16 \\times \\frac{110^\\circ}{80^\\circ} = 22\\text{ cm}",
         "zh": "同圓弧長與所對圓心角成正比，按 $110^\\circ : 80^\\circ$ 求得 $\\widehat{AB} = 22\\text{ cm}$。",
@@ -1030,12 +1034,12 @@ window.LEARN_TOPIC_P1S3 = {
        },
        {
         "title": {
-         "zh": "(c) 用弧 ABC 的圓心角求圓周角 ∠ADC",
-         "en": "(c) Find ∠ADC from central angle ∠AOC"
+         "zh": "第 3 步 · (c) 用弧 ABC 的圓心角求圓周角 ∠ADC",
+         "en": "Step 3 · (c) Find ∠ADC from central angle ∠AOC"
         },
-        "math": "\\angle AOC = 110^\\circ + 80^\\circ = 190^\\circ\n\\angle ADC = \\frac{190^\\circ}{2} = 95^\\circ",
-        "zh": "$\\angle ADC$ 對著弧 $\\widehat{ABC}$，該弧對應的圓心角為 $110^\\circ + 80^\\circ = 190^\\circ$，取其一半得 $\\angle ADC = 95^\\circ$。",
-        "en": "$\\angle ADC$ subtends arc $ABC$, whose central angle is $110^\\circ + 80^\\circ = 190^\\circ$, so $\\angle ADC = \\frac{190^\\circ}{2} = 95^\\circ$.",
+        "math": "\\text{Reflex }\\angle AOC=110^\\circ+80^\\circ=190^\\circ\n\\angle ADC=190^\\circ/2=95^\\circ",
+        "zh": "先選不經頂點 D 的弧 ABC。它超過半圓，所以要用反角 $190^\\circ$。同弧的圓周角是該圓心角的一半。",
+        "en": "Choose arc ABC, which avoids vertex D. It exceeds a semicircle, so use the reflex angle $190^\\circ$. The angle at the circumference on this arc is half that angle.",
         "marking": "(2M+1A)"
        }
       ],
@@ -1167,8 +1171,8 @@ window.LEARN_TOPIC_P1S3 = {
        ],
        "steps": [
         {
-         "zh": "同圓等弦對等圓心角，因為 $AB = CD$，故 $\\angle COD = \\angle AOB = 110^\\circ$。",
-         "en": "Equal chords in a circle subtend equal angles at the centre, so $\\angle COD = \\angle AOB = 110^\\circ$.",
+         "zh": "同一圓內，弦 AB 和 CD 等長，所對圓心角相等。",
+         "en": "Equal chords AB and CD in the same circle subtend equal central angles.",
          "mathLines": [
           "\\angle COD = 110^\\circ"
          ],
@@ -1185,8 +1189,8 @@ window.LEARN_TOPIC_P1S3 = {
          ]
         },
         {
-         "zh": "弧長正比於圓心角，故 $\\widehat{AB} = 16 \\times \\frac{110^\\circ}{80^\\circ} = 22\\text{ cm}$。",
-         "en": "Arc length is proportional to central angle, giving $\\widehat{AB} = 16 \\times \\frac{110^\\circ}{80^\\circ} = 22\\text{ cm}$.",
+         "zh": "把弧 BC 當作基準，用兩個圓心角的比放大弧長。",
+         "en": "Use arc BC as the reference and scale its length by the central angle ratio.",
          "mathLines": [
           "\\widehat{AB} = 16 \\times \\frac{110^\\circ}{80^\\circ} = 22\\text{ cm}"
          ],
@@ -1201,8 +1205,8 @@ window.LEARN_TOPIC_P1S3 = {
          ]
         },
         {
-         "zh": "弧 $\\widehat{ABC}$ 的圓心角為 $110^\\circ + 80^\\circ = 190^\\circ$，故圓周角 $\\angle ADC = \\frac{190^\\circ}{2} = 95^\\circ$。",
-         "en": "The angle at the centre on arc $ABC$ is $190^\\circ$, so $\\angle ADC = \\frac{190^\\circ}{2} = 95^\\circ$.",
+         "zh": "所對的弧 ABC 不經 D，超過半圓，故要取反角再減半。",
+         "en": "Arc ABC avoids D and exceeds a semicircle. Halve the reflex angle.",
          "mathLines": [
           "\\angle ADC = \\frac{110^\\circ + 80^\\circ}{2} = 95^\\circ"
          ],
@@ -1322,8 +1326,8 @@ window.LEARN_TOPIC_P1S3 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 建立聯變公式並代值求 z",
-         "en": "(a) Find variation constant k and evaluate z"
+         "zh": "第 1 步 · (a) 建立聯變公式並代值求 z",
+         "en": "Step 1 · (a) Find variation constant k and evaluate z"
         },
         "math": "z = \\frac{kx^2}{\\sqrt{y}}\n32 = \\frac{k(16)}{3} \\Rightarrow k = 6\nz = \\frac{6x^2}{\\sqrt{y}},\\; z(5, 25) = \\frac{6(25)}{5} = 30",
         "zh": "設 $z = \\frac{kx^2}{\\sqrt{y}}$，代入 $(4,9,32)$ 得 $k = 6$，故 $z = \\frac{6x^2}{\\sqrt{y}}$；代入 $x=5, y=25$ 得 $z = 30$。",
@@ -1332,12 +1336,12 @@ window.LEARN_TOPIC_P1S3 = {
        },
        {
         "title": {
-         "zh": "(b) 計算新值比率與百分變化",
-         "en": "(b) Compute new-to-old ratio and percentage change"
+         "zh": "第 2 步 · (b) 計算新值比率與百分變化",
+         "en": "Step 2 · (b) Compute new-to-old ratio and percentage change"
         },
         "math": "z_{\\text{new}} = \\frac{k(0.9x)^2}{\\sqrt{0.81y}} = \\frac{0.81}{0.9}z = 0.9z\n\\text{Change} = \\frac{0.9z - z}{z} \\times 100\\% = -10\\%",
-        "zh": "$x$ 減 $10\\%$ 變成 $0.9x$，$y$ 減 $19\\%$ 變成 $0.81y$（開方為 $0.9\\sqrt{y}$），故新 $z$ 為原值的 $\\frac{0.81}{0.9} = 0.9$ 倍，即減少 $10\\%$（$-10\\%$）。",
-        "en": "Replacing $x$ with $0.9x$ and $y$ with $0.81y$ gives $z_{\\text{new}} = \\frac{0.81}{0.9}z = 0.9z$, a decrease of $10\\%$ ($-10\\%$).",
+        "zh": "先將減幅轉成餘下的倍率。分子用 $0.9^2$，分母用 $\\sqrt{0.81}$。$x$ 減 $10\\%$ 變成 $0.9x$，$y$ 減 $19\\%$ 變成 $0.81y$（開方為 $0.9\\sqrt{y}$），故新 $z$ 為原值的 $\\frac{0.81}{0.9} = 0.9$ 倍，即減少 $10\\%$（$-10\\%$）。",
+        "en": "Convert decreases into remaining factors. Use $0.9^2$ in the numerator and $\\sqrt{0.81}$ in the denominator. Replacing $x$ with $0.9x$ and $y$ with $0.81y$ gives $z_{\\text{new}} = \\frac{0.81}{0.9}z = 0.9z$, a decrease of $10\\%$ ($-10\\%$).",
         "marking": "(2M+1A)"
        }
       ],
@@ -1366,8 +1370,8 @@ window.LEARN_TOPIC_P1S3 = {
        }
       ],
       "tip": {
-       "zh": "「百分數變化」直接代縮放倍率：分子 $(1 - 10\\%)^2 = 0.81$、分母 $\\sqrt{1 - 19\\%} = 0.9$，兩數相除秒出 $0.9$ 倍！",
-       "en": "For percentage change in variation, substitute multipliers directly: $(0.9)^2 / \\sqrt{0.81} = 0.81 / 0.9 = 0.9$."
+       "zh": "先把百分數變化寫成新舊倍率，照原式對倍率平方或開方，最後才換回百分數變化。",
+       "en": "Convert each percentage change to a multiplier, apply the squares or roots in the formula and convert the final multiplier back to a percentage change."
       }
      },
      "answer": null,
@@ -1431,18 +1435,18 @@ window.LEARN_TOPIC_P1S3 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 用因式定理求 c 並徹底分解 p(x)",
-         "en": "(a) Find c and factorise p(x) completely"
+         "zh": "第 1 步 · (a) 用因式定理求 c 並徹底分解 p(x)",
+         "en": "Step 1 · (a) Find c and factorise p(x) completely"
         },
-        "math": "p(-2) = -16 + 12 - 2c - 6 = 0\n\\Rightarrow c = -5\np(x) = (x + 2)(2x^2 - x - 3)\n= (x + 2)(x + 1)(2x - 3)",
-        "zh": "由 $p(-2) = 0$ 得 $-10 - 2c = 0 \\Rightarrow c = -5$；除以 $x+2$ 得商式 $2x^2 - x - 3$，再分解為 $(x+2)(x+1)(2x-3)$。",
-        "en": "Setting $p(-2)=0$ yields $c = -5$; dividing by $(x+2)$ and factoring gives $p(x) = (x+2)(x+1)(2x-3)$.",
+        "math": "p(-2)=-16+12-2c-6=0\n-10-2c=0\\Rightarrow c=-5\np(x)-2x^2(x+2)=-x^2-5x-6\n-x^2-5x-6+x(x+2)=-3(x+2)\np(x)=(x+2)(2x^2-x-3)\n=(x+2)(x+1)(2x-3)",
+        "zh": "「整除」表示 $p(-2)=0$，由此求 $c$。長除時依次扣去 $x+2$ 的 $2x^2$ 倍、$-x$ 倍和 $-3$ 倍。最後把商的 $-x$ 拆成 $2x-3x$，分組抽出 $x+1$。",
+        "en": "Divisibility gives $p(-2)=0$, fixing $c$. In long division subtract multiples of $x+2$ with coefficients $2x^2,-x,-3$ in turn. Split the middle term of the quotient as $2x-3x$ and group to extract $x+1$.",
         "marking": "(2M+2A)"
        },
        {
         "title": {
-         "zh": "(b) 分解 q(x) 並寫出 H.C.F. 與 L.C.M.",
-         "en": "(b) Factorise q(x) for H.C.F. and L.C.M."
+         "zh": "第 2 步 · (b) 分解 q(x) 並寫出 H.C.F. 與 L.C.M.",
+         "en": "Step 2 · (b) Factorise q(x) for H.C.F. and L.C.M."
         },
         "math": "q(x) = (x + 2)(2x - 3)\n\\text{H.C.F.} = (x + 2)(2x - 3)\n\\text{L.C.M.} = (x + 2)(x + 1)(2x - 3)",
         "zh": "分解 $q(x) = (x+2)(2x-3)$，見 $q(x)$ 正好整除 $p(x)$，故 H.C.F. 為 $q(x)$、L.C.M. 為 $p(x)$。",
@@ -1451,12 +1455,12 @@ window.LEARN_TOPIC_P1S3 = {
        },
        {
         "title": {
-         "zh": "(b) 約簡兩個有理分式並相加",
-         "en": "(b) Simplify both rational expressions"
+         "zh": "第 3 步 · (b) 約簡兩個有理分式並相加",
+         "en": "Step 3 · (b) Simplify both rational expressions"
         },
         "math": "\\frac{p(x)}{q(x)} = x + 1\n\\frac{x^2 + 2x - 3}{x + 3} = \\frac{(x+3)(x-1)}{x+3} = x - 1\n\\text{Sum} = (x + 1) + (x - 1) = 2x",
-        "zh": "把 $p(x)/q(x)$ 約分得 $x + 1$，第二項分子分解 $(x+3)(x-1)$ 約去 $x+3$ 得 $x - 1$，相加得 $2x$。",
-        "en": "Cancelling common factors gives $(x + 1) + (x - 1) = 2x$.",
+        "zh": "約分只在原分母不為零時成立，仍須排除 $-3,-2,3/2$。把 $p(x)/q(x)$ 約分得 $x + 1$，第二項分子分解 $(x+3)(x-1)$ 約去 $x+3$ 得 $x - 1$，相加得 $2x$。",
+        "en": "Cancellation requires nonzero original denominators. Keep the exclusions $-3,-2,3/2$. Cancelling common factors gives $(x + 1) + (x - 1) = 2x$.",
         "marking": "(1M+1A)"
        }
       ],
@@ -1485,8 +1489,8 @@ window.LEARN_TOPIC_P1S3 = {
        }
       ],
       "tip": {
-       "zh": "因式定理、H.C.F./L.C.M. 與有理分式約簡同源：只要把所有多項式徹底分解成一次因式，後面全部約分立即迎刃而解。",
-       "en": "Factor every polynomial completely into linear factors first; H.C.F., L.C.M., and fraction cancellation all follow directly."
+       "zh": "若一個多項式整除另一個，除式就是最高公因式，被除式就是最低公倍式。",
+       "en": "When one polynomial divides the other, the divisor is their H.C.F. and the dividend is their L.C.M."
       }
      },
      "answer": null,
@@ -1505,10 +1509,10 @@ window.LEARN_TOPIC_P1S3 = {
       {
        "part": "(b)",
        "options": [
-        "x + 1",
-        "2x",
-        "2x + 2",
-        "x - 1"
+        "\\begin{gathered}\\text{H.C.F.}=p(x)\\\\\\text{L.C.M.}=q(x)\\\\\\text{Sum}=x+1\\end{gathered}",
+        "\\begin{gathered}\\text{H.C.F.}=q(x)\\\\\\text{L.C.M.}=p(x)\\\\\\text{Sum}=2x\\end{gathered}",
+        "\\begin{gathered}\\text{H.C.F.}=q(x)\\\\\\text{L.C.M.}=p(x)\\\\\\text{Sum}=2x+2\\end{gathered}",
+        "\\begin{gathered}\\text{H.C.F.}=x+2\\\\\\text{L.C.M.}=p(x)\\\\\\text{Sum}=x-1\\end{gathered}"
        ],
        "answer": "B"
       }
@@ -1550,22 +1554,22 @@ window.LEARN_TOPIC_P1S3 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 用弧比與圓周角求 ∠ADC 及 ∠BCD",
-         "en": "(a) Convert arc ratios to inscribed angles"
+         "zh": "第 1 步 · (a) 用弧比與圓周角求 ∠ADC 及 ∠BCD",
+         "en": "Step 1 · (a) Convert arc ratios to inscribed angles"
         },
-        "math": "\\text{Total parts} = 2 + 3 + 4 + 6 = 15\n\\angle ADC = 180^\\circ \\times \\frac{2 + 3}{15} = 60^\\circ\n\\angle BCD = 180^\\circ \\times \\frac{6 + 2}{15} = 96^\\circ",
-        "zh": "全圓圓周角之和對 $180^\\circ$（半圓對整個圓周的一半）。$\\angle ADC$ 對弧 $\\widehat{ABC}$（$5$ 份）得 $60^\\circ$；$\\angle BCD$ 對弧 $\\widehat{DAB}$（$8$ 份）得 $96^\\circ$。",
-        "en": "A full circle subtends $180^\\circ$ at the circumference. $\\angle ADC$ subtends $\\widehat{ABC}$ ($5/15$ of $180^\\circ = 60^\\circ$) and $\\angle BCD$ subtends $\\widehat{DAB}$ ($8/15$ of $180^\\circ = 96^\\circ$).",
+        "math": "2+3+4+6=15\n360^\\circ/15=24^\\circ\n24^\\circ/2=12^\\circ\n\\angle ADC=(2+3)(12^\\circ)=60^\\circ\n\\angle BCD=(2+6)(12^\\circ)=96^\\circ",
+        "zh": "由弧比知全圓有十五份，每份對圓心角 $24^\\circ$，同弧圓周角為一半，即 $12^\\circ$。選不經角頂點的弧，$\\angle ADC$ 對弧 ABC 共五份，$\\angle BCD$ 對弧 BAD 共八份。",
+        "en": "The arc ratio gives fifteen units. Each subtends $24^\\circ$ at the centre and half that, $12^\\circ$, at the circumference. Exclude the vertex from the arc. Angle ADC uses five units on ABC and angle BCD uses eight on BAD.",
         "marking": "(2M+2A)"
        },
        {
         "title": {
-         "zh": "(b) 在 △ABE 中求 ∠AEB",
-         "en": "(b) Find ∠AEB in △ABE"
+         "zh": "第 2 步 · (b) 在 △ABE 中求 ∠AEB",
+         "en": "Step 2 · (b) Find ∠AEB in △ABE"
         },
-        "math": "\\angle BAC = 180^\\circ \\times \\frac{3}{15} = 36^\\circ\n\\angle ABD = 180^\\circ \\times \\frac{6}{15} = 72^\\circ\n\\angle AEB = 180^\\circ - 36^\\circ - 72^\\circ = 72^\\circ",
-        "zh": "$\\angle BAC$ 對弧 $\\widehat{BC}$（$3$ 份）得 $36^\\circ$；$\\angle ABD$ 對弧 $\\widehat{DA}$（$6$ 份）得 $72^\\circ$。由 $\\triangle ABE$ 內角和得 $\\angle AEB = 72^\\circ$。",
-        "en": "$\\angle BAC$ subtends $\\widehat{BC}$ ($36^\\circ$) and $\\angle ABD$ subtends $\\widehat{DA}$ ($72^\\circ$); by angle sum of $\\triangle ABE$, $\\angle AEB = 72^\\circ$.",
+        "math": "\\angle BAE=\\angle BAC=3(12^\\circ)=36^\\circ\n\\angle ABE=\\angle ABD=6(12^\\circ)=72^\\circ\n\\angle AEB=180^\\circ-36^\\circ-72^\\circ\n=72^\\circ",
+        "zh": "E 在圓內，改看 $\\triangle ABE$。E 在 AC 上，故 A 處的角對弧 BC。E 也在 BD 上，故 B 處的角對弧 DA。求出這兩角後，用三角形內角和求餘角。",
+        "en": "E is inside the circle, so use $\\triangle ABE$. Since E lies on AC and BD, the angles at A and B subtend arcs BC and DA respectively. Subtract both angles from the triangle angle sum.",
         "marking": "(3M+1A)"
        }
       ],
@@ -1579,23 +1583,23 @@ window.LEARN_TOPIC_P1S3 = {
        {
         "label": "把 ∠AEB 當作對弧 AB 的圓周角",
         "labelEn": "Treating ∠AEB as an inscribed angle",
-        "zh": "交點 $E$ 在圓內部（不在圓心亦不在圓周上），$\\angle AEB$ 必須用 $\\triangle ABE$ 內角和或相交弦公式計算。",
-        "en": "Vertex $E$ is neither the centre nor on the circumference; use angle sum of $\\triangle ABE$."
+        "zh": "直接算 $2(12^\\circ)=24^\\circ$ 會把 E 當成圓周上的點。E 在圓內，應先找三角形另外兩角。",
+        "en": "The calculation $2(12^\\circ)=24^\\circ$ treats E as a point on the circle. E is inside, so find the other two triangle angles first."
        }
       ],
       "alt": [
        {
         "name": {
-         "zh": "同時核對 △AEB 為等腰與四邊形對角",
-         "en": "Check isosceles △ABE and cyclic opposite angles"
+         "zh": "快速驗算",
+         "en": "Quick check"
         },
-        "zh": "$\\angle ABD = \\angle AEB = 72^\\circ$ 得 $AE = AB$，且圓內接四邊形對角 $\\angle ABC = 180^\\circ - 60^\\circ = 120^\\circ$、$\\angle DAB = 180^\\circ - 96^\\circ = 84^\\circ$ 全部自洽。",
-        "en": "Check cyclic angles: $\\angle ABC = 120^\\circ = 180^\\circ - 60^\\circ$, $\\angle DAB = 84^\\circ = 180^\\circ - 96^\\circ$, and $\\triangle ABE$ has angles $36^\\circ, 72^\\circ, 72^\\circ$."
+        "zh": "在 $\\triangle BCE$，外角 $\\angle AEB$ 等於 $\\angle EBC+\\angle BCE=48^\\circ+24^\\circ=72^\\circ$。",
+        "en": "In $\\triangle BCE$, the exterior angle $\\angle AEB$ equals $\\angle EBC+\\angle BCE=48^\\circ+24^\\circ=72^\\circ$."
        }
       ],
       "tip": {
-       "zh": "弧比例題先將總份數除進 $180^\\circ$ 算出「每 $1$ 份弧對應的圓周角度數」（這題每份 $=12^\\circ$），之後任何圓周角一乘即中！",
-       "en": "Find the inscribed-angle degrees per arc unit ($180^\\circ / 15 = 12^\\circ$), then multiply directly by each subtended arc's ratio units."
+       "zh": "弧比先求每份的圓周角，遇到圓內交點便轉看三角形。",
+       "en": "Find the angle at the circumference per arc unit, then use a triangle for an interior intersection."
       },
       "anim": {
        "points": {
@@ -1672,11 +1676,12 @@ window.LEARN_TOPIC_P1S3 = {
        ],
        "steps": [
         {
-         "zh": "總共 $2+3+4+6 = 15$ 份對 $180^\\circ$ 圓周角，$\\angle ADC$ 對 $5$ 份（$60^\\circ$）、$\\angle BCD$ 對 $8$ 份（$96^\\circ$）。",
-         "en": "Total $15$ parts correspond to $180^\\circ$ at the circumference: $\\angle ADC = 60^\\circ$ ($5$ parts) and $\\angle BCD = 96^\\circ$ ($8$ parts).",
+         "zh": "把全圓分成十五份，每份的圓周角是相應圓心角的一半。兩角分別對弧 ABC 和 BAD。",
+         "en": "Divide the circle into fifteen units and halve the central angle per unit. The angles subtend arcs ABC and BAD.",
          "mathLines": [
-          "\\angle ADC = 180^\\circ \\times \\frac{5}{15} = 60^\\circ",
-          "\\angle BCD = 180^\\circ \\times \\frac{8}{15} = 96^\\circ"
+          "360^\\circ/15=24^\\circ,\\quad24^\\circ/2=12^\\circ",
+          "\\angle ADC=5(12^\\circ)=60^\\circ",
+          "\\angle BCD=8(12^\\circ)=96^\\circ"
          ],
          "ref": "(arcs prop. to ∠s at circumference)",
          "arcs": [
@@ -1699,11 +1704,12 @@ window.LEARN_TOPIC_P1S3 = {
          ]
         },
         {
-         "zh": "於 $\\triangle ABE$ 中，$\\angle BAC = 36^\\circ$（$3$ 份）及 $\\angle ABD = 72^\\circ$（$6$ 份），由內角和得 $\\angle AEB = 72^\\circ$。",
-         "en": "In $\\triangle ABE$, $\\angle BAC = 36^\\circ$ ($3$ parts) and $\\angle ABD = 72^\\circ$ ($6$ parts), so $\\angle AEB = 72^\\circ$.",
+         "zh": "E 在圓內，改看三角形 ABE。由 E 在 AC 和 BD 上，用弧 BC 和 DA 求兩角。",
+         "en": "E is inside the circle. In triangle ABE, E lies on AC and BD, so use arcs BC and DA to find the other two angles.",
          "mathLines": [
-          "\\angle BAC = 36^\\circ,\\; \\angle ABD = 72^\\circ",
-          "\\angle AEB = 180^\\circ - 36^\\circ - 72^\\circ = 72^\\circ"
+          "\\angle BAE=\\angle BAC=36^\\circ",
+          "\\angle ABE=\\angle ABD=72^\\circ",
+          "\\angle AEB=180^\\circ-36^\\circ-72^\\circ=72^\\circ"
          ],
          "ref": "(arcs prop. to ∠s at circumference; ∠ sum of △)",
          "polygons": [
@@ -1830,8 +1836,8 @@ window.LEARN_TOPIC_P1S3 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 計算總組合數",
-         "en": "(a) Total number of quartets"
+         "zh": "第 1 步 · (a) 計算總組合數",
+         "en": "Step 1 · (a) Total number of quartets"
         },
         "math": "C^{12}_4 = 495",
         "zh": "共 $5 + 4 + 3 = 12$ 名團員，任選 $4$ 人共有 $C^{12}_4 = 495$ 個不同組合。",
@@ -1840,8 +1846,8 @@ window.LEARN_TOPIC_P1S3 = {
        },
        {
         "title": {
-         "zh": "(b) 計算全屬同一聲部的概率",
-         "en": "(b) All 4 from the same voice part"
+         "zh": "第 2 步 · (b) 計算全屬同一聲部的概率",
+         "en": "Step 2 · (b) All 4 from the same voice part"
         },
         "math": "P = \\frac{C^5_4 + C^4_4}{495} = \\frac{5 + 1}{495} = \\frac{2}{165}",
         "zh": "男高音只有 $3$ 人無法湊夠 $4$ 人，故只可能是全女高音（$C^5_4=5$）或全女低音（$C^4_4=1$），共 $6$ 種，概率為 $\\frac{6}{495} = \\frac{2}{165}$。",
@@ -1850,12 +1856,12 @@ window.LEARN_TOPIC_P1S3 = {
        },
        {
         "title": {
-         "zh": "(c) 計算三聲部各至少 1 人的概率",
-         "en": "(c) At least 1 singer from each voice part"
+         "zh": "第 3 步 · (c) 計算三聲部各至少 1 人的概率",
+         "en": "Step 3 · (c) At least 1 singer from each voice part"
         },
         "math": "C^5_2 C^4_1 C^3_1 = 120\nC^5_1 C^4_2 C^3_1 = 90\nC^5_1 C^4_1 C^3_2 = 60\nP = \\frac{120 + 90 + 60}{495} = \\frac{270}{495} = \\frac{6}{11}",
-        "zh": "$4$ 人分佈三聲部各至少 $1$ 人，必為「$2$-$1$-$1$」人數分佈（分別由高、中、低聲部佔 $2$ 人），共 $120+90+60=270$ 種，約簡得 $\\frac{6}{11}$。",
-        "en": "Having at least $1$ in each of $3$ parts forces a $(2,1,1)$ split: $120 + 90 + 60 = 270$ quartets, so $P = \\frac{270}{495} = \\frac{6}{11}$.",
+        "zh": "四人中三個聲部都要有人，所以只有 $2,1,1$ 的分配。按女高音、女低音、男高音哪一組佔兩人分類。三類互斥，組數相加後除以 $495$。",
+        "en": "Four singers covering three parts force a $2,1,1$ split. Group by the doubled part, soprano, alto or tenor. Add the three disjoint counts and divide by $495$.",
         "marking": "(2M+1A)"
        }
       ],
@@ -1876,16 +1882,16 @@ window.LEARN_TOPIC_P1S3 = {
       "alt": [
        {
         "name": {
-         "zh": "檢驗 (c) 互補事件是否漏算「只選 1 或 2 個聲部」",
-         "en": "Verify complement of (c)"
+         "zh": "快速驗算",
+         "en": "Quick check"
         },
-        "zh": "全用 $1$ 聲部有 $6$ 種；恰用 $2$ 聲部有 $C^9_4-6=120$（無男）$+ C^8_4-5=65$（無女低）$+ C^7_4-1=34$（無女高）$=219$ 種，連同 $270$ 正好 $6+219+270=495$！",
-        "en": "Using $1$ part ($6$) + exactly $2$ parts ($120+65+34=219$) + all $3$ parts ($270$) $= 495$."
+        "zh": "每聲部先挑一人，再從餘下九人選一人，得 $5(4)(3)(9)=540$。同聲部的兩人誰先選都一樣，每隊計了兩次，故 $540/2=270$。",
+        "en": "Pick one per part and then one of the nine remaining singers, giving $5(4)(3)(9)=540$. Either singer from the doubled part could be first, so halve the count to get $270$."
        }
       ],
       "tip": {
-       "zh": "三類選 $4$ 人「每類至少 $1$ 個」，唯一組成就是 $(2,1,1)$ 型（哪一類佔 $2$ 人分三宗），切忌先抽代表再任補餘額造成重複計數。",
-       "en": "Selecting $4$ items from $3$ groups with at least $1$ from each always decomposes cleanly into $(2,1,1)$ splits."
+       "zh": "三類各至少取一人而共選四人時，按哪一類佔兩席分成三種互斥情況。",
+       "en": "When four places must cover three groups, split into three disjoint cases according to which group takes two places."
       }
      },
      "answer": null,
@@ -1970,8 +1976,8 @@ window.LEARN_TOPIC_P1S3 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 按曲線上下位置把文字轉成不等式",
-         "en": "(a) Translate 'C1 lies below C2' into an inequality"
+         "zh": "第 1 步 · (a) 按曲線上下位置把文字轉成不等式",
+         "en": "Step 1 · (a) Translate 'C1 lies below C2' into an inequality"
         },
         "math": "y_{C_1} < y_{C_2}\n2x^2 - 9x - 3 < x^2 - 3x + 4",
         "zh": "同一 $x$ 值下，$C_1$ 在 $C_2$ 之下代表 $C_1$ 的 $y$ 值較小，故列出 $2x^2 - 9x - 3 < x^2 - 3x + 4$。",
@@ -1980,8 +1986,8 @@ window.LEARN_TOPIC_P1S3 = {
        },
        {
         "title": {
-         "zh": "(a) 移項並解二次不等式",
-         "en": "(a) Rearrange and solve the quadratic inequality"
+         "zh": "第 2 步 · (a) 移項並解二次不等式",
+         "en": "Step 2 · (a) Rearrange and solve the quadratic inequality"
         },
         "math": "x^2 - 6x - 7 < 0\n(x - 7)(x + 1) < 0 \\Rightarrow -1 < x < 7",
         "zh": "把右式全體移到左邊得 $x^2 - 6x - 7 < 0$，因式分解得 $(x-7)(x+1) < 0$，解在兩根之間，即 $-1 < x < 7$。",
@@ -1990,18 +1996,18 @@ window.LEARN_TOPIC_P1S3 = {
        },
        {
         "title": {
-         "zh": "(b) 列寫並解 C2 >= 2x - 2",
-         "en": "(b) Translate 'C2 lies on or above y = 2x - 2' and solve"
+         "zh": "第 3 步 · (b) 列寫並解 C2 >= 2x - 2",
+         "en": "Step 3 · (b) Translate 'C2 lies on or above y = 2x - 2' and solve"
         },
         "math": "x^2 - 3x + 4 \\ge 2x - 2\nx^2 - 5x + 6 \\ge 0\n(x - 2)(x - 3) \\ge 0 \\Rightarrow x \\le 2 \\text{ or } x \\ge 3",
-        "zh": "$C_2$ 在直線之上或相交代表 $C_2$ 的 $y$ 值大於或等於直線上對應的 $y$ 值，列得 $x^2 - 3x + 4 \\ge 2x - 2$，分解 $(x-2)(x-3) \\ge 0$ 得 $x \\le 2$ 或 $x \\ge 3$。",
-        "en": "$C_2$ lying on or above $y = 2x - 2$ means $x^2 - 3x + 4 \\ge 2x - 2$, giving $(x-2)(x-3) \\ge 0$ ($x \\le 2$ or $x \\ge 3$).",
+        "zh": "「在直線上或之上」容許相等。移項時把整個 $2x-2$ 放入括號才相減。$C_2$ 在直線之上或相交代表 $C_2$ 的 $y$ 值大於或等於直線上對應的 $y$ 值，列得 $x^2 - 3x + 4 \\ge 2x - 2$，分解 $(x-2)(x-3) \\ge 0$ 得 $x \\le 2$ 或 $x \\ge 3$。",
+        "en": "On or above includes equality. Subtract the entire expression $2x-2$ in brackets. $C_2$ lying on or above $y = 2x - 2$ means $x^2 - 3x + 4 \\ge 2x - 2$, giving $(x-2)(x-3) \\ge 0$ ($x \\le 2$ or $x \\ge 3$).",
         "marking": "(2M)"
        },
        {
         "title": {
-         "zh": "(b) 在數線上與 (a) 結果取交集",
-         "en": "(b) Intersect both ranges on the number line"
+         "zh": "第 4 步 · (b) 在數線上與 (a) 結果取交集",
+         "en": "Step 4 · (b) Intersect both ranges on the number line"
         },
         "math": "-1 < x < 7 \\text{ and } (x \\le 2 \\text{ or } x \\ge 3)\n\\therefore -1 < x \\le 2 \\text{ or } 3 \\le x < 7",
         "zh": "兩個條件必須同時成立，在數線上將 $-1 < x < 7$ 與「$x \\le 2$ 或 $x \\ge 3$」取交集，得 $-1 < x \\le 2$ 或 $3 \\le x < 7$。",
@@ -2026,16 +2032,16 @@ window.LEARN_TOPIC_P1S3 = {
       "alt": [
        {
         "name": {
-         "zh": "代入代表點 x = 0, 2.5, 5 驗證區間正確性",
-         "en": "Spot-check x = 0, 2.5, 5"
+         "zh": "快速驗算",
+         "en": "Quick check"
         },
-        "zh": "$x=0$：$C_1(-3) < C_2(4) \\ge -2$（合）；$x=2.5$：$C_2 = 2.75 < 3$（不合）；$x=5$：$C_1(2) < C_2(14) \\ge 8$（合）。",
-        "en": "Test $x=0$: $-3 < 4 \\ge -2$ (valid); $x=2.5$: $C_2 = 2.75 < 3$ (invalid); $x=5$: $2 < 14 \\ge 8$ (valid)."
+        "zh": "試 $x=0$ 時 $y_1=-3,y_2=4$，兩條件均成立。試 $x=2.5$ 時 $y_2=2.75<3$，正好落在兩段解之間的空隙。",
+        "en": "At $x=0$, $y_1=-3,y_2=4$ pass both tests. At $x=2.5$, $y_2=2.75<3$ fails, confirming the gap between the two intervals."
        }
       ],
       "tip": {
-       "zh": "「曲線在另一曲線之上／下」直接寫 $y_1 > y_2$ 或 $y_1 < y_2$；兩段並集與一個區間取交集時，畫兩條上下對齊的數線最快最準。",
-       "en": "Translate 'below/on or above' into $y$-inequalities, then align two number lines to intersect $(-1, 7)$ with $x \\le 2$ or $x \\ge 3$."
+       "zh": "比較兩條曲線時先在同一個 $x$ 比較兩個 $y$ 值，再用對齊的數線找出同時符合各條件的範圍。",
+       "en": "Compare the two $y$ values at the same $x$, then line up the number lines to find where all conditions hold."
       }
      },
      "answer": null,
@@ -2073,9 +2079,9 @@ window.LEARN_TOPIC_P1S3 = {
      "code": "P1S3-Q14",
      "source": "上學期考試模擬卷三（卷一長題）· 第 14 題",
      "stem": {
-      "text": "The weights (correct to the nearest ten grams) of $16$ parcels at a courier centre are listed below: $320, 410, 480, 550, 620, 690, 740, 810, 880, 950, 1060, 1180, 1290, 1420, 1580, 1750$. Two parcels are randomly selected from the $16$ parcels.",
-      "en": "The weights (correct to the nearest ten grams) of $16$ parcels at a courier centre are listed below: $320, 410, 480, 550, 620, 690, 740, 810, 880, 950, 1060, 1180, 1290, 1420, 1580, 1750$. Two parcels are randomly selected from the $16$ parcels.",
-      "zh": "以下記錄了一個速遞中心內 $16$ 件包裹的重量（準確至十克）：$320, 410, 480, 550, 620, 690, 740, 810, 880, 950, 1060, 1180, 1290, 1420, 1580, 1750$。現從該 $16$ 件包裹中隨機選出 $2$ 件。"
+      "text": "The weights (correct to the nearest ten grams) of $16$ parcels at a courier centre are listed below: $320, 410, 480, 550$, $620, 690, 740, 810$, $880, 950, 1060, 1180$, $1290, 1420, 1580, 1750$. Two parcels are randomly selected from the $16$ parcels.",
+      "en": "The weights (correct to the nearest ten grams) of $16$ parcels at a courier centre are listed below: $320, 410, 480, 550$, $620, 690, 740, 810$, $880, 950, 1060, 1180$, $1290, 1420, 1580, 1750$. Two parcels are randomly selected from the $16$ parcels.",
+      "zh": "以下記錄了一個速遞中心內 $16$ 件包裹的重量（準確至十克）：$320, 410, 480, 550$, $620, 690, 740, 810$, $880, 950, 1060, 1180$, $1290, 1420, 1580, 1750$。現從該 $16$ 件包裹中隨機選出 $2$ 件。"
      },
      "parts": [
       {
@@ -2086,11 +2092,11 @@ window.LEARN_TOPIC_P1S3 = {
        "zh": "求至少選出最輕的兩件包裹中其中一件的概率。"
       },
       {
-       "label": "(b)",
+       "label": "(b)(i)",
        "marks": 2,
-       "text": "If the weight of a parcel is heavier than $1000\\text{ g}$, the probability that the parcel has priority insurance is $\\frac{3}{5}$. Otherwise, the probability that the parcel has priority insurance is $\\frac{1}{4}$. (i) One of the selected parcels is heavier than $1000\\text{ g}$ and the other is not heavier than $1000\\text{ g}$. Find the probability that both of them have priority insurance.",
-       "en": "If the weight of a parcel is heavier than $1000\\text{ g}$, the probability that the parcel has priority insurance is $\\frac{3}{5}$. Otherwise, the probability that the parcel has priority insurance is $\\frac{1}{4}$. (i) One of the selected parcels is heavier than $1000\\text{ g}$ and the other is not heavier than $1000\\text{ g}$. Find the probability that both of them have priority insurance.",
-       "zh": "若一件包裹的重量高於 $1000\\text{ g}$，其購買優先保險的概率為 $\\frac{3}{5}$；否則其購買優先保險的概率為 $\\frac{1}{4}$。(i) 若選出的兩件包裹中一件高於 $1000\\text{ g}$ 而另一件不高於 $1000\\text{ g}$，求兩件均購買優先保險的概率。"
+       "text": "If a parcel weighs more than $1000\\text{ g}$, the probability that the parcel has priority insurance is $\\frac{3}{5}$. Otherwise, the probability that the parcel has priority insurance is $\\frac{1}{4}$. Given the weights of the parcels, assume that their insurance decisions are independent. One of the selected parcels is heavier than $1000\\text{ g}$ and the other is not heavier than $1000\\text{ g}$. Find the probability that both of them have priority insurance.",
+       "en": "If a parcel weighs more than $1000\\text{ g}$, the probability that the parcel has priority insurance is $\\frac{3}{5}$. Otherwise, the probability that the parcel has priority insurance is $\\frac{1}{4}$. Given the weights of the parcels, assume that their insurance decisions are independent. One of the selected parcels is heavier than $1000\\text{ g}$ and the other is not heavier than $1000\\text{ g}$. Find the probability that both of them have priority insurance.",
+       "zh": "若一件包裹的重量高於 $1000\\text{ g}$，其購買優先保險的概率為 $\\frac{3}{5}$；否則其購買優先保險的概率為 $\\frac{1}{4}$。假設在已知各包裹重量的情況下，各包裹是否投保互相獨立。若選出的兩件包裹中一件高於 $1000\\text{ g}$ 而另一件不高於 $1000\\text{ g}$，求兩件均購買優先保險的概率。"
       },
       {
        "label": "(b)(ii)",
@@ -2113,8 +2119,8 @@ window.LEARN_TOPIC_P1S3 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 用互補事件求至少選中兩件最輕之一",
-         "en": "(a) Complement for at least one of the two lightest"
+         "zh": "第 1 步 · (a) 用互補事件求至少選中兩件最輕之一",
+         "en": "Step 1 · (a) Complement for at least one of the two lightest"
         },
         "math": "P = 1 - \\frac{C^{14}_2}{C^{16}_2} = 1 - \\frac{91}{120} = \\frac{29}{120}",
         "zh": "兩件都不在最輕那兩件（$320\\text{ g}, 410\\text{ g}$）之中即從餘下 $14$ 件選 $2$ 件，用 $1$ 減去得 $\\frac{29}{120}$。",
@@ -2123,32 +2129,32 @@ window.LEARN_TOPIC_P1S3 = {
        },
        {
         "title": {
-         "zh": "(b)(i) 一重一輕皆投保",
-         "en": "(b)(i) Mixed pair, both insured"
+         "zh": "第 2 步 · (b)(i) 一重一輕皆投保",
+         "en": "Step 2 · (b)(i) Mixed pair, both insured"
         },
         "math": "P = \\frac{3}{5} \\times \\frac{1}{4} = \\frac{3}{20}",
-        "zh": "已知兩件包裹各屬不同重量分組，直接將兩者購買保險的概率相乘得 $\\frac{3}{20}$。",
-        "en": "Given one heavy and one non-heavy parcel, multiply $\\frac{3}{5} \\times \\frac{1}{4} = \\frac{3}{20}$.",
+        "zh": "由題設，已知重量後，兩件包裹是否投保互相獨立。已知一重一輕，毋須再乘抽中這個組合的概率。兩者均投保才合格，所以把兩個投保概率相乘。",
+        "en": "The question states that the insurance decisions are independent given the weights. One heavy and one lighter parcel are already specified, so no selection factor is needed. Multiply their insurance probabilities for both to be insured.",
         "marking": "(1M+1A)"
        },
        {
         "title": {
-         "zh": "(b)(ii) 兩件均 ≤ 1000 g 且皆投保",
-         "en": "(b)(ii) Both <= 1000 g and both insured"
+         "zh": "第 3 步 · (b)(ii) 兩件均 ≤ 1000 g 且皆投保",
+         "en": "Step 3 · (b)(ii) Both <= 1000 g and both insured"
         },
         "math": "P = \\frac{C^{10}_2}{C^{16}_2} \\times \\left(\\frac{1}{4}\\right)^2\n= \\frac{3}{8} \\times \\frac{1}{16} = \\frac{3}{128}",
-        "zh": "$16$ 件中有 $10$ 件不高於 $1000\\text{ g}$，抽中兩件皆輕的概率為 $\\frac{45}{120} = \\frac{3}{8}$，再乘 $\\left(\\frac{1}{4}\\right)^2$ 得 $\\frac{3}{128}$。",
-        "en": "There are $10$ parcels $\\le 1000\\text{ g}$; multiplying $\\frac{C^{10}_2}{C^{16}_2} = \\frac{3}{8}$ by $(\\frac{1}{4})^2$ gives $\\frac{3}{128}$.",
+        "zh": "這次沒有預先指定重量組合，須先計抽到兩件輕件的概率。$16$ 件中有 $10$ 件不高於 $1000\\text{ g}$，抽中兩件皆輕的概率為 $\\frac{45}{120} = \\frac{3}{8}$，再乘 $\\left(\\frac{1}{4}\\right)^2$ 得 $\\frac{3}{128}$。",
+        "en": "Now the weights are unspecified. First find the probability of choosing two lighter parcels. There are $10$ parcels $\\le 1000\\text{ g}$; multiplying $\\frac{C^{10}_2}{C^{16}_2} = \\frac{3}{8}$ by $(\\frac{1}{4})^2$ gives $\\frac{3}{128}$.",
         "marking": "(1M+1A)"
        },
        {
         "title": {
-         "zh": "(b)(iii) 全概率分別計算「均投保」與「均不投保」",
-         "en": "(b)(iii) Compare P(both insured) vs P(neither insured)"
+         "zh": "第 4 步 · (b)(iii) 全概率分別計算「均投保」與「均不投保」",
+         "en": "Step 4 · (b)(iii) Compare P(both insured) vs P(neither insured)"
         },
-        "math": "P(\\text{both}) = \\frac{1}{8}\\left(\\frac{3}{5}\\right)^2\n+ \\frac{1}{2}\\left(\\frac{3}{20}\\right) + \\frac{3}{128} = \\frac{459}{3200}\nP(\\text{neither}) = \\frac{1}{8}\\left(\\frac{2}{5}\\right)^2\n+ \\frac{1}{2}\\left(\\frac{3}{10}\\right) + \\frac{3}{8}\\left(\\frac{3}{4}\\right)^2 = \\frac{1219}{3200}",
-        "zh": "抽出「兩重」「一重一輕」「兩輕」的機率分別為 $\\frac{1}{8}, \\frac{1}{2}, \\frac{3}{8}$。加權計算得均投保概率為 $\\frac{459}{3200}$，均不投保概率為 $\\frac{1219}{3200}$，前者較小，故答案為「否」。",
-        "en": "Using tier weights $\\frac{1}{8}, \\frac{1}{2}, \\frac{3}{8}$, $P(\\text{both}) = \\frac{459}{3200}$ while $P(\\text{neither}) = \\frac{1219}{3200}$; since $\\frac{459}{3200} < \\frac{1219}{3200}$, no.",
+        "math": "P(HH)=15/120=1/8\nP(HL)=6(10)/120=1/2\nP(LL)=45/120=3/8\nP(\\text{both})=\\frac18(\\frac35)^2+\\frac12(\\frac3{20})\n+\\frac3{128}=\\frac{459}{3200}\nP(\\text{neither})=\\frac18(\\frac25)^2+\\frac12(\\frac3{10})\n+\\frac38(\\frac34)^2=\\frac{1219}{3200}",
+        "zh": "按兩重、一重一輕、兩輕分組，分別有 $15,60,45$ 對。各組的選取概率乘該組兩件均投保的概率，再相加。求均不投保時改用 $2/5$ 和 $3/4$。由 $459<1219$，答案為否。",
+        "en": "The heavy-heavy, mixed and light-light groups contain $15,60,45$ pairs. Weight the probability of both insured by each group probability and add. For neither, use $2/5$ and $3/4$ instead. Since $459<1219$, the answer is no.",
         "marking": "(3M+1A)"
        }
       ],
@@ -2169,16 +2175,16 @@ window.LEARN_TOPIC_P1S3 = {
       "alt": [
        {
         "name": {
-         "zh": "驗算三類事件總概率是否為 1",
-         "en": "Check partition sum in (b)(iii)"
+         "zh": "快速驗算",
+         "en": "Quick check"
         },
-        "zh": "還可算出「恰一件投保」概率 $= \\frac{1}{8}\\cdot\\frac{12}{25} + \\frac{1}{2}(\\frac{3}{5}\\cdot\\frac{3}{4} + \\frac{2}{5}\\cdot\\frac{1}{4}) + \\frac{3}{8}\\cdot\\frac{6}{16} = \\frac{1522}{3200}$，三者相加 $\\frac{459+1522+1219}{3200} = 1$，完全核對無誤。",
-        "en": "Adding $P(\\text{exactly one}) = \\frac{1522}{3200}$ gives $\\frac{459 + 1522 + 1219}{3200} = 1$, confirming all probabilities."
+        "zh": "先核對權重 $1/8+1/2+3/8=1$。兩件投保與兩件不投保的概率和是 $1678/3200$，餘下 $1522/3200$ 是恰一件投保。",
+        "en": "Check the weights $1/8+1/2+3/8=1$. Both and neither total $1678/3200$, leaving $1522/3200$ for exactly one insured."
        }
       ],
       "tip": {
-       "zh": "「兩件都有」與「兩件都沒有」並不互補（中間隔著「恰有一件」），兩者都必須分別按分組權重算出來！",
-       "en": "'Both' and 'neither' are NOT complements (the 'exactly one' case sits between them), so compute both explicitly."
+       "zh": "先分清重量組別是已知還是待抽，再按組別計算，並保留「恰一件投保」這個可能。",
+       "en": "Distinguish given groups from random groups before weighting cases, and allow for exactly one insured parcel."
       }
      },
      "answer": null,
@@ -2195,7 +2201,7 @@ window.LEARN_TOPIC_P1S3 = {
        "answer": "A"
       },
       {
-       "part": "(b)",
+       "part": "(b)(i)",
        "options": [
         "\\frac{3}{10}",
         "\\frac{3}{20}",
@@ -2236,9 +2242,9 @@ window.LEARN_TOPIC_P1S3 = {
      "code": "P1S3-Q15",
      "source": "上學期考試模擬卷三（卷一長題）· 第 15 題",
      "stem": {
-      "text": "In the figure, $A$ and $B$ are the centres of two circles touching externally at $P$, and $QAPBU$ is a straight line. $ST$ is the common tangent to the circles at $S$ and $T$ respectively. The common tangent at $P$ meets $ST$ at $M$.",
-      "en": "In the figure, $A$ and $B$ are the centres of two circles touching externally at $P$, and $QAPBU$ is a straight line. $ST$ is the common tangent to the circles at $S$ and $T$ respectively. The common tangent at $P$ meets $ST$ at $M$.",
-      "zh": "圖中，$A$ 及 $B$ 分別為兩個外切於 $P$ 的圓的圓心，且 $QAPBU$ 是一條直線。$ST$ 分別於 $S$ 及 $T$ 切兩圓。兩圓於 $P$ 的公切線與 $ST$ 相交於 $M$。"
+      "text": "In the figure, $A$ and $B$ are the centres of two circles touching externally at $P$, and $QAPBU$ is a straight line. $Q$ and $U$ lie on the circles with centres $A$ and $B$ respectively. $ST$ is the common tangent to the circles at $S$ and $T$ respectively. The common tangent at $P$ meets $ST$ at $M$.",
+      "en": "In the figure, $A$ and $B$ are the centres of two circles touching externally at $P$, and $QAPBU$ is a straight line. $Q$ and $U$ lie on the circles with centres $A$ and $B$ respectively. $ST$ is the common tangent to the circles at $S$ and $T$ respectively. The common tangent at $P$ meets $ST$ at $M$.",
+      "zh": "圖中，$A$ 及 $B$ 分別為兩個外切於 $P$ 的圓的圓心，且 $QAPBU$ 是一條直線。$Q$ 及 $U$ 分別在以 $A$ 及 $B$ 為圓心的圓上。$ST$ 分別於 $S$ 及 $T$ 切兩圓。兩圓於 $P$ 的公切線與 $ST$ 相交於 $M$。"
      },
      "parts": [
       {
@@ -2269,18 +2275,18 @@ window.LEARN_TOPIC_P1S3 = {
       "steps": [
        {
         "title": {
-         "zh": "(a) 用等切線證明 ∠SPT = 90° 及角相等",
-         "en": "(a) Prove △QSP ~ △SPT via tangent properties"
+         "zh": "第 1 步 · (a) 用等切線證明 ∠SPT = 90° 及角相等",
+         "en": "Step 1 · (a) Prove △QSP ~ △SPT via tangent properties"
         },
-        "math": "MS = MP = MT \\Rightarrow \\angle SPT = 90^\\circ\n\\angle QSP = 90^\\circ\n\\angle QPS = 90^\\circ - \\angle MPS = \\angle MPT = \\angle MTP\n\\therefore \\triangle QSP \\sim \\triangle SPT \\text{ (AA)}",
-        "zh": "由切線性質 $MS = MP = MT$，在 $\\triangle PST$ 中得 $\\angle SPT = 90^\\circ$；又半圓圓周角 $\\angle QSP = 90^\\circ$。由 $MP \\perp PQ$ 得 $\\angle QPS = 90^\\circ - \\angle MPS = \\angle MPT = \\angle MTP$，故 $\\triangle QSP \\sim \\triangle SPT$（AA）。",
-        "en": "By tangent properties, $MS=MP=MT$, giving $\\angle SPT = 90^\\circ$ in $\\triangle PST$; also $\\angle QSP = 90^\\circ$ ($\\angle$ in semi-circle). Since $MP \\perp PQ$, $\\angle QPS = 90^\\circ - \\angle MPS = \\angle MPT = \\angle MTP$, so $\\triangle QSP \\sim \\triangle SPT$ (AA).",
+        "math": "MS=MP=MT,\\quad S,M,T\\text{ collinear}\n\\angle SPT=\\angle QSP=90^\\circ\n\\angle QPS=90^\\circ-\\angle MPS\n=\\angle MPT=\\angle MTP=\\angle STP\n\\triangle QSP\\sim\\triangle SPT\\quad(\\text{AA})",
+        "zh": "由同一外點引出的切線等長，$MS=MP=MT$。故 M 是通過 S、P、T 的圓的圓心，ST 是直徑。由半圓圓周角，$\\angle SPT$ 和直徑 QP 所對的 $\\angle QSP$ 均為直角。因 $MP\\perp PQ$，$\\angle QPS$ 和 $\\angle MPT$ 都等於 $90^\\circ-\\angle MPS$。由 $MP=MT$ 得等腰底角相等，而 M 在 ST 上，故 $\\angle MPT=\\angle STP$。",
+        "en": "Equal tangents give $MS=MP=MT$. Thus M is the centre of the circle through S, P and T, with diameter ST. The semicircles on ST and QP give right angles at P and S respectively. Since $MP\\perp PQ$, both $\\angle QPS$ and $\\angle MPT$ equal $90^\\circ-\\angle MPS$. Equal base angles from $MP=MT$ and M on ST give $\\angle MPT=\\angle STP$.",
         "marking": "(2M+1A)"
        },
        {
         "title": {
-         "zh": "(b) 用對角互補證 A, S, M, P 共圓",
-         "en": "(b) Prove A, S, M, P concyclic"
+         "zh": "第 2 步 · (b) 用對角互補證 A, S, M, P 共圓",
+         "en": "Step 2 · (b) Prove A, S, M, P concyclic"
         },
         "math": "\\angle ASM = 90^\\circ,\\; \\angle APM = 90^\\circ\n\\angle ASM + \\angle APM = 180^\\circ",
         "zh": "由切線垂直半徑得 $\\angle ASM = 90^\\circ$ 及 $\\angle APM = 90^\\circ$，四邊形 $ASMP$ 對角之和為 $180^\\circ$，故 $A, S, M, P$ 共圓。",
@@ -2289,8 +2295,8 @@ window.LEARN_TOPIC_P1S3 = {
        },
        {
         "title": {
-         "zh": "(c)(i) 過 A 作 BT 的垂線用畢氏定理求 ST",
-         "en": "(c)(i) Drop perp from A to BT to find ST"
+         "zh": "第 3 步 · (c)(i) 過 A 作 BT 的垂線用畢氏定理求 ST",
+         "en": "Step 3 · (c)(i) Drop perp from A to BT to find ST"
         },
         "math": "AB = 9 + 16 = 25\\text{ cm}\nST = \\sqrt{25^2 - (16 - 9)^2} = \\sqrt{625 - 49} = 24\\text{ cm}",
         "zh": "連心線 $AB = 9 + 16 = 25\\text{ cm}$，兩圓半徑差為 $16 - 9 = 7\\text{ cm}$。過 $A$ 作垂線至 $BT$ 構成矩形與直角三角形，由畢氏定理得 $ST = 24\\text{ cm}$。",
@@ -2299,12 +2305,12 @@ window.LEARN_TOPIC_P1S3 = {
        },
        {
         "title": {
-         "zh": "(c)(ii) 利用直角 △AMP 面積求弦 PS",
-         "en": "(c)(ii) Find PS via right triangle AMP"
+         "zh": "第 4 步 · (c)(ii) 利用直角 △AMP 面積求弦 PS",
+         "en": "Step 4 · (c)(ii) Find PS via right triangle AMP"
         },
-        "math": "MP = \\frac{24}{2} = 12\\text{ cm}\nAM = \\sqrt{9^2 + 12^2} = 15\\text{ cm}\nPS = 2 \\times \\frac{9 \\times 12}{15} = 14.4\\text{ cm}",
-        "zh": "因為 $MP = MS = MT = 12\\text{ cm}$，於直角 $\\triangle AMP$ 中斜邊 $AM = 15\\text{ cm}$。又 $AM$ 垂直平分 $PS$（$AP=AS, MP=MS$），以 $\\triangle AMP$ 等面積法求得 $PS = 14.4\\text{ cm}$（或 $\\frac{72}{5}\\text{ cm}$）。",
-        "en": "Since $MP = MS = MT = 12\\text{ cm}$, in right $\\triangle AMP$, $AM = \\sqrt{9^2 + 12^2} = 15\\text{ cm}$. Because $AM$ is the perpendicular bisector of $PS$, equating areas gives $PS = \\frac{2(9)(12)}{15} = 14.4\\text{ cm}$.",
+        "math": "MP=ST/2=12,\\quad AM=\\sqrt{9^2+12^2}=15\n\\frac12(9)(12)=\\frac12(15)(PH)\nPH=108/15=7.2\nPS=2PH=14.4\\text{ cm}",
+        "zh": "設 H 為 AM 與 PS 的交點。因 $AP=AS$ 且 $MP=MS$，AM 垂直平分 PS。以 AM 為底，$\\triangle AMP$ 的高為 PH。用兩種底高計同一面積，求得 $PH=7.2$ cm。這只是半弦，故要乘二。",
+        "en": "Let H be where AM meets PS. Since $AP=AS$ and $MP=MS$, AM perpendicularly bisects PS. With base AM, triangle AMP has height PH. Equating the two area expressions gives $PH=7.2$ cm. Double this half-chord.",
         "marking": "(2M+1A)"
        }
       ],
@@ -2325,16 +2331,16 @@ window.LEARN_TOPIC_P1S3 = {
       "alt": [
        {
         "name": {
-         "zh": "用兩相似直角三角形比例驗算 PS",
-         "en": "Verify PS via △QSP ~ △SPT"
+         "zh": "快速驗算",
+         "en": "Quick check"
         },
-        "zh": "由 (a) 知 $\\frac{QS}{PS} = \\frac{PS}{PT}$；又 $QS // PT$ 且 $QP = 18$ 垂直於 $MP$，由 $\\triangle AMP \\sim \\triangle PST$（均含角 $\\angle AMP = \\angle PTS$）直接得 $\\frac{PS}{ST} = \\frac{AP}{AM} = \\frac{9}{15} = \\frac{3}{5} \\Rightarrow PS = 24\\times\\frac{3}{5} = 14.4\\text{ cm}$。",
-        "en": "Since $\\triangle AMP \\sim \\triangle PST$ (via cyclic quad $ASMP$ and $MS=MT$), $\\frac{PS}{ST} = \\frac{AP}{AM} = \\frac{9}{15}$, so $PS = 24 \\times \\frac{3}{5} = 14.4\\text{ cm}$."
+        "zh": "反算半弦為 $14.4/2=7.2$，核對 $15(7.2)=108=9(12)$。兩個乘積都是 $\\triangle AMP$ 面積的兩倍。",
+        "en": "Halve the chord to get $14.4/2=7.2$. Check $15(7.2)=108=9(12)$. Both products equal twice the area of $\\triangle AMP$."
        }
       ],
       "tip": {
-       "zh": "兩外切圓配外公切線＋內公切線：必送「$MP = MS = MT = \\frac{1}{2}ST$」、「$\\angle SPT = 90^\\circ$」與兩組共圓直角四邊形；求公切線長用 $ST = \\sqrt{(R+r)^2 - (R-r)^2} = 2\\sqrt{Rr}$ 秒速驗算。",
-       "en": "Externally tangent circles with common tangents yield $MP = MS = MT = \\frac{1}{2}ST$, $\\angle SPT = 90^\\circ$, and $ST = 2\\sqrt{Rr}$."
+       "zh": "同一外點的切線先標等長，若三個切點到該點等距，便可找出另一個圓及其直徑。",
+       "en": "Mark equal tangents from one point. Three equidistant contacts identify another circle, and opposite contacts give a diameter."
       },
       "anim": {
        "points": {
@@ -2342,29 +2348,39 @@ window.LEARN_TOPIC_P1S3 = {
          "centre": true
         },
         "Q": {
-         "at": 178.531804
+         "at": 178.955359
         },
         "P": {
-         "at": 358.531804
+         "at": 358.955359
         },
         "B": {
-         "at": 358.531804,
+         "at": 358.955359,
          "r": 2.777778
         },
         "U": {
-         "at": 358.531804,
+         "at": 358.955359,
          "r": 4.555556
         },
         "S": {
-         "at": 104.792009
+         "at": 105.215564
         },
         "T": {
-         "at": 37.133459,
-         "r": 2.735472
+         "at": 35.771609,
+         "r": 2.848001
         },
         "M": {
-         "at": 51.661906,
+         "at": 52.085461,
          "r": 1.666667
+        },
+        "H": {
+         "at": 52.085461,
+         "r": 0.6,
+         "hidden": true
+        },
+        "K": {
+         "at": 15.215564,
+         "r": 2.666667,
+         "hidden": true
         }
        },
        "circles": [
@@ -2412,21 +2428,30 @@ window.LEARN_TOPIC_P1S3 = {
         "en": "Two circles touch externally at $P$ with common tangents $ST$ and $PM$. Prove (a)–(b) and find $ST$ and $PS$."
        },
        "givens": {
-        "rightAngles": [
+        "arcs": [
          [
           "S",
           "A",
-          "T"
+          "T",
+          "90°",
+          "claim",
+          16
          ],
          [
           "T",
           "B",
-          "S"
+          "S",
+          "90°",
+          "claim",
+          16
          ],
          [
           "P",
           "A",
-          "M"
+          "M",
+          "90°",
+          "claim",
+          16
          ]
         ]
        },
@@ -2442,25 +2467,15 @@ window.LEARN_TOPIC_P1S3 = {
        ],
        "steps": [
         {
-         "zh": "由公切線得 $MS=MP=MT$，推得 $\\angle SPT=90^\\circ$；又半圓 $\\angle QSP=90^\\circ$ 及 $\\angle QPS=\\angle MTP$，證得 $\\triangle QSP \\sim \\triangle SPT$。",
-         "en": "$MS=MP=MT$ implies $\\angle SPT=90^\\circ$; with $\\angle QSP=90^\\circ$ and $\\angle QPS=\\angle MTP$, $\\triangle QSP \\sim \\triangle SPT$ (AA).",
+         "zh": "等切線使 M 到 S、P、T 等距，故 ST 是過三點的圓的直徑。再用兩個半圓直角及等腰三角形 MPT 的底角證明相似。",
+         "en": "Equal tangents make M equidistant from S, P and T, so ST is a diameter of their circle. Use both semicircles and the equal base angles of MPT for similarity.",
          "mathLines": [
-          "\\angle QSP = \\angle SPT = 90^\\circ",
-          "\\triangle QSP \\sim \\triangle SPT \\text{ (AA)}"
+          "MS=MP=MT",
+          "\\angle QSP=\\angle SPT=90^\\circ",
+          "\\angle QPS=\\angle MPT=\\angle STP",
+          "\\triangle QSP\\sim\\triangle SPT\\ \\text{(AA)}"
          ],
          "ref": "(tangent properties; ∠ in semi-circle; AA)",
-         "rightAngles": [
-          [
-           "S",
-           "Q",
-           "P"
-          ],
-          [
-           "P",
-           "S",
-           "T"
-          ]
-         ],
          "polygons": [
           [
            "Q",
@@ -2472,11 +2487,29 @@ window.LEARN_TOPIC_P1S3 = {
            "P",
            "T"
           ]
+         ],
+         "arcs": [
+          [
+           "S",
+           "Q",
+           "P",
+           "90°",
+           "claim",
+           16
+          ],
+          [
+           "P",
+           "S",
+           "T",
+           "90°",
+           "claim",
+           16
+          ]
          ]
         },
         {
-         "zh": "由切線垂直半徑得 $\\angle ASM = \\angle APM = 90^\\circ$，對角互補，故 $A, S, M, P$ 共圓。",
-         "en": "Tangent $\\perp$ radius gives $\\angle ASM = \\angle APM = 90^\\circ$; opposite angles sum to $180^\\circ$, so $A, S, M, P$ are concyclic.",
+         "zh": "A 到切點的半徑垂直切線。S 和 P 處的直角互補，故四點共圓。",
+         "en": "The radii from A are perpendicular to the tangents. The opposite right angles at S and P prove concyclicity.",
          "mathLines": [
           "\\angle ASM + \\angle APM = 180^\\circ"
          ],
@@ -2491,12 +2524,22 @@ window.LEARN_TOPIC_P1S3 = {
          ]
         },
         {
-         "zh": "連心線 $AB = 9+16 = 25\\text{ cm}$，半徑差 $16-9 = 7\\text{ cm}$，由畢氏定理求得 $ST = 24\\text{ cm}$。",
-         "en": "Centres distance $AB = 25\\text{ cm}$ and radii difference $7\\text{ cm}$ give $ST = \\sqrt{25^2 - 7^2} = 24\\text{ cm}$.",
+         "zh": "從 A 向 BT 作垂線。直角三角形的斜邊是半徑和，一股是半徑差，另一股與 ST 等長。",
+         "en": "Drop a perpendicular from A to BT. The hypotenuse is the sum of the radii, one leg is their difference and the other equals ST.",
          "mathLines": [
           "ST = \\sqrt{25^2 - 7^2} = 24\\text{ cm}"
          ],
          "ref": "(Pyth. thm.)",
+         "show": [
+          "K"
+         ],
+         "lines": [
+          [
+           "A",
+           "K",
+           "accent"
+          ]
+         ],
          "segmentLabels": [
           {
            "between": [
@@ -2504,19 +2547,40 @@ window.LEARN_TOPIC_P1S3 = {
             "T"
            ],
            "text": "24 cm",
-           "dx": 0.3,
+           "dx": 0.2,
            "dy": -12.0
           }
+         ],
+         "arcs": [
+          [
+           "K",
+           "A",
+           "B",
+           "90°",
+           "claim",
+           16
+          ]
          ]
         },
         {
-         "zh": "由 $MP = 12\\text{ cm}$ 得 $AM = 15\\text{ cm}$，用直角 $\\triangle AMP$ 面積求得 $PS = \\frac{2(9)(12)}{15} = 14.4\\text{ cm}$。",
-         "en": "With $MP = 12\\text{ cm}$ and $AM = 15\\text{ cm}$, equating areas in $\\triangle AMP$ gives $PS = \\frac{2(9)(12)}{15} = 14.4\\text{ cm}$.",
+         "zh": "AM 垂直平分 PS。取 AM 為底，三角形 AMP 的高 PH 只有半條弦，最後要乘二。",
+         "en": "AM perpendicularly bisects PS. With base AM, the height PH of triangle AMP is half the chord, so double it.",
          "mathLines": [
-          "AM = 15\\text{ cm}",
-          "PS = 2 \\times \\frac{9 \\times 12}{15} = 14.4\\text{ cm}"
+          "MP=12,\\quad AM=15",
+          "PH=9(12)/15=7.2",
+          "PS=2PH=14.4\\text{ cm}"
          ],
          "ref": "(Pyth. thm.; area of △)",
+         "show": [
+          "H"
+         ],
+         "lines": [
+          [
+           "A",
+           "M",
+           "accent"
+          ]
+         ],
          "polygons": [
           [
            "A",
@@ -2525,12 +2589,22 @@ window.LEARN_TOPIC_P1S3 = {
           ]
          ],
          "final": true,
-         "answer": "(c)(i) ST = 24 cm   (ii) PS = 14.4 cm"
+         "answer": "(c)(i) ST = 24 cm   (ii) PS = 14.4 cm",
+         "arcs": [
+          [
+           "H",
+           "M",
+           "P",
+           "90°",
+           "claim",
+           16
+          ]
+         ]
         }
        ],
-       "cx": 102.49,
-       "cy": 199.695,
-       "r": 60.49,
+       "cx": 102.485,
+       "cy": 200.937,
+       "r": 60.485,
        "layout": "side-by-side",
        "hideSolvedGoals": true,
        "readable": true
@@ -2542,20 +2616,20 @@ window.LEARN_TOPIC_P1S3 = {
       {
        "part": "(a)",
        "options": [
-        "\\text{AA } (\\angle QSP = \\angle SPT = 90^\\circ,\\; \\angle QPS = \\angle MTP)",
-        "\\text{SAS } (QS/SP = SP/PT)",
-        "\\text{RHS } (QP = ST, PS = PT)",
-        "\\text{SSS } (QS:SP = SP:PT = QP:ST)"
+        "\\begin{gathered}\\angle QSP=\\angle SPT=90^\\circ\\\\\\angle QPS=\\angle STP\\end{gathered}",
+        "\\begin{gathered}\\angle QSP=\\angle SPT=90^\\circ\\\\\\angle QPS=\\angle PST\\end{gathered}",
+        "\\begin{gathered}\\angle QSP=\\angle SPT=90^\\circ\\\\\\angle PQS=\\angle STP\\end{gathered}",
+        "\\begin{gathered}\\angle QSP=\\angle SPT=90^\\circ\\\\\\angle PQS=\\angle SPT\\end{gathered}"
        ],
        "answer": "A"
       },
       {
        "part": "(b)",
        "options": [
-        "\\angle ASM + \\angle APM = 180^\\circ \\text{ (opp. } \\angle \\text{s supp.)}",
-        "\\angle AMS = \\angle APS \\text{ (alt. segment)}",
-        "AS = AP \\text{ and } MS = MP",
-        "\\text{ext. } \\angle = \\text{int. opp. } \\angle"
+        "\\angle ASM=\\angle APM=90^\\circ",
+        "\\angle ASM=\\angle AMP=90^\\circ",
+        "\\angle SAP=\\angle APM=90^\\circ",
+        "\\angle SAP=\\angle AMP=90^\\circ"
        ],
        "answer": "A"
       },
