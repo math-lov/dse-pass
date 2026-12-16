@@ -411,16 +411,21 @@ function checkExamSolution(card) {
   if (!toggle || card.querySelectorAll(".step").length !== solution.steps.length) {
     throw new Error(id + " did not reveal all steps and the quick check");
   }
-  if (id.startsWith("p1s")) {
-    solution.steps.forEach(({ title }, i) => {
-      if (!title.zh.startsWith(`第 ${i + 1} 步 · `) || !title.en.startsWith(`Step ${i + 1} · `)) {
-        throw new Error(id + " inconsistent bilingual step numbering");
-      }
-    });
-  }
+  solution.steps.forEach(({ title }, i) => {
+    const n = i + 1;
+    if (!title.zh.startsWith("第 " + n + " 步 · ") || !title.en.startsWith("Step " + n + " · ")) {
+      throw new Error(id + " inconsistent bilingual step numbering");
+    }
+  });
   toggle.click();
   if (solution.anim) {
-    for (const step of solution.anim.steps) {
+    const frames = solution.anim.steps;
+    if (frames.length !== solution.steps.length) throw new Error(id + " missing animation steps");
+    for (const [i, step] of frames.entries()) {
+      if (step.mathLines.join("\n") !== solution.steps[i].math) {
+        throw new Error(id + " animation and solution disagree at step " + (i + 1));
+      }
+      if (card.querySelector(".cg-answer")) throw new Error(id + " revealed the answer early");
       const next = card.querySelector(".cg-next");
       if (!next || next.disabled) throw new Error(id + " stopped early");
       next.click();
@@ -432,6 +437,14 @@ function checkExamSolution(card) {
     }
     if (!card.querySelector(".cg-answer") || card.querySelector(".cg-goal-val")) {
       throw new Error(id + " unfinished animation");
+    }
+    card.querySelector(".cg-back").click();
+    if (card.querySelector(".cg-answer") || card.querySelector(".cg-next").disabled) {
+      throw new Error(id + " Back did not restore the previous step");
+    }
+    card.querySelector(".cg-restart").click();
+    if (!card.querySelector(".cg-back").disabled || card.querySelector(".cg-answer, .cg-say .cg-equation")) {
+      throw new Error(id + " Restart did not restore the introduction");
     }
     completedAnimations++;
   }

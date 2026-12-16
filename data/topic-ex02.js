@@ -72,21 +72,39 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 移項並抽公因式",
-          "en": "Step 1 · Transpose and factor out the common factor"
+          "zh": "第 1 步 · 移項",
+          "en": "Step 1 · Move terms"
          },
-         "math": "(x+2k)(x-k)-4(x+2k)=0\n\\Rightarrow (x+2k)(x-k-4)=0",
-         "zh": "兩邊都有 $x+2k$，直接約去會漏掉它等於零的情況。把右式移到左邊並抽出公因式 $(x+2k)$，得 $(x+2k)(x-k-4)=0$。",
-         "en": "Both sides contain $x+2k$. Cancelling could lose the case where it is zero. Move the right side to the left and factor out $(x+2k)$ to get $(x+2k)(x-k-4)=0$."
+         "math": "(x+2k)(x-k)-4(x+2k)=0",
+         "zh": "兩邊都有相同的括號。先把右邊整項移到左邊，保留可能等於零的因式。",
+         "en": "Both sides contain the same bracket. Move the whole right side to the left so we keep the factor that could be zero."
         },
         {
          "title": {
-          "zh": "第 2 步 · 求全部實根",
-          "en": "Step 2 · Solve both factors"
+          "zh": "第 2 步 · 找出因式",
+          "en": "Step 2 · Find the factors"
+         },
+         "math": "(x+2k)(x-k-4)=0",
+         "zh": "抽出兩項共有的括號，把剩下的兩部分相減。",
+         "en": "Take out the common bracket. Subtract the two parts left behind."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 令因式等於零",
+          "en": "Step 3 · Set each factor to zero"
+         },
+         "math": "x+2k=0\\quad\\text{or}\\quad x-k-4=0",
+         "zh": "兩個因式相乘得零，其中至少一個要等於零。",
+         "en": "A product is zero if at least one factor is zero."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 合併結果",
+          "en": "Step 4 · Combine the results"
          },
          "math": "x=-2k \\text{ or } x=k+4",
-         "zh": "令兩個因式各自為 $0$，得 $x=-2k$ 或 $x=k+4$。答案是 D。",
-         "en": "Setting each factor to zero gives $x=-2k$ or $x=k+4$. The answer is D."
+         "zh": "把兩條方程的常數項分別移到右邊，兩個解都要保留。選 D。",
+         "en": "Move the constant terms in each equation to the right. Keep both solutions. Choose D."
         }
        ],
        "traps": [
@@ -150,21 +168,48 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 讀出開口方向與 $x$ 軸截距",
-          "en": "Step 1 · Read opening direction and $x$-intercepts"
+          "zh": "第 1 步 · 判斷開口方向",
+          "en": "Step 1 · Check the opening"
          },
-         "math": "a<0, \\quad x=-3 \\text{ or } x=2",
-         "zh": "圖像開口向下（$x^2$ 係數為負），且與 $x$ 軸交於 $-3$ 及 $2$。",
-         "en": "The parabola opens downward ($x^2$ coefficient is negative) with $x$-intercepts at $-3$ and $2$."
+         "math": "a<0,\\quad a=-1",
+         "zh": "圖像向下開口，二次項係數為負。選項中只有 $-1$ 符合。",
+         "en": "The graph opens downwards. The only negative leading coefficient offered is $-1$."
         },
         {
          "title": {
-          "zh": "第 2 步 · 展開截距式",
-          "en": "Step 2 · Expand the factorised equation"
+          "zh": "第 2 步 · 找截距",
+          "en": "Step 2 · Find the intercepts"
          },
-         "math": "y=-(x+3)(x-2)=-(x^2+x-6)=-x^2-x+6",
-         "zh": "每個截點 $r$ 給出因式 $x-r$，再按選項和開口方向定首項係數。代入 $y=-(x+3)(x-2)$ 展開得 $y=-x^2-x+6$（$y$ 截距為 $+6>0$）。答案是 B。",
-         "en": "Each intercept $r$ gives a factor $x-r$. Use the choices and opening direction for the leading coefficient. Expanding $y=-(x+3)(x-2)$ yields $y=-x^2-x+6$, matching the positive $y$-intercept. The answer is B."
+         "math": "x=-3,\\quad x=2",
+         "zh": "沿 $x$ 軸找兩個交點。這兩處的 $y$ 都等於零。",
+         "en": "Read the two crossings on the $x$-axis. At both points $y$ is zero."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 找出因式",
+          "en": "Step 3 · Find the factors"
+         },
+         "math": "y=-(x+3)(x-2)",
+         "zh": "每個根 $r$ 對應一個因式 $(x-r)$。兩個因式前面乘上第一步找到的係數。",
+         "en": "Each root $r$ gives a factor $(x-r)$. Multiply the two factors by the coefficient from Step 1."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 展開括號",
+          "en": "Step 4 · Expand the brackets"
+         },
+         "math": "y=-(x^2-2x+3x-6)",
+         "zh": "用第一個括號的每一項，分別乘第二個括號的兩項。",
+         "en": "Multiply each term in the first bracket by both terms in the second."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 整理同類項",
+          "en": "Step 5 · Collect like terms"
+         },
+         "math": "y=-(x^2+x-6)\n=-x^2-x+6",
+         "zh": "先合併中間兩項，再把括號內每一項變號。選 B。",
+         "en": "Combine the middle terms, then reverse every sign inside the bracket. Choose B."
         }
        ],
        "traps": [
@@ -236,21 +281,57 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 列出判別式等於零",
-          "en": "Step 1 · Set the discriminant equal to zero"
+          "zh": "第 1 步 · 選取判別式條件",
+          "en": "Step 1 · Choose the discriminant condition"
          },
-         "math": "\\Delta = (-4k)^2 - 4(1)(4k+3) = 0",
-         "zh": "重根表示兩個解重合，求根公式中的根號部分須為零。方程有重根，故 $\\Delta = b^2 - 4ac = 0$。",
-         "en": "Equal roots coincide, so the square-root term in the quadratic formula must vanish. For equal roots, the discriminant $\\Delta = b^2 - 4ac = 0$."
+         "math": "\\Delta=B^2-4AC=0",
+         "zh": "看到「重根」，想像求根公式中加減的部分變成零，兩個解便重合。",
+         "en": "Equal roots mean the plus and minus signs in the quadratic formula give the same value. The discriminant must be zero."
         },
         {
          "title": {
-          "zh": "第 2 步 · 化簡並十字相乘解 $k$",
-          "en": "Step 2 · Simplify and factorise"
+          "zh": "第 2 步 · 辨認係數",
+          "en": "Step 2 · Identify the coefficients"
          },
-         "math": "16k^2 - 16k - 12 = 0\n\\Rightarrow 4k^2 - 4k - 3 = 0\n\\Rightarrow (2k+1)(2k-3)=0",
-         "zh": "約去 $4$ 得 $4k^2-4k-3=0$，因式分解得 $k=-\\frac{1}{2}$ 或 $k=\\frac{3}{2}$。答案是 A。",
-         "en": "Dividing by $4$ gives $4k^2-4k-3=0$, which factors as $(2k+1)(2k-3)=0$, giving $k=-\\frac{1}{2}$ or $\\frac{3}{2}$. The answer is A."
+         "math": "A=1,\\ B=-4k,\\ C=4k+3",
+         "zh": "對照 $Ax^2+Bx+C=0$。沒有 $x$ 的整部分就是 $C$。",
+         "en": "Match $Ax^2+Bx+C=0$. All terms without $x$ belong to $C$."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 代入已知值",
+          "en": "Step 3 · Substitute the known values"
+         },
+         "math": "(-4k)^2-4(4k+3)=0",
+         "zh": "把帶負號的一次項係數放進括號，整個數平方。",
+         "en": "Put the negative coefficient of $x$ in brackets before squaring it."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 展開括號",
+          "en": "Step 4 · Expand the brackets"
+         },
+         "math": "16k^2-16k-12=0\n4k^2-4k-3=0",
+         "zh": "把 $-4$ 乘入兩項，然後整條方程除以 $4$。",
+         "en": "Multiply both terms by $-4$, then divide the whole equation by $4$."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 找出因式",
+          "en": "Step 5 · Find the factors"
+         },
+         "math": "(2k+1)(2k-3)=0",
+         "zh": "試用 $1$ 和 $-3$，交叉相乘得 $2k-6k=-4k$，正好是中間項。",
+         "en": "Try $1$ and $-3$. The cross terms give $2k-6k=-4k$, as required."
+        },
+        {
+         "title": {
+          "zh": "第 6 步 · 令因式等於零",
+          "en": "Step 6 · Set each factor to zero"
+         },
+         "math": "2k=-1\\quad\\text{or}\\quad2k=3\nk=-\\frac{1}{2}\\quad\\text{or}\\quad k=\\frac{3}{2}",
+         "zh": "逐個因式令它等於零，解出兩個可能的參數值。選 A。",
+         "en": "Set each factor to zero in turn to get both possible parameter values. Choose A."
         }
        ],
        "traps": [
@@ -315,21 +396,48 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 寫出兩條直線的斜率",
-          "en": "Step 1 · Find the slopes of both lines"
+          "zh": "第 1 步 · 找第一條直線的斜率",
+          "en": "Step 1 · Find the gradient of the first line"
          },
-         "math": "m_1 = -\\frac{m}{4}\nm_2 = \\frac{m}{16}",
-         "zh": "題目給出兩條垂直且斜率存在的直線，先找斜率再令它們的積為 $-1$。$L_1$ 可寫為 $y=-\\frac{m}{4}x$，$L_2$ 可寫為 $y=\\frac{m}{16}x$，讀出兩斜率。",
-         "en": "The perpendicular lines have finite slopes, so find them and set their product to $-1$. Rewrite $L_1$ and $L_2$ in slope-intercept form to get slopes $-\\frac{m}{4}$ and $\\frac{m}{16}$."
+         "math": "4y=-mx\nm_1=-\\frac{m}{4}",
+         "zh": "第一條直線把 $mx$ 移到右邊，再除以 $4$ 讀出斜率。",
+         "en": "Move $mx$ to the right in the first equation and divide by $4$ to read the gradient."
         },
         {
          "title": {
-          "zh": "第 2 步 · 由垂直條件解 $m$",
-          "en": "Step 2 · Apply $m_1 m_2 = -1$"
+          "zh": "第 2 步 · 找第二條直線的斜率",
+          "en": "Step 2 · Find the gradient of the second line"
          },
-         "math": "\\left(-\\frac{m}{4}\\right)\\left(\\frac{m}{16}\\right)=-1\n\\Rightarrow m^2=64\n\\Rightarrow m=-8 \\text{ or } 8",
-         "zh": "兩線垂直則斜率積為 $-1$，解得 $m^2=64$，開方得 $m=-8$ 或 $8$。答案是 C。",
-         "en": "Setting $m_1 m_2 = -1$ gives $m^2=64$, so $m=-8$ or $8$. The answer is C."
+         "math": "16y=mx\nm_2=\\frac{m}{16}",
+         "zh": "第二條直線把 $-16y$ 移到另一邊，除以 $16$。",
+         "en": "Move $-16y$ across in the second equation and divide by $16$."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 找垂線斜率",
+          "en": "Step 3 · Find the perpendicular gradient"
+         },
+         "math": "(-\\frac{m}{4})(\\frac{m}{16})=-1",
+         "zh": "「互相垂直」告訴我們兩個斜率相乘得 $-1$。",
+         "en": "Perpendicular lines have gradients whose product is $-1$."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 消去分母",
+          "en": "Step 4 · Clear the denominator"
+         },
+         "math": "-\\frac{m^2}{64}=-1\nm^2=64",
+         "zh": "分母相乘得 $64$，兩邊乘 $-64$ 消去負號和分母。",
+         "en": "The denominators multiply to $64$. Multiply by $-64$ to remove the minus sign and denominator."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 開平方",
+          "en": "Step 5 · Take square roots"
+         },
+         "math": "m=8\\quad\\text{or}\\quad m=-8",
+         "zh": "正數和負數平方都可以得到 $64$，兩個值都要寫。選 C。",
+         "en": "Both a positive and a negative number square to $64$. Keep both values. Choose C."
         }
        ],
        "traps": [
@@ -393,21 +501,48 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 讀出兩直線斜率與 $y$ 截距的符號",
-          "en": "Step 1 · Read slopes and $y$-intercepts"
+          "zh": "第 1 步 · 寫出直線方程",
+          "en": "Step 1 · Write the line equation"
          },
-         "math": "L_1: y=-ax+b, \\qquad L_2: y=-cx+d",
-         "zh": "先把 $y$ 單獨放在左邊，留意移項後 $x$ 的係數變號。兩條線都向右下傾斜（斜率為負），故 $-a<0 \\Rightarrow a>0$ 且 $-c<0 \\Rightarrow c>0$（I 正確）。又 $b<0<d$，所以 $b<d$（III 正確）且 $bd<0$（IV 錯誤）。",
-         "en": "Isolate $y$ first. Moving the term in $x$ across changes its sign. Both lines slope downward, so $-a<0 \\Rightarrow a>0$ and $-c<0 \\Rightarrow c>0$ (I is true). Also $b<0<d$, so $b<d$ (III is true) and $bd<0$ (IV is false)."
+         "math": "L_1:y=-ax+b\nL_2:y=-cx+d",
+         "zh": "先把含 $x$ 的項移到右邊。斜率是 $-a$ 和 $-c$，小心負號。",
+         "en": "Move the terms in $x$ to the right. Notice the minus signs in the gradients $-a$ and $-c$."
         },
         {
          "title": {
-          "zh": "第 2 步 · 比較斜率大小判斷 II",
-          "en": "Step 2 · Compare the slopes for II"
+          "zh": "第 2 步 · 讀出斜率",
+          "en": "Step 2 · Read the gradient"
          },
-         "math": "\\text{slope}(L_1) > \\text{slope}(L_2)\n\\Rightarrow -a > -c\n\\Rightarrow a < c",
-         "zh": "由於 $L_2$ 比 $L_1$ 更陡峭向下（斜率更負），故 $-a > -c$，兩邊乘 $-1$ 得 $c > a$（II 正確）。答案是 A。",
-         "en": "Since $L_2$ slopes downward more steeply, $-a > -c$, which gives $c > a$ (II is true). The answer is A."
+         "math": "-a<0\n\\Rightarrow a>0",
+         "zh": "從左向右看，$L_1$ 向下斜，所以斜率為負。",
+         "en": "From left to right, $L_1$ falls, so its gradient is negative."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 比較結果",
+          "en": "Step 3 · Compare the results"
+         },
+         "math": "-a>-c\n\\Rightarrow a<c",
+         "zh": "兩線都向下斜，$L_2$ 較陡，斜率更小。乘 $-1$ 時不等號反向。",
+         "en": "Both lines fall. The steeper line $L_2$ has the smaller gradient. Reverse the inequality when multiplying by $-1$."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 找截距",
+          "en": "Step 4 · Find the intercepts"
+         },
+         "math": "b<0<d",
+         "zh": "看兩線與 $y$ 軸的交點，$b$ 在原點下方，$d$ 在上方。",
+         "en": "On the $y$-axis, $b$ is below the origin and $d$ above."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 判斷正負",
+          "en": "Step 5 · Check the signs"
+         },
+         "math": "bd<0",
+         "zh": "$b$ 負、$d$ 正，乘積為負，所以只有 IV 錯。選 A。",
+         "en": "Negative $b$ times positive $d$ gives a negative product. Only IV is false. Choose A."
         }
        ],
        "traps": [
@@ -479,21 +614,48 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 用因式定理求常數 $a$",
-          "en": "Step 1 · Find $a$ using the factor theorem"
+          "zh": "第 1 步 · 令第一個除式等於零",
+          "en": "Step 1 · Set the first divisor to zero"
          },
-         "math": "P(2) = 2(8) + a(4) - 5(2) + 6 = 0\n\\Rightarrow 4a + 12 = 0\n\\Rightarrow a = -3",
-         "zh": "可被 $x-2$ 整除代表 $P(2)=0$，代入解得 $a=-3$。",
-         "en": "Divisibility by $x-2$ means $P(2)=0$, which solves to $a=-3$."
+         "math": "x-2=0\n\\Rightarrow x=2\nP(2)=0",
+         "zh": "「整除」即餘數為零。令因式 $x-2$ 等於零，找出要代入的數。",
+         "en": "Exact division means zero remainder. Set the factor $x-2$ to zero to find the input."
         },
         {
          "title": {
-          "zh": "第 2 步 · 用餘式定理求 $P(-1)$",
-          "en": "Step 2 · Find $P(-1)$ using the remainder theorem"
+          "zh": "第 2 步 · 代入已知值",
+          "en": "Step 2 · Substitute the known values"
          },
-         "math": "P(-1)\n= 2(-1)^3 - 3(-1)^2 - 5(-1) + 6\n= -2 - 3 + 5 + 6\n= 6",
-         "zh": "除以 $x+1$ 的餘數為 $P(-1)=6$。答案是 B。",
-         "en": "The remainder upon dividing by $x+1$ is $P(-1)=6$. The answer is B."
+         "math": "2(2^3)+a(2^2)-5(2)+6=0\n16+4a-10+6=0",
+         "zh": "每個 $x$ 都換成 $2$。先計算平方和立方，再乘係數。",
+         "en": "Replace every $x$ by $2$. Evaluate the powers before multiplying by the coefficients."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 解方程",
+          "en": "Step 3 · Solve the equation"
+         },
+         "math": "4a+12=0\na=-12\\div 4=-3",
+         "zh": "先合併常數項，再把未知數單獨留在左邊。",
+         "en": "Collect the constants, then isolate the unknown coefficient."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 令新除式等於零",
+          "en": "Step 4 · Set the new divisor to zero"
+         },
+         "math": "x+1=0\n\\Rightarrow x=-1",
+         "zh": "現在換了除式，重新令新除式等於零，找出新的代入值。",
+         "en": "The divisor has changed. Set the new divisor to zero to find the new input."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 求餘數",
+          "en": "Step 5 · Find the remainder"
+         },
+         "math": "P(-1)=2(-1)^3-3(-1)^2-5(-1)+6\n=-2-3+5+6=6",
+         "zh": "用剛求出的係數，代入新數值。所得函數值就是所求餘數。選 B。",
+         "en": "Use the coefficient just found and substitute the new input. The function value is the required remainder. Choose B."
         }
        ],
        "traps": [
@@ -558,21 +720,48 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 分別解兩條一次不等式",
-          "en": "Step 1 · Solve each linear inequality"
+          "zh": "第 1 步 · 消去分母",
+          "en": "Step 1 · Clear the denominator"
          },
-         "math": "2x+3 \\le 9x+24\n\\Rightarrow -7x \\le 21\n\\Rightarrow x \\ge -3\n-3x < 9\n\\Rightarrow x > -3",
-         "zh": "注意兩邊乘以或除以負數時不等號要反轉，分別得 $x \\ge -3$ 及 $x > -3$。",
-         "en": "Remember to reverse the inequality sign when dividing by a negative number, giving $x \\ge -3$ and $x > -3$."
+         "math": "2x+3\\le 3(3x+8)\n2x+3\\le 9x+24",
+         "zh": "兩邊乘正數 $3$ 去分母，右邊兩項都要乘，不等號方向不變。",
+         "en": "Multiply both sides by positive $3$ to clear the denominator. Multiply both terms on the right and keep the inequality direction."
         },
         {
          "title": {
-          "zh": "第 2 步 · 取「或」的聯集",
-          "en": "Step 2 · Take the union"
+          "zh": "第 2 步 · 移項",
+          "en": "Step 2 · Move terms"
          },
-         "math": "(x \\ge -3) \\text{ or } (x > -3) \\iff x \\ge -3",
-         "zh": "由於 $x \\ge -3$ 已包含 $x > -3$ 及端點 $-3$，聯集為 $x \\ge -3$。答案是 D。",
-         "en": "Since $x \\ge -3$ already covers $x > -3$ as well as $-3$, their union is $x \\ge -3$. The answer is D."
+         "math": "2x-9x\\le 24-3\n-7x\\le 21",
+         "zh": "把含 $x$ 的項放在左邊，常數項放在右邊，移項時記得變號。",
+         "en": "Collect terms in $x$ on the left and constants on the right. Change the sign of each term moved."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 除以負數",
+          "en": "Step 3 · Divide by a negative number"
+         },
+         "math": "x\\ge -3",
+         "zh": "兩邊除以負數 $-7$，所以小於或等於變成大於或等於。",
+         "en": "Dividing by negative $-7$ reverses the inequality from $\\le $ to $\\ge $."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 解第二條不等式",
+          "en": "Step 4 · Solve the second inequality"
+         },
+         "math": "-3x<16-7\nx>-3",
+         "zh": "第二式先減 $7$ 再除以 $-3$，不等號再次反向。",
+         "en": "Subtract $7$ in the second inequality. Dividing by $-3$ reverses the sign again."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 取聯集",
+          "en": "Step 5 · Find the union"
+         },
+         "math": "x\\ge -3",
+         "zh": "「或」取聯集。第一段已包含第二段，還多了端點 $-3$。選 D。",
+         "en": "Take the union for “or”. The first interval includes all of the second and also the endpoint $-3$. Choose D."
         }
        ],
        "traps": [
@@ -636,21 +825,39 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 讀取圖像與 $x$ 軸的位置關係",
-          "en": "Step 1 · Read the position of the curve"
+          "zh": "第 1 步 · 讀取圖中資料",
+          "en": "Step 1 · Read the diagram"
          },
-         "math": "y \\le 0 \\text{ for all } x\ny=0 \\text{ only at } x=2",
-         "zh": "不等式比較的是 $y$ 和零，所以先看曲線與橫軸的相對位置。拋物線開口向下且僅在 $x=2$ 處觸及 $x$ 軸，其餘所有點都在 $x$ 軸下方（$y<0$）。",
-         "en": "The inequality compares $y$ with zero, so read the curve relative to the horizontal axis. The parabola opens downward and touches the $x$-axis only at $x=2$; everywhere else it lies strictly below the $x$-axis."
+         "math": "y<0",
+         "zh": "把左邊看成圖像的高度。只找嚴格在 $x$ 軸下方的部分。",
+         "en": "Read the expression as the height. Look strictly below the $x$-axis."
         },
         {
          "title": {
-          "zh": "第 2 步 · 剔除令 $y=0$ 的切點",
-          "en": "Step 2 · Exclude the tangent point"
+          "zh": "第 2 步 · 找截距",
+          "en": "Step 2 · Find the intercepts"
          },
-         "math": "ax^2+bx+c < 0 \\iff x \\ne 2",
-         "zh": "題目要求嚴格小於 $0$（不含等於 $0$），故解為除 $x=2$ 外的所有實數。答案是 C。",
-         "en": "Because the inequality is strict ($<0$), we exclude $x=2$ where $y=0$. The answer is C."
+         "math": "y(2)=0",
+         "zh": "先找圖像接觸 $x$ 軸的位置，這裏的高度剛好是零。",
+         "en": "Find where the graph meets the $x$-axis. The height there is exactly zero."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 找出範圍",
+          "en": "Step 3 · Find the interval"
+         },
+         "math": "x<2\\text{ or }x>2",
+         "zh": "切點兩旁的圖像都在軸下方，兩邊都合適。",
+         "en": "The graph is below the axis on both sides of the contact point, so keep both sides."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 檢查端點",
+          "en": "Step 4 · Check the endpoints"
+         },
+         "math": "x\\ne 2",
+         "zh": "嚴格小於零不包括切點，所以只排除 $2$。選 C。",
+         "en": "Strictly negative excludes the point of contact. Only $2$ is left out. Choose C."
         }
        ],
        "traps": [
@@ -722,21 +929,48 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 解兩條一元一次不等式",
-          "en": "Step 1 · Solve both linear inequalities"
+          "zh": "第 1 步 · 展開括號",
+          "en": "Step 1 · Expand the brackets"
          },
-         "math": "3x+3 > 2x-1\n\\Rightarrow x > -4\n2x \\le 8\n\\Rightarrow x \\le 4",
-         "zh": "「及」要求兩式同時成立。第一式兩邊減 $2x+3$ 得 $x>-4$，第二式除以 $2$ 得 $x\\le4$。",
-         "en": "Both tests must hold. Subtract $2x+3$ in the first to get $x>-4$ and divide the second by $2$ to get $x\\le4$."
+         "math": "3x+3>2x-1\n3x-2x>-1-3",
+         "zh": "先展開第一式，兩邊再減去 $2x$ 和 $3$。",
+         "en": "Expand first, then subtract $2x$ and $3$ from both sides."
         },
         {
          "title": {
-          "zh": "第 2 步 · 取交集並點算整數個數",
-          "en": "Step 2 · Count integers in the intersection"
+          "zh": "第 2 步 · 解第一條不等式",
+          "en": "Step 2 · Solve the first inequality"
          },
-         "math": "-4 < x \\le 4\n\\Rightarrow x \\in \\{-3, -2, -1, 0, 1, 2, 3, 4\\}",
-         "zh": "注意題目問「整數」（含負整數與 $0$），不包含 $-4$ 但包含 $4$，共 $4 - (-3) + 1 = 8$ 個。答案是 A。",
-         "en": "The question asks for integers (including negatives and $0$), excluding $-4$ and including $4$, giving $8$ integers. The answer is A."
+         "math": "x>-4",
+         "zh": "左邊只剩一個 $x$，右邊是兩個負數相加。",
+         "en": "One $x$ remains on the left. Add the two negative numbers on the right."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 解第二條不等式",
+          "en": "Step 3 · Solve the second inequality"
+         },
+         "math": "5x-3x\\le 1+7\n2x\\le 8\n\\Rightarrow x\\le 4",
+         "zh": "第二式兩邊減去 $3x$ 再加 $7$，最後除以 $2$。",
+         "en": "Subtract $3x$, add $7$ and divide by $2$ in the second inequality."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 取交集",
+          "en": "Step 4 · Find the intersection"
+         },
+         "math": "-4<x\\le 4",
+         "zh": "「及」表示要同時符合兩式，左端點不取，右端點要取。",
+         "en": "Both inequalities must hold. Exclude the left endpoint and include the right."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 點算個數",
+          "en": "Step 5 · Count the values"
+         },
+         "math": "x\\in \\{-3,-2,-1,0,1,2,3,4\\}\nn=8",
+         "zh": "從 $-3$ 數至 $4$，零也是整數，記得算在內。選 A。",
+         "en": "Count from $-3$ to $4$. Zero is an integer too. Choose A."
         }
        ],
        "traps": [
@@ -801,21 +1035,57 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 設部分變方程並聯立求解",
-          "en": "Step 1 · Set up and solve simultaneous equations"
+          "zh": "第 1 步 · 寫出變分關係",
+          "en": "Step 1 · Write the variation formula"
          },
-         "math": "y=a+bx^2\na+4b=13,\\quad a+9b=23\n5b=23-13=10\nb=2,\\quad a=13-4(2)=5",
-         "zh": "一部分固定，另一部分隨 $x^2$ 正變，故設 $y=a+bx^2$。把第二式減第一式消去 $a$，得 $5b=10$，再代回 $a=13-4(2)=5$。",
-         "en": "The fixed part is $a$ and the varying part is $bx^2$. Subtract the first equation from the second to get $5b=10$. Then $a=13-4(2)=5$."
+         "math": "y=a+bx^2",
+         "zh": "固定部分用 $a$ 表示，隨 $x^2$ 正變的部分是 $bx^2$。",
+         "en": "Write the fixed part as $a$ and the part proportional to $x^2$ as $bx^2$."
         },
         {
          "title": {
-          "zh": "第 2 步 · 代入 $x=4$ 求 $y$",
-          "en": "Step 2 · Evaluate $y$ at $x=4$"
+          "zh": "第 2 步 · 代入第一組數值",
+          "en": "Step 2 · Use the first pair of values"
          },
-         "math": "y = 5 + 2(4)^2 = 5 + 32 = 37",
-         "zh": "因此 $y = 5 + 2(16) = 37$。答案是 B。",
-         "en": "Hence $y = 5 + 2(16) = 37$. The answer is B."
+         "math": "a+2^2b=13\n\\Rightarrow a+4b=13",
+         "zh": "先放入第一對數值，留意只有 $2$ 要平方。",
+         "en": "Use the first pair of values. Only $2$ is squared."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 代入第二組數值",
+          "en": "Step 3 · Use the second pair of values"
+         },
+         "math": "a+3^2b=23\n\\Rightarrow a+9b=23",
+         "zh": "第二對數值也用同一條式，兩個常數不變。",
+         "en": "Use the same formula for the second pair. Both constants stay the same."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 消去一個未知數",
+          "en": "Step 4 · Eliminate one unknown"
+         },
+         "math": "(9-4)b=23-13\n5b=10\n\\Rightarrow b=2",
+         "zh": "第二式減第一式，兩個 $a$ 剛好抵消。",
+         "en": "Subtract the first equation from the second to cancel $a$."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 回代求值",
+          "en": "Step 5 · Substitute back"
+         },
+         "math": "a=13-4(2)=5",
+         "zh": "把 $b$ 放回第一式，餘下的未知數只有 $a$。",
+         "en": "Put $b$ back into the first equation. Only $a$ remains unknown."
+        },
+        {
+         "title": {
+          "zh": "第 6 步 · 代入新數值",
+          "en": "Step 6 · Use the new values"
+         },
+         "math": "y=5+2(4^2)=5+32=37",
+         "zh": "代入新的 $x$，先平方，最後加固定部分。選 B。",
+         "en": "Square the new value of $x$ first. Add the fixed part last. Choose B."
         }
        ],
        "traps": [
@@ -878,21 +1148,48 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 寫出新舊值之比",
-          "en": "Step 1 · Express the ratio of new to old $y$"
+          "zh": "第 1 步 · 寫出變分關係",
+          "en": "Step 1 · Write the variation formula"
          },
-         "math": "y_{\\text{new}}\n= \\frac{k(1.2x)}{(0.8z)^2}\n= \\frac{1.2}{0.64}\\cdot\\frac{kx}{z^2}\n= 1.875y",
-         "zh": "以原來的非零數值為基準，增加兩成乘 $1.2$，減少兩成乘 $0.8$。將 $x$ 換成 $1.2x$、$z$ 換成 $0.8z$，注意分母是 $(0.8z)^2 = 0.64z^2$。",
-         "en": "Use the original nonzero values as bases. A 20 percent rise and fall give factors of $1.2$ and $0.8$. Replace $x$ by $1.2x$ and $z$ by $0.8z$, noting that the denominator becomes $(0.8z)^2 = 0.64z^2$."
+         "math": "y=\\frac{kx}{z^2}",
+         "zh": "題目說 $z^2$ 反變，所以分母要放整個平方。",
+         "en": "Inverse variation with $z^2$ puts the whole square in the denominator."
         },
         {
          "title": {
-          "zh": "第 2 步 · 換算為百分變化",
-          "en": "Step 2 · Convert to percentage change"
+          "zh": "第 2 步 · 代入新數值",
+          "en": "Step 2 · Use the new values"
          },
-         "math": "(1.875 - 1)\\times 100\\% = +87.5\\%",
-         "zh": "新值是原值的 $1.875$ 倍，即增加 $87.5\\%$。答案是 C。",
-         "en": "The new value is $1.875$ times the original, an increase of $87.5\\%$. The answer is C."
+         "math": "x'=1.2x,\\quad z'=0.8z",
+         "zh": "增加兩成是原來的 $120\\%$，減少兩成則剩 $80\\%$。",
+         "en": "A rise of one fifth gives $120\\%$ of the original. A fall of one fifth leaves $80\\%$."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 代入已知值",
+          "en": "Step 3 · Substitute the known values"
+         },
+         "math": "y'=\\frac{k(1.2x)}{(0.8z)^2}\n=\\frac{1.2kx}{0.64z^2}",
+         "zh": "分母的 $0.8$ 也要平方，所以變成 $0.64$。",
+         "en": "The factor $0.8$ in the denominator must also be squared, giving $0.64$."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 計算比值",
+          "en": "Step 4 · Find the ratio"
+         },
+         "math": "\\frac{y'}{y}=\\frac{1.2}{0.64}=1.875",
+         "zh": "新值除以原值，相同的 $k$、$x$ 和 $z^2$ 都約去。",
+         "en": "Divide the new value by the old. The common factors $k$, $x$ and $z^2$ cancel."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 換算百分變化",
+          "en": "Step 5 · Find the percentage change"
+         },
+         "math": "(1.875-1)\\times 100\\%=87.5\\%",
+         "zh": "減去代表原值的 $1$，餘下才是增加的部分。選 C。",
+         "en": "Subtract $1$ for the original amount. The rest is the increase. Choose C."
         }
        ],
        "traps": [
@@ -956,21 +1253,48 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 圓內接四邊形對角互補",
-          "en": "Step 1 · Opposite angles of a cyclic quadrilateral"
+          "zh": "第 1 步 · 找圓內接四邊形的對角",
+          "en": "Step 1 · Find opposite angles"
          },
-         "math": "\\angle BAD\n= 180^\\circ - 84^\\circ\n= 96^\\circ\n\\Rightarrow \\angle OAD\n= 96^\\circ - 52^\\circ\n= 44^\\circ",
-         "zh": "在圓內接四邊形 $ABCD$ 中，$\\angle BAD + 84^\\circ = 180^\\circ$，得 $\\angle BAD = 96^\\circ$，減去 $\\angle OAB$ 得 $\\angle OAD = 44^\\circ$。",
-         "en": "In cyclic quad $ABCD$, $\\angle BAD = 180^\\circ - 84^\\circ = 96^\\circ$, so $\\angle OAD = 96^\\circ - 52^\\circ = 44^\\circ$."
+         "math": "\\angle BAD=180^\\circ-\\angle BCD\n=180^\\circ-84^\\circ=96^\\circ",
+         "zh": "四點同在一個圓上，$A$ 和 $C$ 處的對角和為 $180^\\circ$。",
+         "en": "The four points lie on a circle. The opposite angles at $A$ and $C$ add to $180^\\circ$."
         },
         {
          "title": {
-          "zh": "第 2 步 · 利用半徑等腰 $\\triangle OAD$",
-          "en": "Step 2 · Use isosceles $\\triangle OAD$"
+          "zh": "第 2 步 · 扣去已知部分",
+          "en": "Step 2 · Subtract the known part"
          },
-         "math": "\\angle ODA = \\angle OAD = 44^\\circ\n\\Rightarrow \\angle AOD\n= 180^\\circ - 44^\\circ - 44^\\circ\n= 92^\\circ",
-         "zh": "因 $OA=OD$（半徑），$\\angle ODA = 44^\\circ$，故 $\\angle AOD = 180^\\circ - 88^\\circ = 92^\\circ$。答案是 D。",
-         "en": "Since $OA=OD$ (radii), $\\angle ODA = 44^\\circ$, giving $\\angle AOD = 180^\\circ - 88^\\circ = 92^\\circ$. The answer is D."
+         "math": "\\angle OAD=96^\\circ-52^\\circ=44^\\circ",
+         "zh": "在 $A$ 處，從整個大角減去已知的小角，餘下就是 $\\angle OAD$。",
+         "en": "At $A$, subtract the known smaller angle from the whole angle. The part left is $\\angle OAD$."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 找出相等的半徑",
+          "en": "Step 3 · Use equal radii"
+         },
+         "math": "OA=OD",
+         "zh": "$OA$ 和 $OD$ 都從圓心連到圓周，是同一個圓的半徑，所以等長。",
+         "en": "Both $OA$ and $OD$ run from the centre to the circle. Radii of the same circle are equal."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 找等腰三角形的底角",
+          "en": "Step 4 · Find equal base angles"
+         },
+         "math": "\\angle ODA=\\angle OAD=44^\\circ",
+         "zh": "看 $\\triangle ODA$。兩腰相等，所以對着兩腰的底角，即 $D$ 和 $A$ 處的角，也相等。",
+         "en": "In isosceles $\\triangle ODA$ the angles at $D$ and $A$ face equal sides, so they are equal."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 利用三角形內角和",
+          "en": "Step 5 · Use the triangle angle sum"
+         },
+         "math": "\\angle AOD=180^\\circ-44^\\circ-44^\\circ=92^\\circ",
+         "zh": "只看 $\\triangle AOD$。從內角和 $180^\\circ$ 扣去另外兩角，餘下就是 $O$ 處的角。選 D。",
+         "en": "Focus on $\\triangle AOD$. Subtract the two known angles from $180^\\circ$ to find the angle at $O$. Choose D."
         }
        ],
        "traps": [
@@ -1084,13 +1408,7 @@ window.LEARN_TOPIC_EX02 = {
         ],
         "steps": [
          {
-          "zh": "在圓內接四邊形中先求 C 的內對角，再扣去 A 處已知的一部分。",
-          "en": "Find the angle opposite C in the cyclic quadrilateral, then subtract the known part at A.",
-          "mathLines": [
-           "\\angle BAD = 180^\\circ - 84^\\circ = 96^\\circ",
-           "\\angle OAD = 96^\\circ - 52^\\circ = 44^\\circ"
-          ],
-          "ref": "(opp. ∠s, cyclic quad.)",
+          "ref": "(opp. angles, cyclic quad.)",
           "polygons": [
            [
             "A",
@@ -1099,6 +1417,14 @@ window.LEARN_TOPIC_EX02 = {
             "D"
            ]
           ],
+          "zh": "四點同在一個圓上，$A$ 和 $C$ 處的對角和為 $180^\\circ$。",
+          "en": "The four points lie on a circle. The opposite angles at $A$ and $C$ add to $180^\\circ$.",
+          "mathLines": [
+           "\\angle BAD=180^\\circ-\\angle BCD",
+           "=180^\\circ-84^\\circ=96^\\circ"
+          ]
+         },
+         {
           "arcs": [
            [
             "A",
@@ -1108,20 +1434,27 @@ window.LEARN_TOPIC_EX02 = {
             "claim",
             28
            ]
+          ],
+          "zh": "在 $A$ 處，從整個大角減去已知的小角，餘下就是 $\\angle OAD$。",
+          "en": "At $A$, subtract the known smaller angle from the whole angle. The part left is $\\angle OAD$.",
+          "mathLines": [
+           "\\angle OAD=96^\\circ-52^\\circ=44^\\circ"
           ]
          },
          {
-          "zh": "OA、OD 是半徑。兩底角相等，從平角扣去兩個底角。",
-          "en": "Radii OA and OD give equal base angles. Subtract both from a straight angle.",
-          "mathLines": [
-           "\\angle ODA = 44^\\circ",
-           "\\angle AOD = 180^\\circ - 88^\\circ = 92^\\circ"
-          ],
-          "ref": "(base ∠s, isos. △; ∠ sum of △)",
+          "ref": "(radii of the same circle)",
           "radii": [
            "A",
            "D"
           ],
+          "zh": "$OA$ 和 $OD$ 都從圓心連到圓周，是同一個圓的半徑，所以等長。",
+          "en": "Both $OA$ and $OD$ run from the centre to the circle. Radii of the same circle are equal.",
+          "mathLines": [
+           "OA=OD"
+          ]
+         },
+         {
+          "ref": "(base angles of an isosceles triangle)",
           "polygons": [
            [
             "O",
@@ -1137,7 +1470,24 @@ window.LEARN_TOPIC_EX02 = {
             "44°",
             "accent",
             28
-           ],
+           ]
+          ],
+          "zh": "看 $\\triangle ODA$。兩腰相等，所以對着兩腰的底角，即 $D$ 和 $A$ 處的角，也相等。",
+          "en": "In isosceles $\\triangle ODA$ the angles at $D$ and $A$ face equal sides, so they are equal.",
+          "mathLines": [
+           "\\angle ODA=\\angle OAD=44^\\circ"
+          ]
+         },
+         {
+          "ref": "(angle sum of a triangle)",
+          "polygons": [
+           [
+            "O",
+            "A",
+            "D"
+           ]
+          ],
+          "arcs": [
            [
             "O",
             "A",
@@ -1148,7 +1498,12 @@ window.LEARN_TOPIC_EX02 = {
            ]
           ],
           "final": true,
-          "answer": "∠AOD = 92° (D)"
+          "answer": "∠AOD = 92° (D)",
+          "zh": "只看 $\\triangle AOD$。從內角和 $180^\\circ$ 扣去另外兩角，餘下就是 $O$ 處的角。選 D。",
+          "en": "Focus on $\\triangle AOD$. Subtract the two known angles from $180^\\circ$ to find the angle at $O$. Choose D.",
+          "mathLines": [
+           "\\angle AOD=180^\\circ-44^\\circ-44^\\circ=92^\\circ"
+          ]
          }
         ],
         "cx": 210.0,
@@ -1199,30 +1554,84 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 利用菱形鄰角互補及半徑等腰 $\\triangle RST$",
-          "en": "Step 1 · Use rhombus angles and isosceles $\\triangle RST$"
+          "zh": "第 1 步 · 求 $\\angle QRS$",
+          "en": "Step 1 · Find $\\angle QRS$"
          },
-         "math": "\\angle QRS\n= 180^\\circ - 114^\\circ\n= 66^\\circ\n\\angle RST\n= 180^\\circ - 114^\\circ\n= 66^\\circ\n\\Rightarrow \\angle SRT\n= 180^\\circ - 2(66^\\circ)\n= 48^\\circ",
-         "zh": "在菱形 $PQRS$ 中，同旁內角互補得 $\\angle QRS = 66^\\circ$，而鄰角 $\\angle RST = 66^\\circ$。因 $RS=RT$，故 $\\angle SRT = 48^\\circ$。",
-         "en": "In rhombus $PQRS$, $\\angle QRS = 180^\\circ - 114^\\circ = 66^\\circ$ and $\\angle RST = 66^\\circ$. Since $RS=RT$, $\\angle SRT = 48^\\circ$."
+         "math": "\\angle QRS=180^\\circ-114^\\circ=66^\\circ",
+         "zh": "菱形也是平行四邊形，相鄰兩角互補。",
+         "en": "A rhombus is a parallelogram. Adjacent angles add to $180^\\circ$."
         },
         {
          "title": {
-          "zh": "第 2 步 · 利用半徑等腰 $\\triangle RQT$ 求 $\\angle RQT$",
-          "en": "Step 2 · Find $\\angle RQT$ in isosceles $\\triangle RQT$"
+          "zh": "第 2 步 · 求 $\\angle RST$",
+          "en": "Step 2 · Find $\\angle RST$"
          },
-         "math": "\\angle QRT\n= 66^\\circ + 48^\\circ\n= 114^\\circ\n\\Rightarrow \\angle RQT\n= \\frac{180^\\circ - 114^\\circ}{2}\n= 33^\\circ",
-         "zh": "由於 $RQ=RT$（半徑），故 $\\angle RQT = \\frac{180^\\circ - 114^\\circ}{2} = 33^\\circ$。",
-         "en": "Since $RQ=RT$ (radii), $\\angle RQT = \\frac{180^\\circ - 114^\\circ}{2} = 33^\\circ$."
+         "math": "\\angle RST=180^\\circ-114^\\circ=66^\\circ",
+         "zh": "在 $S$ 處，直線上的兩個鄰角合共 $180^\\circ$，扣去已知的一角。",
+         "en": "The adjacent angles on the straight line at $S$ total $180^\\circ$. Subtract the known angle."
         },
         {
          "title": {
-          "zh": "第 3 步 · 求 $\\angle SUT$",
-          "en": "Step 3 · Find $\\angle SUT$"
+          "zh": "第 3 步 · 求 $\\angle RTS$",
+          "en": "Step 3 · Find $\\angle RTS$"
          },
-         "math": "\\angle SUT\n= \\angle QUR\n= 180^\\circ - 66^\\circ - 33^\\circ\n= 81^\\circ",
-         "zh": "在 $\\triangle RQU$ 中得 $\\angle QUR = 81^\\circ$，由對頂角得 $\\angle SUT = 81^\\circ$。答案是 C。",
-         "en": "In $\\triangle RQU$, $\\angle QUR = 81^\\circ$, so vertically opposite $\\angle SUT = 81^\\circ$. The answer is C."
+         "math": "\\angle RTS=\\angle RST=66^\\circ",
+         "zh": "$R$ 是圓心，$RS$ 和 $RT$ 是相等的半徑，所以兩個底角相等。",
+         "en": "Since $R$ is the centre, $RS$ and $RT$ are equal radii. The base angles are equal."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 求 $\\angle SRT$",
+          "en": "Step 4 · Find $\\angle SRT$"
+         },
+         "math": "\\angle SRT=180^\\circ-66^\\circ-66^\\circ=48^\\circ",
+         "zh": "只看 $\\triangle SRT$。從內角和 $180^\\circ$ 扣去另外兩角，餘下就是 $R$ 處的角。",
+         "en": "Focus on $\\triangle SRT$. Subtract the two known angles from $180^\\circ$ to find the angle at $R$."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 求 $\\angle QRT$",
+          "en": "Step 5 · Find $\\angle QRT$"
+         },
+         "math": "\\angle QRT=66^\\circ+48^\\circ=114^\\circ",
+         "zh": "沿 $RS$ 把 $R$ 處的兩個相鄰角合起來。",
+         "en": "The two angles on either side of $RS$ make the whole angle at $R$."
+        },
+        {
+         "title": {
+          "zh": "第 6 步 · 找出相等的半徑",
+          "en": "Step 6 · Use equal radii"
+         },
+         "math": "RQ=RT",
+         "zh": "$RQ$ 和 $RT$ 都從圓心連到圓周，是同一個圓的半徑，所以等長。",
+         "en": "Both $RQ$ and $RT$ run from the centre to the circle. Radii of the same circle are equal."
+        },
+        {
+         "title": {
+          "zh": "第 7 步 · 求 $\\angle RQT$",
+          "en": "Step 7 · Find $\\angle RQT$"
+         },
+         "math": "\\angle RQT=(180^\\circ-114^\\circ)\\div 2=33^\\circ",
+         "zh": "減去頂角後，餘下的 $66^\\circ$ 由兩個相等底角平分。",
+         "en": "After removing the vertex angle, split the remaining $66^\\circ$ equally between the base angles."
+        },
+        {
+         "title": {
+          "zh": "第 8 步 · 求 $\\angle QUR$",
+          "en": "Step 8 · Find $\\angle QUR$"
+         },
+         "math": "\\angle QUR=180^\\circ-66^\\circ-33^\\circ=81^\\circ",
+         "zh": "$U$ 在 $RS$ 及 $QT$ 上，故可用 $R$ 處的 $66^\\circ$ 和 $Q$ 處的 $33^\\circ$。",
+         "en": "Since $U$ lies on $RS$ and $QT$, use $66^\\circ$ at $R$ and $33^\\circ$ at $Q$ in the triangle."
+        },
+        {
+         "title": {
+          "zh": "第 9 步 · 找對頂角",
+          "en": "Step 9 · Find vertically opposite angles"
+         },
+         "math": "\\angle SUT=\\angle QUR=81^\\circ",
+         "zh": "兩線在 $U$ 相交，所求角與剛算出的角是對頂角，兩者相等。選 C。",
+         "en": "The lines cross at $U$. The required angle is vertically opposite the one just found, so they are equal. Choose C."
         }
        ],
        "traps": [
@@ -1351,13 +1760,50 @@ window.LEARN_TOPIC_EX02 = {
         ],
         "steps": [
          {
-          "zh": "菱形的鄰角互補，P、S、T 又共線。利用等半徑 RS、RT 找頂角。",
-          "en": "Adjacent angles of the rhombus are supplementary and P, S, T are collinear. Use equal radii RS and RT for the apex angle.",
-          "mathLines": [
-           "\\angle QRS = \\angle RST = 66^\\circ",
-           "\\angle SRT = 180^\\circ - 2(66^\\circ) = 48^\\circ"
+          "polygons": [
+           [
+            "P",
+            "Q",
+            "R",
+            "S"
+           ]
           ],
-          "ref": "(rhombus properties; base ∠s, isos. △)",
+          "arcs": [
+           [
+            "R",
+            "Q",
+            "S",
+            "66°",
+            "accent",
+            24
+           ]
+          ],
+          "zh": "菱形也是平行四邊形，相鄰兩角互補。",
+          "en": "A rhombus is a parallelogram. Adjacent angles add to $180^\\circ$.",
+          "mathLines": [
+           "\\angle QRS=180^\\circ-114^\\circ=66^\\circ"
+          ]
+         },
+         {
+          "ref": "(angles on a straight line)",
+          "arcs": [
+           [
+            "S",
+            "R",
+            "T",
+            "66°",
+            "accent",
+            26
+           ]
+          ],
+          "zh": "在 $S$ 處，直線上的兩個鄰角合共 $180^\\circ$，扣去已知的一角。",
+          "en": "The adjacent angles on the straight line at $S$ total $180^\\circ$. Subtract the known angle.",
+          "mathLines": [
+           "\\angle RST=180^\\circ-114^\\circ=66^\\circ"
+          ]
+         },
+         {
+          "ref": "(base angles of an isosceles triangle)",
           "lines": [
            [
             "R",
@@ -1377,23 +1823,29 @@ window.LEARN_TOPIC_EX02 = {
             1
            ]
           ],
+          "polygons": [
+           [
+            "R",
+            "S",
+            "T"
+           ]
+          ],
+          "zh": "$R$ 是圓心，$RS$ 和 $RT$ 是相等的半徑，所以兩個底角相等。",
+          "en": "Since $R$ is the centre, $RS$ and $RT$ are equal radii. The base angles are equal.",
+          "mathLines": [
+           "\\angle RTS=\\angle RST=66^\\circ"
+          ]
+         },
+         {
+          "ref": "(angle sum of a triangle)",
+          "polygons": [
+           [
+            "R",
+            "S",
+            "T"
+           ]
+          ],
           "arcs": [
-           [
-            "R",
-            "Q",
-            "S",
-            "66°",
-            "accent",
-            24
-           ],
-           [
-            "S",
-            "R",
-            "T",
-            "66°",
-            "accent",
-            26
-           ],
            [
             "R",
             "S",
@@ -1402,16 +1854,61 @@ window.LEARN_TOPIC_EX02 = {
             "claim",
             28
            ]
+          ],
+          "zh": "只看 $\\triangle SRT$。從內角和 $180^\\circ$ 扣去另外兩角，餘下就是 $R$ 處的角。",
+          "en": "Focus on $\\triangle SRT$. Subtract the two known angles from $180^\\circ$ to find the angle at $R$.",
+          "mathLines": [
+           "\\angle SRT=180^\\circ-66^\\circ-66^\\circ=48^\\circ"
           ]
          },
          {
-          "zh": "合併 R 處兩角。RQ 和 RT 同為半徑，故餘下兩個底角相等。",
-          "en": "Combine the angles at R. Radii RQ and RT make the two remaining base angles equal.",
-          "mathLines": [
-           "\\angle QRT = 66^\\circ + 48^\\circ = 114^\\circ",
-           "\\angle RQT = \\frac{180^\\circ - 114^\\circ}{2} = 33^\\circ"
+          "rays": [
+           [
+            "R",
+            "Q",
+            "accent"
+           ],
+           [
+            "R",
+            "T",
+            "accent"
+           ]
           ],
-          "ref": "(base ∠s, isos. △)",
+          "zh": "沿 $RS$ 把 $R$ 處的兩個相鄰角合起來。",
+          "en": "The two angles on either side of $RS$ make the whole angle at $R$.",
+          "mathLines": [
+           "\\angle QRT=66^\\circ+48^\\circ=114^\\circ"
+          ]
+         },
+         {
+          "ref": "(radii of the same circle)",
+          "polygons": [
+           [
+            "R",
+            "Q",
+            "T"
+           ]
+          ],
+          "rays": [
+           [
+            "R",
+            "Q",
+            "accent"
+           ],
+           [
+            "R",
+            "T",
+            "accent"
+           ]
+          ],
+          "zh": "$RQ$ 和 $RT$ 都從圓心連到圓周，是同一個圓的半徑，所以等長。",
+          "en": "Both $RQ$ and $RT$ run from the centre to the circle. Radii of the same circle are equal.",
+          "mathLines": [
+           "RQ=RT"
+          ]
+         },
+         {
+          "ref": "(base angles of an isosceles triangle)",
           "polygons": [
            [
             "R",
@@ -1428,15 +1925,15 @@ window.LEARN_TOPIC_EX02 = {
             "claim",
             30
            ]
+          ],
+          "zh": "減去頂角後，餘下的 $66^\\circ$ 由兩個相等底角平分。",
+          "en": "After removing the vertex angle, split the remaining $66^\\circ$ equally between the base angles.",
+          "mathLines": [
+           "\\angle RQT=(180^\\circ-114^\\circ)\\div 2=33^\\circ"
           ]
          },
          {
-          "zh": "先求三角形 QUR 在 U 處的角，再用對頂角相等。",
-          "en": "Find the angle at U in triangle QUR, then use vertically opposite angles.",
-          "mathLines": [
-           "\\angle SUT = \\angle QUR = 180^\\circ - 66^\\circ - 33^\\circ = 81^\\circ"
-          ],
-          "ref": "(∠ sum of △; vert. opp. ∠s)",
+          "ref": "(angle sum of a triangle)",
           "polygons": [
            [
             "R",
@@ -1444,6 +1941,14 @@ window.LEARN_TOPIC_EX02 = {
             "U"
            ]
           ],
+          "zh": "$U$ 在 $RS$ 及 $QT$ 上，故可用 $R$ 處的 $66^\\circ$ 和 $Q$ 處的 $33^\\circ$。",
+          "en": "Since $U$ lies on $RS$ and $QT$, use $66^\\circ$ at $R$ and $33^\\circ$ at $Q$ in the triangle.",
+          "mathLines": [
+           "\\angle QUR=180^\\circ-66^\\circ-33^\\circ=81^\\circ"
+          ]
+         },
+         {
+          "ref": "(vertically opposite angles)",
           "arcs": [
            [
             "U",
@@ -1455,7 +1960,12 @@ window.LEARN_TOPIC_EX02 = {
            ]
           ],
           "final": true,
-          "answer": "∠SUT = 81° (C)"
+          "answer": "∠SUT = 81° (C)",
+          "zh": "兩線在 $U$ 相交，所求角與剛算出的角是對頂角，兩者相等。選 C。",
+          "en": "The lines cross at $U$. The required angle is vertically opposite the one just found, so they are equal. Choose C.",
+          "mathLines": [
+           "\\angle SUT=\\angle QUR=81^\\circ"
+          ]
          }
         ],
         "cx": 182.726,
@@ -1504,21 +2014,48 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 圓心至弦垂線平分弦",
-          "en": "Step 1 · Perpendicular from centre bisects chord"
+          "zh": "第 1 步 · 找弦的中點",
+          "en": "Step 1 · Find the chord midpoint"
          },
-         "math": "MQ = \\frac{16}{2} = 8\\text{ cm}",
-         "zh": "因 $OM \\perp PQ$，圓心至弦的垂線平分弦，故 $MQ = 8\\text{ cm}$。",
-         "en": "Since $OM \\perp PQ$, the perpendicular from the centre bisects the chord, so $MQ = 8\\text{ cm}$."
+         "math": "PM=MQ",
+         "zh": "圓心到弦的垂線會平分弦，所以 $M$ 是中點。",
+         "en": "The perpendicular from the centre bisects the chord, so $M$ is the midpoint."
         },
         {
          "title": {
-          "zh": "第 2 步 · 求半徑並乘 $2$ 得直徑",
-          "en": "Step 2 · Find radius and multiply by 2"
+          "zh": "第 2 步 · 平分總數",
+          "en": "Step 2 · Divide into two equal parts"
          },
-         "math": "OQ = \\sqrt{8^2 + 6^2} = 10\\text{ cm}\n\\Rightarrow \\text{Diameter}\n= 2\\times 10\n= 20\\text{ cm}",
-         "zh": "由畢氏定理求得半徑 $OQ = 10\\text{ cm}$，題目求直徑故乘以 $2$ 得 $20\\text{ cm}$。答案是 A。",
-         "en": "By Pythagoras' theorem, radius $OQ = 10\\text{ cm}$, so the diameter is $20\\text{ cm}$. The answer is A."
+         "math": "MQ=16\\div 2=8\\text{ cm}",
+         "zh": "兩部分相等，所以將剛才的總數除以二。",
+         "en": "The two parts are equal. Divide the total by two."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 寫出畢氏定理",
+          "en": "Step 3 · Apply Pythagoras"
+         },
+         "math": "OQ^2=OM^2+MQ^2\n=6^2+8^2=100",
+         "zh": "直角對面的一邊是斜邊。斜邊的平方等於另外兩邊的平方和。",
+         "en": "The side opposite the right angle is the hypotenuse. Its square equals the sum of the squares of the two legs."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 開平方",
+          "en": "Step 4 · Take square roots"
+         },
+         "math": "OQ=\\sqrt{100}=10\\text{ cm}",
+         "zh": "邊長是正數，取正平方根。",
+         "en": "Use the positive square root for a length."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 由半徑求直徑",
+          "en": "Step 5 · Double the radius"
+         },
+         "math": "d=2\\times 10=20\\text{ cm}",
+         "zh": "題目求直徑，還要把半徑乘二。選 A。",
+         "en": "The question asks for the diameter, so double the radius. Choose A."
         }
        ],
        "traps": [
@@ -1612,12 +2149,6 @@ window.LEARN_TOPIC_EX02 = {
         },
         "steps": [
          {
-          "zh": "圓心到弦的垂線平分弦，直角三角形只用半條弦。",
-          "en": "A perpendicular from the centre bisects the chord. Use half the chord in the right triangle.",
-          "mathLines": [
-           "MQ = \\frac{16}{2} = 8\\text{ cm}"
-          ],
-          "ref": "(line from centre ⊥ chord bisects chord)",
           "ticks": [
            [
             "P",
@@ -1630,6 +2161,13 @@ window.LEARN_TOPIC_EX02 = {
             1
            ]
           ],
+          "zh": "圓心到弦的垂線會平分弦，所以 $M$ 是中點。",
+          "en": "The perpendicular from the centre bisects the chord, so $M$ is the midpoint.",
+          "mathLines": [
+           "PM=MQ"
+          ]
+         },
+         {
           "segmentLabels": [
            {
             "id": "mq",
@@ -1641,16 +2179,30 @@ window.LEARN_TOPIC_EX02 = {
             "dx": 0.4,
             "dy": 15.0
            }
+          ],
+          "zh": "兩部分相等，所以將剛才的總數除以二。",
+          "en": "The two parts are equal. Divide the total by two.",
+          "mathLines": [
+           "MQ=16\\div 2=8\\text{ cm}"
           ]
          },
          {
-          "zh": "用畢氏定理求出的斜邊是半徑，題目求直徑，還要乘二。",
-          "en": "Pythagoras gives the radius as hypotenuse. Double it for the diameter.",
-          "mathLines": [
-           "OQ = \\sqrt{8^2 + 6^2} = 10\\text{ cm}",
-           "\\text{Diameter} = 2\\times 10 = 20\\text{ cm}"
+          "ref": "(Pythagoras)",
+          "polygons": [
+           [
+            "O",
+            "M",
+            "Q"
+           ]
           ],
-          "ref": "(Pyth. theorem)",
+          "zh": "直角對面的一邊是斜邊。斜邊的平方等於另外兩邊的平方和。",
+          "en": "The side opposite the right angle is the hypotenuse. Its square equals the sum of the squares of the two legs.",
+          "mathLines": [
+           "OQ^2=OM^2+MQ^2",
+           "=6^2+8^2=100"
+          ]
+         },
+         {
           "polygons": [
            [
             "O",
@@ -1670,8 +2222,27 @@ window.LEARN_TOPIC_EX02 = {
             "dy": 1.6
            }
           ],
+          "zh": "邊長是正數，取正平方根。",
+          "en": "Use the positive square root for a length.",
+          "mathLines": [
+           "OQ=\\sqrt{100}=10\\text{ cm}"
+          ]
+         },
+         {
+          "rays": [
+           [
+            "O",
+            "Q",
+            "accent"
+           ]
+          ],
           "final": true,
-          "answer": "Diameter = 20 cm (A)"
+          "answer": "Diameter = 20 cm (A)",
+          "zh": "題目求直徑，還要把半徑乘二。選 A。",
+          "en": "The question asks for the diameter, so double the radius. Choose A.",
+          "mathLines": [
+           "d=2\\times 10=20\\text{ cm}"
+          ]
          }
         ],
         "cx": 210.0,
@@ -1720,21 +2291,48 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 圓內接四邊形 $BCDE$ 與同弓形內的圓周角",
-          "en": "Step 1 · Cyclic quad $BCDE$ and angles in the same segment"
+          "zh": "第 1 步 · 找圓內接四邊形的對角",
+          "en": "Step 1 · Find opposite angles"
          },
-         "math": "\\angle BED\n= 180^\\circ - 138^\\circ\n= 42^\\circ\n\\angle BAD = \\angle BED = 42^\\circ",
-         "zh": "由圓內接四邊形對角互補得 $\\angle BED = 42^\\circ$；又由同弓形內的圓周角得 $\\angle BAD = \\angle BED = 42^\\circ$。",
-         "en": "Opposite angles of cyclic quad $BCDE$ give $\\angle BED = 42^\\circ$, and angles in the same segment give $\\angle BAD = \\angle BED = 42^\\circ$."
+         "math": "\\angle BED=180^\\circ-\\angle BCD\n=180^\\circ-138^\\circ=42^\\circ",
+         "zh": "四點同在一個圓上，$E$ 和 $C$ 處的對角和為 $180^\\circ$。",
+         "en": "The four points lie on a circle. The opposite angles at $E$ and $C$ add to $180^\\circ$."
         },
         {
          "title": {
-          "zh": "第 2 步 · 平行線內錯角及 $\\triangle DFE$ 內角和",
-          "en": "Step 2 · Alternate angles and angle sum of $\\triangle DFE$"
+          "zh": "第 2 步 · 找同弓形內的角",
+          "en": "Step 2 · Match angles in the same segment"
          },
-         "math": "\\angle ADE = \\angle BAD = 42^\\circ\n\\angle DFE\n= 180^\\circ - 42^\\circ - 42^\\circ\n= 96^\\circ",
-         "zh": "由 $AB // ED$ 的內錯角得 $\\angle ADE = 42^\\circ$，故 $\\angle DFE = 180^\\circ - 42^\\circ - 42^\\circ = 96^\\circ$。答案是 B。",
-         "en": "Alternate angles ($AB // ED$) give $\\angle ADE = 42^\\circ$, so $\\angle DFE = 180^\\circ - 42^\\circ - 42^\\circ = 96^\\circ$. The answer is B."
+         "math": "\\angle BAD=\\angle BED=42^\\circ",
+         "zh": "兩角都對着弦 $BD$，頂點 $A$ 和 $E$ 在弦的同一側，所以兩角相等。",
+         "en": "Both angles stand on chord $BD$. The vertices $A$ and $E$ are on the same side, so the angles are equal."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 找內錯角",
+          "en": "Step 3 · Find alternate angles"
+         },
+         "math": "\\angle ADE=\\angle BAD=42^\\circ",
+         "zh": "沿 $AD$ 找平行線 $AB$ 和 $ED$ 之間的內錯角。",
+         "en": "Follow $AD$ to find alternate angles between parallel lines $AB$ and $ED$."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 對照同一段弧",
+          "en": "Step 4 · Identify the common arc"
+         },
+         "math": "\\angle FDE=\\angle FED=42^\\circ",
+         "zh": "$F$ 在 $AD$ 和 $BE$ 上，剛才兩個角正好在小三角形的 $D$ 和 $E$ 處。",
+         "en": "Point $F$ lies on $AD$ and $BE$. The angles just found are the ones at $D$ and $E$ of the small triangle."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 利用三角形內角和",
+          "en": "Step 5 · Use the triangle angle sum"
+         },
+         "math": "\\angle DFE=180^\\circ-42^\\circ-42^\\circ=96^\\circ",
+         "zh": "只看 $\\triangle DFE$。從內角和 $180^\\circ$ 扣去另外兩角，餘下就是 $F$ 處的角。選 B。",
+         "en": "Focus on $\\triangle DFE$. Subtract the two known angles from $180^\\circ$ to find the angle at $F$. Choose B."
         }
        ],
        "traps": [
@@ -1858,13 +2456,7 @@ window.LEARN_TOPIC_EX02 = {
         ],
         "steps": [
          {
-          "zh": "先用對角互補，再找同弓形中對弦 BD 的圓周角。",
-          "en": "Use supplementary opposite angles, then equal angles on chord BD in the same segment.",
-          "mathLines": [
-           "\\angle BED = 180^\\circ - 138^\\circ = 42^\\circ",
-           "\\angle BAD = \\angle BED = 42^\\circ"
-          ],
-          "ref": "(opp. ∠s, cyclic quad.; ∠s in the same segment)",
+          "ref": "(opp. angles, cyclic quad.)",
           "polygons": [
            [
             "B",
@@ -1881,7 +2473,18 @@ window.LEARN_TOPIC_EX02 = {
             "42°",
             "claim",
             28
-           ],
+           ]
+          ],
+          "zh": "四點同在一個圓上，$E$ 和 $C$ 處的對角和為 $180^\\circ$。",
+          "en": "The four points lie on a circle. The opposite angles at $E$ and $C$ add to $180^\\circ$.",
+          "mathLines": [
+           "\\angle BED=180^\\circ-\\angle BCD",
+           "=180^\\circ-138^\\circ=42^\\circ"
+          ]
+         },
+         {
+          "ref": "(angles in the same segment)",
+          "arcs": [
            [
             "A",
             "B",
@@ -1890,21 +2493,25 @@ window.LEARN_TOPIC_EX02 = {
             "accent",
             28
            ]
+          ],
+          "zh": "兩角都對着弦 $BD$，頂點 $A$ 和 $E$ 在弦的同一側，所以兩角相等。",
+          "en": "Both angles stand on chord $BD$. The vertices $A$ and $E$ are on the same side, so the angles are equal.",
+          "mathLines": [
+           "\\angle BAD=\\angle BED=42^\\circ"
           ]
          },
          {
-          "zh": "平行線的內錯角相等。三角形 DFE 有兩個已知底角。",
-          "en": "Alternate angles are equal. Both base angles of triangle DFE are now known.",
-          "mathLines": [
-           "\\angle ADE = 42^\\circ",
-           "\\angle DFE = 180^\\circ - 42^\\circ - 42^\\circ = 96^\\circ"
-          ],
-          "ref": "(alt. ∠s, AB // ED; ∠ sum of △)",
-          "polygons": [
+          "ref": "(alternate angles)",
+          "rays": [
            [
+            "A",
+            "B",
+            "accent"
+           ],
+           [
+            "E",
             "D",
-            "F",
-            "E"
+            "accent"
            ]
           ],
           "arcs": [
@@ -1915,7 +2522,38 @@ window.LEARN_TOPIC_EX02 = {
             "42°",
             "accent",
             26
-           ],
+           ]
+          ],
+          "zh": "沿 $AD$ 找平行線 $AB$ 和 $ED$ 之間的內錯角。",
+          "en": "Follow $AD$ to find alternate angles between parallel lines $AB$ and $ED$.",
+          "mathLines": [
+           "\\angle ADE=\\angle BAD=42^\\circ"
+          ]
+         },
+         {
+          "polygons": [
+           [
+            "D",
+            "F",
+            "E"
+           ]
+          ],
+          "zh": "$F$ 在 $AD$ 和 $BE$ 上，剛才兩個角正好在小三角形的 $D$ 和 $E$ 處。",
+          "en": "Point $F$ lies on $AD$ and $BE$. The angles just found are the ones at $D$ and $E$ of the small triangle.",
+          "mathLines": [
+           "\\angle FDE=\\angle FED=42^\\circ"
+          ]
+         },
+         {
+          "ref": "(angle sum of a triangle)",
+          "polygons": [
+           [
+            "D",
+            "F",
+            "E"
+           ]
+          ],
+          "arcs": [
            [
             "F",
             "D",
@@ -1926,7 +2564,12 @@ window.LEARN_TOPIC_EX02 = {
            ]
           ],
           "final": true,
-          "answer": "∠DFE = 96° (B)"
+          "answer": "∠DFE = 96° (B)",
+          "zh": "只看 $\\triangle DFE$。從內角和 $180^\\circ$ 扣去另外兩角，餘下就是 $F$ 處的角。選 B。",
+          "en": "Focus on $\\triangle DFE$. Subtract the two known angles from $180^\\circ$ to find the angle at $F$. Choose B.",
+          "mathLines": [
+           "\\angle DFE=180^\\circ-42^\\circ-42^\\circ=96^\\circ"
+          ]
          }
         ],
         "cx": 210.0,
@@ -1977,21 +2620,57 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 等弦距圓心等距推出角平分線",
-          "en": "Step 1 · Equal chords imply $O$ is the incentre"
+          "zh": "第 1 步 · 比較兩條弦",
+          "en": "Step 1 · Compare the chords"
          },
-         "math": "AB = CD = EF\n\\Rightarrow O \\text{ is equidistant from } PQ, QR, RP\n\\Rightarrow OQ, OR \\text{ bisect } \\angle PQR, \\angle PRQ",
-         "zh": "從 O 向三弦作垂線，以垂線長比較 O 至各邊的距離。等弦與圓心的距離相等，故 $O$ 到三邊距離相等，即 $O$ 為 $\\triangle PQR$ 的內心，因此 $OQ$ 與 $OR$ 分別平分 $\\angle PQR$ 及 $\\angle PRQ$。",
-         "en": "Drop perpendiculars from O to the three chords to compare the distances to the sides. Equal chords are equidistant from $O$, so $O$ is the incentre of $\\triangle PQR$, meaning $OQ$ and $OR$ bisect $\\angle PQR$ and $\\angle PRQ$."
+         "math": "AB=CD=EF",
+         "zh": "三條弦有相同刻痕。同圓內等弦與圓心的垂直距離相等。",
+         "en": "The three chords have matching ticks. Equal chords in a circle are the same perpendicular distance from the centre."
         },
         {
          "title": {
-          "zh": "第 2 步 · 求 $\\angle QOR$",
-          "en": "Step 2 · Compute $\\angle QOR$"
+          "zh": "第 2 步 · 平分 $\\angle PQR$",
+          "en": "Step 2 · Bisect $\\angle PQR$"
          },
-         "math": "\\angle OQR + \\angle ORQ\n= \\frac{180^\\circ - 42^\\circ}{2}\n= 69^\\circ\n\\Rightarrow \\angle QOR\n= 180^\\circ - 69^\\circ\n= 111^\\circ",
-         "zh": "在 $\\triangle PQR$ 中 $\\angle PQR+\\angle PRQ = 138^\\circ$，取一半得 $\\angle OQR+\\angle ORQ=69^\\circ$，故 $\\angle QOR = 180^\\circ - 69^\\circ = 111^\\circ$。答案是 D。",
-         "en": "In $\\triangle PQR$, $\\angle PQR+\\angle PRQ = 138^\\circ$, so $\\angle OQR+\\angle ORQ=69^\\circ$, giving $\\angle QOR = 180^\\circ - 69^\\circ = 111^\\circ$. The answer is D."
+         "math": "\\angle PQO=\\angle OQR",
+         "zh": "$O$ 到 $QP$ 和 $QR$ 的距離相等，所以 $QO$ 平分 $Q$ 處的角。",
+         "en": "Point $O$ is equally far from $QP$ and $QR$, so $QO$ bisects the angle at $Q$."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 平分 $\\angle PRQ$",
+          "en": "Step 3 · Bisect $\\angle PRQ$"
+         },
+         "math": "\\angle PRO=\\angle ORQ",
+         "zh": "同樣，$O$ 到 $RP$ 和 $RQ$ 等距，$RO$ 也平分 $R$ 處的角。",
+         "en": "Likewise $O$ is equally far from $RP$ and $RQ$. Thus $RO$ bisects the angle at $R$."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 求差",
+          "en": "Step 4 · Find the difference"
+         },
+         "math": "\\angle PQR+\\angle PRQ=180^\\circ-42^\\circ=138^\\circ",
+         "zh": "先看大三角形，從內角和扣去 $P$ 處的已知角。",
+         "en": "In the large triangle, subtract the given angle at $P$ from the angle sum."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 平分總數",
+          "en": "Step 5 · Divide into two equal parts"
+         },
+         "math": "\\angle OQR+\\angle ORQ=138^\\circ\\div 2=69^\\circ",
+         "zh": "兩個角各取一半，加起來就是原來總和的一半。",
+         "en": "Taking half of each angle gives half of their original sum."
+        },
+        {
+         "title": {
+          "zh": "第 6 步 · 利用三角形內角和",
+          "en": "Step 6 · Use the triangle angle sum"
+         },
+         "math": "\\angle QOR=180^\\circ-69^\\circ=111^\\circ",
+         "zh": "轉看小三角形，扣去剛求出的兩角之和，餘下是 $O$ 處的角。選 D。",
+         "en": "In the smaller triangle, subtract the sum just found to leave the angle at $O$. Choose D."
         }
        ],
        "traps": [
@@ -2120,33 +2799,89 @@ window.LEARN_TOPIC_EX02 = {
         ],
         "steps": [
          {
-          "zh": "三條等弦到圓心的垂直距離相等，故 O 是內心，位於角平分線上。",
-          "en": "The three equal chords are equidistant from the centre. Thus O is the incentre, on the angle bisectors.",
-          "mathLines": [
-           "OQ, OR \\text{ bisect } \\angle PQR, \\angle PRQ"
+          "rays": [
+           [
+            "A",
+            "B",
+            "accent"
+           ],
+           [
+            "C",
+            "D",
+            "accent"
+           ],
+           [
+            "E",
+            "F",
+            "accent"
+           ]
           ],
-          "ref": "(equal chords, equidistant from centre)",
+          "zh": "三條弦有相同刻痕。同圓內等弦與圓心的垂直距離相等。",
+          "en": "The three chords have matching ticks. Equal chords in a circle are the same perpendicular distance from the centre.",
+          "mathLines": [
+           "AB=CD=EF"
+          ]
+         },
+         {
+          "ref": "(angle bisector)",
           "lines": [
            [
             "O",
             "Q",
             "claim"
-           ],
+           ]
+          ],
+          "zh": "$O$ 到 $QP$ 和 $QR$ 的距離相等，所以 $QO$ 平分 $Q$ 處的角。",
+          "en": "Point $O$ is equally far from $QP$ and $QR$, so $QO$ bisects the angle at $Q$.",
+          "mathLines": [
+           "\\angle PQO=\\angle OQR"
+          ]
+         },
+         {
+          "ref": "(angle bisector)",
+          "lines": [
            [
             "O",
             "R",
             "claim"
            ]
+          ],
+          "zh": "同樣，$O$ 到 $RP$ 和 $RQ$ 等距，$RO$ 也平分 $R$ 處的角。",
+          "en": "Likewise $O$ is equally far from $RP$ and $RQ$. Thus $RO$ bisects the angle at $R$.",
+          "mathLines": [
+           "\\angle PRO=\\angle ORQ"
           ]
          },
          {
-          "zh": "Q、R 兩角各取一半，兩個半角的和便是原來總和的一半。",
-          "en": "Halving each angle at Q and R halves their sum.",
-          "mathLines": [
-           "\\angle OQR + \\angle ORQ = \\frac{180^\\circ - 42^\\circ}{2} = 69^\\circ",
-           "\\angle QOR = 180^\\circ - 69^\\circ = 111^\\circ"
+          "polygons": [
+           [
+            "P",
+            "Q",
+            "R"
+           ]
           ],
-          "ref": "(∠ sum of △)",
+          "zh": "先看大三角形，從內角和扣去 $P$ 處的已知角。",
+          "en": "In the large triangle, subtract the given angle at $P$ from the angle sum.",
+          "mathLines": [
+           "\\angle PQR+\\angle PRQ=180^\\circ-42^\\circ=138^\\circ"
+          ]
+         },
+         {
+          "polygons": [
+           [
+            "O",
+            "Q",
+            "R"
+           ]
+          ],
+          "zh": "兩個角各取一半，加起來就是原來總和的一半。",
+          "en": "Taking half of each angle gives half of their original sum.",
+          "mathLines": [
+           "\\angle OQR+\\angle ORQ=138^\\circ\\div 2=69^\\circ"
+          ]
+         },
+         {
+          "ref": "(angle sum of a triangle)",
           "polygons": [
            [
             "O",
@@ -2165,7 +2900,12 @@ window.LEARN_TOPIC_EX02 = {
            ]
           ],
           "final": true,
-          "answer": "∠QOR = 111° (D)"
+          "answer": "∠QOR = 111° (D)",
+          "zh": "轉看小三角形，扣去剛求出的兩角之和，餘下是 $O$ 處的角。選 D。",
+          "en": "In the smaller triangle, subtract the sum just found to leave the angle at $O$. Choose D.",
+          "mathLines": [
+           "\\angle QOR=180^\\circ-69^\\circ=111^\\circ"
+          ]
          }
         ],
         "cx": 209.473,
@@ -2214,39 +2954,129 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 連接 PB，找出兩個直角",
-          "en": "Step 1 · Join PB and locate the right angles"
+          "zh": "第 1 步 · 找圓內接四邊形的對角",
+          "en": "Step 1 · Find opposite angles"
          },
-         "math": "\\angle PAB=180^\\circ-90^\\circ=90^\\circ\nPB^2=15^2+5^2=250\nAB^2=250-13^2=81\n\\Rightarrow AB=9",
-         "zh": "圓內接四邊形 $PQBA$ 對角互補。連接 PB 後，兩個直角三角形共用斜邊 PB。先在 $\\triangle PQB$ 求 $PB^2$，再在 $\\triangle PAB$ 減去 $PA^2$。",
-         "en": "Opposite angles of cyclic $PQBA$ are supplementary. Join PB, the common hypotenuse. Find $PB^2$ in $\\triangle PQB$, then subtract $PA^2$ in $\\triangle PAB$."
+         "math": "\\angle PAB=180^\\circ-\\angle PQB=90^\\circ",
+         "zh": "$B$ 在 $QR$ 上，$Q$ 處是直角。圓內接四邊形的對角互補。",
+         "en": "As $B$ lies on $QR$, the angle at $Q$ is a right angle. Opposite angles in the cyclic quadrilateral are supplementary."
         },
         {
          "title": {
-          "zh": "第 2 步 · 按相似次序配對",
-          "en": "Step 2 · Match corresponding sides"
+          "zh": "第 2 步 · 加入輔助線",
+          "en": "Step 2 · Draw a construction line"
          },
-         "math": "\\triangle RBA\\sim\\triangle RPQ\n\\frac{AR}{QR}=\\frac{BR}{PR}=\\frac{AB}{PQ}\n=\\frac9{15}=\\frac35",
-         "zh": "A、Q 處都是直角，R 處為公共角，故兩三角形相似（AA）。先用已知的 $AB$ 和 $PQ$ 求相似比。",
-         "en": "Right angles at A and Q and the common angle at R give AA similarity. Use the known lengths $AB$ and $PQ$ to find the scale factor."
+         "math": "PB^2=PQ^2+QB^2",
+         "zh": "連接 $PB$，它是兩個直角三角形共用的斜邊。先在 $\\triangle PQB$ 用畢氏定理。",
+         "en": "Join $PB$, the common hypotenuse of the two right triangles. Apply Pythagoras in $\\triangle PQB$ first."
         },
         {
          "title": {
-          "zh": "第 3 步 · 把整段和餘段寫清楚",
-          "en": "Step 3 · Express whole and remaining lengths"
+          "zh": "第 3 步 · 算出數值",
+          "en": "Step 3 · Evaluate"
          },
-         "math": "\\frac{x}{y}=\\frac35\n\\Rightarrow y=\\frac53x\n\\frac{y-5}{x+13}=\\frac35",
-         "zh": "設 $AR=x$、$QR=y$。整段 $PR=x+13$，而 $BR$ 是從 $QR$ 扣去 $QB$ 後餘下的 $y-5$。",
-         "en": "Let $AR=x$ and $QR=y$. The whole length $PR=x+13$, while $BR$ is the remaining $y-5$ after removing $QB$."
+         "math": "PB^2=15^2+5^2=250",
+         "zh": "下一步仍需要平方值，暫時保留 $250$，不用開平方。",
+         "en": "Keep the squared length $250$ because the next calculation needs it."
         },
         {
          "title": {
-          "zh": "第 4 步 · 代入消去 y",
-          "en": "Step 4 · Eliminate y"
+          "zh": "第 4 步 · 寫出畢氏定理",
+          "en": "Step 4 · Apply Pythagoras"
          },
-         "math": "5(y-5)=3(x+13)\n\\frac{25}{3}x-25=3x+39\n25x-75=9x+117\n16x=192\n\\Rightarrow AR=12\\text{ cm}",
-         "zh": "把 $y=5x/3$ 代入第二式，兩邊同乘 $3$ 去分母，再把含 $x$ 的項移至左邊。答案是 A。",
-         "en": "Substitute $y=5x/3$ into the second equation. Multiply both sides by $3$ to clear the denominator and collect the terms in $x$ on the left. The answer is A."
+         "math": "AB^2=PB^2-PA^2\n=250-13^2=81",
+         "zh": "轉到 $\\triangle PAB$，由斜邊平方減去另一條直角邊的平方。",
+         "en": "Switch to $\\triangle PAB$. Subtract the square of the known leg from the square of the hypotenuse."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 開平方",
+          "en": "Step 5 · Take square roots"
+         },
+         "math": "AB=\\sqrt{81}=9\\text{ cm}",
+         "zh": "邊長是正數，取正平方根。",
+         "en": "Use the positive square root for a length."
+        },
+        {
+         "title": {
+          "zh": "第 6 步 · 找直線上的鄰角",
+          "en": "Step 6 · Use angles on a straight line"
+         },
+         "math": "\\angle RAB=180^\\circ-90^\\circ=90^\\circ",
+         "zh": "在 $A$ 處，直線上的兩個鄰角合共 $180^\\circ$，扣去已知的一角。",
+         "en": "The adjacent angles on the straight line at $A$ total $180^\\circ$. Subtract the known angle."
+        },
+        {
+         "title": {
+          "zh": "第 7 步 · 證明三角形相似",
+          "en": "Step 7 · Show the triangles are similar"
+         },
+         "math": "\\angle BRA=\\angle PRQ\n\\triangle RBA\\sim \\triangle RPQ",
+         "zh": "兩三角形在 $A$ 和 $Q$ 各有一直角，又共用 $R$ 處的角，故由 AA 得相似。",
+         "en": "The right angles at $A$ and $Q$ match. The triangles share the angle at $R$, giving similarity by AA."
+        },
+        {
+         "title": {
+          "zh": "第 8 步 · 配對對應邊",
+          "en": "Step 8 · Match corresponding sides"
+         },
+         "math": "\\frac{AR}{QR}=\\frac{BR}{PR}=\\frac{AB}{PQ}\n\\frac{AB}{PQ}=\\frac{9}{15}=\\frac{3}{5}",
+         "zh": "依相似次序配對，各分數都是小三角形的邊除以大三角形的對應邊。",
+         "en": "Use the similarity order. Each fraction is a small side divided by the corresponding large side."
+        },
+        {
+         "title": {
+          "zh": "第 9 步 · 設未知數",
+          "en": "Step 9 · Define the unknown"
+         },
+         "math": "AR=x,\\quad QR=y\n\\frac{x}{y}=\\frac{3}{5}",
+         "zh": "把所求長度記作 $x$，整段 $QR$ 記作 $y$，先寫出第一對邊的比例。",
+         "en": "Let $x$ be the required length and $y$ the full length $QR$. Use the first pair of corresponding sides."
+        },
+        {
+         "title": {
+          "zh": "第 10 步 · 用 $x$ 表示 $y$",
+          "en": "Step 10 · Write $y$ in terms of $x$"
+         },
+         "math": "5x=3y\ny=\\frac{5x}{3}",
+         "zh": "交叉相乘後兩邊除以三，以便稍後把 $y$ 換成含 $x$ 的式子。",
+         "en": "Cross multiply and divide by three so we can replace $y$ with an expression in $x$ later."
+        },
+        {
+         "title": {
+          "zh": "第 11 步 · 寫出關係式",
+          "en": "Step 11 · Write the relationship"
+         },
+         "math": "BR=y-5,\\quad PR=x+13\n\\frac{y-5}{x+13}=\\frac{3}{5}",
+         "zh": "第二對邊中，$BR$ 要從全長扣除 $QB$，$PR$ 則要加上 $PA$。",
+         "en": "For the second pair, subtract $QB$ from the whole length for $BR$, but add $PA$ for $PR$."
+        },
+        {
+         "title": {
+          "zh": "第 12 步 · 消去分母",
+          "en": "Step 12 · Clear the denominator"
+         },
+         "math": "5(y-5)=3(x+13)\n5y-25=3x+39",
+         "zh": "交叉相乘，左右兩邊都要把括號內每一項乘開。",
+         "en": "Cross multiply. Distribute each multiplier over both terms in its bracket."
+        },
+        {
+         "title": {
+          "zh": "第 13 步 · 代入已知值",
+          "en": "Step 13 · Substitute the known values"
+         },
+         "math": "\\frac{25x}{3}-25=3x+39\n25x-75=9x+117",
+         "zh": "以 $5x/3$ 代替 $y$，再將每一項都乘 $3$ 去分母。",
+         "en": "Replace $y$ by $5x/3$, then multiply every term by $3$ to clear the denominator."
+        },
+        {
+         "title": {
+          "zh": "第 14 步 · 解出 $AR$ 的長度",
+          "en": "Step 14 · Solve for the length of $AR$"
+         },
+         "math": "16x=192\nAR=x=192\\div 16=12\\text{ cm}",
+         "zh": "兩邊減 $9x$ 再加 $75$，最後除以 $16$，這就是 $AR$ 的長度。選 A。",
+         "en": "Subtract $9x$, add $75$ and divide by $16$. This gives the length $AR$. Choose A."
         }
        ],
        "traps": [
@@ -2371,20 +3201,13 @@ window.LEARN_TOPIC_EX02 = {
         },
         "steps": [
          {
-          "zh": "連接 PB。圓內接四邊形的對角互補，兩個直角三角形共用斜邊 PB。",
-          "en": "Join PB. Supplementary opposite angles give two right triangles sharing hypotenuse PB.",
-          "mathLines": [
-           "\\angle PAB=90^\\circ",
-           "PB^2=15^2+5^2=250",
-           "AB^2=250-13^2=81",
-           "AB=9"
-          ],
-          "ref": "(opp. ∠s, cyclic quad.; Pyth. thm.)",
-          "lines": [
+          "ref": "(opp. angles, cyclic quad.)",
+          "polygons": [
            [
             "P",
+            "Q",
             "B",
-            "accent"
+            "A"
            ]
           ],
           "arcs": [
@@ -2397,27 +3220,97 @@ window.LEARN_TOPIC_EX02 = {
             16
            ]
           ],
+          "zh": "$B$ 在 $QR$ 上，$Q$ 處是直角。圓內接四邊形的對角互補。",
+          "en": "As $B$ lies on $QR$, the angle at $Q$ is a right angle. Opposite angles in the cyclic quadrilateral are supplementary.",
+          "mathLines": [
+           "\\angle PAB=180^\\circ-\\angle PQB=90^\\circ"
+          ]
+         },
+         {
+          "lines": [
+           [
+            "P",
+            "B",
+            "accent"
+           ]
+          ],
           "polygons": [
            [
             "P",
             "Q",
             "B"
-           ],
+           ]
+          ],
+          "zh": "連接 $PB$，它是兩個直角三角形共用的斜邊。先在 $\\triangle PQB$ 用畢氏定理。",
+          "en": "Join $PB$, the common hypotenuse of the two right triangles. Apply Pythagoras in $\\triangle PQB$ first.",
+          "mathLines": [
+           "PB^2=PQ^2+QB^2"
+          ]
+         },
+         {
+          "polygons": [
+           [
+            "P",
+            "Q",
+            "B"
+           ]
+          ],
+          "zh": "下一步仍需要平方值，暫時保留 $250$，不用開平方。",
+          "en": "Keep the squared length $250$ because the next calculation needs it.",
+          "mathLines": [
+           "PB^2=15^2+5^2=250"
+          ]
+         },
+         {
+          "ref": "(Pythagoras)",
+          "polygons": [
            [
             "P",
             "A",
             "B"
            ]
+          ],
+          "zh": "轉到 $\\triangle PAB$，由斜邊平方減去另一條直角邊的平方。",
+          "en": "Switch to $\\triangle PAB$. Subtract the square of the known leg from the square of the hypotenuse.",
+          "mathLines": [
+           "AB^2=PB^2-PA^2",
+           "=250-13^2=81"
           ]
          },
          {
-          "zh": "A、Q 處的直角及 R 處的公共角給出相似三角形，按頂點次序配對。",
-          "en": "Use the right angles at A and Q and the common angle at R. Match sides in vertex order.",
-          "mathLines": [
-           "\\triangle RBA\\sim\\triangle RPQ",
-           "\\frac{AR}{QR}=\\frac{BR}{PR}=\\frac9{15}=\\frac35"
+          "rays": [
+           [
+            "A",
+            "B",
+            "accent"
+           ]
           ],
-          "ref": "(AA; corr. sides, similar △s)",
+          "zh": "邊長是正數，取正平方根。",
+          "en": "Use the positive square root for a length.",
+          "mathLines": [
+           "AB=\\sqrt{81}=9\\text{ cm}"
+          ]
+         },
+         {
+          "ref": "(angles on a straight line)",
+          "arcs": [
+           [
+            "A",
+            "R",
+            "B",
+            "90°",
+            "claim",
+            16
+           ]
+          ],
+          "zh": "在 $A$ 處，直線上的兩個鄰角合共 $180^\\circ$，扣去已知的一角。",
+          "en": "The adjacent angles on the straight line at $A$ total $180^\\circ$. Subtract the known angle.",
+          "mathLines": [
+           "\\angle RAB=180^\\circ-90^\\circ=90^\\circ"
+          ]
+         },
+         {
+          "ref": "(AA)",
           "polygons": [
            [
             "R",
@@ -2430,37 +3323,134 @@ window.LEARN_TOPIC_EX02 = {
             "Q"
            ]
           ],
-          "arcs": [
-           [
-            "A",
-            "R",
-            "B",
-            "90°",
-            "claim",
-            16
-           ]
+          "zh": "兩三角形在 $A$ 和 $Q$ 各有一直角，又共用 $R$ 處的角，故由 AA 得相似。",
+          "en": "The right angles at $A$ and $Q$ match. The triangles share the angle at $R$, giving similarity by AA.",
+          "mathLines": [
+           "\\angle BRA=\\angle PRQ",
+           "\\triangle RBA\\sim \\triangle RPQ"
           ]
          },
          {
-          "zh": "設 $AR=x$ 和 $QR=y$。先分清整段 PR 和餘段 BR，再代入相似比。",
-          "en": "Let $AR=x$ and $QR=y$. Express PR and BR before substituting into the ratios.",
-          "mathLines": [
-           "PR=x+13,\\quad BR=y-5",
-           "y=5x/3",
-           "5(y-5)=3(x+13)"
+          "rays": [
+           [
+            "A",
+            "B",
+            "accent"
+           ],
+           [
+            "P",
+            "Q",
+            "accent"
+           ]
           ],
-          "ref": "(corr. sides, similar △s)"
+          "zh": "依相似次序配對，各分數都是小三角形的邊除以大三角形的對應邊。",
+          "en": "Use the similarity order. Each fraction is a small side divided by the corresponding large side.",
+          "mathLines": [
+           "\\frac{AR}{QR}=\\frac{BR}{PR}=\\frac{AB}{PQ}",
+           "\\frac{AB}{PQ}=\\frac{9}{15}=\\frac{3}{5}"
+          ]
          },
          {
-          "zh": "代入消去 y，兩邊同乘三去分母，再合併同類項。",
-          "en": "Substitute for y, multiply both sides by three and collect like terms.",
-          "mathLines": [
-           "\\frac{25}{3}x-25=3x+39",
-           "25x-75=9x+117",
-           "16x=192",
-           "AR=12\\text{ cm}"
+          "rays": [
+           [
+            "A",
+            "R",
+            "accent"
+           ],
+           [
+            "Q",
+            "R",
+            "accent"
+           ]
           ],
-          "ref": "(substitution)",
+          "zh": "把所求長度記作 $x$，整段 $QR$ 記作 $y$，先寫出第一對邊的比例。",
+          "en": "Let $x$ be the required length and $y$ the full length $QR$. Use the first pair of corresponding sides.",
+          "mathLines": [
+           "AR=x,\\quad QR=y",
+           "\\frac{x}{y}=\\frac{3}{5}"
+          ]
+         },
+         {
+          "rays": [
+           [
+            "A",
+            "R",
+            "accent"
+           ],
+           [
+            "Q",
+            "R",
+            "accent"
+           ]
+          ],
+          "zh": "交叉相乘後兩邊除以三，以便稍後把 $y$ 換成含 $x$ 的式子。",
+          "en": "Cross multiply and divide by three so we can replace $y$ with an expression in $x$ later.",
+          "mathLines": [
+           "5x=3y",
+           "y=\\frac{5x}{3}"
+          ]
+         },
+         {
+          "rays": [
+           [
+            "B",
+            "R",
+            "accent"
+           ],
+           [
+            "P",
+            "R",
+            "accent"
+           ]
+          ],
+          "zh": "第二對邊中，$BR$ 要從全長扣除 $QB$，$PR$ 則要加上 $PA$。",
+          "en": "For the second pair, subtract $QB$ from the whole length for $BR$, but add $PA$ for $PR$.",
+          "mathLines": [
+           "BR=y-5,\\quad PR=x+13",
+           "\\frac{y-5}{x+13}=\\frac{3}{5}"
+          ]
+         },
+         {
+          "rays": [
+           [
+            "B",
+            "R",
+            "accent"
+           ],
+           [
+            "P",
+            "R",
+            "accent"
+           ]
+          ],
+          "zh": "交叉相乘，左右兩邊都要把括號內每一項乘開。",
+          "en": "Cross multiply. Distribute each multiplier over both terms in its bracket.",
+          "mathLines": [
+           "5(y-5)=3(x+13)",
+           "5y-25=3x+39"
+          ]
+         },
+         {
+          "rays": [
+           [
+            "A",
+            "R",
+            "accent"
+           ],
+           [
+            "Q",
+            "R",
+            "accent"
+           ]
+          ],
+          "zh": "以 $5x/3$ 代替 $y$，再將每一項都乘 $3$ 去分母。",
+          "en": "Replace $y$ by $5x/3$, then multiply every term by $3$ to clear the denominator.",
+          "mathLines": [
+           "\\frac{25x}{3}-25=3x+39",
+           "25x-75=9x+117"
+          ]
+         },
+         {
           "segmentLabels": [
            {
             "id": "ar",
@@ -2474,7 +3464,13 @@ window.LEARN_TOPIC_EX02 = {
            }
           ],
           "final": true,
-          "answer": "AR = 12 cm (A)"
+          "answer": "AR = 12 cm (A)",
+          "zh": "兩邊減 $9x$ 再加 $75$，最後除以 $16$，這就是 $AR$ 的長度。選 A。",
+          "en": "Subtract $9x$, add $75$ and divide by $16$. This gives the length $AR$. Choose A.",
+          "mathLines": [
+           "16x=192",
+           "AR=x=192\\div 16=12\\text{ cm}"
+          ]
          }
         ],
         "cx": 143.04,
@@ -2523,21 +3519,48 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 由數線寫出不等式範圍",
-          "en": "Step 1 · Read the interval from the number line"
+          "zh": "第 1 步 · 檢查端點",
+          "en": "Step 1 · Check the endpoints"
          },
-         "math": "-2 < x < 5",
-         "zh": "兩個端點為空心圓圈且線段夾在 $-2$ 與 $5$ 中間，故解集為 $-2 < x < 5$。",
-         "en": "Open circles at $-2$ and $5$ with the segment between them represent $-2 < x < 5$."
+         "math": "x=-2,\\quad x=5",
+         "zh": "先讀數線的兩個分界點。空心點代表不包括端點。",
+         "en": "Read the two boundary values. Open dots exclude the endpoints."
         },
         {
          "title": {
-          "zh": "第 2 步 · 展開二次不等式",
-          "en": "Step 2 · Form the quadratic inequality"
+          "zh": "第 2 步 · 找出範圍",
+          "en": "Step 2 · Find the interval"
          },
-         "math": "(x+2)(x-5) < 0\n\\Rightarrow x^2-3x-10 < 0",
-         "zh": "先寫出兩個在端點等於零的因式，再看所選範圍內它們是否同號。取中間夾區間對應 $<0$，展開 $(x+2)(x-5) = x^2-3x-10 < 0$。答案是 B。",
-         "en": "Write factors that vanish at the endpoints and test whether their signs agree in the shaded range. The bounded interval corresponds to $<0$, giving $(x+2)(x-5) = x^2-3x-10 < 0$. The answer is B."
+         "math": "-2 < x < 5",
+         "zh": "線段在兩點之間，只取嚴格介乎兩端的數。",
+         "en": "The line joins the dots. Take only the values strictly between them."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 找出因式",
+          "en": "Step 3 · Find the factors"
+         },
+         "math": "(x+2)(x-5)",
+         "zh": "分界點 $r$ 令因式 $x-r$ 等於零，按兩點寫出乘積。",
+         "en": "Each boundary value $r$ makes $x-r$ zero. Form the product of the two factors."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 判斷正負",
+          "en": "Step 4 · Check the signs"
+         },
+         "math": "(x+2)(x-5)<0",
+         "zh": "中間兩因式異號，乘積為負，空心端點排除零。",
+         "en": "Between the roots the factors have opposite signs. Open endpoints exclude zero."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 展開括號",
+          "en": "Step 5 · Expand the brackets"
+         },
+         "math": "x^2-5x+2x-10<0\nx^2-3x-10<0",
+         "zh": "逐項相乘，再合併中間兩個一次項。選 B。",
+         "en": "Multiply term by term, then combine the two middle terms. Choose B."
         }
        ],
        "traps": [
@@ -2611,21 +3634,39 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 從十組中列出和為四的倍數的配對",
-          "en": "Step 1 · List qualifying pairs among the ten"
+          "zh": "第 1 步 · 找出所有可能",
+          "en": "Step 1 · Count all outcomes"
          },
-         "math": "\\{2,6\\}:8,\\quad\\{2,10\\}:12\n\\{4,8\\}:12,\\quad\\{6,10\\}:16",
-         "zh": "從 $5$ 個球抽 $2$ 個共有 $10$ 種組合；其中兩數之和為 $4$ 的倍數只有 $\\{2,6\\},\\{2,10\\},\\{4,8\\},\\{6,10\\}$ 共 $4$ 組。",
-         "en": "There are $C^5_2=10$ pairs in total, and $4$ of them have a sum divisible by $4$: $\\{2,6\\},\\{2,10\\},\\{4,8\\},\\{6,10\\}$."
+         "math": "C^5_2=\\frac{5\\times 4}{2}=10",
+         "zh": "同時抽兩個，交換次序仍是同一對，所以要除以 $2$。",
+         "en": "A simultaneous draw has no order. Divide by $2$ because reversing a pair gives the same draw."
         },
         {
          "title": {
-          "zh": "第 2 步 · 計算概率",
-          "en": "Step 2 · Compute the probability"
+          "zh": "第 2 步 · 分開情況",
+          "en": "Step 2 · List the cases"
          },
-         "math": "\\frac{4}{10} = \\frac{2}{5}",
-         "zh": "所求概率為 $\\frac{4}{10} = \\frac{2}{5}$。答案是 C。",
-         "en": "The required probability is $\\frac{4}{10} = \\frac{2}{5}$. The answer is C."
+         "math": "2+6=8,\\quad2+10=12",
+         "zh": "由最小的 $2$ 開始配對。配 $6$ 或 $10$ 才能令和是 $4$ 的倍數。",
+         "en": "Start with $2$. Pairing it with $6$ or $10$ gives a multiple of $4$."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 點算符合條件的情況",
+          "en": "Step 3 · Count favourable outcomes"
+         },
+         "math": "4+8=12,\\quad6+10=16",
+         "zh": "再從 $4$、$6$、$8$ 開始，只配更大的數，避免重複。",
+         "en": "Continue with $4$, $6$ and $8$. Pair each with larger numbers only to avoid duplicates."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 計算概率",
+          "en": "Step 4 · Find the probability"
+         },
+         "math": "P=\\frac{2+2}{10}=\\frac{2}{5}",
+         "zh": "把符合條件的配對數放在分子，全部等可能的配對數放在分母。選 C。",
+         "en": "Put the number of successful pairs over the total number of equally likely pairs. Choose C."
         }
        ],
        "traps": [
@@ -2688,21 +3729,30 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 計算每位字母與數字的選擇數",
-          "en": "Step 1 · Count choices per position"
+          "zh": "第 1 步 · 點算個數",
+          "en": "Step 1 · Count the values"
          },
-         "math": "26 \\times 26 \\times 10 \\times 10 \\times 10 \\times 10",
-         "zh": "每一格都要填，且每個選擇都可配下一格的所有選擇，所以要相乘。前兩位各有 $26$ 種字母選法，後四位各有 $10$ 種數字選法（允許重複）。",
-         "en": "Each position must be filled and permits every choice at the next position, so multiply the counts. Each of the $2$ letter positions has $26$ choices and each of the $4$ digit positions has $10$ choices (with repetition)."
+         "math": "26\\times 26=26^2",
+         "zh": "每個字母位置都有 $26$ 個選擇，可以重複，所以第二個位置仍有 $26$ 個選擇。",
+         "en": "Each letter has $26$ choices. Repetition is allowed, so the second still has $26$."
         },
         {
          "title": {
-          "zh": "第 2 步 · 以乘方表示總數",
-          "en": "Step 2 · Express as powers"
+          "zh": "第 2 步 · 計算乘積",
+          "en": "Step 2 · Multiply"
          },
-         "math": "26^2 \\times 10^4",
-         "zh": "由乘法原理得 $26^2 \\times 10^4$。答案是 D。",
-         "en": "By the multiplication rule, the total number of passcodes is $26^2 \\times 10^4$. The answer is D."
+         "math": "10\\times 10\\times 10\\times 10=10^4",
+         "zh": "由 $0$ 至 $9$ 共十個數字，四個位置各有十個選擇。",
+         "en": "There are ten digits from $0$ to $9$, giving ten choices in each of four places."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 運用乘法原理",
+          "en": "Step 3 · Use the multiplication rule"
+         },
+         "math": "26^2\\times 10^4",
+         "zh": "每一種第一部分的填法都能配上第二部分的所有填法，所以兩個數要相乘。選 D。",
+         "en": "Each choice for the first part goes with every choice for the second, so multiply the two counts. Choose D."
         }
        ],
        "traps": [
@@ -2765,21 +3815,39 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 確定千位數字的限制",
-          "en": "Step 1 · Fix the thousands digit"
+          "zh": "第 1 步 · 先處理限制",
+          "en": "Step 1 · Start with the restriction"
          },
-         "math": "\\text{Thousands digit} \\in \\{5, 6, 8\\} \\; (3 \\text{ choices})",
-         "zh": "先處理限制最多的一位，填好後便不能重用該數字。要組成大於 $5000$ 的四位數，千位只能選 $5, 6$ 或 $8$，共 $3$ 種選擇。",
-         "en": "Start with the most restricted position and remove that digit from the choices. To be greater than $5000$, the thousands digit must be $5, 6$, or $8$ ($3$ choices)."
+         "math": "\\{5,6,8\\}",
+         "zh": "大於 $5000$，先決定千位。其餘數字都不是零，千位用 $5$ 也可以。",
+         "en": "Start with the thousands digit to exceed $5000$. Even $5$ works because the remaining digits are nonzero."
         },
         {
          "title": {
-          "zh": "第 2 步 · 排列其餘三位數字",
-          "en": "Step 2 · Arrange the remaining three digits"
+          "zh": "第 2 步 · 找出可用位置",
+          "en": "Step 2 · Find the available positions"
          },
-         "math": "3 \\times P^4_3 = 3 \\times 24 = 72",
-         "zh": "從餘下 $4$ 個數字選 $3$ 個排列，共 $3 \\times P^4_3 = 72$ 個。答案是 A。",
-         "en": "Arrange $3$ of the remaining $4$ digits in $P^4_3 = 24$ ways, giving $3 \\times 24 = 72$. The answer is A."
+         "math": "5-1=4",
+         "zh": "數字不能重複，選好受限制的一位後，可用數字少了一個。",
+         "en": "Digits cannot repeat. Once the restricted place is filled, one fewer digit remains."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 排列其餘位置",
+          "en": "Step 3 · Fill the remaining positions"
+         },
+         "math": "4\\times 3\\times 2=24",
+         "zh": "按百位、十位、個位的次序填，每填一位便少一個選擇。",
+         "en": "Fill hundreds, tens and units in order. Each place uses one more digit."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 運用乘法原理",
+          "en": "Step 4 · Use the multiplication rule"
+         },
+         "math": "3\\times 24=72",
+         "zh": "第一步每個選擇都能配上以上所有排列。選 A。",
+         "en": "Each of the three starting choices works with every arrangement just counted. Choose A."
         }
        ],
        "traps": [
@@ -2844,21 +3912,48 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 按盒 $B$ 抽出的數字分類計數",
-          "en": "Step 1 · Count favourable pairs by box $B$'s card"
+          "zh": "第 1 步 · 找出所有可能",
+          "en": "Step 1 · Count all outcomes"
          },
-         "math": "B=4: 5 \\text{ ways}\nB=6: \\{2,4\\} \\;(2)\nB=5\\text{ or }7: A=4 \\;(1+1=2)",
-         "zh": "積要含至少兩個因數 $2$，可由一張提供兩個，或兩張各提供一個。共有 $5\\times 4 = 20$ 種配對。若 $B$ 抽中 $4$，則 $A$ 任抽皆可（$5$ 種）；若 $B=6$（含一個因數 $2$），則 $A$ 須抽偶數 $2,4$（$2$ 種）；若 $B=5$ 或 $7$（奇數），則 $A$ 須抽 $4$（各 $1$ 種）。",
-         "en": "The product needs two factors of $2$. One card can supply both, or each can supply one. There are $20$ pairs. If $B=4$, any card from $A$ works ($5$); if $B=6$, $A$ must be even ($2,4$, giving $2$); if $B=5$ or $7$, $A$ must be $4$ ($2$)."
+         "math": "5\\times 4=20",
+         "zh": "甲盒的每張卡都能配乙盒任何一張，先算總配對數。",
+         "en": "Each card in box A pairs with any card in box B. Count all pairs first."
         },
         {
          "title": {
-          "zh": "第 2 步 · 計算概率",
-          "en": "Step 2 · Compute the probability"
+          "zh": "第 2 步 · 當 $B=4$",
+          "en": "Step 2 · When $B=4$"
          },
-         "math": "\\frac{5 + 2 + 2}{20} = \\frac{9}{20}",
-         "zh": "合計 $9$ 種有利配對，概率為 $\\frac{9}{20}$。答案是 D。",
-         "en": "In total $9$ pairs work, so the probability is $\\frac{9}{20}$. The answer is D."
+         "math": "B=4,\\quad A\\in \\{1,2,3,4,5\\}",
+         "zh": "乙盒抽到 $4$，已經有因數 $4$，所以甲盒五張卡都合適。",
+         "en": "A $4$ from box B already supplies the factor $4$, so all five cards in A work."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 當 $B=6$",
+          "en": "Step 3 · When $B=6$"
+         },
+         "math": "B=6,\\quad A\\in \\{2,4\\}",
+         "zh": "$6$ 只提供一個因數 $2$，要湊成 $4$，甲盒必須抽到偶數。",
+         "en": "The $6$ supplies one factor of $2$. To make $4$, the card from A must be even."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 當 $B=5$ 或 $7$",
+          "en": "Step 4 · When $B=5$ or $7$"
+         },
+         "math": "B\\in \\{5,7\\},\\quad A=4",
+         "zh": "這兩個都是奇數，只能靠甲盒的 $4$，各有一種配法。",
+         "en": "Both are odd. Each needs the $4$ from A, giving one pair each."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 計算概率",
+          "en": "Step 5 · Find the probability"
+         },
+         "math": "P=\\frac{5+2+1+1}{20}=\\frac{9}{20}",
+         "zh": "按乙盒抽到的卡分類，四類沒有重疊，可直接相加。選 D。",
+         "en": "The four cases use different cards from B, so add their counts before dividing by the total. Choose D."
         }
        ],
        "traps": [
@@ -2921,21 +4016,39 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 代入根並整理出整體式",
-          "en": "Step 1 · Substitute $\\alpha$ and isolate $3\\alpha^2-6\\alpha$"
+          "zh": "第 1 步 · 把根 $\\alpha$ 代入方程",
+          "en": "Step 1 · Substitute the root $\\alpha$"
          },
-         "math": "3\\alpha^2 - 6\\alpha + 2 = 0\n\\Rightarrow 3\\alpha^2 - 6\\alpha = -2",
-         "zh": "目標的首兩項剛好是原式首兩項的兩倍。把 $x=\\alpha$ 代入方程得 $3\\alpha^2 - 6\\alpha = -2$。",
-         "en": "The first two terms of the target double those in the equation. Substituting $x=\\alpha$ gives $3\\alpha^2 - 6\\alpha = -2$."
+         "math": "3\\alpha^2-6\\alpha+2=0",
+         "zh": "$\\alpha$ 是方程的根，代入後左邊等於零。",
+         "en": "As $\\alpha$ is a root, substituting it gives zero on the left."
         },
         {
          "title": {
-          "zh": "第 2 步 · 整體代入求值",
-          "en": "Step 2 · Substitute as a whole expression"
+          "zh": "第 2 步 · 移項",
+          "en": "Step 2 · Move terms"
          },
-         "math": "6\\alpha^2 - 12\\alpha + 7\n= 2(3\\alpha^2 - 6\\alpha) + 7\n= 2(-2) + 7\n= 3",
-         "zh": "把前兩項抽公因式 $2$，代入 $-2$ 得 $2(-2)+7=3$。答案是 B。",
-         "en": "Factoring $2$ from the first two terms gives $2(-2)+7=3$. The answer is B."
+         "math": "3\\alpha^2-6\\alpha=-2",
+         "zh": "先移走常數項，保留兩個含 $\\alpha$ 的項作為整體。",
+         "en": "Move the constant and keep both terms in $\\alpha$ together."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 找出因式",
+          "en": "Step 3 · Find the factors"
+         },
+         "math": "6\\alpha^2-12\\alpha+7\n=2(3\\alpha^2-6\\alpha)+7",
+         "zh": "目標式首兩項的係數都大了一倍，只從這兩項抽出 $2$。",
+         "en": "The first two coefficients have doubled. Factor $2$ out of just those terms."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 代入整個括號的值",
+          "en": "Step 4 · Replace the entire bracket"
+         },
+         "math": "2(-2)+7=-4+7=3",
+         "zh": "括號內正好是第二步的整體，直接換成 $-2$。選 B。",
+         "en": "The bracket is exactly the expression from Step 2. Replace it with $-2$. Choose B."
         }
        ],
        "traps": [
@@ -2998,21 +4111,39 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 展開複數乘積",
-          "en": "Step 1 · Expand the product"
+          "zh": "第 1 步 · 展開括號",
+          "en": "Step 1 · Expand the brackets"
          },
-         "math": "(3+i)(k-2i)\n= 3k - 6i + ki - 2i^2\n= (3k+2) + (k-6)i",
-         "zh": "乘積為實數，目標是讓兩個含 $i$ 的一次項相消。展開並利用 $i^2=-1$ 整理出實部與虛部。",
-         "en": "For a real product the two linear terms in $i$ must cancel. Expand and simplify using $i^2=-1$ to separate real and imaginary parts."
+         "math": "(3+i)(k-2i)\n=3k-6i+ki-2i^2",
+         "zh": "要判斷何時是實數，先逐項相乘，找出所有含 $i$ 的項。",
+         "en": "To see when the product is real, expand to find all terms involving $i$."
         },
         {
          "title": {
-          "zh": "第 2 步 · 令虛部等於零",
-          "en": "Step 2 · Set the imaginary part to zero"
+          "zh": "第 2 步 · 代入已知值",
+          "en": "Step 2 · Substitute the known values"
          },
-         "math": "k - 6 = 0\n\\Rightarrow k = 6",
-         "zh": "該複數為實數即虛部為 $0$，故 $k-6=0 \\Rightarrow k=6$。答案是 C。",
-         "en": "For the product to be real, its imaginary part must be $0$, giving $k-6=0$ and $k=6$. The answer is C."
+         "math": "-2i^2=-2(-1)=2",
+         "zh": "因為 $i^2=-1$，最後一項其實是實數。",
+         "en": "Since $i^2=-1$, the last term is real."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 整理同類項",
+          "en": "Step 3 · Collect like terms"
+         },
+         "math": "(3k+2)+(k-6)i",
+         "zh": "從 $-6i+ki$ 抽出 $i$，括號內就是虛部。",
+         "en": "Factor $i$ out of $-6i+ki$. Its coefficient is the imaginary part."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 解方程",
+          "en": "Step 4 · Solve the equation"
+         },
+         "math": "k-6=0\n\\Rightarrow k=6",
+         "zh": "要令整個乘積是實數，虛部必須等於零。選 C。",
+         "en": "For a real product, the imaginary part must be zero. Choose C."
         }
        ],
        "traps": [
@@ -3088,21 +4219,39 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 先求三題全對的概率",
-          "en": "Step 1 · Find the probability of three correct answers"
+          "zh": "第 1 步 · 先看相反情況",
+          "en": "Step 1 · Consider the complement"
          },
-         "math": "P(\\text{all 3 correct})\n= \\frac{1}{3}\\times\\frac{1}{4}\\times\\frac{1}{6}\n= \\frac{1}{72}",
-         "zh": "「至多答對 $2$ 題」的反面就是「$3$ 題全對」，概率為三者相乘 $\\frac{1}{72}$。",
-         "en": "The complement of 'at most $2$ correct' is 'all $3$ correct', with probability $\\frac{1}{3}\\times\\frac{1}{4}\\times\\frac{1}{6}=\\frac{1}{72}$."
+         "math": "X\\le 2\\quad\\text{vs.}\\quad X=3",
+         "zh": "用 $X$ 表示答對題數。「至多兩題」只排除三題全對。",
+         "en": "Let $X$ count correct answers. At most two excludes only three correct answers."
         },
         {
          "title": {
-          "zh": "第 2 步 · 用 $1$ 減去補集",
-          "en": "Step 2 · Subtract from $1$"
+          "zh": "第 2 步 · 計算乘積",
+          "en": "Step 2 · Multiply"
+         },
+         "math": "\\frac{1}{3}\\times \\frac{1}{4}\\times \\frac{1}{6}",
+         "zh": "各題獨立，全對要把三題答對的概率相乘。",
+         "en": "The answers are independent. Multiply the three probabilities of a correct answer."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 計算概率",
+          "en": "Step 3 · Find the probability"
+         },
+         "math": "\\frac{1}{3\\times 4\\times 6}=\\frac{1}{72}",
+         "zh": "分子全部是 $1$，分母相乘，得到全對的概率。",
+         "en": "All numerators are $1$. Multiply the denominators to get the probability of all correct."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 用一減去補集概率",
+          "en": "Step 4 · Subtract from one"
          },
          "math": "1 - \\frac{1}{72} = \\frac{71}{72}",
-         "zh": "所求概率為 $1 - \\frac{1}{72} = \\frac{71}{72}$。答案是 B。",
-         "en": "Subtracting from $1$ gives $\\frac{71}{72}$. The answer is B."
+         "zh": "從總概率 $1$ 扣去剛才唯一排除的情況。選 B。",
+         "en": "Subtract the only excluded case from the total probability of $1$. Choose B."
         }
        ],
        "traps": [
@@ -3165,21 +4314,48 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 先求首兩張皆黃的概率",
-          "en": "Step 1 · Find the probability of two yellow cards"
+          "zh": "第 1 步 · 先看相反情況",
+          "en": "Step 1 · Consider the complement"
          },
-         "math": "P(\\text{both yellow})\n= \\frac{2}{6}\\times\\frac{1}{5}\n= \\frac{1}{15}",
-         "zh": "「至多 $2$ 次內抽到藍卡」的反面是「前 $2$ 次全抽黃卡」，不放回時概率為 $\\frac{2}{6}\\times\\frac{1}{5}=\\frac{1}{15}$。",
-         "en": "The complement of getting a blue card in at most $2$ draws is drawing yellow both times, with probability $\\frac{2}{6}\\times\\frac{1}{5}=\\frac{1}{15}$."
+         "math": "4+2=6,\\quad 6-4=2",
+         "zh": "兩次內未抽到藍卡，表示兩次都是黃卡。六張卡中有兩張黃卡。",
+         "en": "Failure within two draws means two yellow cards. Two of the six are yellow."
         },
         {
          "title": {
-          "zh": "第 2 步 · 用 $1$ 減去補集",
-          "en": "Step 2 · Subtract from $1$"
+          "zh": "第 2 步 · 第一次失敗",
+          "en": "Step 2 · First failure"
+         },
+         "math": "\\frac{2}{6}",
+         "zh": "第一次失敗的概率是不能成功的數目除以總數。",
+         "en": "For the first failure, divide the number of unsuccessful choices by the total."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 第二次也失敗",
+          "en": "Step 3 · Second failure"
+         },
+         "math": "\\frac{2-1}{6-1}=\\frac{1}{5}",
+         "zh": "第一次失敗後不放回，剩下的失敗選擇和總數都少一個。",
+         "en": "After a failure without replacement, both the unsuccessful count and the total drop by one."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 計算概率",
+          "en": "Step 4 · Find the probability"
+         },
+         "math": "\\frac{2}{6}\\times \\frac{1}{5}=\\frac{1}{15}",
+         "zh": "沿着連續兩次失敗的路徑，將兩個概率相乘。",
+         "en": "Multiply along the path of two successive failures."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 用一減去補集概率",
+          "en": "Step 5 · Subtract from one"
          },
          "math": "1 - \\frac{1}{15} = \\frac{14}{15}",
-         "zh": "因此所求概率為 $1 - \\frac{1}{15} = \\frac{14}{15}$。答案是 A。",
-         "en": "Hence the probability is $1 - \\frac{1}{15} = \\frac{14}{15}$. The answer is A."
+         "zh": "扣去兩次都失敗的情況，便包括第一次或第二次成功。選 A。",
+         "en": "Remove two failures to include success on the first or second try. Choose A."
         }
        ],
        "traps": [
@@ -3243,21 +4419,48 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 交錯弓形圓周角與內角和求 $\\angle ADE$",
-          "en": "Step 1 · Use alternate segment and triangle angle sum"
+          "zh": "第 1 步 · 用交錯弓形圓周角",
+          "en": "Step 1 · Use the alternate segment theorem"
          },
-         "math": "\\angle CAD = \\angle CDT = 37^\\circ\n\\angle AED = \\angle BEC = 102^\\circ\n\\Rightarrow \\angle ADE\n= 180^\\circ - 102^\\circ - 37^\\circ\n= 41^\\circ",
-         "zh": "由交錯弓形圓周角得 $\\angle CAD = 37^\\circ$，再由對頂角 $\\angle AED = 102^\\circ$，於 $\\triangle AED$ 得 $\\angle ADE = 41^\\circ$。",
-         "en": "By the alternate segment theorem, $\\angle CAD = 37^\\circ$. Since $\\angle AED = \\angle BEC = 102^\\circ$, $\\triangle AED$ gives $\\angle ADE = 41^\\circ$."
+         "math": "\\angle CAD=\\angle CDT=37^\\circ",
+         "zh": "找出切線與弦 $CD$ 形成的角。由交錯弓形圓周角定理，它等於 $A$ 處對着這條弦的角。",
+         "en": "Find the angle between the tangent and chord $CD$. It equals the angle at $A$ standing on that chord in the alternate segment."
         },
         {
          "title": {
-          "zh": "第 2 步 · 利用半圓上的圓周角求 $\\angle CDE$",
-          "en": "Step 2 · Use angle in semi-circle"
+          "zh": "第 2 步 · 找對頂角",
+          "en": "Step 2 · Find vertically opposite angles"
          },
-         "math": "\\angle ADC = 90^\\circ\n\\Rightarrow \\angle CDE\n= 90^\\circ - 41^\\circ\n= 49^\\circ",
-         "zh": "因 $AC$ 為直徑，故 $\\angle ADC = 90^\\circ$，從而 $\\angle CDE = 90^\\circ - 41^\\circ = 49^\\circ$。答案是 D。",
-         "en": "Since $AC$ is a diameter, $\\angle ADC = 90^\\circ$, so $\\angle CDE = 90^\\circ - 41^\\circ = 49^\\circ$. The answer is D."
+         "math": "\\angle AED=\\angle BEC=102^\\circ",
+         "zh": "兩條弦在 $E$ 相交，交點兩旁的對頂角相等。",
+         "en": "The chords cross at $E$. Vertically opposite angles are equal."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 利用三角形內角和",
+          "en": "Step 3 · Use the triangle angle sum"
+         },
+         "math": "\\angle ADE=180^\\circ-102^\\circ-37^\\circ=41^\\circ",
+         "zh": "只看 $\\triangle ADE$。從內角和 $180^\\circ$ 扣去另外兩角，餘下就是 $D$ 處的角。",
+         "en": "Focus on $\\triangle ADE$. Subtract the two known angles from $180^\\circ$ to find the angle at $D$."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 找半圓內的直角",
+          "en": "Step 4 · Find the angle in a semicircle"
+         },
+         "math": "\\angle ADC=90^\\circ",
+         "zh": "直徑 $AC$ 的兩端連到圓周上的 $D$，半圓內的圓周角是直角。",
+         "en": "Join the ends of diameter $AC$ to $D$ on the circle. An angle in a semicircle is a right angle."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 扣去已知部分",
+          "en": "Step 5 · Subtract the known part"
+         },
+         "math": "\\angle CDE=90^\\circ-41^\\circ=49^\\circ",
+         "zh": "在 $D$ 處，從整個大角減去已知的小角，餘下就是 $\\angle CDE$。選 D。",
+         "en": "At $D$, subtract the known smaller angle from the whole angle. The part left is $\\angle CDE$. Choose D."
         }
        ],
        "traps": [
@@ -3376,13 +4579,40 @@ window.LEARN_TOPIC_EX02 = {
         ],
         "steps": [
          {
-          "zh": "用切線與弦 CD 的夾角找 A 處的角，再用對頂角找 E 處的角。",
-          "en": "Use the tangent and chord CD for the angle at A and vertically opposite angles at E.",
-          "mathLines": [
-           "\\angle CAD = 37^\\circ, \\quad \\angle AED = 102^\\circ",
-           "\\angle ADE = 180^\\circ - 102^\\circ - 37^\\circ = 41^\\circ"
+          "ref": "(angle in the alternate segment)",
+          "arcs": [
+           [
+            "A",
+            "C",
+            "D",
+            "37°",
+            "accent",
+            32
+           ]
           ],
-          "ref": "(∠ in alt. segment; vert. opp. ∠s; ∠ sum of △)",
+          "zh": "找出切線與弦 $CD$ 形成的角。由交錯弓形圓周角定理，它等於 $A$ 處對着這條弦的角。",
+          "en": "Find the angle between the tangent and chord $CD$. It equals the angle at $A$ standing on that chord in the alternate segment.",
+          "mathLines": [
+           "\\angle CAD=\\angle CDT=37^\\circ"
+          ]
+         },
+         {
+          "ref": "(vertically opposite angles)",
+          "polygons": [
+           [
+            "A",
+            "E",
+            "D"
+           ]
+          ],
+          "zh": "兩條弦在 $E$ 相交，交點兩旁的對頂角相等。",
+          "en": "The chords cross at $E$. Vertically opposite angles are equal.",
+          "mathLines": [
+           "\\angle AED=\\angle BEC=102^\\circ"
+          ]
+         },
+         {
+          "ref": "(angle sum of a triangle)",
           "polygons": [
            [
             "A",
@@ -3392,14 +4622,6 @@ window.LEARN_TOPIC_EX02 = {
           ],
           "arcs": [
            [
-            "A",
-            "C",
-            "D",
-            "37°",
-            "accent",
-            32
-           ],
-           [
             "D",
             "A",
             "E",
@@ -3407,16 +4629,22 @@ window.LEARN_TOPIC_EX02 = {
             "claim",
             28
            ]
+          ],
+          "zh": "只看 $\\triangle ADE$。從內角和 $180^\\circ$ 扣去另外兩角，餘下就是 $D$ 處的角。",
+          "en": "Focus on $\\triangle ADE$. Subtract the two known angles from $180^\\circ$ to find the angle at $D$.",
+          "mathLines": [
+           "\\angle ADE=180^\\circ-102^\\circ-37^\\circ=41^\\circ"
           ]
          },
          {
-          "zh": "直徑 AC 在 D 處對直角，扣去已知部分。",
-          "en": "Diameter AC gives a right angle at D. Subtract the known part.",
-          "mathLines": [
-           "\\angle ADC = 90^\\circ",
-           "\\angle CDE = 90^\\circ - 41^\\circ = 49^\\circ"
+          "ref": "(angle in a semicircle)",
+          "polygons": [
+           [
+            "A",
+            "D",
+            "C"
+           ]
           ],
-          "ref": "(∠ in semi-circle)",
           "arcs": [
            [
             "D",
@@ -3425,7 +4653,16 @@ window.LEARN_TOPIC_EX02 = {
             "90°",
             "accent",
             16
-           ],
+           ]
+          ],
+          "zh": "直徑 $AC$ 的兩端連到圓周上的 $D$，半圓內的圓周角是直角。",
+          "en": "Join the ends of diameter $AC$ to $D$ on the circle. An angle in a semicircle is a right angle.",
+          "mathLines": [
+           "\\angle ADC=90^\\circ"
+          ]
+         },
+         {
+          "arcs": [
            [
             "D",
             "C",
@@ -3436,7 +4673,12 @@ window.LEARN_TOPIC_EX02 = {
            ]
           ],
           "final": true,
-          "answer": "∠CDE = 49° (D)"
+          "answer": "∠CDE = 49° (D)",
+          "zh": "在 $D$ 處，從整個大角減去已知的小角，餘下就是 $\\angle CDE$。選 D。",
+          "en": "At $D$, subtract the known smaller angle from the whole angle. The part left is $\\angle CDE$. Choose D.",
+          "mathLines": [
+           "\\angle CDE=90^\\circ-41^\\circ=49^\\circ"
+          ]
          }
         ],
         "cx": 197.938,
@@ -3487,30 +4729,75 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 由平行線和三角形內角和求角",
-          "en": "Step 1 · Use parallel lines and the triangle angle sum"
+          "zh": "第 1 步 · 求 $\\angle ABD$",
+          "en": "Step 1 · Find $\\angle ABD$"
          },
-         "math": "\\angle ABD = \\angle CTE = 24^\\circ\n\\Rightarrow \\angle BAC\n= 180^\\circ - (180^\\circ-82^\\circ) - 24^\\circ\n= 58^\\circ",
-         "zh": "因 $AB // TC$，內錯角 $\\angle ABD = \\angle CTE = 24^\\circ$。在 $\\triangle ABE$ 中，$\\angle AEB = 98^\\circ$，故 $\\angle BAC = 58^\\circ$。",
-         "en": "Since $AB // TC$, alternate angle $\\angle ABD = \\angle CTE = 24^\\circ$. In $\\triangle ABE$, $\\angle AEB = 98^\\circ$, so $\\angle BAC = 58^\\circ$."
+         "math": "\\angle ABD=\\angle CTE=24^\\circ",
+         "zh": "$AB$ 與 $TC$ 平行，沿 $BT$ 找內錯角。",
+         "en": "Since $AB$ and $TC$ are parallel, follow $BT$ to find alternate angles."
         },
         {
          "title": {
-          "zh": "第 2 步 · 求 $\\angle DCT$ 並用交錯弓形圓周角",
-          "en": "Step 2 · Find $\\angle DCT$ and apply alternate segment"
+          "zh": "第 2 步 · 求 $\\angle AEB$",
+          "en": "Step 2 · Find $\\angle AEB$"
          },
-         "math": "\\angle ACT = \\angle BAC = 58^\\circ\n\\angle ACD = \\angle ABD = 24^\\circ\n\\Rightarrow \\angle DCT\n= 58^\\circ - 24^\\circ\n= 34^\\circ",
-         "zh": "由 $AB // TC$ 得 $\\angle ACT = 58^\\circ$，由同弓形圓周角得 $\\angle ACD = 24^\\circ$，相減得 $\\angle DCT = 34^\\circ$，再由交錯弓形圓周角得 $\\angle DAC = 34^\\circ$。",
-         "en": "By $AB // TC$, $\\angle ACT = 58^\\circ$; by same segment, $\\angle ACD = 24^\\circ$, so $\\angle DCT = 34^\\circ$, giving $\\angle DAC = 34^\\circ$ by the alternate segment theorem."
+         "math": "\\angle AEB=180^\\circ-82^\\circ=98^\\circ",
+         "zh": "在 $E$ 處，直線上的兩個鄰角合共 $180^\\circ$，扣去已知的一角。",
+         "en": "The adjacent angles on the straight line at $E$ total $180^\\circ$. Subtract the known angle."
         },
         {
          "title": {
-          "zh": "第 3 步 · 在 $\\triangle ADE$ 中求 $\\angle ADE$",
-          "en": "Step 3 · Find $\\angle ADE$ in $\\triangle ADE$"
+          "zh": "第 3 步 · 求 $\\angle BAE$",
+          "en": "Step 3 · Find $\\angle BAE$"
          },
-         "math": "\\angle ADE\n= 180^\\circ - 82^\\circ - 34^\\circ\n= 64^\\circ",
-         "zh": "在 $\\triangle ADE$ 中，$\\angle ADE = 180^\\circ - 82^\\circ - 34^\\circ = 64^\\circ$。答案是 C。",
-         "en": "In $\\triangle ADE$, $\\angle ADE = 180^\\circ - 82^\\circ - 34^\\circ = 64^\\circ$. The answer is C."
+         "math": "\\angle BAE=180^\\circ-98^\\circ-24^\\circ=58^\\circ",
+         "zh": "只看 $\\triangle BAE$。從內角和 $180^\\circ$ 扣去另外兩角，餘下就是 $A$ 處的角。",
+         "en": "Focus on $\\triangle BAE$. Subtract the two known angles from $180^\\circ$ to find the angle at $A$."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 求 $\\angle ACT$",
+          "en": "Step 4 · Find $\\angle ACT$"
+         },
+         "math": "\\angle ACT=\\angle BAC=58^\\circ",
+         "zh": "$E$ 在 $AC$ 上，剛求的就是 $\\angle BAC$。沿 $AC$ 再找一對內錯角。",
+         "en": "Since $E$ lies on $AC$, the angle just found is $\\angle BAC$. Use $AC$ to find another pair of alternate angles."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 找同弓形內的角",
+          "en": "Step 5 · Match angles in the same segment"
+         },
+         "math": "\\angle ACD=\\angle ABD=24^\\circ",
+         "zh": "連接 $CD$。兩角都對着弦 $AD$，而 $C$ 和 $B$ 在弦的同一側，故同弓形內的角相等。",
+         "en": "Join $CD$. Both angles stand on chord $AD$, with $C$ and $B$ on the same side. Angles in the same segment are equal."
+        },
+        {
+         "title": {
+          "zh": "第 6 步 · 求 $\\angle DCT$",
+          "en": "Step 6 · Find $\\angle DCT$"
+         },
+         "math": "\\angle DCT=58^\\circ-24^\\circ=34^\\circ",
+         "zh": "在 $C$ 處，從整個大角減去已知的小角，餘下就是 $\\angle DCT$。",
+         "en": "At $C$, subtract the known smaller angle from the whole angle. The part left is $\\angle DCT$."
+        },
+        {
+         "title": {
+          "zh": "第 7 步 · 用交錯弓形圓周角",
+          "en": "Step 7 · Use the alternate segment theorem"
+         },
+         "math": "\\angle DAC=\\angle DCT=34^\\circ",
+         "zh": "找出切線與弦 $DC$ 形成的角。由交錯弓形圓周角定理，它等於 $A$ 處對着這條弦的角。",
+         "en": "Find the angle between the tangent and chord $DC$. It equals the angle at $A$ standing on that chord in the alternate segment."
+        },
+        {
+         "title": {
+          "zh": "第 8 步 · 求 $\\angle ADE$",
+          "en": "Step 8 · Find $\\angle ADE$"
+         },
+         "math": "\\angle ADE=180^\\circ-82^\\circ-34^\\circ=64^\\circ",
+         "zh": "只看 $\\triangle ADE$。從內角和 $180^\\circ$ 扣去另外兩角，餘下就是 $D$ 處的角。選 C。",
+         "en": "Focus on $\\triangle ADE$. Subtract the two known angles from $180^\\circ$ to find the angle at $D$. Choose C."
         }
        ],
        "traps": [
@@ -3639,13 +4926,40 @@ window.LEARN_TOPIC_EX02 = {
         ],
         "steps": [
          {
-          "zh": "由平行線內錯角找 B 處的角。E 處取鄰補角，再用三角形 ABE。",
-          "en": "Use alternate angles at B and the supplementary angle at E in triangle ABE.",
-          "mathLines": [
-           "\\angle ABD = 24^\\circ",
-           "\\angle BAC = 180^\\circ - 98^\\circ - 24^\\circ = 58^\\circ"
+          "ref": "(alternate angles)",
+          "arcs": [
+           [
+            "B",
+            "A",
+            "D",
+            "24°",
+            "accent",
+            28
+           ]
           ],
-          "ref": "(alt. ∠s, AB // TC; ∠ sum of △)",
+          "zh": "$AB$ 與 $TC$ 平行，沿 $BT$ 找內錯角。",
+          "en": "Since $AB$ and $TC$ are parallel, follow $BT$ to find alternate angles.",
+          "mathLines": [
+           "\\angle ABD=\\angle CTE=24^\\circ"
+          ]
+         },
+         {
+          "ref": "(angles on a straight line)",
+          "polygons": [
+           [
+            "A",
+            "B",
+            "E"
+           ]
+          ],
+          "zh": "在 $E$ 處，直線上的兩個鄰角合共 $180^\\circ$，扣去已知的一角。",
+          "en": "The adjacent angles on the straight line at $E$ total $180^\\circ$. Subtract the known angle.",
+          "mathLines": [
+           "\\angle AEB=180^\\circ-82^\\circ=98^\\circ"
+          ]
+         },
+         {
+          "ref": "(angle sum of a triangle)",
           "polygons": [
            [
             "A",
@@ -3655,14 +4969,6 @@ window.LEARN_TOPIC_EX02 = {
           ],
           "arcs": [
            [
-            "B",
-            "A",
-            "D",
-            "24°",
-            "accent",
-            28
-           ],
-           [
             "A",
             "B",
             "C",
@@ -3670,16 +4976,35 @@ window.LEARN_TOPIC_EX02 = {
             "claim",
             26
            ]
+          ],
+          "zh": "只看 $\\triangle BAE$。從內角和 $180^\\circ$ 扣去另外兩角，餘下就是 $A$ 處的角。",
+          "en": "Focus on $\\triangle BAE$. Subtract the two known angles from $180^\\circ$ to find the angle at $A$.",
+          "mathLines": [
+           "\\angle BAE=180^\\circ-98^\\circ-24^\\circ=58^\\circ"
           ]
          },
          {
-          "zh": "由平行線及同弓形得 ACT 與 ACD，兩角相減後用交錯弓形把角轉到 A。",
-          "en": "Parallel lines and the same segment give ACT and ACD. Subtract them and transfer the result to A by the alternate segment theorem.",
-          "mathLines": [
-           "\\angle DCT = 58^\\circ - 24^\\circ = 34^\\circ",
-           "\\angle DAC = \\angle DCT = 34^\\circ"
+          "ref": "(alternate angles)",
+          "rays": [
+           [
+            "A",
+            "B",
+            "accent"
+           ],
+           [
+            "C",
+            "T",
+            "accent"
+           ]
           ],
-          "ref": "(alt. ∠s; ∠s in the same segment; ∠ in alt. segment)",
+          "zh": "$E$ 在 $AC$ 上，剛求的就是 $\\angle BAC$。沿 $AC$ 再找一對內錯角。",
+          "en": "Since $E$ lies on $AC$, the angle just found is $\\angle BAC$. Use $AC$ to find another pair of alternate angles.",
+          "mathLines": [
+           "\\angle ACT=\\angle BAC=58^\\circ"
+          ]
+         },
+         {
+          "ref": "(angles in the same segment)",
           "lines": [
            [
             "C",
@@ -3687,6 +5012,25 @@ window.LEARN_TOPIC_EX02 = {
             "ink"
            ]
           ],
+          "rays": [
+           [
+            "C",
+            "A",
+            "accent"
+           ],
+           [
+            "C",
+            "D",
+            "accent"
+           ]
+          ],
+          "zh": "連接 $CD$。兩角都對着弦 $AD$，而 $C$ 和 $B$ 在弦的同一側，故同弓形內的角相等。",
+          "en": "Join $CD$. Both angles stand on chord $AD$, with $C$ and $B$ on the same side. Angles in the same segment are equal.",
+          "mathLines": [
+           "\\angle ACD=\\angle ABD=24^\\circ"
+          ]
+         },
+         {
           "arcs": [
            [
             "C",
@@ -3695,7 +5039,17 @@ window.LEARN_TOPIC_EX02 = {
             "34°",
             "accent",
             28
-           ],
+           ]
+          ],
+          "zh": "在 $C$ 處，從整個大角減去已知的小角，餘下就是 $\\angle DCT$。",
+          "en": "At $C$, subtract the known smaller angle from the whole angle. The part left is $\\angle DCT$.",
+          "mathLines": [
+           "\\angle DCT=58^\\circ-24^\\circ=34^\\circ"
+          ]
+         },
+         {
+          "ref": "(angle in the alternate segment)",
+          "arcs": [
            [
             "A",
             "D",
@@ -3704,15 +5058,15 @@ window.LEARN_TOPIC_EX02 = {
             "claim",
             28
            ]
+          ],
+          "zh": "找出切線與弦 $DC$ 形成的角。由交錯弓形圓周角定理，它等於 $A$ 處對着這條弦的角。",
+          "en": "Find the angle between the tangent and chord $DC$. It equals the angle at $A$ standing on that chord in the alternate segment.",
+          "mathLines": [
+           "\\angle DAC=\\angle DCT=34^\\circ"
           ]
          },
          {
-          "zh": "A、E、C 共線，在三角形 ADE 求餘角。",
-          "en": "A, E and C are collinear. Find the remaining angle of triangle ADE.",
-          "mathLines": [
-           "\\angle ADE = 180^\\circ - 82^\\circ - 34^\\circ = 64^\\circ"
-          ],
-          "ref": "(∠ sum of △)",
+          "ref": "(angle sum of a triangle)",
           "polygons": [
            [
             "A",
@@ -3731,7 +5085,12 @@ window.LEARN_TOPIC_EX02 = {
            ]
           ],
           "final": true,
-          "answer": "∠ADE = 64° (C)"
+          "answer": "∠ADE = 64° (C)",
+          "zh": "只看 $\\triangle ADE$。從內角和 $180^\\circ$ 扣去另外兩角，餘下就是 $D$ 處的角。選 C。",
+          "en": "Focus on $\\triangle ADE$. Subtract the two known angles from $180^\\circ$ to find the angle at $D$. Choose C.",
+          "mathLines": [
+           "\\angle ADE=180^\\circ-82^\\circ-34^\\circ=64^\\circ"
+          ]
          }
         ],
         "cx": 137.0,
@@ -3780,21 +5139,48 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 用交錯弓形圓周角把切線角轉進圓內",
-          "en": "Step 1 · Transfer tangent angles via alternate segment"
+          "zh": "第 1 步 · 求 $\\angle ACD$",
+          "en": "Step 1 · Find $\\angle ACD$"
          },
-         "math": "\\angle ACD = \\angle DAP = 44^\\circ\n\\angle BAC = \\angle CBQ = 41^\\circ",
-         "zh": "先標出每條切線配合的弦，分別是 AD 和 BC。由交錯弓形圓周角，切線 $PA$ 得 $\\angle ACD = 44^\\circ$，切線 $QB$ 得 $\\angle BAC = 41^\\circ$。",
-         "en": "Identify the chord at each tangent first, AD and BC respectively. By the alternate segment theorem, tangent $PA$ gives $\\angle ACD = 44^\\circ$ and tangent $QB$ gives $\\angle BAC = 41^\\circ$."
+         "math": "\\angle ACD=\\angle DAP=44^\\circ",
+         "zh": "找出切線與弦 $AD$ 形成的角。由交錯弓形圓周角定理，它等於 $C$ 處對着這條弦的角。",
+         "en": "Find the angle between the tangent and chord $AD$. It equals the angle at $C$ standing on that chord in the alternate segment."
         },
         {
          "title": {
-          "zh": "第 2 步 · 在 $\\triangle ACD$ 求 $\\angle CAD$ 並用圓內接四邊形",
-          "en": "Step 2 · Find $\\angle CAD$ and use cyclic quad $ABCD$"
+          "zh": "第 2 步 · 求 $\\angle BAC$",
+          "en": "Step 2 · Find $\\angle BAC$"
          },
-         "math": "\\angle CAD\n= 180^\\circ - 76^\\circ - 44^\\circ\n= 60^\\circ\n\\Rightarrow \\angle BAD\n= 41^\\circ + 60^\\circ\n= 101^\\circ\n\\Rightarrow \\angle BCD\n= 180^\\circ - 101^\\circ\n= 79^\\circ",
-         "zh": "於 $\\triangle ACD$ 得 $\\angle CAD = 60^\\circ$，故 $\\angle BAD = 101^\\circ$，由圓內接四邊形對角互補得 $\\angle BCD = 79^\\circ$。答案是 A。",
-         "en": "In $\\triangle ACD$, $\\angle CAD = 60^\\circ$, so $\\angle BAD = 101^\\circ$. Opposite angles of cyclic quad $ABCD$ give $\\angle BCD = 79^\\circ$. The answer is A."
+         "math": "\\angle BAC=\\angle CBQ=41^\\circ",
+         "zh": "找出切線與弦 $BC$ 形成的角。由交錯弓形圓周角定理，它等於 $A$ 處對着這條弦的角。",
+         "en": "Find the angle between the tangent and chord $BC$. It equals the angle at $A$ standing on that chord in the alternate segment."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 求 $\\angle CAD$",
+          "en": "Step 3 · Find $\\angle CAD$"
+         },
+         "math": "\\angle CAD=180^\\circ-76^\\circ-44^\\circ=60^\\circ",
+         "zh": "只看 $\\triangle CAD$。從內角和 $180^\\circ$ 扣去另外兩角，餘下就是 $A$ 處的角。",
+         "en": "Focus on $\\triangle CAD$. Subtract the two known angles from $180^\\circ$ to find the angle at $A$."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 求 $\\angle BAD$",
+          "en": "Step 4 · Find $\\angle BAD$"
+         },
+         "math": "\\angle BAD=41^\\circ+60^\\circ=101^\\circ",
+         "zh": "沿 $AC$ 把 $A$ 處兩個相鄰的小角合起來。",
+         "en": "Add the adjacent angles on either side of $AC$ at $A$."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 求 $\\angle BCD$",
+          "en": "Step 5 · Find $\\angle BCD$"
+         },
+         "math": "\\angle BCD=180^\\circ-\\angle BAD\n=180^\\circ-101^\\circ=79^\\circ",
+         "zh": "四點同在一個圓上，$C$ 和 $A$ 處的對角和為 $180^\\circ$。選 A。",
+         "en": "The four points lie on a circle. The opposite angles at $C$ and $A$ add to $180^\\circ$. Choose A."
         }
        ],
        "traps": [
@@ -3929,12 +5315,7 @@ window.LEARN_TOPIC_EX02 = {
         ],
         "steps": [
          {
-          "zh": "分別對弦 AD、BC 使用交錯弓形圓周角定理。",
-          "en": "Apply the alternate segment theorem separately to chords AD and BC.",
-          "mathLines": [
-           "\\angle ACD = 44^\\circ, \\quad \\angle BAC = 41^\\circ"
-          ],
-          "ref": "(∠ in alt. segment)",
+          "ref": "(angle in the alternate segment)",
           "arcs": [
            [
             "C",
@@ -3943,7 +5324,17 @@ window.LEARN_TOPIC_EX02 = {
             "44°",
             "claim",
             26
-           ],
+           ]
+          ],
+          "zh": "找出切線與弦 $AD$ 形成的角。由交錯弓形圓周角定理，它等於 $C$ 處對着這條弦的角。",
+          "en": "Find the angle between the tangent and chord $AD$. It equals the angle at $C$ standing on that chord in the alternate segment.",
+          "mathLines": [
+           "\\angle ACD=\\angle DAP=44^\\circ"
+          ]
+         },
+         {
+          "ref": "(angle in the alternate segment)",
+          "arcs": [
            [
             "A",
             "B",
@@ -3952,16 +5343,15 @@ window.LEARN_TOPIC_EX02 = {
             "accent",
             30
            ]
+          ],
+          "zh": "找出切線與弦 $BC$ 形成的角。由交錯弓形圓周角定理，它等於 $A$ 處對着這條弦的角。",
+          "en": "Find the angle between the tangent and chord $BC$. It equals the angle at $A$ standing on that chord in the alternate segment.",
+          "mathLines": [
+           "\\angle BAC=\\angle CBQ=41^\\circ"
           ]
          },
          {
-          "zh": "在三角形 ACD 求餘角，合併 A 處兩角，最後利用對角互補。",
-          "en": "Find the remaining angle in triangle ACD, combine the angles at A and use supplementary opposite angles.",
-          "mathLines": [
-           "\\angle CAD = 180^\\circ - 76^\\circ - 44^\\circ = 60^\\circ",
-           "\\angle BCD = 180^\\circ - (41^\\circ + 60^\\circ) = 79^\\circ"
-          ],
-          "ref": "(∠ sum of △; opp. ∠s, cyclic quad.)",
+          "ref": "(angle sum of a triangle)",
           "polygons": [
            [
             "A",
@@ -3977,7 +5367,49 @@ window.LEARN_TOPIC_EX02 = {
             "60°",
             "accent",
             26
+           ]
+          ],
+          "zh": "只看 $\\triangle CAD$。從內角和 $180^\\circ$ 扣去另外兩角，餘下就是 $A$ 處的角。",
+          "en": "Focus on $\\triangle CAD$. Subtract the two known angles from $180^\\circ$ to find the angle at $A$.",
+          "mathLines": [
+           "\\angle CAD=180^\\circ-76^\\circ-44^\\circ=60^\\circ"
+          ]
+         },
+         {
+          "rays": [
+           [
+            "A",
+            "B",
+            "accent"
            ],
+           [
+            "A",
+            "C",
+            "accent"
+           ],
+           [
+            "A",
+            "D",
+            "accent"
+           ]
+          ],
+          "zh": "沿 $AC$ 把 $A$ 處兩個相鄰的小角合起來。",
+          "en": "Add the adjacent angles on either side of $AC$ at $A$.",
+          "mathLines": [
+           "\\angle BAD=41^\\circ+60^\\circ=101^\\circ"
+          ]
+         },
+         {
+          "ref": "(opp. angles, cyclic quad.)",
+          "polygons": [
+           [
+            "A",
+            "B",
+            "C",
+            "D"
+           ]
+          ],
+          "arcs": [
            [
             "C",
             "B",
@@ -3988,7 +5420,13 @@ window.LEARN_TOPIC_EX02 = {
            ]
           ],
           "final": true,
-          "answer": "∠BCD = 79° (A)"
+          "answer": "∠BCD = 79° (A)",
+          "zh": "四點同在一個圓上，$C$ 和 $A$ 處的對角和為 $180^\\circ$。選 A。",
+          "en": "The four points lie on a circle. The opposite angles at $C$ and $A$ add to $180^\\circ$. Choose A.",
+          "mathLines": [
+           "\\angle BCD=180^\\circ-\\angle BAD",
+           "=180^\\circ-101^\\circ=79^\\circ"
+          ]
          }
         ],
         "cx": 218.272,
@@ -4037,21 +5475,66 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 圓心角是圓周角兩倍並利用角平分線",
-          "en": "Step 1 · Angle at centre and angle bisector"
+          "zh": "第 1 步 · 求圓周角",
+          "en": "Step 1 · Find the angle at the circumference"
          },
-         "math": "\\angle BAC\n= \\frac{116^\\circ}{2}\n= 58^\\circ\n\\Rightarrow \\angle BAE\n= \\angle BAC\n= 58^\\circ",
-         "zh": "圓周角 $\\angle BAC = \\frac{1}{2}\\angle BOC = 58^\\circ$；因 $AB$ 平分 $\\angle CAE$，故 $\\angle BAE = 58^\\circ$。",
-         "en": "Angle at circumference $\\angle BAC = \\frac{1}{2}\\angle BOC = 58^\\circ$. Since $AB$ bisects $\\angle CAE$, $\\angle BAE = 58^\\circ$."
+         "math": "\\angle BAC=116^\\circ\\div 2=58^\\circ",
+         "zh": "兩角都對弧 $BC$。圓周上的角是圓心角的一半。",
+         "en": "Both angles stand on arc $BC$. The angle at the circumference is half the angle at the centre."
         },
         {
          "title": {
-          "zh": "第 2 步 · 交錯弓形圓周角與等腰 $\\triangle OBC$",
-          "en": "Step 2 · Alternate segment theorem and isosceles $\\triangle OBC$"
+          "zh": "第 2 步 · 找角平分線",
+          "en": "Step 2 · Use the angle bisector"
          },
-         "math": "\\angle ACB = \\angle BAE = 58^\\circ\n\\angle OCB\n= \\frac{180^\\circ - 116^\\circ}{2}\n= 32^\\circ\n\\Rightarrow \\angle ACO\n= 58^\\circ - 32^\\circ\n= 26^\\circ",
-         "zh": "由交錯弓形圓周角得 $\\angle ACB = 58^\\circ$；又在等腰 $\\triangle OBC$ 中 $\\angle OCB = 32^\\circ$，故 $\\angle ACO = 58^\\circ - 32^\\circ = 26^\\circ$。答案是 B。",
-         "en": "By the alternate segment theorem, $\\angle ACB = 58^\\circ$. In isosceles $\\triangle OBC$, $\\angle OCB = 32^\\circ$, so $\\angle ACO = 58^\\circ - 32^\\circ = 26^\\circ$. The answer is B."
+         "math": "\\angle BAE=\\angle BAC=58^\\circ",
+         "zh": "$AB$ 是角平分線，所以兩旁的角一樣大。",
+         "en": "Line $AB$ bisects the angle, so the two parts are equal."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 用交錯弓形圓周角",
+          "en": "Step 3 · Use the alternate segment theorem"
+         },
+         "math": "\\angle ACB=\\angle BAE=58^\\circ",
+         "zh": "找出切線與弦 $AB$ 形成的角。由交錯弓形圓周角定理，它等於 $C$ 處對着這條弦的角。",
+         "en": "Find the angle between the tangent and chord $AB$. It equals the angle at $C$ standing on that chord in the alternate segment."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 找出相等的半徑",
+          "en": "Step 4 · Use equal radii"
+         },
+         "math": "OB=OC",
+         "zh": "$OB$ 和 $OC$ 都從圓心連到圓周，是同一個圓的半徑，所以等長。",
+         "en": "Both $OB$ and $OC$ run from the centre to the circle. Radii of the same circle are equal."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 求差",
+          "en": "Step 5 · Find the difference"
+         },
+         "math": "\\angle OCB+\\angle OBC=180^\\circ-116^\\circ=64^\\circ",
+         "zh": "從三角形內角和扣去頂角，餘下是兩個底角的和。",
+         "en": "Subtract the vertex angle from the triangle angle sum to get the two base angles together."
+        },
+        {
+         "title": {
+          "zh": "第 6 步 · 找等腰三角形的底角",
+          "en": "Step 6 · Find equal base angles"
+         },
+         "math": "\\angle OCB=64^\\circ\\div 2=32^\\circ",
+         "zh": "兩腰都是半徑，兩個底角相等，各佔一半。",
+         "en": "Both legs are radii. The two base angles are equal, so each takes half."
+        },
+        {
+         "title": {
+          "zh": "第 7 步 · 扣去已知部分",
+          "en": "Step 7 · Subtract the known part"
+         },
+         "math": "\\angle ACO=58^\\circ-32^\\circ=26^\\circ",
+         "zh": "在 $C$ 處，從整個大角減去已知的小角，餘下就是 $\\angle ACO$。選 B。",
+         "en": "At $C$, subtract the known smaller angle from the whole angle. The part left is $\\angle ACO$. Choose B."
         }
        ],
        "traps": [
@@ -4162,13 +5645,6 @@ window.LEARN_TOPIC_EX02 = {
         ],
         "steps": [
          {
-          "zh": "同弧圓周角是圓心角的一半，再用 AB 平分角的條件。",
-          "en": "Halve the central angle on the same arc, then use the angle bisector AB.",
-          "mathLines": [
-           "\\angle BAC = \\frac{116^\\circ}{2} = 58^\\circ",
-           "\\angle BAE = \\angle BAC = 58^\\circ"
-          ],
-          "ref": "(∠ at centre twice ∠ at circumference)",
           "arcs": [
            [
             "A",
@@ -4177,7 +5653,17 @@ window.LEARN_TOPIC_EX02 = {
             "58°",
             "claim",
             26
-           ],
+           ]
+          ],
+          "zh": "兩角都對弧 $BC$。圓周上的角是圓心角的一半。",
+          "en": "Both angles stand on arc $BC$. The angle at the circumference is half the angle at the centre.",
+          "mathLines": [
+           "\\angle BAC=116^\\circ\\div 2=58^\\circ"
+          ]
+         },
+         {
+          "ref": "(angle bisector)",
+          "arcs": [
            [
             "A",
             "B",
@@ -4186,21 +5672,61 @@ window.LEARN_TOPIC_EX02 = {
             "accent",
             28
            ]
+          ],
+          "zh": "$AB$ 是角平分線，所以兩旁的角一樣大。",
+          "en": "Line $AB$ bisects the angle, so the two parts are equal.",
+          "mathLines": [
+           "\\angle BAE=\\angle BAC=58^\\circ"
           ]
          },
          {
-          "zh": "交錯弓形給出整個 ACB。利用等半徑求 OCB，再從整個角扣去。",
-          "en": "The alternate segment gives angle ACB. Use equal radii to find OCB and subtract it.",
-          "mathLines": [
-           "\\angle ACB = 58^\\circ",
-           "\\angle OCB = \\frac{180^\\circ - 116^\\circ}{2} = 32^\\circ",
-           "\\angle ACO = 58^\\circ - 32^\\circ = 26^\\circ"
+          "ref": "(angle in the alternate segment)",
+          "rays": [
+           [
+            "C",
+            "A",
+            "accent"
+           ],
+           [
+            "C",
+            "B",
+            "accent"
+           ]
           ],
-          "ref": "(∠ in alt. segment; base ∠s, isos. △)",
+          "zh": "找出切線與弦 $AB$ 形成的角。由交錯弓形圓周角定理，它等於 $C$ 處對着這條弦的角。",
+          "en": "Find the angle between the tangent and chord $AB$. It equals the angle at $C$ standing on that chord in the alternate segment.",
+          "mathLines": [
+           "\\angle ACB=\\angle BAE=58^\\circ"
+          ]
+         },
+         {
+          "ref": "(radii of the same circle)",
           "radii": [
            "B",
            "C"
           ],
+          "zh": "$OB$ 和 $OC$ 都從圓心連到圓周，是同一個圓的半徑，所以等長。",
+          "en": "Both $OB$ and $OC$ run from the centre to the circle. Radii of the same circle are equal.",
+          "mathLines": [
+           "OB=OC"
+          ]
+         },
+         {
+          "polygons": [
+           [
+            "O",
+            "B",
+            "C"
+           ]
+          ],
+          "zh": "從三角形內角和扣去頂角，餘下是兩個底角的和。",
+          "en": "Subtract the vertex angle from the triangle angle sum to get the two base angles together.",
+          "mathLines": [
+           "\\angle OCB+\\angle OBC=180^\\circ-116^\\circ=64^\\circ"
+          ]
+         },
+         {
+          "ref": "(base angles of an isosceles triangle)",
           "polygons": [
            [
             "O",
@@ -4216,7 +5742,16 @@ window.LEARN_TOPIC_EX02 = {
             "32°",
             "accent",
             34
-           ],
+           ]
+          ],
+          "zh": "兩腰都是半徑，兩個底角相等，各佔一半。",
+          "en": "Both legs are radii. The two base angles are equal, so each takes half.",
+          "mathLines": [
+           "\\angle OCB=64^\\circ\\div 2=32^\\circ"
+          ]
+         },
+         {
+          "arcs": [
            [
             "C",
             "A",
@@ -4227,7 +5762,12 @@ window.LEARN_TOPIC_EX02 = {
            ]
           ],
           "final": true,
-          "answer": "∠ACO = 26° (B)"
+          "answer": "∠ACO = 26° (B)",
+          "zh": "在 $C$ 處，從整個大角減去已知的小角，餘下就是 $\\angle ACO$。選 B。",
+          "en": "At $C$, subtract the known smaller angle from the whole angle. The part left is $\\angle ACO$. Choose B.",
+          "mathLines": [
+           "\\angle ACO=58^\\circ-32^\\circ=26^\\circ"
+          ]
          }
         ],
         "cx": 209.185,
@@ -4277,21 +5817,57 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 檢查開口方向條件",
-          "en": "Step 1 · Check the opening direction"
+          "zh": "第 1 步 · 判斷開口方向",
+          "en": "Step 1 · Check the opening"
          },
-         "math": "k < 0",
-         "zh": "要使二次函數對所有實數 $x$ 恆小於 $0$，拋物線必須開口向下，即 $k < 0$。",
-         "en": "For a quadratic expression to be negative for all real $x$, it must open downward, so $k < 0$."
+         "math": "a=k<0",
+         "zh": "負值表示圖像在軸下方，所以開口向下，要先記下這個限制。",
+         "en": "The graph must stay below the axis, so it must open downwards. Keep this restriction."
         },
         {
          "title": {
-          "zh": "第 2 步 · 配合無實根條件 $\\Delta < 0$",
-          "en": "Step 2 · Apply $\\Delta < 0$ and intersect"
+          "zh": "第 2 步 · 選取判別式條件",
+          "en": "Step 2 · Choose the discriminant condition"
          },
-         "math": "6^2 - 4(k)(k) < 0\n\\Rightarrow k^2 > 9\n\\Rightarrow k < -3 \\text{ or } k > 3",
-         "zh": "圖像還須完全不碰橫軸。由 $\\Delta<0$ 得 $36-4k^2<0$，除以 $-4$ 要轉號。將兩段解與 $k<0$ 取交集，只餘 $k<-3$。答案是 D。",
-         "en": "The graph must also avoid the horizontal axis. From $\\Delta<0$ obtain $36-4k^2<0$. Divide by $-4$ and reverse the sign. Intersect the two ranges with $k<0$ to keep $k<-3$. The answer is D."
+         "math": "\\Delta=b^2-4ac<0",
+         "zh": "對每個實數都嚴格成立，圖像連碰到 $x$ 軸也不可以，所以沒有實根。",
+         "en": "The strict inequality must hold for every real input. The graph cannot even touch the axis, so there are no real roots."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 代入已知值",
+          "en": "Step 3 · Substitute the known values"
+         },
+         "math": "6^2-4(k)(k)<0",
+         "zh": "按 $x^2$、$x$ 和常數項辨認三個係數，再代入判別式。",
+         "en": "Read off the coefficients of $x^2$, $x$ and the constant term, then substitute."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 整理同類項",
+          "en": "Step 4 · Collect like terms"
+         },
+         "math": "36-4k^2<0\n36<4k^2\n\\Rightarrow k^2>9",
+         "zh": "兩邊加 $4k^2$，再同除以正數 $4$。",
+         "en": "Add $4k^2$ to both sides, then divide by positive $4$."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 找出範圍",
+          "en": "Step 5 · Find the interval"
+         },
+         "math": "k<-3\\text{ or }k>3",
+         "zh": "平方大於 $9$ 表示離零的距離大於 $3$，左右兩側都要考慮。",
+         "en": "A square above $9$ means a distance greater than $3$ from zero. Consider both sides."
+        },
+        {
+         "title": {
+          "zh": "第 6 步 · 取交集",
+          "en": "Step 6 · Find the intersection"
+         },
+         "math": "k<-3",
+         "zh": "第一步要求 $k<0$，所以只保留負數那一段。選 D。",
+         "en": "Step 1 requires $k<0$. Keep only the negative interval. Choose D."
         }
        ],
        "traps": [
@@ -4354,21 +5930,48 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 計算「一隻藍杯都沒有」的概率",
-          "en": "Step 1 · Find the probability of no blue cups"
+          "zh": "第 1 步 · 找出所有可能",
+          "en": "Step 1 · Count all outcomes"
          },
-         "math": "P(\\text{no blue})\n= \\frac{C^{9}_4}{C^{15}_4}\n= \\frac{126}{1365}\n= \\frac{6}{65}",
-         "zh": "同時抽取，交換次序仍是同一組，故用組合數。共 $15$ 隻杯中非藍杯有 $2+7=9$ 隻；全不抽到藍杯的概率為 $\\frac{C^9_4}{C^{15}_4}=\\frac{6}{65}$。",
-         "en": "Drawing together makes order irrelevant, so use combinations. Among $15$ cups, $2+7=9$ are non-blue. The probability of drawing no blue cups is $\\frac{C^9_4}{C^{15}_4}=\\frac{6}{65}$."
+         "math": "C^{15}_4=1365",
+         "zh": "共有 $2+6+7=15$ 隻杯，同時抽四隻用組合計數。",
+         "en": "There are $2+6+7=15$ cups. Count combinations for a simultaneous draw of four."
         },
         {
          "title": {
-          "zh": "第 2 步 · 用互補事件求至少 $1$ 隻藍杯",
-          "en": "Step 2 · Subtract from $1$"
+          "zh": "第 2 步 · 先看相反情況",
+          "en": "Step 2 · Consider the complement"
+         },
+         "math": "2+7=9",
+         "zh": "「至少一隻藍杯」的相反情況是全無藍杯，只可選綠杯和紅杯。",
+         "en": "The complement of at least one blue cup is no blue cups. Only green and red are allowed."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 點算符合條件的情況",
+          "en": "Step 3 · Count favourable outcomes"
+         },
+         "math": "C^9_4=126",
+         "zh": "從這九隻非藍杯中選出全部四隻。",
+         "en": "Choose all four cups from the nine non-blue cups."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 計算概率",
+          "en": "Step 4 · Find the probability"
+         },
+         "math": "\\frac{126}{1365}=\\frac{6}{65}",
+         "zh": "用全無藍杯的選法數除以所有選法數。",
+         "en": "Divide the number of selections without blue by all selections."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 用一減去補集概率",
+          "en": "Step 5 · Subtract from one"
          },
          "math": "1 - \\frac{6}{65} = \\frac{59}{65}",
-         "zh": "故至少抽中 $1$ 隻藍杯的概率為 $1 - \\frac{6}{65} = \\frac{59}{65}$。答案是 C。",
-         "en": "Thus the probability of at least $1$ blue cup is $1 - \\frac{6}{65} = \\frac{59}{65}$. The answer is C."
+         "zh": "扣去全無藍杯的概率，餘下便至少有一隻藍杯。選 C。",
+         "en": "Remove the probability of no blue cups. Every remaining draw includes blue. Choose C."
         }
        ],
        "traps": [
@@ -4431,21 +6034,39 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 列出所有符合條件的人數分配",
-          "en": "Step 1 · List all valid gender splits"
+          "zh": "第 1 步 · 找出剩餘名額",
+          "en": "Step 1 · Count the remaining places"
          },
-         "math": "(3\\text{ boys}, 2\\text{ girls}) \\text{ or } (2\\text{ boys}, 3\\text{ girls})",
-         "zh": "共選 $5$ 人且男女皆至少 $2$ 人，只有「$3$ 男 $2$ 女」及「$2$ 男 $3$ 女」兩種情況。",
-         "en": "Choosing $5$ members with at least $2$ of each leaves only $(3\\text{ boys}, 2\\text{ girls})$ and $(2\\text{ boys}, 3\\text{ girls})$."
+         "math": "5-2-2=1",
+         "zh": "男女各要兩人，餘下一個名額可給男生或女生。",
+         "en": "Reserve two places for each group. The last place can go to either group."
         },
         {
          "title": {
-          "zh": "第 2 步 · 分別計算組合數並相加",
-          "en": "Step 2 · Compute and sum the combinations"
+          "zh": "第 2 步 · 三男兩女",
+          "en": "Step 2 · Three boys and two girls"
          },
-         "math": "C^6_3 C^8_2 + C^6_2 C^8_3\n= 20\\times 28 + 15\\times 56\n= 560 + 840\n= 1400",
-         "zh": "兩類互斥情況相加得 $560 + 840 = 1400$。答案是 A。",
-         "en": "Adding the two cases gives $560 + 840 = 1400$. The answer is A."
+         "math": "C^6_3 C^8_2=20\\times 28=560",
+         "zh": "多選一名男生時，要三男兩女，兩組選法相乘。",
+         "en": "Giving the extra place to a boy means three boys and two girls. Multiply the counts."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 兩男三女",
+          "en": "Step 3 · Two boys and three girls"
+         },
+         "math": "C^6_2 C^8_3=15\\times 56=840",
+         "zh": "多選一名女生時，改為兩男三女，組合的下標跟着改。",
+         "en": "Giving it to a girl means two boys and three girls. Change the lower indices accordingly."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 求和",
+          "en": "Step 4 · Add the terms"
+         },
+         "math": "560+840=1400",
+         "zh": "兩類委員會的男生人數不同，不會重複，直接相加。選 A。",
+         "en": "The two cases have different numbers of boys. Add without double counting. Choose A."
         }
        ],
        "traps": [
@@ -4510,21 +6131,39 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 把 $3$ 名小童綁成一個整體",
-          "en": "Step 1 · Group the 3 children into one unit"
+          "zh": "第 1 步 · 捆綁成一組",
+          "en": "Step 1 · Treat as one block"
          },
-         "math": "(5+1)! = 6! = 720",
-         "zh": "先分清哪些人可以互換位置，再決定如何安排受限制的一組。將 $3$ 名小童視為 $1$ 個單位，與 $5$ 名成人共 $6$ 個單位排列，有 $6!$ 種排法。",
-         "en": "Keep individuals distinct when arranging the group subject to the restriction. Treat the $3$ children as $1$ block, giving $5+1=6$ units to arrange in $6!$ ways."
+         "math": "5+1=6",
+         "zh": "三名小童相鄰，先把他們當成一個單位，跟五名成人一起排。",
+         "en": "Treat the three children as one unit alongside five adults."
         },
         {
          "title": {
-          "zh": "第 2 步 · 乘以小童內部的排列數",
-          "en": "Step 2 · Multiply by internal arrangements of the children"
+          "zh": "第 2 步 · 排列其餘位置",
+          "en": "Step 2 · Fill the remaining positions"
          },
-         "math": "6! \\times 3! = 720 \\times 6 = 4320",
-         "zh": "小童內部還可互換次序，有 $3!$ 種排法，故總數為 $720 \\times 6 = 4320$。答案是 B。",
-         "en": "The $3$ children can be ordered internally in $3!$ ways, giving $720 \\times 6 = 4320$. The answer is B."
+         "math": "6!=720",
+         "zh": "先排這些單位，每放好一個，可用的位置就少一個。",
+         "en": "Arrange the units first. Each placement uses one available position."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 排列組內成員",
+          "en": "Step 3 · Arrange the block internally"
+         },
+         "math": "3!=6",
+         "zh": "三名小童在組內仍可交換位置，所以還有六種次序。",
+         "en": "The three children can swap places inside the block, giving six orders."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 運用乘法原理",
+          "en": "Step 4 · Use the multiplication rule"
+         },
+         "math": "720\\times 6=4320",
+         "zh": "每一個外部排列都配上六個內部排列，所以相乘。選 B。",
+         "en": "Each outer arrangement allows six internal arrangements, so multiply. Choose B."
         }
        ],
        "traps": [
@@ -4587,21 +6226,48 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 計算全體排列數與相鄰排列數",
-          "en": "Step 1 · Count total and adjacent permutations"
+          "zh": "第 1 步 · 找出所有可能",
+          "en": "Step 1 · Count all outcomes"
          },
-         "math": "\\text{Total} = 7!\n\\text{Adjacent} = 6! \\times 2!",
-         "zh": "共 $7$ 人排成一列有 $7!$ 種排法；將亞歷與阿斌捆綁成 $1$ 個單位（內部 $2!$ 種排法），共 $6!\\times 2!$ 種。",
-         "en": "There are $7!$ total queues. Bundling Alex and Ben together (with $2!$ internal orders) gives $6!\\times 2!$ favourable queues."
+         "math": "7!",
+         "zh": "七個人的位置有先後之分，分母用全部排列數。",
+         "en": "Order matters for the seven students. Use all their arrangements as the denominator."
         },
         {
          "title": {
-          "zh": "第 2 步 · 計算概率",
-          "en": "Step 2 · Divide to get the probability"
+          "zh": "第 2 步 · 捆綁成一組",
+          "en": "Step 2 · Treat as one block"
          },
-         "math": "\\frac{6! \\times 2!}{7!} = \\frac{2}{7}",
-         "zh": "相除約簡得 $\\frac{2}{7}$。答案是 C。",
-         "en": "Dividing and cancelling $6!$ gives $\\frac{2}{7}$. The answer is C."
+         "math": "5+1=6",
+         "zh": "兩人相鄰，先把他們當成一個單位，跟其餘五人一起排。",
+         "en": "Treat the adjacent pair as one unit alongside the other five students."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 排列其餘位置",
+          "en": "Step 3 · Fill the remaining positions"
+         },
+         "math": "6!=720",
+         "zh": "先排這些單位，每放好一個，可用的位置就少一個。",
+         "en": "Arrange the units first. Each placement uses one available position."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 排列組內成員",
+          "en": "Step 4 · Arrange the block internally"
+         },
+         "math": "2!=2",
+         "zh": "兩人都可站在前面，組內有兩種次序。",
+         "en": "Either student can come first, giving two internal orders."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 計算概率",
+          "en": "Step 5 · Find the probability"
+         },
+         "math": "\\frac{6!\\times 2}{7!}=\\frac{2}{7}",
+         "zh": "組外組內排列數相乘，再除以所有排列數。選 C。",
+         "en": "Multiply the outer and inner counts, then divide by all arrangements. Choose C."
         }
        ],
        "traps": [
@@ -4664,21 +6330,57 @@ window.LEARN_TOPIC_EX02 = {
        "steps": [
         {
          "title": {
-          "zh": "第 1 步 · 先求兩球同色的概率",
-          "en": "Step 1 · Find the probability of the same colour"
+          "zh": "第 1 步 · 找出所有可能",
+          "en": "Step 1 · Count all outcomes"
          },
-         "math": "P(\\text{same colour})\n= \\frac{4}{12}\\cdot\\frac{3}{11} + \\frac{3}{12}\\cdot\\frac{2}{11} + \\frac{5}{12}\\cdot\\frac{4}{11}\n= \\frac{12+6+20}{132}\n= \\frac{19}{66}",
-         "zh": "第一件取出後不放回，第二次的總數與剛抽中那種顏色的數量都減一。共有 $12$ 個球；同色共有全白、全黑、全橙三種，合計 $\\frac{38}{132} = \\frac{19}{66}$。",
-         "en": "Without replacement, reduce both the total and the count of the colour drawn by one. There are $12$ balls; the same-colour cases (both white, both black, both orange) sum to $\\frac{38}{132} = \\frac{19}{66}$."
+         "math": "4+3+5=12",
+         "zh": "先算總數。不放回，所以第二次的分母比第一次少一。",
+         "en": "Count all items first. Without replacement the second denominator is one smaller."
         },
         {
          "title": {
-          "zh": "第 2 步 · 用 $1$ 減去同色概率",
-          "en": "Step 2 · Subtract from $1$"
+          "zh": "第 2 步 · 兩次都抽到白球",
+          "en": "Step 2 · Two white balls"
+         },
+         "math": "\\frac{4}{12}\\times \\frac{3}{11}=\\frac{12}{132}",
+         "zh": "要求不同色，先算同色。第一球是白球後，只剩三個白球。",
+         "en": "For different colours, count matching colours first. Three white balls remain after one white."
+        },
+        {
+         "title": {
+          "zh": "第 3 步 · 兩次都抽到黑球",
+          "en": "Step 3 · Two black balls"
+         },
+         "math": "\\frac{3}{12}\\times \\frac{2}{11}=\\frac{6}{132}",
+         "zh": "再算兩個黑球，黑球由三個減至兩個。",
+         "en": "For two black balls, the black count drops from three to two."
+        },
+        {
+         "title": {
+          "zh": "第 4 步 · 兩次都抽到橙球",
+          "en": "Step 4 · Two orange balls"
+         },
+         "math": "\\frac{5}{12}\\times \\frac{4}{11}=\\frac{20}{132}",
+         "zh": "最後算兩個橙球，橙球由五個減至四個。",
+         "en": "For two orange balls, the orange count drops from five to four."
+        },
+        {
+         "title": {
+          "zh": "第 5 步 · 求和",
+          "en": "Step 5 · Add the terms"
+         },
+         "math": "\\frac{12+6+20}{132}=\\frac{19}{66}",
+         "zh": "三種同色情況不會同時出現，把它們的概率相加。",
+         "en": "The three matching colours are mutually exclusive. Add their probabilities."
+        },
+        {
+         "title": {
+          "zh": "第 6 步 · 用一減去補集概率",
+          "en": "Step 6 · Subtract from one"
          },
          "math": "1 - \\frac{19}{66} = \\frac{47}{66}",
-         "zh": "不同顏色的概率為 $1 - \\frac{19}{66} = \\frac{47}{66}$。答案是 D。",
-         "en": "The probability of different colours is $1 - \\frac{19}{66} = \\frac{47}{66}$. The answer is D."
+         "zh": "同色和不同色是互補事件，從 $1$ 減去同色概率。選 D。",
+         "en": "Matching and different colours are complementary. Subtract the matching probability from $1$. Choose D."
         }
        ],
        "traps": [
